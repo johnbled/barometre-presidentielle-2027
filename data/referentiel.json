@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.1",
+  "updated_at": "2026-12-04",
+  "candidates": [],
+  "map_axes": {
+    "classic": {
+      "title": "Repères classiques",
+      "x_label": "Économie : intervention publique ← → marché",
+      "y_label": "Société : progressisme ← → conservatisme",
+      "methodology": "Aucun placement affiché : les coordonnées ne sont publiées que lorsqu'elles sont suffisamment étayées par des sources publiques."
+    },
+    "programmatic": {
+      "title": "Positions programmatiques",
+      "x_label": "Axe programmatique horizontal",
+      "y_label": "Axe programmatique vertical",
+      "methodology": "Aucun placement affiché : les coordonnées ne sont publiées que lorsqu'elles sont calculables à partir de positions documentées."
+    }
+  },
+  "notice": "Référentiel initial vide : aucune position ni coordonnée n’est attribuée sans source publique vérifiée. Alimenté progressivement par la veille quotidienne."
+}
