@@ -20,6 +20,22 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Validate application and public data
+        run: |
+          node <<'NODE'
+          const fs = require("node:fs");
+          const html = fs.readFileSync("barometre_preferences_presidentielle_2027_v2_2.html", "utf8");
+          const scripts = [...html.matchAll(/<script\\b[^>]*>([\\s\\S]*?)<\\/script>/gi)];
+          if (!scripts.length) throw new Error("No inline JavaScript found");
+          for (const match of scripts) new Function(match[1]);
+          const data = JSON.parse(fs.readFileSync("data/referentiel.json", "utf8"));
+          if (!Array.isArray(data.candidates)) throw new Error("candidates must be an array");
+          if (!Array.isArray(data.news)) throw new Error("news must be an array");
+          for (const c of data.candidates) {
+            if (!c.id || !c.name || !Array.isArray(c.positions)) throw new Error("Invalid candidate: " + (c.id || c.name || "unknown"));
+          }
+          console.log("Validated " + data.candidates.length + " candidate profiles and " + data.news.length + " news entries.");
+          NODE
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload site
