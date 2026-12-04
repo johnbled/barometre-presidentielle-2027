@@ -77,7 +77,7 @@ function renderCandidates(){
   const prog=c.programme||{},ideas=c.key_ideas||prog.key_ideas||[],positions=c.positions||[];
   const candNews=news.filter(n=>(n.candidate_ids||[]).includes(c.id)).slice(0,4);
   const initials=esc(c.name.split(" ").map(x=>x[0]).slice(0,2).join("").toUpperCase());
-  const photo=c.portrait_url?'<div class="person-photo"><img loading="lazy" src="'+esc(c.portrait_url)+'" alt="Portrait de '+esc(c.name)+'" onerror="this.style.display=\\'none\\'"></div>':'<div class="person-photo">'+initials+'</div>';
+  const photo=c.portrait_url?'<div class="person-photo"><img loading="lazy" src="'+esc(c.portrait_url)+'" alt="Portrait de '+esc(c.name)+'" onerror="this.style.display=&#39;none&#39;"></div>':'<div class="person-photo">'+initials+'</div>';
   const sk=key(c),badgeClass=sk==="retiré"?"retired":(sk==="pressenti"||sk==="à confirmer"||sk==="non déclaré"?"pending":"");
   const tags='<span class="person-status '+badgeClass+'">'+esc(c.status_label||c.status||"Statut non précisé")+'</span>'+(c.party?'<span class="person-status">'+esc(c.party)+'</span>':"")+(c.family?'<span class="person-status">'+esc(c.family)+'</span>':"");
   const pStatus=prog.status_label||prog.status||c.programme_status||"Aucun programme documenté";
