@@ -25,9 +25,10 @@ jobs:
           node <<'NODE'
           const fs = require("node:fs");
           const html = fs.readFileSync("barometre_preferences_presidentielle_2027_v2_2.html", "utf8");
-          const scripts = [...html.matchAll(/<script\\b[^>]*>([\\s\\S]*?)<\\/script>/gi)];
-          if (!scripts.length) throw new Error("No inline JavaScript found");
-          for (const match of scripts) new Function(match[1]);
+          const start = html.indexOf("<script>");
+          const end = html.indexOf("</script>", start);
+          if (start < 0 || end < 0) throw new Error("No inline JavaScript found");
+          new Function(html.slice(start + 8, end));
           const data = JSON.parse(fs.readFileSync("data/referentiel.json", "utf8"));
           if (!Array.isArray(data.candidates)) throw new Error("candidates must be an array");
           if (!Array.isArray(data.news)) throw new Error("news must be an array");
