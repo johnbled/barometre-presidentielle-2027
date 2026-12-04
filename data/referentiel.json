@@ -1,20 +1,910 @@
 {
-  "schema_version": "1.1",
+  "schema_version": "1.2",
   "updated_at": "2026-12-04",
-  "candidates": [],
+  "methodology": "Répertoire indicatif de 34 personnes suivies dans le jeu de données Swipe Your President au 3 décembre 2026 : 26 candidatures déclarées, 1 candidature pressentie et 7 retraits. Il ne s'agit pas de la liste officielle du Conseil constitutionnel. Certains statuts peuvent diverger d'un observatoire indépendant à l'autre ; ces divergences sont précisées dans les fiches. Les idées et propositions ne sont reprises que lorsqu'un document public a été repéré ; l'absence de résumé ne signifie pas absence de propositions.",
+  "sources": [
+    {
+      "title": "Swipe Your President — candidats, partis, familles et statuts (données du 3 décembre 2026)",
+      "url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Hémicycle — candidatures déclarées, pressenties ou sous réserve",
+      "url": "https://hemicycle-france.fr/presidentielle-2027/",
+      "date": "2026-12-03"
+    },
+    {
+      "title": "Programmes présidentielle 2027 — documents et portraits répertoriés",
+      "url": "https://programmes-presidentielle-2027.fr/candidats",
+      "date": "2026-12-03"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "anasse-kazib",
+      "name": "Anasse Kazib",
+      "party": "Révolution permanente",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature déclarée en juin 2026.",
+      "family": "La gauche radicale",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Propositions partielles repérées",
+        "title": "",
+        "date": "",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-02d5983cc17df6a7.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/anasse-kazib"
+    },
+    {
+      "id": "dominique-de-villepin",
+      "name": "Dominique de Villepin",
+      "party": "La France humaniste",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature déclarée le 20 novembre 2026.",
+      "family": "La droite républicaine",
+      "positions": [],
+      "key_ideas": [
+        "Le document est structuré autour de quatre axes annoncés : dire la vérité, redresser l’État, vivre ensemble et continuer la France."
+      ],
+      "programme": {
+        "status_label": "Programme publié",
+        "title": "Réussir à nouveau — programme présidentiel 2027",
+        "date": "2026-11-20",
+        "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/index.html",
+        "summary": "Le document est structuré autour de quatre axes annoncés : dire la vérité, redresser l’État, vivre ensemble et continuer la France."
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-4ff16451f5c7bc6e.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/dominique-de-villepin"
+    },
+    {
+      "id": "edouard-philippe",
+      "name": "Édouard Philippe",
+      "party": "Horizons",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature annoncée en septembre 2024.",
+      "family": "Centre et héritage macroniste",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Propositions de campagne recensées",
+        "title": "Index des propositions 2027",
+        "date": "",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-28fa85998342d76d.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/edouard-philippe"
+    },
+    {
+      "id": "eric-zemmour",
+      "name": "Éric Zemmour",
+      "party": "Reconquête",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature confirmée en septembre 2026.",
+      "family": "Droite nationale et souverainistes",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Propositions partielles repérées",
+        "title": "Cinq priorités de campagne 2027",
+        "date": "",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-5e832fc3e1214bca.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/eric-zemmour"
+    },
+    {
+      "id": "fabien-roussel",
+      "name": "Fabien Roussel",
+      "party": "Parti communiste français",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature approuvée par les adhérents du PCF en septembre 2026.",
+      "family": "La gauche radicale",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Propositions partielles repérées",
+        "title": "Plan Jeunesse 2027–2032",
+        "date": "",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-03092450f01e9b78.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/fabien-roussel"
+    },
+    {
+      "id": "florian-philippot",
+      "name": "Florian Philippot",
+      "party": "Les Patriotes",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature déclarée en mai 2026.",
+      "family": "Droite nationale et souverainistes",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Propositions partielles repérées",
+        "title": "Projet pour la France",
+        "date": "",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-7db6c60469a11e8d.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/florian-philippot"
+    },
+    {
+      "id": "francis-lalanne",
+      "name": "Francis Lalanne",
+      "party": "France libre",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature déclarée en août 2026.",
+      "family": "Hors des familles constituées",
+      "positions": [],
+      "key_ideas": [
+        "Le document est présenté comme un projet collectif, associé à Dieudonné ; il ne doit pas être assimilé sans nuance à un programme personnel."
+      ],
+      "programme": {
+        "status_label": "Document de campagne repéré",
+        "title": "Le Projet 2027 (document collectif)",
+        "date": "",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": "Le document est présenté comme un projet collectif, associé à Dieudonné ; il ne doit pas être assimilé sans nuance à un programme personnel."
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-6d119387eacc5d45.png",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/francis-lalanne"
+    },
+    {
+      "id": "francois-asselineau",
+      "name": "François Asselineau",
+      "party": "Union populaire républicaine (UPR)",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature déclarée en juillet 2026.",
+      "family": "Souverainistes",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Programme 2027 en préparation",
+        "title": "",
+        "date": "",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-59a1c72e17dcac3b.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/francois-asselineau"
+    },
+    {
+      "id": "gabriel-attal",
+      "name": "Gabriel Attal",
+      "party": "Renaissance",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature annoncée en mai 2026.",
+      "family": "Centre et majorité sortante",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Propositions partielles repérées",
+        "title": "Proposition sur le jugement immédiat des récidivistes mineurs",
+        "date": "",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-171cba7eb858e84f.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/gabriel-attal"
+    },
+    {
+      "id": "gilles-platret",
+      "name": "Gilles Platret",
+      "party": "Sans étiquette (ancien LR)",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Recensé comme candidat déclaré dans une base ; une autre source le classe parmi les candidatures pressenties. Statut à suivre.",
+      "family": "Droite",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Propositions partielles repérées",
+        "title": "Communiqué de candidature / intentions",
+        "date": "",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-f6580e536adb74d1.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/gilles-platret"
+    },
+    {
+      "id": "jean-luc-melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "party": "La France insoumise (LFI)",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature annoncée en mai 2026 ; programme présenté au Bourget le 7 novembre.",
+      "family": "Gauche et écologistes",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Programme publié",
+        "title": "L’Avenir en commun",
+        "date": "2026-11-07",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-1301ff81f969cbdf.png",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/jean-luc-melenchon"
+    },
+    {
+      "id": "juan-branco",
+      "name": "Juan Branco",
+      "party": "Les Ruches",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature déclarée en décembre 2025.",
+      "family": "Gauche et écologistes",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Programme publié",
+        "title": "La Voie",
+        "date": "",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-fd97e3626d639ec0.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/juan-branco"
+    },
+    {
+      "id": "marine-le-pen",
+      "name": "Marine Le Pen",
+      "party": "Rassemblement national (RN)",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature confirmée en juillet 2026 ; sa situation judiciaire est un élément distinct du statut de candidature.",
+      "family": "Droite nationale",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Propositions partielles repérées",
+        "title": "Proposition sur les retraites",
+        "date": "2026-11-17",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-9fdc584fab0699f6.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/marine-le-pen"
+    },
+    {
+      "id": "natacha-polony",
+      "name": "Natacha Polony",
+      "party": "Nous sommes la France",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature déclarée en octobre 2026.",
+      "family": "Droite",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Propositions partielles repérées",
+        "title": "Mes principes et convictions",
+        "date": "",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-90490500ec673d32.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/natacha-polony"
+    },
+    {
+      "id": "nathalie-arthaud",
+      "name": "Nathalie Arthaud",
+      "party": "Lutte ouvrière (LO)",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature suivie par Lutte ouvrière ; document de campagne partiel repéré en novembre 2026.",
+      "family": "Gauche radicale",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Document partiel repéré",
+        "title": "Tract / document de campagne",
+        "date": "2026-11-04",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-dc7b9d21bb156962.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/nathalie-arthaud"
+    },
+    {
+      "id": "nicolas-dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "party": "Debout la France",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature déclarée en septembre 2026.",
+      "family": "Souverainistes",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Programme et document de campagne repérés",
+        "title": "Programme présidentiel 2027",
+        "date": "2026-11-12",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-a2f4eb36ebbfbd3a.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/nicolas-dupont-aignan"
+    },
+    {
+      "id": "raphael-glucksmann",
+      "name": "Raphaël Glucksmann",
+      "party": "Place publique",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Désigné par la primaire de la gauche sociale-démocrate en octobre 2026.",
+      "family": "Gauche et écologistes",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Document thématique repéré",
+        "title": "Livret sur l’écologie",
+        "date": "2026-11-09",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-c15694244bc7adee.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/raphael-glucksmann"
+    },
+    {
+      "id": "antoine-mikolajczak",
+      "name": "Antoine Mikolajczak",
+      "party": "Équinoxe",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature déclarée en juin 2026.",
+      "family": "Écologie et démocratie",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Programme publié",
+        "title": "Renouer — l’essentiel du programme 2027",
+        "date": "",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "",
+      "portrait_source_url": "",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/antoine-mikolajczak"
+    },
+    {
+      "id": "bernard-cazeneuve",
+      "name": "Bernard Cazeneuve",
+      "party": "La Convention",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Le jeu de données Swipe le classe parmi les candidatures déclarées ; Hémicycle le classe parmi les pressentis. Il a présenté un projet sans annonce formelle clairement établie dans toutes les sources consultées.",
+      "family": "Gauche et écologistes",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Projet présenté, candidature à confirmer",
+        "title": "",
+        "date": "",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-25f777602fb71335.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/bernard-cazeneuve"
+    },
+    {
+      "id": "bruno-retailleau",
+      "name": "Bruno Retailleau",
+      "party": "Les Républicains (LR)",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature recensée dans les suivis publics ; participe aux discussions sur une éventuelle candidature commune à droite et au centre.",
+      "family": "Droite",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Propositions partielles repérées",
+        "title": "Pré-apprentissage pour les décrocheurs",
+        "date": "2026-09-24",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-8e8313a004a03e31.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/bruno-retailleau"
+    },
+    {
+      "id": "clara-egger",
+      "name": "Clara Egger",
+      "party": "Solution démocratique",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature déclarée au printemps 2026.",
+      "family": "Démocratie et institutions",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Programme publié",
+        "title": "Programme 2027",
+        "date": "2026-11-05",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-5bbea3b7c09345bf.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/clara-egger"
+    },
+    {
+      "id": "david-lisnard",
+      "name": "David Lisnard",
+      "party": "Nouvelle Énergie",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature déclarée en mars 2026 ; son équipe participe aux discussions sur une primaire à droite et au centre.",
+      "family": "Droite",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Programme 2027 et propositions publiées",
+        "title": "Programme présidentiel 2027",
+        "date": "",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-e105299b1b74783f.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/david-lisnard"
+    },
+    {
+      "id": "delphine-batho",
+      "name": "Delphine Batho",
+      "party": "Génération écologie",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature déclarée ; propositions publiques suivies depuis 2025.",
+      "family": "Gauche et écologistes",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Proposition partielle repérée",
+        "title": "La beauté pour vivre mieux",
+        "date": "",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-080676388c929e4c.png",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/delphine-batho"
+    },
+    {
+      "id": "selma-labib",
+      "name": "Selma Labib",
+      "party": "NPA-Révolutionnaires",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature annoncée en juin 2026 ; un autre catalogue la classe parmi les candidatures à confirmer.",
+      "family": "Gauche radicale",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Propositions partielles repérées",
+        "title": "Réponse / propositions budgétaires",
+        "date": "2026-10-26",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "",
+      "portrait_source_url": "",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/selma-labib"
+    },
+    {
+      "id": "teddy-riner",
+      "name": "Teddy Riner",
+      "party": "Sans étiquette",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature recensée dans le jeu de données du 3 décembre ; les informations de campagne restent à documenter.",
+      "family": "Sans étiquette",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Programme non documenté dans les sources utilisées",
+        "title": "",
+        "date": "",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-b9c29af5385b4b4b.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/teddy-riner"
+    },
+    {
+      "id": "xavier-bertrand",
+      "name": "Xavier Bertrand",
+      "party": "Nous France",
+      "status": "déclaré",
+      "status_label": "Candidature déclarée",
+      "status_detail": "Candidature recensée comme déclarée dans un jeu de données ; d’autres sources invitent à confirmer ses intentions et son positionnement avant la fin de 2026.",
+      "family": "Droite",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Propositions partielles repérées",
+        "title": "Lettre aux maires sur la décentralisation",
+        "date": "",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-6b004d77f98e82f1.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/xavier-bertrand"
+    },
+    {
+      "id": "marine-tondelier",
+      "name": "Marine Tondelier",
+      "party": "Les Écologistes",
+      "status": "pressenti",
+      "status_label": "Pressentie — décision / investiture en attente",
+      "status_detail": "Candidature sous réserve du vote des adhérents annoncé pour la période du 10 au 13 décembre 2026 ; accord politique annoncé avec Jean-Luc Mélenchon.",
+      "family": "Gauche et écologistes",
+      "positions": [],
+      "key_ideas": [
+        "Le document est collectif ; le statut de candidature reste conditionné au vote des adhérents."
+      ],
+      "programme": {
+        "status_label": "Document collectif repéré",
+        "title": "Travailler mieux (avec Charles Fournier)",
+        "date": "2026-11",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": "Le document est collectif ; le statut de candidature reste conditionné au vote des adhérents."
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-95ba3294bcde6952.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/marine-tondelier"
+    },
+    {
+      "id": "francois-ruffin",
+      "name": "François Ruffin",
+      "party": "Debout !",
+      "status": "retiré",
+      "status_label": "Retiré(e)",
+      "status_detail": "A annoncé le retrait de sa candidature le 21 novembre 2026.",
+      "family": "Gauche et écologistes",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Programme publié avant retrait",
+        "title": "Séparer l’argent et l’État",
+        "date": "",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-1f7c87907d141f33.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/francois-ruffin"
+    },
+    {
+      "id": "jerome-guedj",
+      "name": "Jérôme Guedj",
+      "party": "Parti socialiste",
+      "status": "retiré",
+      "status_label": "Retiré(e)",
+      "status_detail": "Retiré après le vote de la primaire socialiste d’octobre 2026.",
+      "family": "Gauche et écologistes",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Pas de programme 2027 identifié",
+        "title": "",
+        "date": "",
+        "url": "",
+        "summary": ""
+      },
+      "portrait_url": "",
+      "portrait_source_url": "",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/jerome-guedj"
+    },
+    {
+      "id": "karim-bouamrane",
+      "name": "Karim Bouamrane",
+      "party": "La France humaine et forte",
+      "status": "retiré",
+      "status_label": "Retiré(e)",
+      "status_detail": "A annoncé le retrait de sa candidature le 3 décembre 2026 et son soutien à Raphaël Glucksmann.",
+      "family": "Gauche et écologistes",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Document politique partiel",
+        "title": "Une France humaine et forte",
+        "date": "",
+        "url": "https://programmes-presidentielle-2027.fr/candidats",
+        "summary": ""
+      },
+      "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-33e8fdcd6477d39d.jpg",
+      "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/karim-bouamrane"
+    },
+    {
+      "id": "lydie-massard",
+      "name": "Lydie Massard",
+      "party": "Union démocratique bretonne",
+      "status": "retiré",
+      "status_label": "Retiré(e)",
+      "status_detail": "A retiré sa candidature en septembre 2026.",
+      "family": "Régionalistes et écologistes",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Pas de programme 2027 identifié",
+        "title": "",
+        "date": "",
+        "url": "",
+        "summary": ""
+      },
+      "portrait_url": "",
+      "portrait_source_url": "",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/lydie-massard"
+    },
+    {
+      "id": "olivier-faure",
+      "name": "Olivier Faure",
+      "party": "Parti socialiste",
+      "status": "retiré",
+      "status_label": "Retiré(e)",
+      "status_detail": "Retiré après le vote de la primaire socialiste d’octobre 2026.",
+      "family": "Gauche et écologistes",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Pas de programme 2027 identifié",
+        "title": "",
+        "date": "",
+        "url": "",
+        "summary": ""
+      },
+      "portrait_url": "",
+      "portrait_source_url": "",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/olivier-faure"
+    },
+    {
+      "id": "philippe-brun",
+      "name": "Philippe Brun",
+      "party": "Parti socialiste",
+      "status": "retiré",
+      "status_label": "Retiré(e)",
+      "status_detail": "N’a pas été retenu dans le processus de sélection socialiste.",
+      "family": "Gauche et écologistes",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Pas de programme 2027 identifié",
+        "title": "",
+        "date": "",
+        "url": "",
+        "summary": ""
+      },
+      "portrait_url": "",
+      "portrait_source_url": "",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/philippe-brun"
+    },
+    {
+      "id": "segolene-royal",
+      "name": "Ségolène Royal",
+      "party": "Parti socialiste (ancienne membre)",
+      "status": "retiré",
+      "status_label": "Retiré(e)",
+      "status_detail": "N’a pas été retenue à l’issue du processus de sélection socialiste.",
+      "family": "Gauche et écologistes",
+      "positions": [],
+      "key_ideas": [],
+      "programme": {
+        "status_label": "Pas de programme 2027 identifié",
+        "title": "",
+        "date": "",
+        "url": "",
+        "summary": ""
+      },
+      "portrait_url": "",
+      "portrait_source_url": "",
+      "source_title": "Swipe Your President — jeu de données mis à jour le 3 décembre 2026",
+      "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+      "source_date": "2026-12-03",
+      "profile_url": "https://swipeyourpresident.com/candidats/segolene-royal"
+    }
+  ],
+  "news": [
+    {
+      "date": "2026-12-03",
+      "title": "Karim Bouamrane retire sa candidature et apporte son soutien à Raphaël Glucksmann",
+      "summary": "Le maire de Saint-Ouen annonce son retrait et son soutien à Raphaël Glucksmann. Il appelle également plusieurs personnalités de la gauche à rejoindre une démarche commune.",
+      "source_title": "LCP — Assemblée nationale",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-apporte-son-soutien-a-raphael-glucksmann",
+      "candidate_ids": [
+        "karim-bouamrane",
+        "raphael-glucksmann"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Jean-Luc Mélenchon et Marine Tondelier annoncent un accord politique ; vote des adhérents écologistes attendu",
+      "summary": "Un accord de coalition est annoncé. La candidature de Marine Tondelier reste conditionnée à la consultation interne des adhérents prévue du 10 au 13 décembre 2026.",
+      "source_title": "TF1 Info",
+      "url": "https://www.tf1info.fr/politique/presidentielle-2027-jean-luc-melenchon-et-marine-tondelier-annoncent-un-accord-de-gouvernement-et-de-coalition-2412196.html",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "marine-tondelier"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Des échanges entre responsables de la droite et du centre autour d’une candidature commune",
+      "summary": "Gérard Larcher a échangé avec Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau. Les discussions se poursuivent, sans accord public à ce stade.",
+      "source_title": "Le Figaro",
+      "url": "https://www.lefigaro.fr/politique/presidentielle-2027-gerard-larcher-reunit-attal-philippe-lisnard-et-retailleau-pour-evoquer-une-candidature-commune-20261201",
+      "candidate_ids": [
+        "gabriel-attal",
+        "david-lisnard",
+        "edouard-philippe",
+        "bruno-retailleau"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Teddy Riner : des départs signalés dans l’équipe de campagne",
+      "summary": "TF1-LCI rapporte le départ de deux membres de l’équipe, chargés notamment des partenariats et des relations presse. L’information est rapportée comme un fait d’organisation de campagne, sans extrapolation sur les intentions du candidat.",
+      "source_title": "TF1 Info",
+      "url": "https://www.tf1info.fr/politique/presidentielle-2027-teddy-riner-deux-membres-de-son-equipe-de-campagne-s-en-vont-2412154.html",
+      "candidate_ids": [
+        "teddy-riner"
+      ]
+    }
+  ],
   "map_axes": {
     "classic": {
       "title": "Repères classiques",
       "x_label": "Économie : intervention publique ← → marché",
       "y_label": "Société : progressisme ← → conservatisme",
-      "methodology": "Aucun placement affiché : les coordonnées ne sont publiées que lorsqu'elles sont suffisamment étayées par des sources publiques."
+      "methodology": "Aucun placement n'est publié sans éléments publics suffisants et une méthode explicitée. Les étiquettes partisanes ne suffisent pas à calculer des coordonnées.",
+      "version": "1.0"
     },
     "programmatic": {
       "title": "Positions programmatiques",
       "x_label": "Axe programmatique horizontal",
       "y_label": "Axe programmatique vertical",
-      "methodology": "Aucun placement affiché : les coordonnées ne sont publiées que lorsqu'elles sont calculables à partir de positions documentées."
+      "methodology": "Aucun placement n'est publié tant que les positions documentées ne permettent pas un calcul comparable. Les sujets inconnus ne sont pas assimilés à une position neutre.",
+      "version": "1.0"
     }
   },
-  "notice": "Référentiel initial vide : aucune position ni coordonnée n’est attribuée sans source publique vérifiée. Alimenté progressivement par la veille quotidienne."
+  "notice": "Référentiel de démarrage : 34 personnalités suivies. Les fiches sont enrichies au fil de la veille. Les programmes complets, propositions partielles, documents collectifs et documents antérieurs doivent être distingués."
 }
