@@ -7,6 +7,8 @@ Application web statique indépendante pour explorer les enjeux de la président
 Le site est publié avec GitHub Pages depuis `main` via GitHub Actions :
 https://johnbled.github.io/barometre-presidentielle-2027/
 
+Pour la première mise en service, ouvrir **Settings → Pages** dans le dépôt et choisir **Source : GitHub Actions**. Ensuite, le workflow `Publish static site to GitHub Pages` déploie le site à chaque modification de la branche `main`.
+
 ## Données publiques
 
 L'application charge automatiquement `data/referentiel.json` à son ouverture. Le JSON ne doit contenir que des informations publiques sourcées sur les candidats/personnalités et leurs positions documentées. Il ne contient jamais de réponses aux questionnaires.
