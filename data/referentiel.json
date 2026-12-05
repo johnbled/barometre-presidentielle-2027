@@ -9,9 +9,11 @@
       "date": "2026-12-04"
     },
     {
-      "title": "Swipe Your President — candidats, partis et statuts, données du 3 décembre 2026",
+      "title": "Swipe Your President — candidats, statuts et dates de candidature au 3 décembre 2026",
       "url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
-      "date": "2026-12-03"
+      "date": "2026-12-03",
+      "publisher": "Swipe Your President / data.gouv.fr",
+      "checked_at": "2026-12-05"
     },
     {
       "title": "Hémicycle — candidatures déclarées, pressenties ou sous réserve",
@@ -68,11 +70,12 @@
       "date": "2026-12-05"
     },
     {
-      "title": "Hémicycle — candidatures déclarées et personnalités pressenties",
+      "title": "Hémicycle — candidatures déclarées, pressenties et retirées au 30 novembre 2026",
       "url": "https://hemicycle-france.fr/presidentielle-2027/candidats-declares",
       "publisher": "Hémicycle",
       "checked_at": "2026-12-05",
-      "role": "Recoupement secondaire des statuts de candidature ; non officiel"
+      "role": "Recoupement secondaire des statuts de candidature ; non officiel",
+      "date": "2026-11-30"
     },
     {
       "title": "LCP — liste des candidats déclarés et potentiels",
@@ -7584,6 +7587,15 @@
         "https://parti-animaliste.fr/news/communique-de-presse/mira-markovic-representera-le-parti-animaliste-a-la-presidentielle",
         "https://www.anousmaintenant.fr/"
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "category": "methodologie_candidatures",
+      "summary": "Ajout d'un instantané comparatif des observatoires de candidature. Les volumes diffèrent selon les périmètres et les dates : Swipe Your President recense 34 profils au 3 décembre (26 déclarés, 1 pressenti, 7 retirés), Hémicycle 36 candidatures déclarées, 8 noms sans déclaration ferme et 1 retrait au 30 novembre, tandis que le baromètre conserve son répertoire élargi de 74 profils.",
+      "sources": [
+        "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+        "https://hemicycle-france.fr/presidentielle-2027/candidats-declares"
+      ]
     }
   ],
   "unknown_topics": [
@@ -8285,5 +8297,42 @@
     "measures_analysed": 1771,
     "measures_coverage_note": "1 771 mesures relevées dans 9 programmes analysés selon la notice du jeu de données au 3 décembre 2026. Le suivi porte sur 27 profils et ne couvre donc pas les 74 personnalités du répertoire.",
     "classification_note": "Distinguer programme complet, premières propositions, document en cours d’écriture et absence de document identifié. Un programme de parti n’est pas automatiquement un programme personnel de candidature."
+  },
+  "candidate_tracking": {
+    "checked_at": "2026-12-05",
+    "repository_scope": {
+      "profiles_tracked": 74,
+      "status_counts": {
+        "déclaré": 37,
+        "retiré": 24,
+        "pressenti": 13
+      },
+      "source_title": "Présitracker / référentiel du baromètre",
+      "source_url": "https://presitracker2027.fr/candidats",
+      "checked_at": "2026-12-05",
+      "note": "Répertoire élargi de personnalités suivies par l’application ; ces statuts sont indicatifs et ne constituent pas une validation officielle."
+    },
+    "external_snapshots": [
+      {
+        "source": "Swipe Your President / data.gouv.fr",
+        "source_url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
+        "source_date": "2026-12-03",
+        "profiles_tracked": 34,
+        "declared": 26,
+        "pressenti": 1,
+        "withdrawn": 7,
+        "note": "Jeu de données indépendant avec périmètre et critères propres ; ne pas assimiler à l’ensemble des 74 profils du baromètre."
+      },
+      {
+        "source": "Hémicycle",
+        "source_url": "https://hemicycle-france.fr/presidentielle-2027/candidats-declares",
+        "source_date": "2026-11-30",
+        "declared": 36,
+        "not_firmly_declared": 8,
+        "withdrawn": 1,
+        "note": "Pointage des annonces publiques au 30 novembre 2026 ; la liste institutionnelle définitive relève du Conseil constitutionnel après contrôle des parrainages."
+      }
+    ],
+    "methodology_note": "Les écarts entre répertoires proviennent de différences de périmètre, de dates et de critères d’inclusion. Les annonces, candidatures déclarées, désignations partisanes, candidatures pressenties et retraits sont conservés comme statuts distincts. Aucune de ces bases indépendantes ne remplace la liste officielle du Conseil constitutionnel."
   }
 }
