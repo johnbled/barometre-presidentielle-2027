@@ -183,7 +183,7 @@ body{background:var(--bg);color:#24362d;font-family:Inter,ui-sans-serif,system-u
 .brand-name{font-size:17px;font-weight:800;letter-spacing:-.04em}
 .brand-name b{color:var(--lime);font-weight:850}
 .topbar-note{display:flex;align-items:center;gap:9px;color:#d9e8df;font-size:12px;font-weight:650;letter-spacing:.02em}
-.topbar-dot{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 5px #c8f16920}
+.topbar-dot{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 5px #c8f16920}.topbar-version{display:inline-flex;align-items:center;margin-left:6px;padding:4px 7px;border-radius:999px;background:#ffffff18;color:#e5f1e8;font-size:9px;letter-spacing:.08em}
 .hero-wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(390px,.95fr);align-items:center;gap:58px;padding-top:48px}
 .hero-kicker{display:flex;align-items:center;gap:9px;color:#d2edc9;font-weight:800;font-size:11px;letter-spacing:.13em}
 .hero-kicker span{width:8px;height:8px;background:var(--coral);border-radius:50%;box-shadow:0 0 0 5px #ff876b25}
@@ -421,7 +421,7 @@ h3{color:#254436;letter-spacing:-.02em}
    <span class="brand-mark"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="2" y="2" width="44" height="44" rx="15" fill="#c8f169"/><path d="M12 32V16M12 32h25" fill="none" stroke="#17352b" stroke-width="2.8" stroke-linecap="round"/><path d="m16 27 7-7 6 3 8-9" fill="none" stroke="#17352b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="27" r="2.2" fill="#17352b"/><circle cx="23" cy="20" r="2.2" fill="#17352b"/><circle cx="29" cy="23" r="2.2" fill="#17352b"/><circle cx="37" cy="14" r="2.2" fill="#17352b"/></svg></span>
    <span class="brand-name">vos repères <b>2027</b></span>
   </a>
-  <div class="topbar-note"><span class="topbar-dot"></span> Indépendant · Sourcé · Sans recommandation de vote</div>
+  <div class="topbar-note"><span class="topbar-dot"></span> Indépendant · Sourcé · Sans recommandation de vote <b class="topbar-version">v2.7</b></div>
  </div>
  <div class="hero-wrap wrap">
   <div class="hero-copy">
@@ -709,13 +709,14 @@ function resetAll(){if(!confirm("Effacer toutes vos réponses et la sauvegarde c
 function validateRef(o){if(!o||!Array.isArray(o.candidates))throw Error("Format invalide : tableau candidates requis.");o.candidates.forEach(c=>{if(!c.id||!c.name||!Array.isArray(c.positions))throw Error("Chaque candidat doit contenir id, name et positions.");});return o}
 function loadRef(o){reference=validateRef(o);renderHeroPortraits();document.getElementById("loadedInfo").textContent=`${o.candidates.length} profil(s) · ${o.updated_at||"date non précisée"}`;document.getElementById("updateStatus").textContent=`Référentiel actualisé : ${o.updated_at||"date non précisée"} · ${o.candidates.length} profil(s).`;renderCandidates();renderPollChart();renderComparison();renderMaps()}
 async function loadRemoteReference(force=false){const status=document.getElementById("updateStatus");if(status)status.textContent="Récupération du dernier référentiel public…";try{const url=`./data/referentiel.json${force?"?t="+Date.now():""}`;const response=await fetch(url,{cache:force?"no-store":"default"});if(!response.ok)throw Error(`HTTP ${response.status}`);const data=await response.json();loadRef(data)}catch(e){if(status)status.textContent=reference?`Mise à jour impossible (${e.message}). Le dernier référentiel chargé reste affiché.`:`Référentiel indisponible (${e.message}). Les comparaisons seront disponibles dès la publication du premier JSON.`;renderComparison();renderMaps()}}
-function clearReference(){reference=null;document.getElementById("loadedInfo").textContent="aucun";document.getElementById("updateStatus").textContent="Référentiel retiré.";renderComparison();renderMaps()}
+function clearReference(){reference=null;renderHeroPortraits();document.getElementById("loadedInfo").textContent="aucun";document.getElementById("updateStatus").textContent="Référentiel retiré.";renderComparison();renderMaps()}
 function answerLabel(questionId,value){return (tailoredChoices[questionId]||choices).find(x=>x[0]===value)?.[1]||"Sans réponse"}
 function renderComparison(){const root=document.getElementById("comparisonResults");if(!root)return;if(!reference){root.innerHTML='<div class="panel">Aucun référentiel chargé. Importez le JSON de la veille pour comparer vos réponses aux positions publiques.</div>';return}let out="";reference.candidates.forEach(c=>{const initials=esc((c.name||"?").split(" ").map(x=>x[0]).slice(0,2).join("").toUpperCase());const photo=c.portrait_url?'<div class="comparison-avatar"><img loading="lazy" src="'+esc(c.portrait_url)+'" alt="Portrait de '+esc(c.name)+'"></div>':'<div class="comparison-avatar comparison-avatar-placeholder">'+initials+'</div>';out+=`<article class="candidate comparison-candidate"><div class="comparison-candidate-head">${photo}<div><h3>${esc(c.name)}</h3><span class="badge">${esc(c.status||"statut non précisé")}</span> ${c.party?`<span class="badge">${esc(c.party)}</span>`:""}</div></div>`;const map=new Map((c.positions||[]).map(p=>[p.topic_id,p]));questions.forEach(q=>{const p=map.get(q.id),a=answers[q.id];if(!p&&!a?.stance)return;out+=`<div class="position"><strong>${esc(q.title)}</strong><p><strong>Votre réponse :</strong> ${a?.stance?esc(answerLabel(q.id,a.stance)):"Non renseignée"}${a?.importance?` · importance ${a.importance}/5`:""}${a?.redline?" · Ligne rouge":""}</p>`;if(p){out+=`<p><strong>Position documentée :</strong> ${esc(p.stance)}</p><span class="badge">${esc(p.evidence_status||"statut non précisé")}</span> <span class="badge">Précision : ${esc(p.precision||"non précisée")}</span><p class="small">${esc(p.source_title||"Source non précisée")} · ${esc(p.source_date||"date non précisée")} · ${p.source_url?`<a href="${esc(p.source_url)}" target="_blank" rel="noopener">Consulter la source</a>`:"lien non fourni"}</p>`}else out+='<p class="small">Aucune position suffisamment documentée dans le référentiel importé.</p>';if(a?.note)out+=`<p class="small">Votre nuance : ${esc(a.note)}</p>`;out+="</div>"});out+="</article>"});root.innerHTML=out||'<div class="panel">Aucune réponse renseignée.</div>'}
 
 function renderHeroPortraits(){
  const host=document.getElementById("heroPortraits");
- if(!host||!reference)return;
+ if(!host)return;
+ if(!reference){host.innerHTML='<div class="hero-portrait-placeholder"><span>2027</span><strong>Explorer<br>les profils suivis</strong></div>';const total=document.getElementById("heroCandidateCount");if(total)total.textContent="—";return;}
  const people=(reference.candidates||[]).filter(p=>p.portrait_url).slice().sort((a,b)=>a.name.localeCompare(b.name,"fr"));
  if(!people.length){host.innerHTML='<div class="hero-portrait-placeholder"><span>2027</span><strong>Explorer<br>les profils suivis</strong></div>';return}
  const count=Math.min(6,people.length);
