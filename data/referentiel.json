@@ -357,21 +357,6 @@
       "programme_history": [
         {
           "date": "2026-12-02",
-          "title": "Prenons un temps d’avance — 74 engagements",
-          "document_type": "Livret d’engagements / projet en construction",
-          "status": "Livret publié ; ne pas assimiler à un programme complet",
-          "url": "https://www.gabrielattal.fr",
-          "source_title": "Swipe Your President — suivi documentaire des programmes présidentiels 2027",
-          "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
-          "source_date": "2026-11-15",
-          "checked_at": "2026-12-05",
-          "summary": "Livret de 70 pages rassemblant 74 engagements présenté publiquement le 2 décembre 2026. Le contenu en ligne est indiqué comme évolutif.",
-          "changes": [
-            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie."
-          ]
-        },
-        {
-          "date": "2026-12-02",
           "title": "Prenons un temps d’avance — Ma vision pour la France / 74 engagements",
           "document_type": "Premières propositions — programme complet non établi",
           "url": "https://www.gabrielattal.fr",
@@ -381,6 +366,7 @@
           "checked_at": "2026-12-05",
           "summary": "Livret d’engagements de 70 pages présenté le 2 décembre 2026 ; le suivi précise que le projet de programme est encore en cours d’écriture et que les mesures en ligne sont évolutives.",
           "changes": [
+            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie.",
             "Point de situation de l’index public vérifié au 3 décembre 2026 ; ce statut décrit le document recensé, pas une validation institutionnelle de candidature."
           ],
           "status": "Premières propositions publiées — programme complet non établi"
@@ -671,21 +657,6 @@
       "programme_history": [
         {
           "date": null,
-          "title": "La Voie — Pour sauver le peuple français",
-          "document_type": "Programme présidentiel publié",
-          "status": "Programme publié",
-          "url": "https://lesruches.fr",
-          "source_title": "Swipe Your President — suivi documentaire des programmes présidentiels 2027",
-          "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
-          "source_date": "2026-11-15",
-          "checked_at": "2026-12-05",
-          "summary": "Document de programme intégral signalé dans le suivi documentaire. Date exacte et version du document à contrôler.",
-          "changes": [
-            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie."
-          ]
-        },
-        {
-          "date": null,
           "title": "La Voie — Pour sauver le peuple français (programme intégral)",
           "document_type": "Programme présidentiel 2027 publié",
           "url": "https://lesruches.fr",
@@ -695,6 +666,7 @@
           "checked_at": "2026-12-05",
           "summary": "Programme intégral signalé comme publié. La date exacte doit être vérifiée sur le document original.",
           "changes": [
+            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie.",
             "Point de situation de l’index public vérifié au 3 décembre 2026 ; ce statut décrit le document recensé, pas une validation institutionnelle de candidature."
           ],
           "status": "Programme publié"
@@ -987,21 +959,6 @@
       "programme_history": [
         {
           "date": "2026-11-05",
-          "title": "Programme de Solution démocratique à l’élection présidentielle 2027",
-          "document_type": "Programme présidentiel publié",
-          "status": "Programme publié",
-          "url": "https://solutiondemocratique.fr",
-          "source_title": "Swipe Your President — suivi documentaire des programmes présidentiels 2027",
-          "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
-          "source_date": "2026-11-15",
-          "checked_at": "2026-12-05",
-          "summary": "Programme signalé comme publié le 5 novembre 2026 dans le jeu de données de suivi des programmes. Le contenu détaillé doit être contrôlé directement dans le document original.",
-          "changes": [
-            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie."
-          ]
-        },
-        {
-          "date": "2026-11-05",
           "title": "Programme de Solution Démocratique à l’élection présidentielle 2027",
           "document_type": "Programme présidentiel 2027 publié",
           "url": "https://solutiondemocratique.fr",
@@ -1011,6 +968,7 @@
           "checked_at": "2026-12-05",
           "summary": "Programme 2027 recensé comme publié. Le lien du suivi permet d’accéder à son analyse par thème ; consulter le document de campagne pour le texte intégral.",
           "changes": [
+            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie.",
             "Point de situation de l’index public vérifié au 3 décembre 2026 ; ce statut décrit le document recensé, pas une validation institutionnelle de candidature."
           ],
           "status": "Programme publié"
@@ -1222,21 +1180,6 @@
       "programme_history": [
         {
           "date": null,
-          "title": "Notre programme — premières mesures",
-          "document_type": "Premières mesures de campagne",
-          "status": "Programme en cours d’élaboration",
-          "url": "https://revolutionpermanente.fr",
-          "source_title": "Swipe Your President — suivi documentaire des programmes présidentiels 2027",
-          "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
-          "source_date": "2026-11-15",
-          "checked_at": "2026-12-05",
-          "summary": "Premières mesures et dépliant de campagne recensés ; le document est présenté comme un programme 2027 en cours d’élaboration.",
-          "changes": [
-            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie."
-          ]
-        },
-        {
-          "date": null,
           "title": "Notre programme — premières mesures et dépliant de campagne",
           "document_type": "Premières propositions — programme complet non établi",
           "url": "https://revolutionpermanente.fr",
@@ -1246,6 +1189,7 @@
           "checked_at": "2026-12-05",
           "summary": "Premières mesures de campagne recensées ; le programme est indiqué comme étant en cours d’élaboration.",
           "changes": [
+            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie.",
             "Point de situation de l’index public vérifié au 3 décembre 2026 ; ce statut décrit le document recensé, pas une validation institutionnelle de candidature."
           ],
           "status": "Premières propositions publiées — programme complet non établi"
@@ -2067,21 +2011,6 @@
       "programme_history": [
         {
           "date": null,
-          "title": "Grandes orientations pour un projet patriote et Frexit en 10 questions",
-          "document_type": "Document d’orientations politiques",
-          "status": "Premières propositions publiées",
-          "url": "https://les-patriotes.fr",
-          "source_title": "Swipe Your President — suivi documentaire des programmes présidentiels 2027",
-          "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
-          "source_date": "2026-11-15",
-          "checked_at": "2026-12-05",
-          "summary": "Document d’orientations référencé dans le suivi documentaire pour 2026–2027 ; portée et version à contrôler.",
-          "changes": [
-            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie."
-          ]
-        },
-        {
-          "date": null,
           "title": "Grandes orientations pour un projet patriote + le Frexit en 10 questions (édition 2026–2027)",
           "document_type": "Premières propositions — programme complet non établi",
           "url": "https://les-patriotes.fr",
@@ -2091,6 +2020,7 @@
           "checked_at": "2026-12-05",
           "summary": "Document d’orientations politiques recensé comme premières propositions ; il ne constitue pas nécessairement un programme présidentiel complet.",
           "changes": [
+            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie.",
             "Point de situation de l’index public vérifié au 3 décembre 2026 ; ce statut décrit le document recensé, pas une validation institutionnelle de candidature."
           ],
           "status": "Premières propositions publiées — programme complet non établi"
@@ -5362,6 +5292,11 @@
       "category": "programmes",
       "summary": "Actualisation de l’état des programmes selon les données Swipe Your President mises à jour le 3 décembre 2026 : 6 programmes publiés, 9 premières propositions et 12 profils sans programme dans leur périmètre de 27 profils ; 1 771 mesures analysées dans 9 programmes. Les documents partiels sont distingués des programmes complets.",
       "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president"
+    },
+    {
+      "date": "2026-12-05",
+      "category": "programmes",
+      "summary": "Déduplication des versions de suivi qui renvoyaient au même document ; conservation d'une entrée par document et de son historique de modifications."
     }
   ],
   "unknown_topics": [
