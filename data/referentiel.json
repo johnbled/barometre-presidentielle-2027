@@ -173,6 +173,78 @@
       "url": "https://www.anousmaintenant.fr/",
       "publisher": "À nous maintenant",
       "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Nathalie Arthaud — biographie et campagne",
+      "url": "https://www.tf1info.fr/actualite/nathalie-arthaud-10686/",
+      "publisher": "TF1 Info",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Nathalie Arthaud — site de campagne",
+      "url": "https://www.lutte-ouvriere.org/portail/nathalie-arthaud.html",
+      "publisher": "Lutte ouvrière",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Antoine Mikolajczak — biographie officielle",
+      "url": "https://parti-equinoxe.fr/qui-est-antoine-mikolajczak/",
+      "publisher": "Parti Équinoxe",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Juan Branco — site officiel",
+      "url": "https://juan-branco.fr/",
+      "publisher": "Juan Branco",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Clara Egger — fiche biographique",
+      "url": "https://www.politrust.fr/elus/clara-egger",
+      "publisher": "PoliTrust",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Anasse Kazib — biographie et candidature",
+      "url": "https://www.politrust.fr/elus/anasse-kazib",
+      "publisher": "PoliTrust",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Anasse Kazib — présentation de campagne",
+      "url": "https://www.lemonde.fr/politique/article/2026/06/21/presidentielle-2027-le-militant-trotskiste-anasse-kazib-tente-une-nouvelle-fois-l-aventure_6706090_823448.html",
+      "publisher": "Le Monde",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Selma Labib — biographie de candidate",
+      "url": "https://npa-revolutionnaires.org/europeennes2024/nos-candidats/1-selma-labib",
+      "publisher": "NPA-Révolutionnaires",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Florian Philippot — biographie",
+      "url": "https://www.tf1info.fr/actualite/florian-philippot-11201/",
+      "publisher": "TF1 Info",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Philippe Herlin — site personnel",
+      "url": "https://www.philippeherlin.com/",
+      "publisher": "Philippe Herlin",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Jérôme Guedj — fiche parlementaire",
+      "url": "https://questions.assemblee-nationale.fr/dyn/deputes/PA1567",
+      "publisher": "Assemblée nationale",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Philippe Brun — historique parlementaire",
+      "url": "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=19595",
+      "publisher": "Assemblée nationale",
+      "checked_at": "2026-12-05"
     }
   ],
   "candidates": [
@@ -205,18 +277,49 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
-        "education": [],
-        "career": [],
+        "summary": "Nathalie Arthaud est professeure d’économie de formation et porte-parole de Lutte ouvrière. Elle a été candidate à l’élection présidentielle en 2012, 2017 et 2022. TF1 Info rapporte qu’elle a confirmé sa candidature pour 2027 à l’issue d’un vote interne de son organisation.",
+        "birth_year": 1970,
+        "birth_place": "Peyrins (Drôme)",
+        "education": [
+          "Formation en économie (détail des diplômes non précisé dans les sources consultées)"
+        ],
+        "career": [
+          {
+            "label": "Professeure d’économie",
+            "period": "Profession de formation mentionnée par TF1 Info"
+          },
+          {
+            "label": "Porte-parole de Lutte ouvrière",
+            "period": "Fonction politique publique"
+          }
+        ],
         "mandates": [],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Lutte ouvrière",
+            "period": "Porte-parole ; candidature présidentielle en 2012, 2017, 2022 et 2027"
+          }
+        ],
+        "current_role": "Porte-parole de Lutte ouvrière et candidate annoncée pour 2027.",
+        "sources": [
+          {
+            "title": "Nathalie Arthaud — biographie et candidature",
+            "url": "https://www.tf1info.fr/actualite/nathalie-arthaud-10686/",
+            "publisher": "TF1 Info",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Lutte ouvrière — site de Nathalie Arthaud et campagne 2027",
+            "url": "https://www.lutte-ouvriere.org/portail/nathalie-arthaud.html",
+            "publisher": "Lutte ouvrière",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "La naissance, le parcours professionnel général et les candidatures antérieures sont documentés par TF1 Info ; le site de Lutte ouvrière présente la campagne en cours. Les diplômes et mandats éventuels restent à compléter."
       },
       "programme_history": []
     },
@@ -962,18 +1065,71 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
+        "summary": "Juan Branco est avocat, écrivain et docteur en droit. Formé à l’École normale supérieure et à Sciences Po, il a travaillé auprès de la Cour pénale internationale et du ministère français des Affaires étrangères avant d’exercer comme avocat au barreau de Paris. Son parcours public comprend également la défense juridique de WikiLeaks et de Julian Assange ainsi que des activités de recherche et d’enseignement.",
+        "birth_year": 1989,
         "birth_place": null,
-        "education": [],
-        "career": [],
+        "education": [
+          "École normale supérieure",
+          "Sciences Po Paris",
+          "Universités Paris-I et Paris-IV",
+          "Doctorat en droit ; les diplômes et dates sont détaillés dans le CV publié sur son site"
+        ],
+        "career": [
+          {
+            "label": "Stagiaire puis chargé de liaison à la Cour pénale internationale",
+            "period": "2010–2011"
+          },
+          {
+            "label": "Collaborateur extérieur auprès du cabinet du ministre des Affaires étrangères",
+            "period": "Juin 2012–août 2013 selon son parcours publié"
+          },
+          {
+            "label": "Avocat au barreau de Paris",
+            "period": "Depuis 2017"
+          },
+          {
+            "label": "Membre de l’équipe juridique de WikiLeaks et de Julian Assange",
+            "period": "Période à préciser dans les sources consultées"
+          },
+          {
+            "label": "Chercheur au Max Planck Institute Luxembourg et activités universitaires à Yale, Sapienza et Paris-I",
+            "period": "Périodes à préciser dans le CV publié"
+          }
+        ],
         "mandates": [],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Les Ruches",
+            "period": "Engagement politique et candidature présidentielle 2027 indiqués sur son site personnel"
+          }
+        ],
+        "current_role": "Avocat, écrivain et candidat à l’élection présidentielle 2027 selon son site personnel.",
+        "sources": [
+          {
+            "title": "Juan Branco — site officiel et présentation",
+            "url": "https://juan-branco.fr/",
+            "publisher": "Site personnel de Juan Branco",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Parcours de Juan Branco",
+            "url": "https://juan-branco.fr/parcours/",
+            "publisher": "Site personnel de Juan Branco",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "À propos — BRANCO",
+            "url": "https://droit.juan-branco.fr/a-propos",
+            "publisher": "Site BRANCO de Juan Branco",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "La biographie et le parcours sont présentés sur le site de l’intéressé ; les fonctions judiciaires et institutionnelles sont à recouper avec les institutions concernées. Les mandats électifs ne sont pas établis par les sources consultées."
       },
       "programme_history": [
         {
@@ -1306,18 +1462,57 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
+        "summary": "Clara Egger est politologue et enseignante-chercheuse en relations internationales. Une fiche biographique secondaire indique qu’elle a enseigné à l’Université de Groningue et dirigé un master Erasmus Mundus en action humanitaire internationale. Elle est présentée comme présidente de Solution démocratique et engagée dans la promotion du référendum d’initiative citoyenne.",
+        "birth_year": 1988,
         "birth_place": null,
-        "education": [],
-        "career": [],
+        "education": [
+          "Formation universitaire en science politique et relations internationales (détails de diplômes à recouper)"
+        ],
+        "career": [
+          {
+            "label": "Professeure assistante en relations internationales à l’Université de Groningue",
+            "period": "Depuis décembre 2018 selon une source biographique secondaire"
+          },
+          {
+            "label": "Directrice du master Erasmus Mundus en action humanitaire internationale (NOHA)",
+            "period": "Depuis décembre 2018 selon une source biographique secondaire"
+          },
+          {
+            "label": "Directrice du consortium européen Exceptius",
+            "period": "Depuis 2020 selon une source biographique secondaire"
+          }
+        ],
         "mandates": [],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Espoir RIC",
+            "period": "Cofondatrice du mouvement selon une source biographique secondaire"
+          },
+          {
+            "label": "Solution démocratique",
+            "period": "Présidente du mouvement selon une source biographique secondaire"
+          }
+        ],
+        "current_role": "Présidente de Solution démocratique, selon une fiche biographique secondaire.",
+        "sources": [
+          {
+            "title": "Clara Egger — parcours biographique",
+            "url": "https://www.politrust.fr/elus/clara-egger",
+            "publisher": "PoliTrust — source secondaire",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Solution démocratique — site du mouvement",
+            "url": "https://solutiondemocratique.fr",
+            "publisher": "Solution démocratique",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Les dates et fonctions précises proviennent d'une fiche secondaire. Elles doivent être recoupées sur le CV universitaire et les pages officielles de l’Université de Groningue et du mouvement."
       },
       "programme_history": [
         {
@@ -1604,18 +1799,41 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
+        "summary": "Philippe Herlin se présente comme économiste et docteur en économie du Conservatoire national des arts et métiers (CNAM), diplôme obtenu en 2012. Il publie des ouvrages d’économie chez Eyrolles et des études sur les politiques économiques, la finance, la monnaie et les questions énergétiques. Son site personnel mentionne le prix spécial du jury du Prix Turgot en 2011.",
         "birth_year": null,
         "birth_place": null,
-        "education": [],
-        "career": [],
+        "education": [
+          "Doctorat en économie au Conservatoire national des arts et métiers (CNAM), 2012"
+        ],
+        "career": [
+          {
+            "label": "Économiste et auteur",
+            "period": "Activité présentée sur son site personnel"
+          },
+          {
+            "label": "Publication d’ouvrages chez Eyrolles",
+            "period": "Depuis plusieurs années"
+          },
+          {
+            "label": "Études et travaux d’analyse économique",
+            "period": "Publications sur la finance, les politiques économiques, la transition énergétique et le budget public"
+          }
+        ],
         "mandates": [],
         "government_roles": [],
         "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "current_role": "Économiste et auteur, selon son site personnel.",
+        "sources": [
+          {
+            "title": "Philippe Herlin — site personnel et parcours",
+            "url": "https://www.philippeherlin.com/",
+            "publisher": "Site personnel de Philippe Herlin",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Biographie et diplômes auto-présentés sur le site de l’intéressé. Les fonctions professionnelles institutionnelles, responsabilités politiques et date de candidature restent à documenter."
       },
       "programme_history": []
     },
@@ -1648,18 +1866,55 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
+        "summary": "Anasse Kazib est cheminot aiguilleur et porte-parole de Révolution permanente. Un portrait du Monde le présente comme un syndicaliste cheminot engagé dans la campagne présidentielle 2027. Une fiche secondaire détaille son activité à la SNCF et ses responsabilités syndicales ; ces repères sont attribués à cette source.",
+        "birth_year": 1987,
+        "birth_place": "Sarcelles (Val-d’Oise)",
         "education": [],
-        "career": [],
+        "career": [
+          {
+            "label": "Cheminot aiguilleur à la SNCF",
+            "period": "Depuis 2012 selon une fiche biographique secondaire"
+          },
+          {
+            "label": "Délégué syndical SUD Rail Paris Nord",
+            "period": "Depuis 2015 selon une fiche biographique secondaire"
+          },
+          {
+            "label": "Chroniqueur dans des médias audiovisuels",
+            "period": "À partir de 2018, selon une fiche secondaire"
+          }
+        ],
         "mandates": [],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Nouveau Parti anticapitaliste",
+            "period": "Militant avant la création de Révolution permanente"
+          },
+          {
+            "label": "Révolution permanente",
+            "period": "Porte-parole de l’organisation ; candidature annoncée pour 2027"
+          }
+        ],
+        "current_role": "Porte-parole de Révolution permanente et cheminot aiguilleur, selon la presse et une fiche biographique secondaire.",
+        "sources": [
+          {
+            "title": "Le Monde — Anasse Kazib tente une nouvelle fois l’aventure présidentielle",
+            "url": "https://www.lemonde.fr/politique/article/2026/06/21/presidentielle-2027-le-militant-trotskiste-anasse-kazib-tente-une-nouvelle-fois-l-aventure_6706090_823448.html",
+            "publisher": "Le Monde",
+            "publication_date": "2026-06-21",
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Anasse Kazib — fiche biographique",
+            "url": "https://www.politrust.fr/elus/anasse-kazib",
+            "publisher": "PoliTrust — source secondaire",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Le Monde confirme le profil de cheminot et la fonction de porte-parole. La date de naissance et les étapes détaillées du parcours proviennent d'une fiche secondaire et restent à recouper par des sources syndicales ou professionnelles."
       },
       "programme_history": [
         {
@@ -1709,18 +1964,51 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
+        "summary": "Selma Labib est conductrice de bus en région parisienne et militante du NPA-Révolutionnaires. Le parti la présente comme une militante engagée dans les luttes féministes, antiracistes et syndicales, après avoir participé à des mobilisations de salariés de la RATP et de la SNCF. Elle a conduit la liste du NPA-Révolutionnaires aux élections européennes de 2024 et est annoncée comme candidate à la présidentielle 2027 par son organisation.",
         "birth_year": null,
         "birth_place": null,
         "education": [],
-        "career": [],
+        "career": [
+          {
+            "label": "Conductrice de bus en région parisienne",
+            "period": "Profession indiquée dans les présentations du NPA-Révolutionnaires"
+          },
+          {
+            "label": "Tête de liste aux élections européennes",
+            "period": "2024, selon le parti"
+          },
+          {
+            "label": "Candidate à la mairie d’Ivry",
+            "period": "2026, selon le communiqué du parti"
+          }
+        ],
         "mandates": [],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "NPA puis NPA-Révolutionnaires",
+            "period": "Militante depuis une douzaine d’années selon son organisation ; candidate désignée pour 2027"
+          }
+        ],
+        "current_role": "Conductrice de bus et candidate présentée par le NPA-Révolutionnaires.",
+        "sources": [
+          {
+            "title": "NPA-Révolutionnaires — Selma Labib, une candidature ouvrière et révolutionnaire",
+            "url": "https://www.npa-revolutionnaires.org/articles/communique-presidentielle-2027-selma-labib-une-candidature-ouvriere-et-revolutionnaire-soutenue-par-gael-quirante",
+            "publisher": "NPA-Révolutionnaires",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Selma Labib — biographie de candidate aux élections européennes de 2024",
+            "url": "https://npa-revolutionnaires.org/europeennes2024/nos-candidats/1-selma-labib",
+            "publisher": "NPA-Révolutionnaires",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Les éléments biographiques sont issus de présentations publiées par son organisation politique. Les dates de carrière professionnelle et la formation n’y sont pas détaillées."
       },
       "programme_history": []
     },
@@ -3021,18 +3309,58 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
+        "summary": "Antoine Mikolajczak est ingénieur diplômé de l’ICAM de Lille et candidat d’Équinoxe à l’élection présidentielle de 2027, après une désignation par jugement majoritaire des adhérents. Le site du parti indique qu’il a travaillé pendant cinq ans à développer des projets locaux d’énergies renouvelables avec des élus, agriculteurs et habitants. Il a rejoint Équinoxe à l’occasion des élections européennes de 2024.",
         "birth_year": null,
         "birth_place": null,
-        "education": [],
-        "career": [],
-        "mandates": [],
+        "education": [
+          "Diplôme d’ingénieur de l’ICAM de Lille, selon le site d’Équinoxe"
+        ],
+        "career": [
+          {
+            "label": "Ingénieur",
+            "period": "Formation et profession indiquées par Équinoxe"
+          },
+          {
+            "label": "Développement de projets locaux d’énergies renouvelables",
+            "period": "Cinq années d’expérience de terrain selon le site du parti"
+          },
+          {
+            "label": "Organisateur d’actions de terrain puis responsable du groupe local d’Équinoxe dans le 5e arrondissement de Paris",
+            "period": "Après son engagement dans le mouvement en 2024"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Candidat aux élections municipales",
+            "period": "2026 ; détails du scrutin et du mandat non précisés dans la source"
+          }
+        ],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Équinoxe",
+            "period": "Engagé depuis les élections européennes de 2024 ; candidat désigné par jugement majoritaire des adhérents en 2026"
+          }
+        ],
+        "current_role": "Candidat d’Équinoxe à l’élection présidentielle de 2027, désigné par les adhérents.",
+        "sources": [
+          {
+            "title": "Qui est Antoine Mikolajczak ?",
+            "url": "https://parti-equinoxe.fr/qui-est-antoine-mikolajczak/",
+            "publisher": "Parti Équinoxe",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Équinoxe — L’essentiel, programme synthétique pour l’élection présidentielle",
+            "url": "https://parti-equinoxe.fr/wp-content/uploads/2026/11/Equinoxe-Lessentiel-Programme-synthetique-pour-lelection-presidentielle.pdf",
+            "publisher": "Parti Équinoxe",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Biographie publiée par le parti qui l’a désigné, donc source primaire de campagne. Les dates précises des projets d’énergies renouvelables et les fonctions dans les élections municipales doivent être précisées."
       },
       "programme_history": [
         {
@@ -3508,18 +3836,47 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
-        "education": [],
-        "career": [],
+        "summary": "Florian Philippot est un responsable politique français, diplômé de HEC et de l’École nationale d’administration selon TF1 Info. Il a été vice-président du Front national entre 2012 et 2017, puis a fondé le mouvement Les Patriotes en 2017 après son départ du parti. Après une candidature présidentielle en 2022 retirée en février de la même année, il s’est engagé dans la course de 2027.",
+        "birth_year": 1981,
+        "birth_place": "Croix (Nord)",
+        "education": [
+          "HEC Paris",
+          "École nationale d’administration"
+        ],
+        "career": [
+          {
+            "label": "Responsabilités au Front national",
+            "period": "Vice-président de 2012 à 2017 selon TF1 Info"
+          },
+          {
+            "label": "Fondateur du mouvement Les Patriotes",
+            "period": "2017"
+          }
+        ],
         "mandates": [],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Front national",
+            "period": "Vice-président de 2012 à 2017"
+          },
+          {
+            "label": "Les Patriotes",
+            "period": "Fondateur en 2017"
+          }
+        ],
+        "current_role": "Président-fondateur du mouvement Les Patriotes et candidat annoncé pour 2027 selon TF1 Info.",
+        "sources": [
+          {
+            "title": "Florian Philippot — biographie et actualités",
+            "url": "https://www.tf1info.fr/actualite/florian-philippot-11201/",
+            "publisher": "TF1 Info",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Biographie et séquence partisane documentées par TF1 Info. Les fonctions publiques, activités professionnelles antérieures et les détails de sa carrière avant 2012 restent à compléter."
       },
       "programme_history": [
         {
@@ -6156,18 +6513,45 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
+        "summary": "Philippe Brun est député de l’Eure. La base historique de l’Assemblée nationale indique qu’il est né à Rouen le 16 octobre 1991 et qu’il a été élu député lors de la XVIe législature puis réélu en juillet 2024 pour la XVIIe législature.",
+        "birth_year": 1991,
+        "birth_place": "Rouen (Seine-Maritime)",
         "education": [],
-        "career": [],
-        "mandates": [],
+        "career": [
+          {
+            "label": "Député de l’Eure",
+            "period": "Depuis juin 2022, avec une interruption institutionnelle entre les législatures"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Député de l’Eure",
+            "period": "22 juin 2022–9 juin 2024"
+          },
+          {
+            "label": "Député de l’Eure",
+            "period": "Depuis le 8 juillet 2024"
+          }
+        ],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Parti socialiste",
+            "period": "Membre du groupe Socialistes et apparentés lors de la XVIe législature ; non-inscrit lors de la XVIIe législature selon la base parlementaire"
+          }
+        ],
+        "current_role": "Député de l’Eure ; non-inscrit selon la base historique consultée.",
+        "sources": [
+          {
+            "title": "Philippe Brun — base historique des députés depuis 1789",
+            "url": "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=19595",
+            "publisher": "Assemblée nationale",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Les informations de naissance et les mandats parlementaires sont attestés par la base historique de l’Assemblée nationale. La formation et le parcours professionnel antérieur restent à documenter."
       },
       "programme_history": []
     },
@@ -6596,18 +6980,56 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
+        "summary": "Jérôme Guedj est inspecteur général des affaires sociales et député de la 6e circonscription de l’Essonne. Il siège à l’Assemblée nationale depuis plusieurs législatures et a été réélu en juillet 2024. La fiche de l’Assemblée nationale le rattache au groupe Socialistes et apparentés et au Parti socialiste.",
+        "birth_year": 1972,
+        "birth_place": "Pantin (Seine-Saint-Denis)",
         "education": [],
-        "career": [],
-        "mandates": [],
+        "career": [
+          {
+            "label": "Inspecteur général des affaires sociales",
+            "period": "Profession et fonction indiquées par l’Assemblée nationale"
+          },
+          {
+            "label": "Député de l’Essonne",
+            "period": "Depuis 2007, avec interruptions de mandat"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Député de l’Essonne",
+            "period": "Depuis 2007 ; périodes successives documentées par la base historique de l’Assemblée nationale"
+          },
+          {
+            "label": "Député de la 6e circonscription de l’Essonne",
+            "period": "Depuis le 8 juillet 2024"
+          }
+        ],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Parti socialiste",
+            "period": "Rattachement au titre du financement de la vie politique indiqué par l’Assemblée nationale"
+          }
+        ],
+        "current_role": "Député de la 6e circonscription de l’Essonne ; membre de la commission des affaires sociales.",
+        "sources": [
+          {
+            "title": "Jérôme Guedj — fiche de député",
+            "url": "https://questions.assemblee-nationale.fr/dyn/deputes/PA1567",
+            "publisher": "Assemblée nationale",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Jérôme Guedj — historique des mandats",
+            "url": "https://www2.assemblee-nationale.fr/sycomore/fiche?legislature=61&num_dept=18318",
+            "publisher": "Assemblée nationale",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Biographie et mandats parlementaires documentés par l’Assemblée nationale. Les responsabilités locales et partisanes antérieures restent à détailler."
       },
       "programme_history": []
     },
@@ -7595,6 +8017,26 @@
       "sources": [
         "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
         "https://hemicycle-france.fr/presidentielle-2027/candidats-declares"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "category": "enrichissement_fiches",
+      "summary": "Ajout de 10 fiches de présentation supplémentaires à partir de biographies personnelles, sources de campagne, presse et bases parlementaires.",
+      "profiles_enriched": 10,
+      "sources": [
+        "https://www.tf1info.fr/actualite/nathalie-arthaud-10686/",
+        "https://www.lutte-ouvriere.org/portail/nathalie-arthaud.html",
+        "https://parti-equinoxe.fr/qui-est-antoine-mikolajczak/",
+        "https://juan-branco.fr/",
+        "https://www.politrust.fr/elus/clara-egger",
+        "https://www.politrust.fr/elus/anasse-kazib",
+        "https://www.lemonde.fr/politique/article/2026/06/21/presidentielle-2027-le-militant-trotskiste-anasse-kazib-tente-une-nouvelle-fois-l-aventure_6706090_823448.html",
+        "https://npa-revolutionnaires.org/europeennes2024/nos-candidats/1-selma-labib",
+        "https://www.tf1info.fr/actualite/florian-philippot-11201/",
+        "https://www.philippeherlin.com/",
+        "https://questions.assemblee-nationale.fr/dyn/deputes/PA1567",
+        "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=19595"
       ]
     }
   ],
