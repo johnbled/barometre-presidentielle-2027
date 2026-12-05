@@ -2,15 +2,15 @@
   "id": "./barometre_preferences_presidentielle_2027_v2_2.html",
   "name": "Baromètre citoyen — Présidentielle 2027",
   "short_name": "Vos repères 2027",
-  "description": "Un outil citoyen indépendant pour explorer les enjeux de 2027, préciser ses préférences et comparer les positions publiques.",
+  "description": "Explorez les enjeux de 2027, les personnalités suivies et les positions publiques dans un baromètre citoyen indépendant.",
   "lang": "fr-FR",
   "start_url": "./barometre_preferences_presidentielle_2027_v2_2.html",
   "scope": "./",
   "display": "standalone",
   "display_override": ["standalone", "minimal-ui"],
   "orientation": "portrait-primary",
-  "background_color": "#f4f7fc",
-  "theme_color": "#172b4d",
+  "background_color": "#f6f7f1",
+  "theme_color": "#18372e",
   "categories": ["education", "news"],
   "icons": [
     {
