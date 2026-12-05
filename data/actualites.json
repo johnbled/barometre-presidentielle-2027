@@ -18,28 +18,6 @@
   },
   "items": [
     {
-      "id": "2026-12-01-comparatif-des-propositions-sur-les-retraites",
-      "date": "2026-12-01",
-      "category": "propositions",
-      "title": "Retraites : sept projets, des âges de départ et des financements très différents",
-      "summary": "Les Décodeurs du Monde mettent en regard les orientations de Gabriel Attal, Raphaël Glucksmann, Marine Le Pen, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe et Bruno Retailleau. Les écarts portent notamment sur l’âge de départ, la durée de cotisation, la prise en compte de la pénibilité et la place éventuelle de la capitalisation. Plusieurs modalités restent à préciser par les équipes concernées.",
-      "candidate_ids": [
-        "gabriel-attal",
-        "raphael-glucksmann",
-        "marine-le-pen",
-        "david-lisnard",
-        "jean-luc-melenchon",
-        "edouard-philippe",
-        "bruno-retailleau"
-      ],
-      "topic_ids": [
-        "retraites"
-      ],
-      "source_title": "Le Monde — Les Décodeurs",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/reforme-des-retraites-que-proposent-les-candidats-a-la-presidentielle-de-2027_6816946_4355770.html",
-      "checked_at": "2026-12-05"
-    },
-    {
       "id": "2026-12-05-jean-luc-mlenchon-et-raphal-glucksmann-tiennent-de",
       "date": "2026-12-05",
       "category": "campagne",
@@ -97,6 +75,24 @@
       "checked_at": "2026-12-05"
     },
     {
+      "id": "2026-12-04-cinq-candidats-debattent-d-une-ia-souveraine",
+      "date": "2026-12-04",
+      "category": "campagne",
+      "title": "Intelligence artificielle : cinq candidats défendent une forme de souveraineté numérique, avec des divergences",
+      "summary": "Lors d’un débat organisé au salon Adopt AI, Gabriel Attal, Raphaël Glucksmann, Marine Le Pen, Édouard Philippe et Bruno Retailleau ont défendu le développement de capacités françaises en intelligence artificielle et la formation des travailleurs. Leurs désaccords portent notamment sur l’emploi public, la fiscalité de l’IA, la régulation européenne et certains usages sécuritaires comme la reconnaissance faciale.",
+      "candidate_ids": [
+        "gabriel-attal",
+        "raphael-glucksmann",
+        "marine-le-pen",
+        "edouard-philippe",
+        "bruno-retailleau"
+      ],
+      "topic_ids": [],
+      "source_title": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-les-candidats-s-accordent-sur-le-besoin-d-une-ia-souveraine-malgre-quelques-divergences_6818293_823448.html",
+      "checked_at": "2026-12-05"
+    },
+    {
       "id": "2026-12-03-karim-bouamrane-retire-sa-candidature-et-soutient",
       "date": "2026-12-03",
       "category": "candidatures",
@@ -125,6 +121,28 @@
       "topic_ids": [],
       "source_title": "LCP — Assemblée nationale",
       "url": "https://www.lcp.fr/actualites/presidentielle-2027-gabriel-attal-devoile-74-engagements-pour-la-france",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "2026-12-01-comparatif-des-propositions-sur-les-retraites",
+      "date": "2026-12-01",
+      "category": "propositions",
+      "title": "Retraites : sept projets, des âges de départ et des financements très différents",
+      "summary": "Les Décodeurs du Monde mettent en regard les orientations de Gabriel Attal, Raphaël Glucksmann, Marine Le Pen, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe et Bruno Retailleau. Les écarts portent notamment sur l’âge de départ, la durée de cotisation, la prise en compte de la pénibilité et la place éventuelle de la capitalisation. Plusieurs modalités restent à préciser par les équipes concernées.",
+      "candidate_ids": [
+        "gabriel-attal",
+        "raphael-glucksmann",
+        "marine-le-pen",
+        "david-lisnard",
+        "jean-luc-melenchon",
+        "edouard-philippe",
+        "bruno-retailleau"
+      ],
+      "topic_ids": [
+        "retraites"
+      ],
+      "source_title": "Le Monde — Les Décodeurs",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/reforme-des-retraites-que-proposent-les-candidats-a-la-presidentielle-de-2027_6816946_4355770.html",
       "checked_at": "2026-12-05"
     },
     {
