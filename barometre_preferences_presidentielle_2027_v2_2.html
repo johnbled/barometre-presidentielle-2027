@@ -173,7 +173,7 @@ function renderPollChart(){
   const detail=r.candidate_name+" : "+(r.score_label||r.score+" %")+" · "+p.institute+" pour "+p.sponsor+" · publié le "+p.publication_date+" · terrain "+p.fieldwork_start+" au "+p.fieldwork_end+" · "+p.hypothesis_label+(ci?" · IC 95 % : "+r.ci_low+"–"+r.ci_high+" %":" · intervalle non renseigné");
   if(ci){const y1=yScale(r.ci_high),y2=yScale(r.ci_low);svg+='<line x1="'+x+'" y1="'+y1+'" x2="'+x+'" y2="'+y2+'" stroke="'+col+'" stroke-width="1.8"/><line x1="'+(x-3)+'" y1="'+y1+'" x2="'+(x+3)+'" y2="'+y1+'" stroke="'+col+'"/><line x1="'+(x-3)+'" y1="'+y2+'" x2="'+(x+3)+'" y2="'+y2+'" stroke="'+col+'"/>'}
   const person=candidatesById.get(r.candidate_id),photo=person?.portrait_url,size=candidate==="all"?20:34;
-  const initials=(r.candidate_name||"?").split(/\\s+/).slice(0,2).map(v=>v.charAt(0)).join("").toUpperCase();
+  const initials=(r.candidate_name||"?").split(/\s+/).slice(0,2).map(v=>v.charAt(0)).join("").toUpperCase();
   svg+='<g><title>'+esc(detail)+'</title><circle cx="'+x+'" cy="'+y+'" r="'+(size/2+1.7)+'" fill="'+col+'"/>';
   if(photo)svg+='<image href="'+esc(photo)+'" x="'+(x-size/2)+'" y="'+(y-size/2)+'" width="'+size+'" height="'+size+'" preserveAspectRatio="xMidYMid slice" clip-path="url(#pollAvatarClip'+avatarIndex+')"/>';
   else svg+='<text x="'+x+'" y="'+(y+4)+'" text-anchor="middle" fill="#fff" font-size="'+Math.max(9,size/2)+'" font-weight="700">'+esc(initials)+'</text>';
