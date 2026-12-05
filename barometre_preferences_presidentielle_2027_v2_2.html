@@ -587,7 +587,7 @@ function storageStatus(message,type){
 }
 function persistAnswers(){
  const exportButton=document.getElementById("exportAnswersBtn");
- if(exportButton)exportButton.disabled=!questions.some(q=>answers[q.id]&&answers[q.id].stance);
+ if(exportButton)exportButton.disabled=false;
  if(!persistenceEnabled)return;
  try{
   localStorage.setItem(ANSWER_STORAGE_KEY,JSON.stringify(currentAnswerPayload()));
