@@ -38,3 +38,14 @@ Exemple de position exploitable dans `data/referentiel.json` :
 ## Neutralité
 
 Le classement reflète uniquement la proximité entre vos réponses et les positions publiques sourcées intégrées au référentiel ; ce n'est ni une recommandation ni une consigne de vote. Les positions absentes ou insuffisamment documentées restent indiquées comme inconnues et ne sont jamais traitées comme un accord ou un désaccord. Le placement d'une position sur l'échelle −2 à +2 doit pouvoir être justifié par la source citée.
+
+## Carte politique
+
+L'onglet « Cartes » place les personnalités et l'utilisateur sur une carte économie × société et sur cinq axes thématiques (économie et social ; sécurité, immigration, mœurs ; Europe et international ; écologie ; institutions). Les coordonnées sont calculées dans le navigateur, jamais saisies à la main :
+
+- chaque axe regroupe des sujets du questionnaire, avec un sens fixé dans `map_axes` (`x_topic_weights`, `y_topic_weights`, `dimensions[].topic_weights` : `+1` si une valeur positive tire vers l'extrémité droite/haute, `−1` sinon) ;
+- la coordonnée est la moyenne simple des positions sourcées sur les sujets de l'axe, ramenée entre −1 et +1 ; un sujet sans position est ignoré, jamais compté comme neutre ;
+- une personnalité n'est placée qu'à partir de `min_topics` sujets documentés (2) et son point est marqué « base fragile » en dessous de `reliable_topics` (4) ;
+- l'utilisateur est placé de la même façon à partir de ses réponses (hors « compromis » et « sans avis ») ; à défaut, deux curseurs manuels servent de repère.
+
+Ajouter des positions sourcées dans `positions[]` suffit à faire apparaître ou à affiner un placement.
