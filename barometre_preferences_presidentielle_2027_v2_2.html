@@ -922,7 +922,7 @@ function renderDashboard(){
    const newsItem=newsMap.get(item.key);if(!newsItem)return "";
    return '<article class="favorite-news"><span class="eyebrow">'+esc(newsItem.date||"Actualité")+'</span><b>'+esc(newsItem.title||"Actualité")+'</b><small>'+esc(newsItem.source_title||"Source")+'</small>'+collectionButton("favorite","news",newsItem.url)+'</article>';
   }).join("");
-  favoriteRoot.innerHTML=candidateCards+newsCards?'<div class="favorite-grid">'+candidateCards+newsCards+'</div>':'<div class="empty-favorites"><span>☆</span><b>Votre sélection est encore vide</b><p>Ajoutez des personnalités ou des actualités depuis les fiches pour les retrouver ici.</p><button type="button" class="dashboard-secondary" onclick="showTab(\'candidates\')">Découvrir les profils</button></div>';
+  favoriteRoot.innerHTML=candidateCards+newsCards?'<div class="favorite-grid">'+candidateCards+newsCards+'</div>':'<div class="empty-favorites"><span>☆</span><b>Votre sélection est encore vide</b><p>Ajoutez des personnalités ou des actualités depuis les fiches pour les retrouver ici.</p><button type="button" class="dashboard-secondary" data-ui-tab="candidates">Découvrir les profils</button></div>';
  }
 }
 function renderCandidates(){
