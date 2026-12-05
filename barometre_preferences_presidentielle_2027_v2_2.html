@@ -861,7 +861,7 @@ function buildCandidateMatches(){
   let weightedTotal=0,totalWeight=0,matched=0;
   answered.forEach(item=>{
    const position=positions.get(item.question.id);
-   const candidateScore=Number(position?.stance_score);
+   const candidateScore=position?.stance_score;
    const evidenceWeight=matchEvidenceWeight(position);
    if(!Number.isInteger(candidateScore)||candidateScore < -2||candidateScore > 2||!position?.source_url||!evidenceWeight)return;
    const similarity=100*(1-Math.abs(item.userScore-candidateScore)/4);
