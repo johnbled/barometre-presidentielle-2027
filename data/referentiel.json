@@ -1,7 +1,7 @@
 {
   "schema_version": "1.2",
-  "updated_at": "2026-12-04",
-  "methodology": "Répertoire indicatif recensant les candidatures déclarées, pressenties et retirées, à partir de la page PresiTracker2027 mise à jour le 4 décembre 2026, complétée par des articles de presse publiés jusqu'au 4 décembre. Les statuts ne sont pas officiels et peuvent diverger d'un observatoire à l'autre. La liste officielle du Conseil constitutionnel sera établie après examen des présentations en 2027. Les fiches distinguent candidature déclarée, candidature pressentie, retrait et statut à confirmer.",
+  "updated_at": "2026-12-05",
+  "methodology": "Mise à jour du 5 décembre 2026. Répertoire de profils suivis par plusieurs observatoires indépendants, non assimilable à la liste officielle des candidats. Statut de candidature, investiture et validation institutionnelle sont distincts. Les 500 présentations et le contrôle du Conseil constitutionnel interviendront selon le calendrier légal de 2027. Les divergences entre observatoires sont signalées dans les fiches ; une annonce de candidature rapportée par une base tierce ne vaut pas validation officielle. Les positions restent vides lorsqu'aucune pièce individuelle suffisamment précise n'est associée au thème. Les propositions anciennes, de parti ou thématiques ne sont pas transformées en engagements personnels 2027.",
   "sources": [
     {
       "title": "PresiTracker2027 — liste de 74 candidatures suivies, données du 4 décembre 2026",
@@ -22,6 +22,38 @@
       "title": "Programmes présidentielle 2027 — documents et portraits répertoriés",
       "url": "https://programmes-presidentielle-2027.fr/candidats",
       "date": "2026-12-03"
+    },
+    {
+      "title": "Swipe Your President — positions sourcées, silences et revirements (jeu de données public)",
+      "url": "https://www.data.gouv.fr/datasets/presidentielle-2027-positions-sourcees-silences-et-revirements-des-candidats-boussole-electorale-swipe-your-president",
+      "date": "2026-12-03",
+      "scope": "27 profils suivis, 1 534 positions sourcées et 1 355 silences dans le jeu de données publié ; couverture inégale."
+    },
+    {
+      "title": "Swipe Your President — programmes publiés et mesures par thème",
+      "url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
+      "date": "2026-12-03",
+      "scope": "Programmes complets, premières propositions et documents en cours d'écriture distingués."
+    },
+    {
+      "title": "Le Monde — accord LFI–Les Écologistes et vote interne",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/marine-tondelier-ouvre-la-voie-a-son-retrait-de-la-presidentielle-de-2027_6816915_6205049.html",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Le Monde — Bruno Le Maire annonce ne pas être candidat",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/bruno-le-maire-annonce-ne-pas-etre-candidat-a-l-election_6817163_6205049.html",
+      "date": "2026-12-01"
+    },
+    {
+      "title": "Le Monde — OTAN, positions de Marine Le Pen et Jean-Luc Mélenchon",
+      "url": "https://www.lemonde.fr/international/article/2026/12/04/presidentielle-2027-les-declarations-sur-l-otan-de-marine-le-pen-et-de-jean-luc-melenchon-inquietent-les-allies-de-la-france_6818202_3210.html",
+      "date": "2026-12-04"
+    },
+    {
+      "title": "Le Monde — rassemblements et propositions de Glucksmann, Mélenchon et Roussel",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html",
+      "date": "2026-12-05"
     }
   ],
   "candidates": [
@@ -47,7 +79,12 @@
         "summary": "Un discours de meeting du 26 septembre 2026 rapporte notamment une opposition aux livraisons d’armes à l’Ukraine."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "francois-asselineau",
@@ -71,7 +108,12 @@
         "summary": "Le suivi de propositions rapporte une proposition de retrait de certaines organisations internationales ; consulter la fiche source pour le détail."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "gabriel-attal",
@@ -80,7 +122,7 @@
       "family": "Centre et majorité sortante",
       "status": "déclaré",
       "status_label": "Candidature déclarée",
-      "status_detail": "Statut recensé par PresiTracker au 4 décembre 2026 ; ce recensement indépendant n’est pas une liste officielle du Conseil constitutionnel.",
+      "status_detail": "Statut recensé par PresiTracker au 4 décembre 2026 ; ce recensement indépendant n’est pas une liste officielle du Conseil constitutionnel. Le 2 décembre 2026, il a présenté un livret de 74 engagements, intitulé « Prenons un temps d'avance ».",
       "source_title": "PresiTracker2027 — données du 4 décembre 2026",
       "source_url": "https://presitracker2027.fr/candidats",
       "source_date": "2026-12-04",
@@ -88,14 +130,19 @@
       "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-171cba7eb858e84f.jpg",
       "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
       "programme": {
-        "status_label": "Informations de programme à compléter",
-        "title": "",
-        "date": "",
-        "url": "https://presitracker2027.fr/candidats",
-        "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
+        "status_label": "Livret programmatique publié — projet en cours d'élaboration",
+        "title": "Prenons un temps d'avance — 74 engagements",
+        "date": "2026-12-02",
+        "url": "https://www.gabrielattal.fr",
+        "summary": "Présentation publique le 2 décembre 2026 d'un livret de 70 pages rassemblant 74 engagements. La base des propositions en ligne est indiquée comme évolutive ; ne pas assimiler ce document à un programme définitif."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "delphine-batho",
@@ -119,7 +166,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "olivier-becht",
@@ -143,7 +195,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "sebastien-bonnal",
@@ -167,7 +224,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "karim-bouamrane",
@@ -175,8 +237,8 @@
       "party": "La France humaine et forte (PS)",
       "family": "Gauche et écologistes",
       "status": "retiré",
-      "status_label": "Candidature retirée",
-      "status_detail": "Retrait annoncé le 3 décembre 2026 ; apporte son soutien à Raphaël Glucksmann.",
+      "status_label": "Candidature retirée — soutien à Raphaël Glucksmann",
+      "status_detail": "Le 3 décembre 2026, Karim Bouamrane a annoncé retirer sa candidature et apporter son soutien à Raphaël Glucksmann.",
       "source_title": "PresiTracker2027 — données du 4 décembre 2026",
       "source_url": "https://presitracker2027.fr/candidats",
       "source_date": "2026-12-04",
@@ -191,7 +253,12 @@
         "summary": ""
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "juan-branco",
@@ -215,7 +282,12 @@
         "summary": "Document de programme recensé ; les propositions détaillées doivent être consultées dans leur source."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "melody-delmur",
@@ -239,7 +311,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "emmanuel-dubuisson",
@@ -263,7 +340,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "nicolas-dupont-aignan",
@@ -287,7 +369,12 @@
         "summary": ""
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "sylvain-durif",
@@ -311,7 +398,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "clara-egger",
@@ -335,7 +427,12 @@
         "summary": ""
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "raphael-glucksmann",
@@ -352,14 +449,19 @@
       "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-c15694244bc7adee.jpg",
       "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
       "programme": {
-        "status_label": "Document thématique repéré",
-        "title": "Livret sur l’écologie",
+        "status_label": "Premières propositions thématiques repérées — programme général à préciser",
+        "title": "Révolution écologique — les premiers 100 jours pour sortir des énergies fossiles",
         "date": "2026-11-09",
-        "url": "https://presitracker2027.fr/candidats",
-        "summary": ""
+        "url": "https://place-publique.eu",
+        "summary": "Document thématique présenté comme une première partie, pas comme un programme présidentiel complet. Le 5 décembre, un rassemblement est annoncé à Paris ; l'équipe évoque une hausse du salaire net par réduction de la CSG compensée par une taxation accrue des héritages."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "philippe-herlin",
@@ -383,7 +485,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "anasse-kazib",
@@ -407,7 +514,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "selma-labib",
@@ -431,7 +543,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "francis-lalanne",
@@ -455,7 +572,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "marine-le-pen",
@@ -464,7 +586,7 @@
       "family": "Droite nationale",
       "status": "déclaré",
       "status_label": "Candidature déclarée",
-      "status_detail": "Statut recensé par PresiTracker au 4 décembre 2026 ; ce recensement indépendant n’est pas une liste officielle du Conseil constitutionnel.",
+      "status_detail": "Statut recensé par PresiTracker au 4 décembre 2026 ; ce recensement indépendant n’est pas une liste officielle du Conseil constitutionnel. Le 3 décembre 2026, elle a réaffirmé une orientation gaullienne d'indépendance et d'équidistance en politique étrangère. Elle propose une sortie du commandement militaire intégré de l'OTAN après la fin de la guerre en Ukraine, sans sortie de l'Alliance elle-même.",
       "source_title": "PresiTracker2027 — données du 4 décembre 2026",
       "source_url": "https://presitracker2027.fr/candidats",
       "source_date": "2026-12-04",
@@ -479,7 +601,12 @@
         "summary": ""
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "jean-francois-legendre",
@@ -503,7 +630,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "david-lisnard",
@@ -527,7 +659,12 @@
         "summary": ""
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "mira-markovic",
@@ -551,7 +688,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "benoit-mathieu",
@@ -575,7 +717,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "jean-luc-melenchon",
@@ -593,13 +740,18 @@
       "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
       "programme": {
         "status_label": "Programme publié",
-        "title": "L’Avenir en commun",
-        "date": "2026-11-07",
-        "url": "https://presitracker2027.fr/candidats",
-        "summary": "Programme présenté au Bourget le 7 novembre 2026 ; consulter les mesures et leurs sources dans la base de suivi."
+        "title": "L’Avenir en commun — le programme de la Nouvelle France",
+        "date": "2026-11-06",
+        "url": "https://programme.lafranceinsoumise.fr",
+        "summary": "Programme présenté au Bourget le 7 novembre 2026. Ses orientations de politique étrangère incluent un retrait de l'OTAN par étapes, avec sortie immédiate du commandement intégré selon les déclarations rapportées le 4 décembre."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "antoine-mikolajczak",
@@ -623,7 +775,12 @@
         "summary": ""
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "manolo-mlekuz",
@@ -647,7 +804,12 @@
         "summary": ""
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "edouard-philippe",
@@ -671,7 +833,12 @@
         "summary": ""
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "florian-philippot",
@@ -695,7 +862,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "gilles-platret",
@@ -719,7 +891,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "natacha-polony",
@@ -743,7 +920,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "bruno-retailleau",
@@ -767,7 +949,12 @@
         "summary": ""
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "remi-revillon-dapreval",
@@ -791,7 +978,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "teddy-riner",
@@ -815,7 +1007,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "erwan-rohou",
@@ -839,7 +1036,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "fabien-roussel",
@@ -848,7 +1050,7 @@
       "family": "Gauche et écologistes",
       "status": "déclaré",
       "status_label": "Candidature déclarée",
-      "status_detail": "Statut recensé par PresiTracker au 4 décembre 2026 ; ce recensement indépendant n’est pas une liste officielle du Conseil constitutionnel.",
+      "status_detail": "Statut recensé par PresiTracker au 4 décembre 2026 ; ce recensement indépendant n’est pas une liste officielle du Conseil constitutionnel. Le 3 décembre 2026, il a réaffirmé qu'il ne retirerait pas sa candidature et qu'il entendait la maintenir.",
       "source_title": "PresiTracker2027 — données du 4 décembre 2026",
       "source_url": "https://presitracker2027.fr/candidats",
       "source_date": "2026-12-04",
@@ -863,7 +1065,12 @@
         "summary": ""
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "david-saforcada",
@@ -887,7 +1094,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "dominique-de-villepin",
@@ -919,7 +1131,12 @@
           "source_date": "2026-11-20"
         }
       ],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "eric-zemmour",
@@ -943,7 +1160,12 @@
         "summary": ""
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "jean-noel-barrot",
@@ -967,7 +1189,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "xavier-bertrand",
@@ -991,7 +1218,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "elisabeth-borne",
@@ -1015,7 +1247,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "thierry-breton",
@@ -1039,7 +1276,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "bernard-cazeneuve",
@@ -1063,7 +1305,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "francois-hollande",
@@ -1087,7 +1334,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "jean-lassalle",
@@ -1111,7 +1363,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "bruno-le-maire",
@@ -1119,8 +1376,8 @@
       "party": "Renaissance",
       "family": "Centre et majorité sortante",
       "status": "pressenti",
-      "status_label": "Personnalité pressentie",
-      "status_detail": "Statut recensé par PresiTracker au 4 décembre 2026 ; ce recensement indépendant n’est pas une liste officielle du Conseil constitutionnel.",
+      "status_label": "A annoncé ne pas être candidat (1er décembre 2026)",
+      "status_detail": "Le 1er décembre 2026, Bruno Le Maire a annoncé qu'il ne serait pas candidat à l'élection présidentielle de 2027. Il a toutefois indiqué continuer à défendre un projet. Ses 50 propositions de novembre sont donc à classer comme propositions politiques, non comme programme de candidature.",
       "source_title": "PresiTracker2027 — données du 4 décembre 2026",
       "source_url": "https://presitracker2027.fr/candidats",
       "source_date": "2026-12-04",
@@ -1128,14 +1385,19 @@
       "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-977bf762ea275fb8.jpg",
       "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
       "programme": {
-        "status_label": "Informations de programme à compléter",
-        "title": "",
-        "date": "",
-        "url": "https://presitracker2027.fr/candidats",
-        "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
+        "status_label": "Propositions politiques publiées — non candidat",
+        "title": "50 propositions présentées en novembre 2026",
+        "date": "2026-11",
+        "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/bruno-le-maire-annonce-ne-pas-etre-candidat-a-l-election_6817163_6205049.html",
+        "summary": "Document de propositions présenté avant l'annonce du 1er décembre selon laquelle il ne serait pas candidat. Ne pas l'étiqueter programme présidentiel."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "lydie-massard",
@@ -1159,7 +1421,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "matthieu-pigasse",
@@ -1183,7 +1450,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "sandrine-rousseau",
@@ -1207,7 +1479,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "manuel-valls",
@@ -1231,7 +1508,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "clementine-autain",
@@ -1255,7 +1537,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "jordan-bardella",
@@ -1279,7 +1566,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "francois-bayrou",
@@ -1303,7 +1595,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "laurent-berger",
@@ -1327,7 +1624,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "philippe-brun",
@@ -1351,7 +1653,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "lucie-castets",
@@ -1375,7 +1682,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "jean-castex",
@@ -1399,7 +1711,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "pierre-couchon",
@@ -1423,7 +1740,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "gerald-darmanin",
@@ -1447,7 +1769,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "olivier-faure",
@@ -1471,7 +1798,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "jerome-guedj",
@@ -1495,7 +1827,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "yannick-jadot",
@@ -1519,7 +1856,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "sarah-knafo",
@@ -1543,7 +1885,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "christine-lagarde",
@@ -1567,7 +1914,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "sebastien-lecornu",
@@ -1591,7 +1943,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "benjamin-lucas-lundy",
@@ -1615,7 +1972,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "emmanuel-maurel",
@@ -1639,7 +2001,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "waleed-mouhali",
@@ -1663,7 +2030,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "philippe-poutou",
@@ -1687,7 +2059,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "segolene-royal",
@@ -1711,7 +2088,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "francois-ruffin",
@@ -1735,16 +2117,21 @@
         "summary": ""
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "marine-tondelier",
       "name": "Marine Tondelier",
       "party": "Les Écologistes",
       "family": "Gauche et écologistes",
-      "status": "à confirmer",
-      "status_label": "Statut à confirmer",
-      "status_detail": "PresiTracker la classe parmi les candidatures retirées au 4 décembre, tandis que TF1 rapporte que le retrait officiel dépend du vote des adhérents écologistes prévu le 13 décembre. Statut à confirmer.",
+      "status": "pressenti",
+      "status_label": "Retrait envisagé — vote des adhérents du 10 au 13 décembre",
+      "status_detail": "Le 30 novembre, Marine Tondelier a annoncé un accord de coalition gouvernementale, programmatique et législative avec LFI et dit souhaiter faire campagne pour Jean-Luc Mélenchon. Le retrait de sa candidature est envisagé mais dépend du vote des adhérents écologistes du 10 au 13 décembre ; il n'est pas encore acté au 5 décembre.",
       "source_title": "PresiTracker2027 — données du 4 décembre 2026",
       "source_url": "https://presitracker2027.fr/candidats",
       "source_date": "2026-12-04",
@@ -1752,14 +2139,19 @@
       "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-95ba3294bcde6952.jpg",
       "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
       "programme": {
-        "status_label": "Document collectif repéré ; statut de candidature à confirmer",
-        "title": "Travailler mieux (document collectif avec Charles Fournier)",
-        "date": "2026-11",
-        "url": "https://presitracker2027.fr/candidats",
-        "summary": ""
+        "status_label": "Programme du parti publié ; candidature personnelle en suspens",
+        "title": "Pour une prospérité écologique — le programme des Écologistes",
+        "date": "2026-07-13",
+        "url": "https://lesecologistes.fr",
+        "summary": "Programme du parti des Écologistes. Ne pas le confondre avec un programme personnel de candidature de Marine Tondelier ; l'accord avec LFI est soumis au vote interne."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "boris-vallaud",
@@ -1783,7 +2175,12 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     },
     {
       "id": "laurent-wauquiez",
@@ -1807,10 +2204,54 @@
         "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
       },
       "key_ideas": [],
-      "positions": []
+      "positions": [],
+      "maps": {
+        "classic": null,
+        "programmatic": null,
+        "positionability": "non_positionnable"
+      }
     }
   ],
   "news": [
+    {
+      "date": "2026-12-05",
+      "title": "Jean-Luc Mélenchon et Raphaël Glucksmann tiennent des rassemblements concurrents à gauche",
+      "summary": "Le Monde décrit les réunions prévues les 5 et 6 décembre au Havre, à Paris et à Avion. Pour Glucksmann, l'équipe met notamment en avant une proposition de hausse du salaire net par baisse de la CSG compensée par une taxation accrue des héritages. Il s'agit d'une proposition rapportée, pas d'un programme complet.",
+      "source_title": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "raphael-glucksmann",
+        "fabien-roussel",
+        "karim-bouamrane"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Les positions de Marine Le Pen et Jean-Luc Mélenchon sur l'OTAN précisées",
+      "summary": "Marine Le Pen dit souhaiter quitter le commandement militaire intégré de l'OTAN après la fin de la guerre en Ukraine, tout en restant dans l'Alliance. Jean-Luc Mélenchon maintient un objectif de retrait par étapes, avec une sortie immédiate du commandement intégré. Ce sont deux propositions distinctes, rapportées à partir de déclarations récentes.",
+      "source_title": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/04/presidentielle-2027-les-declarations-sur-l-otan-de-marine-le-pen-et-de-jean-luc-melenchon-inquietent-les-allies-de-la-france_6818202_3210.html",
+      "candidate_ids": [
+        "marine-le-pen",
+        "jean-luc-melenchon"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "À droite et au centre, les discussions sur une candidature commune restent ouvertes",
+      "summary": "Un article du 4 décembre décrit les échanges et divergences entre responsables de la droite et du centre autour d'une éventuelle candidature commune. Il faut distinguer ces discussions de la désignation effective d'un candidat ; Édouard Philippe avait décliné l'invitation à la primaire évoquée.",
+      "source_title": "Fréquence Protestante",
+      "url": "https://frequenceprotestante.com/deux-salles-deux-ambiances-debut-dalliance-a-gauche-et-dialogue-de-sourds-a-droite/",
+      "candidate_ids": [
+        "gabriel-attal",
+        "david-lisnard",
+        "edouard-philippe",
+        "bruno-retailleau",
+        "xavier-bertrand",
+        "eric-zemmour"
+      ]
+    },
     {
       "date": "2026-12-03",
       "title": "Karim Bouamrane retire sa candidature et soutient Raphaël Glucksmann",
@@ -1825,14 +2266,24 @@
       ]
     },
     {
-      "date": "2026-11-30",
-      "title": "Accord de coalition annoncé entre les Écologistes et La France insoumise",
-      "summary": "Le 30 novembre, Marine Tondelier et Jean-Luc Mélenchon ont annoncé un accord de coalition gouvernementale. La consultation des adhérents écologistes est prévue le 13 décembre ; TF1 précise que le retrait formel de Tondelier dépend du résultat de ce vote. D’autres bases de suivi la classent déjà retirée : son statut est donc à confirmer.",
-      "source_title": "TF1 Info",
-      "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-marine-tondelier-et-jean-luc-melenchon-d-accord-pour-une-coalition-gouvernementale-2479081.html",
+      "date": "2026-12-03",
+      "title": "Karim Bouamrane retire sa candidature et soutient Raphaël Glucksmann",
+      "summary": "Le maire de Saint-Ouen annonce son retrait et son soutien à Raphaël Glucksmann. Cette évolution doit être reflétée dans les listes de candidats et dans l'historique des soutiens.",
+      "source_title": "LCP — Assemblée nationale",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-apporte-son-soutien-a-raphael-glucksmann",
       "candidate_ids": [
-        "marine-tondelier",
-        "jean-luc-melenchon"
+        "karim-bouamrane",
+        "raphael-glucksmann"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Gabriel Attal présente un livret de 74 engagements",
+      "summary": "Le 2 décembre, Gabriel Attal a présenté un livret programmatique de 70 pages intitulé « Prenons un temps d'avance », comprenant 74 engagements. Le suivi des propositions le classe comme projet évolutif plutôt que programme définitif.",
+      "source_title": "LCP — Assemblée nationale",
+      "url": "https://www.lcp.fr/actualites/presidentielle-2027-gabriel-attal-devoile-74-engagements-pour-la-france",
+      "candidate_ids": [
+        "gabriel-attal"
       ]
     },
     {
@@ -1846,6 +2297,27 @@
         "david-lisnard",
         "gabriel-attal",
         "edouard-philippe"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Bruno Le Maire annonce qu'il ne sera pas candidat en 2027",
+      "summary": "L'ancien ministre de l'Économie annonce qu'il ne sera pas candidat, tout en indiquant continuer à défendre un projet. Ses 50 propositions de novembre ne doivent donc pas être présentées comme un programme de candidature.",
+      "source_title": "Le Monde",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/bruno-le-maire-annonce-ne-pas-etre-candidat-a-l-election_6817163_6205049.html",
+      "candidate_ids": [
+        "bruno-le-maire"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Accord de coalition annoncé entre les Écologistes et La France insoumise",
+      "summary": "Le 30 novembre, Marine Tondelier et Jean-Luc Mélenchon ont annoncé un accord de coalition gouvernementale. La consultation des adhérents écologistes est prévue le 13 décembre ; TF1 précise que le retrait formel de Tondelier dépend du résultat de ce vote. D’autres bases de suivi la classent déjà retirée : son statut est donc à confirmer.",
+      "source_title": "TF1 Info",
+      "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-marine-tondelier-et-jean-luc-melenchon-d-accord-pour-une-coalition-gouvernementale-2479081.html",
+      "candidate_ids": [
+        "marine-tondelier",
+        "jean-luc-melenchon"
       ]
     },
     {
@@ -1864,16 +2336,27 @@
       "title": "Repères classiques",
       "x_label": "Économie : intervention publique ← → marché",
       "y_label": "Société : progressisme ← → conservatisme",
-      "methodology": "Aucun placement n'est publié sans éléments publics suffisants et une méthode explicitée. Les étiquettes partisanes ne suffisent pas à calculer des coordonnées.",
-      "version": "1.0"
+      "methodology": "Aucune coordonnée individuelle n'est publiée dans cette version : une étiquette partisane ne suffit pas à calculer un positionnement. Il faut des positions documentées et une méthode reproductible, indépendante du nom du parti.",
+      "version": "1.1"
     },
     "programmatic": {
       "title": "Positions programmatiques",
-      "x_label": "Axe programmatique horizontal",
-      "y_label": "Axe programmatique vertical",
-      "methodology": "Aucun placement n'est publié tant que les positions documentées ne permettent pas un calcul comparable. Les sujets inconnus ne sont pas assimilés à une position neutre.",
-      "version": "1.0"
+      "x_label": "Axe horizontal à définir sur les 40 sujets",
+      "y_label": "Axe vertical à définir sur les 40 sujets",
+      "methodology": "Aucun point publié tant que les données sourcées par thème et la méthode de normalisation ne permettent pas un calcul comparable. Les sujets inconnus ne sont jamais traités comme neutres.",
+      "version": "1.1"
     }
   },
-  "notice": "74 personnalités et candidatures sont suivies dans la source PresiTracker2027 du 4 décembre 2026 (38 déclarées, 12 pressenties et 24 retirées selon cette source). Un retrait très récent et une candidature conditionnée à un vote interne sont explicités en fiche ; les autres observatoires peuvent diverger."
+  "notice": "Mise à jour du 5 décembre 2026. Les statuts sont ceux rapportés par les sources à la date indiquée, non une validation du Conseil constitutionnel. Les fiches qui n'ont pas de positions détaillées affichent explicitement l'absence de données plutôt qu'une inférence. Les cartes politiques ne doivent pas être interprétées comme des évaluations.",
+  "changes_since_previous": [
+    "2026-12-05 : ajout des actualités des 1er au 5 décembre et mise à jour des fiches concernées.",
+    "2026-12-05 : Marine Tondelier reste suivie comme personnalité pressentie / retrait envisagé, décision conditionnée au vote des adhérents écologistes du 10 au 13 décembre.",
+    "2026-12-05 : Bruno Le Maire est signalé comme non-candidat depuis le 1er décembre ; ses 50 propositions ne sont pas un programme de candidature.",
+    "2026-12-05 : Karim Bouamrane maintenu dans l'historique comme candidature retirée le 3 décembre et soutien à Raphaël Glucksmann.",
+    "2026-12-05 : ajout du livret de 74 engagements de Gabriel Attal présenté le 2 décembre.",
+    "2026-12-05 : ajout des déclarations distinctes sur l'OTAN de Marine Le Pen et Jean-Luc Mélenchon."
+  ],
+  "unknown_topics": [
+    "Pour la plupart des profils, aucune position individuelle suffisamment documentée n'est encore intégrée dans positions[]. Les thèmes à compléter sont notamment institutions, fiscalité, emploi, pouvoir d'achat, retraites, santé, éducation, sécurité/justice, immigration, écologie/énergie, agriculture, logement, numérique/IA, défense, Europe et politique étrangère. Une absence de donnée n'est pas une position neutre."
+  ]
 }
