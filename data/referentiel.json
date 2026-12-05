@@ -30,10 +30,12 @@
       "scope": "27 profils suivis, 1 534 positions sourcées et 1 355 silences dans le jeu de données publié ; couverture inégale."
     },
     {
-      "title": "Swipe Your President — programmes publiés et mesures par thème",
+      "title": "Swipe Your President — programmes présidentielle 2027 : suivi et mesures par thème",
       "url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
+      "publisher": "Swipe Your President / data.gouv.fr",
       "date": "2026-12-03",
-      "scope": "Programmes complets, premières propositions et documents en cours d'écriture distingués."
+      "checked_at": "2026-12-05",
+      "scope": "27 profils suivis ; 6 programmes publiés ; 9 profils avec premières propositions ; 12 sans programme ; 1 771 mesures analysées dans 9 programmes."
     },
     {
       "title": "Le Monde — accord LFI–Les Écologistes et vote interne",
@@ -246,11 +248,11 @@
       "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-171cba7eb858e84f.jpg",
       "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
       "programme": {
-        "status_label": "Livret programmatique publié — projet en cours d'élaboration",
-        "title": "Prenons un temps d'avance — 74 engagements",
+        "status_label": "Premières propositions publiées — programme complet non établi",
+        "title": "Prenons un temps d’avance — Ma vision pour la France / 74 engagements",
         "date": "2026-12-02",
         "url": "https://www.gabrielattal.fr",
-        "summary": "Présentation publique le 2 décembre 2026 d'un livret de 70 pages rassemblant 74 engagements. La base des propositions en ligne est indiquée comme évolutive ; ne pas assimiler ce document à un programme définitif."
+        "summary": "Livret d’engagements de 70 pages présenté le 2 décembre 2026 ; le suivi précise que le projet de programme est encore en cours d’écriture et que les mesures en ligne sont évolutives."
       },
       "key_ideas": [],
       "positions": [],
@@ -367,6 +369,21 @@
           "changes": [
             "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie."
           ]
+        },
+        {
+          "date": "2026-12-02",
+          "title": "Prenons un temps d’avance — Ma vision pour la France / 74 engagements",
+          "document_type": "Premières propositions — programme complet non établi",
+          "url": "https://www.gabrielattal.fr",
+          "source_title": "Swipe Your President — suivi des programmes présidentielle 2027",
+          "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
+          "source_date": "2026-12-03",
+          "checked_at": "2026-12-05",
+          "summary": "Livret d’engagements de 70 pages présenté le 2 décembre 2026 ; le suivi précise que le projet de programme est encore en cours d’écriture et que les mesures en ligne sont évolutives.",
+          "changes": [
+            "Point de situation de l’index public vérifié au 3 décembre 2026 ; ce statut décrit le document recensé, pas une validation institutionnelle de candidature."
+          ],
+          "status": "Premières propositions publiées — programme complet non établi"
         }
       ]
     },
@@ -625,10 +642,10 @@
       "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
       "programme": {
         "status_label": "Programme publié",
-        "title": "La Voie",
+        "title": "La Voie — Pour sauver le peuple français (programme intégral)",
         "date": "",
-        "url": "https://presitracker2027.fr/candidats",
-        "summary": "Document de programme recensé ; les propositions détaillées doivent être consultées dans leur source."
+        "url": "https://lesruches.fr",
+        "summary": "Programme intégral signalé comme publié. La date exacte doit être vérifiée sur le document original."
       },
       "key_ideas": [],
       "positions": [],
@@ -666,6 +683,21 @@
           "changes": [
             "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie."
           ]
+        },
+        {
+          "date": null,
+          "title": "La Voie — Pour sauver le peuple français (programme intégral)",
+          "document_type": "Programme présidentiel 2027 publié",
+          "url": "https://lesruches.fr",
+          "source_title": "Swipe Your President — suivi des programmes présidentielle 2027",
+          "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
+          "source_date": "2026-12-03",
+          "checked_at": "2026-12-05",
+          "summary": "Programme intégral signalé comme publié. La date exacte doit être vérifiée sur le document original.",
+          "changes": [
+            "Point de situation de l’index public vérifié au 3 décembre 2026 ; ce statut décrit le document recensé, pas une validation institutionnelle de candidature."
+          ],
+          "status": "Programme publié"
         }
       ]
     },
@@ -772,11 +804,11 @@
       "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-a2f4eb36ebbfbd3a.jpg",
       "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
       "programme": {
-        "status_label": "Programme et document de campagne repérés",
-        "title": "Programme présidentiel 2027",
+        "status_label": "Premières propositions publiées — programme complet non établi",
+        "title": "Projet économique 2027 — Produire en France et récompenser le travail",
         "date": "2026-11-12",
         "url": "https://debout-la-france.fr",
-        "summary": ""
+        "summary": "Document de propositions économiques publié le 12 novembre 2026 ; il s’agit de premières propositions thématiques et non d’un programme exhaustif."
       },
       "key_ideas": [],
       "positions": [],
@@ -851,16 +883,17 @@
         {
           "date": "2026-11-12",
           "title": "Projet économique 2027 — Produire en France et récompenser le travail",
-          "document_type": "Propositions thématiques",
-          "status": "Premières propositions publiées",
+          "document_type": "Premières propositions — programme complet non établi",
+          "status": "Premières propositions publiées — programme complet non établi",
           "url": "https://debout-la-france.fr",
-          "source_title": "Swipe Your President — suivi documentaire des programmes présidentiels 2027",
+          "source_title": "Swipe Your President — suivi des programmes présidentielle 2027",
           "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
-          "source_date": "2026-11-15",
+          "source_date": "2026-12-03",
           "checked_at": "2026-12-05",
-          "summary": "Document économique publié le 12 novembre 2026 ; il ne constitue pas à lui seul un programme exhaustif.",
+          "summary": "Document de propositions économiques publié le 12 novembre 2026 ; il s’agit de premières propositions thématiques et non d’un programme exhaustif.",
           "changes": [
-            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie."
+            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie.",
+            "Point de situation de l’index public vérifié au 3 décembre 2026 ; ce statut décrit le document recensé, pas une validation institutionnelle de candidature."
           ]
         }
       ]
@@ -925,10 +958,10 @@
       "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
       "programme": {
         "status_label": "Programme publié",
-        "title": "Programme 2027",
+        "title": "Programme de Solution Démocratique à l’élection présidentielle 2027",
         "date": "2026-11-05",
         "url": "https://solutiondemocratique.fr",
-        "summary": ""
+        "summary": "Programme 2027 recensé comme publié. Le lien du suivi permet d’accéder à son analyse par thème ; consulter le document de campagne pour le texte intégral."
       },
       "key_ideas": [],
       "positions": [],
@@ -966,6 +999,21 @@
           "changes": [
             "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie."
           ]
+        },
+        {
+          "date": "2026-11-05",
+          "title": "Programme de Solution Démocratique à l’élection présidentielle 2027",
+          "document_type": "Programme présidentiel 2027 publié",
+          "url": "https://solutiondemocratique.fr",
+          "source_title": "Swipe Your President — suivi des programmes présidentielle 2027",
+          "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
+          "source_date": "2026-12-03",
+          "checked_at": "2026-12-05",
+          "summary": "Programme 2027 recensé comme publié. Le lien du suivi permet d’accéder à son analyse par thème ; consulter le document de campagne pour le texte intégral.",
+          "changes": [
+            "Point de situation de l’index public vérifié au 3 décembre 2026 ; ce statut décrit le document recensé, pas une validation institutionnelle de candidature."
+          ],
+          "status": "Programme publié"
         }
       ]
     },
@@ -984,11 +1032,11 @@
       "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-c15694244bc7adee.jpg",
       "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
       "programme": {
-        "status_label": "Premières propositions thématiques repérées — programme général à préciser",
-        "title": "Révolution écologique — les premiers 100 jours pour sortir des énergies fossiles",
+        "status_label": "Premières propositions publiées — programme complet non établi",
+        "title": "Révolution écologique — les premiers 100 jours pour sortir des énergies fossiles (première partie)",
         "date": "2026-11-09",
         "url": "https://place-publique.eu",
-        "summary": "Document thématique présenté comme une première partie, pas comme un programme présidentiel complet. Le 5 décembre, un rassemblement est annoncé à Paris ; l'équipe évoque une hausse du salaire net par réduction de la CSG compensée par une taxation accrue des héritages."
+        "summary": "Document thématique publié le 9 novembre 2026 et présenté comme une première partie ; ne pas le présenter comme un programme présidentiel complet."
       },
       "key_ideas": [],
       "positions": [],
@@ -1069,17 +1117,18 @@
       "programme_history": [
         {
           "date": "2026-11-09",
-          "title": "Révolution écologique — les premiers 100 jours pour sortir des énergies fossiles",
-          "document_type": "Propositions thématiques",
-          "status": "Premières propositions publiées",
+          "title": "Révolution écologique — les premiers 100 jours pour sortir des énergies fossiles (première partie)",
+          "document_type": "Premières propositions — programme complet non établi",
+          "status": "Premières propositions publiées — programme complet non établi",
           "url": "https://place-publique.eu",
-          "source_title": "Swipe Your President — suivi documentaire des programmes présidentiels 2027",
+          "source_title": "Swipe Your President — suivi des programmes présidentielle 2027",
           "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
-          "source_date": "2026-11-15",
+          "source_date": "2026-12-03",
           "checked_at": "2026-12-05",
-          "summary": "Première partie d’un document consacré à la sortie des énergies fossiles, publiée le 9 novembre 2026. Ne pas la présenter comme un programme présidentiel complet.",
+          "summary": "Document thématique publié le 9 novembre 2026 et présenté comme une première partie ; ne pas le présenter comme un programme présidentiel complet.",
           "changes": [
-            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie."
+            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie.",
+            "Point de situation de l’index public vérifié au 3 décembre 2026 ; ce statut décrit le document recensé, pas une validation institutionnelle de candidature."
           ]
         }
       ]
@@ -1143,11 +1192,11 @@
       "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-02d5983cc17df6a7.jpg",
       "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
       "programme": {
-        "status_label": "Informations de programme à compléter",
-        "title": "",
+        "status_label": "Premières propositions publiées — programme complet non établi",
+        "title": "Notre programme — premières mesures et dépliant de campagne",
         "date": "",
-        "url": "https://presitracker2027.fr/candidats",
-        "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
+        "url": "https://revolutionpermanente.fr",
+        "summary": "Premières mesures de campagne recensées ; le programme est indiqué comme étant en cours d’élaboration."
       },
       "key_ideas": [],
       "positions": [],
@@ -1185,6 +1234,21 @@
           "changes": [
             "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie."
           ]
+        },
+        {
+          "date": null,
+          "title": "Notre programme — premières mesures et dépliant de campagne",
+          "document_type": "Premières propositions — programme complet non établi",
+          "url": "https://revolutionpermanente.fr",
+          "source_title": "Swipe Your President — suivi des programmes présidentielle 2027",
+          "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
+          "source_date": "2026-12-03",
+          "checked_at": "2026-12-05",
+          "summary": "Premières mesures de campagne recensées ; le programme est indiqué comme étant en cours d’élaboration.",
+          "changes": [
+            "Point de situation de l’index public vérifié au 3 décembre 2026 ; ce statut décrit le document recensé, pas une validation institutionnelle de candidature."
+          ],
+          "status": "Premières propositions publiées — programme complet non établi"
         }
       ]
     },
@@ -1422,11 +1486,11 @@
       "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-e105299b1b74783f.jpg",
       "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
       "programme": {
-        "status_label": "Programme et propositions publiés",
-        "title": "Programme présidentiel 2027",
+        "status_label": "Programme publié",
+        "title": "Le programme de Nouvelle Énergie pour 2027",
         "date": "",
         "url": "https://www.unenouvelleenergie.fr",
-        "summary": ""
+        "summary": "Programme de Nouvelle Énergie signalé comme publié. La date de publication est à confirmer sur le document original."
       },
       "key_ideas": [],
       "positions": [],
@@ -1494,16 +1558,17 @@
         {
           "date": null,
           "title": "Le programme de Nouvelle Énergie pour 2027",
-          "document_type": "Programme présidentiel publié",
+          "document_type": "Programme présidentiel 2027 publié",
           "status": "Programme publié",
           "url": "https://www.unenouvelleenergie.fr",
-          "source_title": "Swipe Your President — suivi documentaire des programmes présidentiels 2027",
+          "source_title": "Swipe Your President — suivi des programmes présidentielle 2027",
           "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
-          "source_date": "2026-11-15",
+          "source_date": "2026-12-03",
           "checked_at": "2026-12-05",
-          "summary": "Programme 2027 signalé comme publié dans le suivi des programmes. Date de publication exacte à confirmer sur le document original.",
+          "summary": "Programme de Nouvelle Énergie signalé comme publié. La date de publication est à confirmer sur le document original.",
           "changes": [
-            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie."
+            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie.",
+            "Point de situation de l’index public vérifié au 3 décembre 2026 ; ce statut décrit le document recensé, pas une validation institutionnelle de candidature."
           ]
         }
       ]
@@ -1615,7 +1680,7 @@
         "title": "L’Avenir en commun — le programme de la Nouvelle France",
         "date": "2026-11-06",
         "url": "https://programme.lafranceinsoumise.fr",
-        "summary": "Programme présenté au Bourget le 7 novembre 2026. Ses orientations de politique étrangère incluent un retrait de l'OTAN par étapes, avec sortie immédiate du commandement intégré selon les déclarations rapportées le 4 décembre."
+        "summary": "Programme présidentiel publié ; présentation publique annoncée le 7 novembre 2026. La date d’enregistrement du document dans le suivi est le 6 novembre."
       },
       "key_ideas": [],
       "positions": [],
@@ -1706,16 +1771,17 @@
         {
           "date": "2026-11-06",
           "title": "L’Avenir en commun — le programme de la Nouvelle France",
-          "document_type": "Programme présidentiel publié",
+          "document_type": "Programme présidentiel 2027 publié",
           "status": "Programme publié",
           "url": "https://programme.lafranceinsoumise.fr",
-          "source_title": "Swipe Your President — suivi documentaire des programmes présidentiels 2027",
+          "source_title": "Swipe Your President — suivi des programmes présidentielle 2027",
           "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
-          "source_date": "2026-11-15",
+          "source_date": "2026-12-03",
           "checked_at": "2026-12-05",
-          "summary": "Programme présidentiel présenté au Bourget le 7 novembre 2026 ; le suivi documentaire date la publication au 6 novembre.",
+          "summary": "Programme présidentiel publié ; présentation publique annoncée le 7 novembre 2026. La date d’enregistrement du document dans le suivi est le 6 novembre.",
           "changes": [
-            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie."
+            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie.",
+            "Point de situation de l’index public vérifié au 3 décembre 2026 ; ce statut décrit le document recensé, pas une validation institutionnelle de candidature."
           ]
         }
       ]
@@ -1735,11 +1801,11 @@
       "portrait_url": "",
       "portrait_source_url": "",
       "programme": {
-        "status_label": "Programme publié",
-        "title": "Renouer — l’essentiel du programme 2027",
+        "status_label": "Premières propositions publiées — programme complet non établi",
+        "title": "Renouer avec notre avenir — l’essentiel",
         "date": "",
         "url": "https://parti-equinoxe.fr",
-        "summary": ""
+        "summary": "Document synthétique de premières propositions pour l’élection présidentielle ; il est classé comme propositions partielles, pas comme programme complet."
       },
       "key_ideas": [],
       "positions": [],
@@ -1766,16 +1832,17 @@
         {
           "date": null,
           "title": "Renouer avec notre avenir — l’essentiel",
-          "document_type": "Programme synthétique / premières propositions",
-          "status": "Premières propositions publiées",
+          "document_type": "Premières propositions — programme complet non établi",
+          "status": "Premières propositions publiées — programme complet non établi",
           "url": "https://parti-equinoxe.fr",
-          "source_title": "Swipe Your President — suivi documentaire des programmes présidentiels 2027",
+          "source_title": "Swipe Your President — suivi des programmes présidentielle 2027",
           "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
-          "source_date": "2026-11-15",
+          "source_date": "2026-12-03",
           "checked_at": "2026-12-05",
-          "summary": "Document synthétique de propositions pour l’élection présidentielle, identifié dans le suivi documentaire.",
+          "summary": "Document synthétique de premières propositions pour l’élection présidentielle ; il est classé comme propositions partielles, pas comme programme complet.",
           "changes": [
-            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie."
+            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie.",
+            "Point de situation de l’index public vérifié au 3 décembre 2026 ; ce statut décrit le document recensé, pas une validation institutionnelle de candidature."
           ]
         }
       ]
@@ -1839,11 +1906,11 @@
       "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-28fa85998342d76d.jpg",
       "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
       "programme": {
-        "status_label": "Propositions de campagne recensées",
-        "title": "Index des propositions 2027",
+        "status_label": "Premières propositions publiées — programme complet non établi",
+        "title": "Le programme — Avec Édouard 2027",
         "date": "",
         "url": "https://www.edouardphilippe.fr",
-        "summary": ""
+        "summary": "Document de campagne recensé comme premières propositions ; le contenu est signalé comme évolutif et en cours d’écriture."
       },
       "key_ideas": [],
       "positions": [],
@@ -1940,16 +2007,17 @@
         {
           "date": null,
           "title": "Le programme — Avec Édouard 2027",
-          "document_type": "Document de campagne / premières propositions",
-          "status": "Propositions de campagne recensées",
+          "document_type": "Premières propositions — programme complet non établi",
+          "status": "Premières propositions publiées — programme complet non établi",
           "url": "https://www.edouardphilippe.fr",
-          "source_title": "Swipe Your President — suivi documentaire des programmes présidentiels 2027",
+          "source_title": "Swipe Your President — suivi des programmes présidentielle 2027",
           "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
-          "source_date": "2026-11-15",
+          "source_date": "2026-12-03",
           "checked_at": "2026-12-05",
-          "summary": "Document de campagne et propositions repérés dans le suivi documentaire. Vérifier la distinction entre projet présidentiel et programme complet.",
+          "summary": "Document de campagne recensé comme premières propositions ; le contenu est signalé comme évolutif et en cours d’écriture.",
           "changes": [
-            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie."
+            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie.",
+            "Point de situation de l’index public vérifié au 3 décembre 2026 ; ce statut décrit le document recensé, pas une validation institutionnelle de candidature."
           ]
         }
       ]
@@ -1969,11 +2037,11 @@
       "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-7db6c60469a11e8d.jpg",
       "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
       "programme": {
-        "status_label": "Informations de programme à compléter",
-        "title": "",
+        "status_label": "Premières propositions publiées — programme complet non établi",
+        "title": "Grandes orientations pour un projet patriote + le Frexit en 10 questions (édition 2026–2027)",
         "date": "",
-        "url": "https://presitracker2027.fr/candidats",
-        "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
+        "url": "https://les-patriotes.fr",
+        "summary": "Document d’orientations politiques recensé comme premières propositions ; il ne constitue pas nécessairement un programme présidentiel complet."
       },
       "key_ideas": [],
       "positions": [],
@@ -2011,6 +2079,21 @@
           "changes": [
             "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie."
           ]
+        },
+        {
+          "date": null,
+          "title": "Grandes orientations pour un projet patriote + le Frexit en 10 questions (édition 2026–2027)",
+          "document_type": "Premières propositions — programme complet non établi",
+          "url": "https://les-patriotes.fr",
+          "source_title": "Swipe Your President — suivi des programmes présidentielle 2027",
+          "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
+          "source_date": "2026-12-03",
+          "checked_at": "2026-12-05",
+          "summary": "Document d’orientations politiques recensé comme premières propositions ; il ne constitue pas nécessairement un programme présidentiel complet.",
+          "changes": [
+            "Point de situation de l’index public vérifié au 3 décembre 2026 ; ce statut décrit le document recensé, pas une validation institutionnelle de candidature."
+          ],
+          "status": "Premières propositions publiées — programme complet non établi"
         }
       ]
     },
@@ -2117,11 +2200,11 @@
       "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-8e8313a004a03e31.jpg",
       "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
       "programme": {
-        "status_label": "Propositions partielles repérées",
-        "title": "Pré-apprentissage pour les décrocheurs",
-        "date": "2026-09-24",
-        "url": "https://presitracker2027.fr/candidats",
-        "summary": ""
+        "status_label": "Premières propositions publiées — programme complet non établi",
+        "title": "Mon projet pour la France",
+        "date": "",
+        "url": "https://www.republicains.fr",
+        "summary": "Document de premières propositions recensé par le suivi ; il ne doit pas être présenté comme un programme présidentiel complet."
       },
       "key_ideas": [],
       "positions": [],
@@ -2200,16 +2283,17 @@
         {
           "date": null,
           "title": "Mon projet pour la France",
-          "document_type": "Document de propositions / projet",
-          "status": "Premières propositions publiées",
+          "document_type": "Premières propositions — programme complet non établi",
+          "status": "Premières propositions publiées — programme complet non établi",
           "url": "https://www.republicains.fr",
-          "source_title": "Swipe Your President — suivi documentaire des programmes présidentiels 2027",
+          "source_title": "Swipe Your President — suivi des programmes présidentielle 2027",
           "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
-          "source_date": "2026-11-15",
+          "source_date": "2026-12-03",
           "checked_at": "2026-12-05",
-          "summary": "Document de propositions recensé par le suivi documentaire ; portée exacte et date de publication à confirmer dans le document original.",
+          "summary": "Document de premières propositions recensé par le suivi ; il ne doit pas être présenté comme un programme présidentiel complet.",
           "changes": [
-            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie."
+            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie.",
+            "Point de situation de l’index public vérifié au 3 décembre 2026 ; ce statut décrit le document recensé, pas une validation institutionnelle de candidature."
           ]
         }
       ]
@@ -2481,10 +2565,10 @@
       "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
       "programme": {
         "status_label": "Programme publié",
-        "title": "Réussir à nouveau — programme présidentiel 2027",
+        "title": "Réussir à nouveau — le programme de Dominique de Villepin pour 2027 (258 propositions)",
         "date": "2026-11-20",
         "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/index.html",
-        "summary": "Le programme est présenté autour de quatre axes : dire la vérité, redresser l’État, vivre ensemble et continuer la France."
+        "summary": "Programme présidentiel 2027 signalé comme publié le 20 novembre 2026 ; 258 propositions sont recensées par le suivi documentaire."
       },
       "key_ideas": [
         {
@@ -2578,17 +2662,18 @@
       "programme_history": [
         {
           "date": "2026-11-20",
-          "title": "Réussir à nouveau — programme présidentiel 2027",
-          "document_type": "Programme présidentiel publié",
+          "title": "Réussir à nouveau — le programme de Dominique de Villepin pour 2027 (258 propositions)",
+          "document_type": "Programme présidentiel 2027 publié",
           "status": "Programme publié",
           "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/index.html",
-          "source_title": "Swipe Your President — suivi documentaire des programmes présidentiels 2027",
+          "source_title": "Swipe Your President — suivi des programmes présidentielle 2027",
           "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
-          "source_date": "2026-11-15",
+          "source_date": "2026-12-03",
           "checked_at": "2026-12-05",
-          "summary": "Programme présenté autour de 258 propositions ; publication annoncée le 20 novembre 2026.",
+          "summary": "Programme présidentiel 2027 signalé comme publié le 20 novembre 2026 ; 258 propositions sont recensées par le suivi documentaire.",
           "changes": [
-            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie."
+            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie.",
+            "Point de situation de l’index public vérifié au 3 décembre 2026 ; ce statut décrit le document recensé, pas une validation institutionnelle de candidature."
           ]
         }
       ]
@@ -2996,11 +3081,11 @@
       "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-25f777602fb71335.jpg",
       "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
       "programme": {
-        "status_label": "Informations de programme à compléter",
-        "title": "",
+        "status_label": "Premières propositions publiées — programme complet non établi",
+        "title": "Tenir la promesse de la France — lettre aux Françaises et aux Français",
         "date": "",
-        "url": "https://presitracker2027.fr/candidats",
-        "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
+        "url": "",
+        "summary": "Lettre politique recensée comme première publication de propositions. Elle ne constitue pas à elle seule un programme présidentiel complet ; la candidature de Bernard Cazeneuve n’est pas déclarée dans le pointage Hémicycle consulté."
       },
       "key_ideas": [],
       "positions": [],
@@ -3104,16 +3189,17 @@
         {
           "date": null,
           "title": "Tenir la promesse de la France — lettre aux Françaises et aux Français",
-          "document_type": "Lettre politique / propositions",
-          "status": "Document de propositions publié ; candidature non déclarée",
+          "document_type": "Premières propositions — programme complet non établi",
+          "status": "Premières propositions publiées — programme complet non établi",
           "url": "https://hemicycle-france.fr/presidentielle-2027/candidats-declares",
-          "source_title": "Swipe Your President — suivi documentaire des programmes présidentiels 2027",
+          "source_title": "Swipe Your President — suivi des programmes présidentielle 2027",
           "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
-          "source_date": "2026-11-15",
+          "source_date": "2026-12-03",
           "checked_at": "2026-12-05",
-          "summary": "Lettre politique recensée comme document de propositions, sans déclaration de candidature dans le pointage Hémicycle consulté au 30 novembre 2026.",
+          "summary": "Lettre politique recensée comme première publication de propositions. Elle ne constitue pas à elle seule un programme présidentiel complet ; la candidature de Bernard Cazeneuve n’est pas déclarée dans le pointage Hémicycle consulté.",
           "changes": [
-            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie."
+            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie.",
+            "Point de situation de l’index public vérifié au 3 décembre 2026 ; ce statut décrit le document recensé, pas une validation institutionnelle de candidature."
           ]
         }
       ]
@@ -4946,11 +5032,12 @@
           "url": "https://www.francoisruffin.fr",
           "source_title": "Swipe Your President — suivi documentaire des programmes présidentiels 2027",
           "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
-          "source_date": "2026-11-15",
+          "source_date": "2026-12-03",
           "checked_at": "2026-12-05",
           "summary": "Document recensé dans le suivi des programmes avant le retrait de sa candidature annoncé le 21 novembre 2026.",
           "changes": [
-            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie."
+            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie.",
+            "Conservé comme document antérieur au retrait de la candidature ; le jeu de données des programmes du 3 décembre exclut les candidatures retirées."
           ]
         }
       ]
@@ -4970,11 +5057,11 @@
       "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-95ba3294bcde6952.jpg",
       "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
       "programme": {
-        "status_label": "Programme du parti publié ; candidature personnelle en suspens",
-        "title": "Pour une prospérité écologique — le programme des Écologistes",
+        "status_label": "Programme du parti publié ; attribution personnelle distincte",
+        "title": "Pour une prospérité écologique — le nouveau programme des Écologistes",
         "date": "2026-07-13",
         "url": "https://lesecologistes.fr",
-        "summary": "Programme du parti des Écologistes. Ne pas le confondre avec un programme personnel de candidature de Marine Tondelier ; l'accord avec LFI est soumis au vote interne."
+        "summary": "Programme du parti Les Écologistes publié le 13 juillet 2026. Il s’agit d’un document collectif du parti, à ne pas attribuer automatiquement comme programme personnel de Marine Tondelier."
       },
       "key_ideas": [],
       "positions": [],
@@ -5002,15 +5089,16 @@
           "date": "2026-07-13",
           "title": "Pour une prospérité écologique — le nouveau programme des Écologistes",
           "document_type": "Programme de parti",
-          "status": "Programme du parti publié ; candidature personnelle sous réserve",
+          "status": "Programme du parti publié ; attribution personnelle distincte",
           "url": "https://lesecologistes.fr",
-          "source_title": "Swipe Your President — suivi documentaire des programmes présidentiels 2027",
+          "source_title": "Swipe Your President — suivi des programmes présidentielle 2027",
           "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
-          "source_date": "2026-11-15",
+          "source_date": "2026-12-03",
           "checked_at": "2026-12-05",
-          "summary": "Programme du parti Les Écologistes publié le 13 juillet 2026. Ne pas le présenter comme un programme personnel de candidature tant que cette attribution n’est pas établie.",
+          "summary": "Programme du parti Les Écologistes publié le 13 juillet 2026. Il s’agit d’un document collectif du parti, à ne pas attribuer automatiquement comme programme personnel de Marine Tondelier.",
           "changes": [
-            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie."
+            "Première entrée d’historique ajoutée à partir du suivi documentaire daté du 15 novembre 2026 ; comparaison avec une version antérieure non établie.",
+            "Point de situation de l’index public vérifié au 3 décembre 2026 ; ce statut décrit le document recensé, pas une validation institutionnelle de candidature."
           ]
         }
       ]
@@ -5268,6 +5356,12 @@
         "https://questions.assemblee-nationale.fr/dyn/deputes/PA335999",
         "https://upr.fr/francois-asselineau"
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "category": "programmes",
+      "summary": "Actualisation de l’état des programmes selon les données Swipe Your President mises à jour le 3 décembre 2026 : 6 programmes publiés, 9 premières propositions et 12 profils sans programme dans leur périmètre de 27 profils ; 1 771 mesures analysées dans 9 programmes. Les documents partiels sont distingués des programmes complets.",
+      "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president"
     }
   ],
   "unknown_topics": [
@@ -5955,5 +6049,19 @@
     "news_context": "Les événements d'actualité peuvent être affichés en repères chronologiques à côté des sondages, mais aucune variation ne leur est attribuée automatiquement : une chronologie ne démontre pas un lien causal.",
     "last_checked": "2026-12-05",
     "official_source": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026"
+  },
+  "programme_tracking": {
+    "checked_at": "2026-12-05",
+    "source_date": "2026-12-03",
+    "source_title": "Swipe Your President — Programmes présidentielle 2027",
+    "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
+    "detail_url": "https://swipeyourpresident.com/programmes",
+    "candidate_scope": 27,
+    "published_programmes": 6,
+    "first_proposals": 9,
+    "without_programme": 12,
+    "measures_analysed": 1771,
+    "measures_coverage_note": "1 771 mesures relevées dans 9 programmes analysés selon la notice du jeu de données au 3 décembre 2026. Le suivi porte sur 27 profils et ne couvre donc pas les 74 personnalités du répertoire.",
+    "classification_note": "Distinguer programme complet, premières propositions, document en cours d’écriture et absence de document identifié. Un programme de parti n’est pas automatiquement un programme personnel de candidature."
   }
 }
