@@ -1,7 +1,7 @@
 {
   "schema_version": "1.3",
   "updated_at": "2026-12-05",
-  "methodology": "Mise à jour du 5 décembre 2026. Répertoire de profils suivis par plusieurs observatoires indépendants, non assimilable à la liste officielle des candidats. Statut de candidature, investiture et validation institutionnelle sont distincts. Les 500 présentations et le contrôle du Conseil constitutionnel interviendront selon le calendrier légal de 2027. Les divergences entre observatoires sont signalées dans les fiches ; une annonce de candidature rapportée par une base tierce ne vaut pas validation officielle. Les positions restent vides lorsqu'aucune pièce individuelle suffisamment précise n'est associée au thème. Les propositions anciennes, de parti ou thématiques ne sont pas transformées en engagements personnels 2027.",
+  "methodology": "Mise à jour du 5 décembre 2026. Répertoire de profils suivis par plusieurs observatoires indépendants, non assimilable à la liste officielle des candidats. Statut de candidature, investiture et validation institutionnelle sont distincts. Les 500 présentations et le contrôle du Conseil constitutionnel interviendront selon le calendrier légal de 2027. Les divergences entre observatoires sont signalées dans les fiches ; une annonce de candidature rapportée par une base tierce ne vaut pas validation officielle. Les positions restent vides lorsqu'aucune pièce individuelle suffisamment précise n'est associée au thème. Les propositions anciennes, de parti ou thématiques ne sont pas transformées en engagements personnels 2027. Depuis le 5 décembre 2026, dix profils (les plus cités dans les sondages publiés) disposent de positions placées sur l'échelle −2 à +2 du questionnaire (champ answer_value), à partir de mesures recensées par PresiTracker2027 et de leurs sources primaires. Ce placement est une interprétation de la mesure citée ; il peut être contesté et corrigé.",
   "sources": [
     {
       "title": "PresiTracker2027 — liste de 74 candidatures suivies, données du 4 décembre 2026",
@@ -191,7 +191,178 @@
         "summary": "Présentation publique le 2 décembre 2026 d'un livret de 70 pages rassemblant 74 engagements. La base des propositions en ligne est indiquée comme évolutive ; ne pas assimiler ce document à un programme définitif."
       },
       "key_ideas": [],
-      "positions": [],
+      "positions": [
+        {
+          "topic_id": "dette",
+          "stance": "150 Md€ d'économies d'ici 2032, retour à l'équilibre en dix ans, règle d'or par référendum",
+          "answer_value": -1,
+          "source_title": "Lettre aux Français — plan finances publiques",
+          "source_url": "https://attalpresident.fr/actualites/gabriel-attal-lettre-aux-francais-plan-finances-publiques",
+          "source_date": "2026-10-15",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "impots_menages",
+          "stance": "Aucune hausse d'impôts ; baisse des cotisations salariales et suppression de la CSG sur une hausse de salaire",
+          "answer_value": -1,
+          "source_title": "Programme travail et salaires",
+          "source_url": "https://attalpresident.fr/programme/travail-salaires",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "commerce",
+          "stance": "Garde-fous dans les accords de libre-échange ; exclusion des marchés publics européens des entreprises chinoises sanctionnées",
+          "answer_value": -1,
+          "source_title": "Programme frontières",
+          "source_url": "https://attalpresident.fr/programme/frontieres",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "salaires",
+          "stance": "« Choc salarial » par la baisse des cotisations salariales",
+          "answer_value": -1,
+          "source_title": "Programme travail et salaires",
+          "source_url": "https://attalpresident.fr/programme/travail-salaires",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "temps_travail",
+          "stance": "Suppression du plafond de 220 heures supplémentaires ; semaine de quatre jours possible",
+          "answer_value": -1,
+          "source_title": "Programme travail et salaires",
+          "source_url": "https://attalpresident.fr/programme/travail-salaires",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "chomage",
+          "stance": "Réforme de l'assurance chômage incitant au travail",
+          "answer_value": -1,
+          "source_title": "Lettre aux Français — plan finances publiques",
+          "source_url": "https://attalpresident.fr/actualites/gabriel-attal-lettre-aux-francais-plan-finances-publiques",
+          "source_date": "2026-10-15",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "famille",
+          "stance": "Formation de 200 000 professionnels de la petite enfance d'ici 2030",
+          "answer_value": 1,
+          "source_title": "Programme travail et salaires",
+          "source_url": "https://attalpresident.fr/programme/travail-salaires",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "justice",
+          "stance": "Fin des remises automatiques de peine, suppression du juge de l'application des peines, places de prison en opérations d'intérêt national",
+          "answer_value": 2,
+          "source_title": "Site de campagne (JDD)",
+          "source_url": "https://attalpresident.fr/actualites/dans-le-jdd-gabriel-attal-veut-proposer-la-plus-grande-reforme-institutionnelle-depuis-1958",
+          "source_date": "2026-08-02",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "immigration",
+          "stance": "Quotas par métier et origine fixés par le Parlement, système à points, résidence plus longue avant le regroupement familial",
+          "answer_value": -1,
+          "source_title": "Programme frontières",
+          "source_url": "https://attalpresident.fr/programme/frontieres",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "laicite",
+          "stance": "Interdiction du voile dans l'espace public pour les moins de 15 ans ; délit de communautarisme",
+          "answer_value": -2,
+          "source_title": "franceinfo",
+          "source_url": "https://www.franceinfo.fr/politique/gabriel-attal/gabriel-attal-veut-interdire-le-port-du-voile-pour-les-mineures-de-moins-de-15-ans-et-creer-un-delit-de-communautarisme_7263732.html",
+          "source_date": "2025-05-21",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "climat",
+          "stance": "Baisse des émissions de 5 % par an d'ici 2030",
+          "answer_value": 1,
+          "source_title": "Programme dette écologique",
+          "source_url": "https://attalpresident.fr/programme/dette-ecologique",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "nucleaire",
+          "stance": "Construction de 14 nouveaux réacteurs ; opposé à l'arrêt de l'éolien",
+          "answer_value": 1,
+          "source_title": "Site de campagne — meeting de Lyon",
+          "source_url": "https://attalpresident.fr/actualites/gabriel-attal-presente-ses-mesures-pour-la-jeunesse-et-l-avenir-de-la-france",
+          "source_date": "2026-10-11",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "agriculture",
+          "stance": "Normes agricoles alignées sur le niveau européen",
+          "answer_value": -1,
+          "source_title": "Site de campagne — débats de Blois et Bourges",
+          "source_url": "https://attalpresident.fr/actualites/gabriel-attal-debat-avec-les-francais-a-blois-et-a-bourges",
+          "source_date": "2026-10-05",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "referendum",
+          "stance": "Journée référendaire annuelle ; recours facilité aux référendums locaux",
+          "answer_value": 1,
+          "source_title": "Site de campagne (JDD)",
+          "source_url": "https://attalpresident.fr/actualites/dans-le-jdd-gabriel-attal-veut-proposer-la-plus-grande-reforme-institutionnelle-depuis-1958",
+          "source_date": "2026-08-02",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "decentralisation",
+          "stance": "Nouvelles collectivités uniques et renforcement du pouvoir des maires",
+          "answer_value": 1,
+          "source_title": "Acteurs publics",
+          "source_url": "https://acteurspublics.fr/articles/gabriel-attal-propose-100-000-fonctionnaires-en-moins-et-limpunite-zero-pour-les-ministres-depensiers/",
+          "source_date": "2026-07-03",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "ue",
+          "stance": "« États-Unis d'Europe » autour d'un noyau de pays volontaires",
+          "answer_value": 2,
+          "source_title": "Public Sénat",
+          "source_url": "https://www.publicsenat.fr/actualites/politique/gabriel-attal-veut-construire-les-etats-unis-deurope-proposition-choc-pour-relancer-lideal-europeen",
+          "source_date": "2026-09-17",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "defense",
+          "stance": "Amplification du réarmement",
+          "answer_value": 2,
+          "source_title": "Programme frontières",
+          "source_url": "https://attalpresident.fr/programme/frontieres",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        }
+      ],
       "maps": {
         "classic": null,
         "programmatic": null,
@@ -866,7 +1037,128 @@
         "summary": "Document thématique présenté comme une première partie, pas comme un programme présidentiel complet. Le 5 décembre, un rassemblement est annoncé à Paris ; l'équipe évoque une hausse du salaire net par réduction de la CSG compensée par une taxation accrue des héritages."
       },
       "key_ideas": [],
-      "positions": [],
+      "positions": [
+        {
+          "topic_id": "dette",
+          "stance": "Stabilisation de la dette en 2032, par des économies et la taxation des hauts patrimoines",
+          "answer_value": 0,
+          "source_title": "Blick (AFP)",
+          "source_url": "https://www.blick.ch/fr/monde/france/raphael-glucksmann-200-milliards-pour-lecologie/ss80z96",
+          "source_date": "2026-11-09",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "impots_menages",
+          "stance": "Taxation des hauts patrimoines et des très grands héritages ; baisse de la CSG sur les salaires",
+          "answer_value": 1,
+          "source_title": "Sud Radio",
+          "source_url": "https://www.sudradio.fr/societe/un-dernier-debat-pour-departager-les-candidats-de-la-primaire-de-la-gauche",
+          "source_date": "2026-10-04",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "impots_entreprises",
+          "stance": "Taxation des superprofits ; taxe européenne sur les superprofits pétroliers et gaziers",
+          "answer_value": 1,
+          "source_title": "Sud Radio",
+          "source_url": "https://www.sudradio.fr/societe/un-dernier-debat-pour-departager-les-candidats-de-la-primaire-de-la-gauche",
+          "source_date": "2026-10-04",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "salaires",
+          "stance": "Hausse du salaire net par une baisse de la CSG, financée par une taxe sur les plus gros héritages",
+          "answer_value": -1,
+          "source_title": "Public Sénat",
+          "source_url": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann",
+          "source_date": "2026-08-24",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "retraites",
+          "stance": "Retour à 62 ans ; départ tenant compte de l'espérance de vie en bonne santé",
+          "answer_value": 1,
+          "source_title": "LCP",
+          "source_url": "https://lcp.fr/actualites/glucksmann-faure-royal-maurel-guedj-quelles-differences-entre-les-candidats-a-la",
+          "source_date": "2026-10-09",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "ecole",
+          "stance": "Moins d'élèves par classe en primaire ; hausse de 10 % à 25 % des salaires des enseignants",
+          "answer_value": 1,
+          "source_title": "Public Sénat",
+          "source_url": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann",
+          "source_date": "2026-08-24",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "securite",
+          "stance": "Présence policière continue sur le terrain, notamment dans les quartiers populaires",
+          "answer_value": -1,
+          "source_title": "Public Sénat",
+          "source_url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+          "source_date": "2026-11-12",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "climat",
+          "stance": "200 Md€ d'investissements publics pour la transition écologique et sortie des énergies fossiles",
+          "answer_value": 2,
+          "source_title": "Public Sénat",
+          "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-raphael-glucksmann-met-200-milliards-sur-la-table-et-invite-le-senat-a-voter-en-faveur-dune-future-republique-ecologique",
+          "source_date": "2026-11-09",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "nucleaire",
+          "stance": "Sortie du nucléaire non retenue ; production renouvelable plus que doublée d'ici 2035",
+          "answer_value": 0,
+          "source_title": "Public Sénat",
+          "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-pas-candidat-pour-le-moment-raphael-glucksmann-trace-son-chemin-et-defend-sa-vision-pour-le-pays",
+          "source_date": "2025-06-23",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "transports",
+          "stance": "Leasing social pour un million de voitures électriques et « Pass Mobilité Durable » à 1 € par jour",
+          "answer_value": 1,
+          "source_title": "Blick (AFP)",
+          "source_url": "https://www.blick.ch/fr/monde/france/raphael-glucksmann-200-milliards-pour-lecologie/ss80z96",
+          "source_date": "2026-11-09",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "ue",
+          "stance": "Suppression du droit de veto au sein de l'Union européenne ; plan de souveraineté européenne",
+          "answer_value": 2,
+          "source_title": "LCP",
+          "source_url": "https://lcp.fr/actualites/presidentielle-raphael-glucksmann-devoile-les-premieres-lignes-de-son-possible-programme",
+          "source_date": "2026-05-26",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "logement",
+          "stance": "Relance de la construction de logements sociaux et remise sur le marché des logements vacants",
+          "answer_value": 1,
+          "source_title": "Public Sénat",
+          "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-pauvrete-pouvoir-dachat-logement-le-pen-melenchon-glucksmann-retailleau-attal-confrontent-leurs-visions-de-la-solidarite-aux-restos",
+          "source_date": "2026-11-17",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        }
+      ],
       "maps": {
         "classic": null,
         "programmatic": null,
@@ -1173,7 +1465,168 @@
         "summary": ""
       },
       "key_ideas": [],
-      "positions": [],
+      "positions": [
+        {
+          "topic_id": "dette",
+          "stance": "140 Md€ d'économies d'ici 2032, équilibre primaire en 18 mois, règle d'or par référendum",
+          "answer_value": -1,
+          "source_title": "Public Sénat",
+          "source_url": "https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f",
+          "source_date": "2026-10-06",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "impots_menages",
+          "stance": "Indexation du barème de l'IR, part fiscale pleine dès le 2e enfant, exonération d'IR des moins de 30 ans ; IFI remplacé par un impôt sur la fortune financière",
+          "answer_value": -1,
+          "source_title": "RN — contre-budget 2026",
+          "source_url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "source_date": "2025-10-23",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "impots_entreprises",
+          "stance": "Baisse de 16 Md€ des impôts de production (CFE, CVAE, C3S), avec une taxe sur les rachats d'actions",
+          "answer_value": -1,
+          "source_title": "RN — contre-budget 2026",
+          "source_url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "source_date": "2025-10-23",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "salaires",
+          "stance": "Hausse de 10 % des salaires exonérée de cotisations patronales",
+          "answer_value": -1,
+          "source_title": "RN — livret « La France entreprend »",
+          "source_url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "retraites",
+          "stance": "Abrogation de la réforme de 2023 ; départ de 60 à 62 ans selon l'âge du premier emploi stable, avec un second pilier par capitalisation",
+          "answer_value": 1,
+          "source_title": "Public Sénat",
+          "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+          "source_date": "2026-11-17",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "securite",
+          "stance": "Expulsion du logement social des familles jugées délinquantes",
+          "answer_value": 2,
+          "source_title": "Sud Radio",
+          "source_url": "https://www.sudradio.fr/politique/programme-presidentiel-et-communication-que-vaut-la-rentree-politique-de-marine-le-pen",
+          "source_date": "2026-09-14",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "immigration",
+          "stance": "Suppression du droit du sol, limitation ou interdiction du regroupement familial, « priorité nationale », référendum sur l'immigration",
+          "answer_value": -2,
+          "source_title": "Proposition de loi constitutionnelle (Assemblée nationale)",
+          "source_url": "https://www.assemblee-nationale.fr/dyn/16/textes/l16b2120_proposition-loi.pdf",
+          "source_date": "2024-01-25",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "climat",
+          "stance": "Suppression du Fonds vert (hors inondations et feux de forêt) et du plan vélo",
+          "answer_value": -2,
+          "source_title": "RN — contre-budget 2026",
+          "source_url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+          "source_date": "2025-10-23",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "nucleaire",
+          "stance": "20 EPR2 d'ici 2045 et filière de petits réacteurs ; abandon du développement de l'éolien",
+          "answer_value": 2,
+          "source_title": "RN — livret « La France entreprend »",
+          "source_url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "biodiversite",
+          "stance": "Favorable à l'abandon du « zéro artificialisation nette » (position recensée)",
+          "answer_value": -2,
+          "source_title": "PresiTracker2027 — Logement et territoires",
+          "source_url": "https://presitracker2027.fr/themes/log",
+          "source_date": "2026-12-05",
+          "evidence_status": "Position recensée par PresiTracker2027",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "commerce",
+          "stance": "Exclusion de l'agriculture des accords de libre-échange et contrôle de la conformité des importations aux normes françaises",
+          "answer_value": 2,
+          "source_title": "RN — livret « La France entreprend »",
+          "source_url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "proportionnelle",
+          "stance": "Scrutin proportionnel avec prime majoritaire",
+          "answer_value": 1,
+          "source_title": "Europe 1",
+          "source_url": "https://www.europe1.fr/politique/congres-du-rn-a-orleans-ce-quil-faut-retenir-du-premier-discours-de-campagne-de-marine-le-pen-1181118",
+          "source_date": "2026-10-25",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "referendum",
+          "stance": "Référendums sur la règle d'or budgétaire et sur l'immigration",
+          "answer_value": 1,
+          "source_title": "Public Sénat",
+          "source_url": "https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f",
+          "source_date": "2026-10-06",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "decentralisation",
+          "stance": "Suppression des intercommunalités et des métropoles ; recettes de TVA centralisées puis redistribuées par le Parlement",
+          "answer_value": -1,
+          "source_title": "Public Sénat",
+          "source_url": "https://www.publicsenat.fr/actualites/politique/140-milliards-deuros-deconomies-dici-2032-leffort-radical-propose-par-marine-le-pen-pour-redresser-les-f",
+          "source_date": "2026-10-06",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "ue",
+          "stance": "Primauté de la Constitution sur le droit européen ; remplacement de la Commission européenne par un secrétariat général",
+          "answer_value": -2,
+          "source_title": "RN — livret « La France entreprend »",
+          "source_url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "otan",
+          "stance": "Sortie du commandement intégré de l'OTAN, reportée tant que dure la guerre en Ukraine",
+          "answer_value": -2,
+          "source_title": "Kyiv Post",
+          "source_url": "https://kyivpost.com/post/85353",
+          "source_date": "2026-09-24",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        }
+      ],
       "maps": {
         "classic": null,
         "programmatic": null,
@@ -1304,7 +1757,248 @@
         "summary": ""
       },
       "key_ideas": [],
-      "positions": [],
+      "positions": [
+        {
+          "topic_id": "dette",
+          "stance": "80 Md€ d'économies la première année, 200 Md€ sur le quinquennat, dépense publique réduite de 8 points de PIB",
+          "answer_value": -2,
+          "source_title": "Europe 1",
+          "source_url": "https://www.europe1.fr/politique/aujourdhui-en-france-on-depouille-les-actifs-au-profit-des-inactifs-denonce-david-lisnard-938960",
+          "source_date": "2026-05-27",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "impots_menages",
+          "stance": "Baisse de la CSG des actifs, suppression du plafond du quotient familial, transmission d'entreprise exonérée de droits de succession",
+          "answer_value": -2,
+          "source_title": "Nouvelle Énergie — programme",
+          "source_url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "impots_entreprises",
+          "stance": "Impôts de production divisés par deux, suppression de la C3S et de la CVAE",
+          "answer_value": -2,
+          "source_title": "Nouvelle Énergie — programme",
+          "source_url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "commerce",
+          "stance": "Clauses miroirs obligatoires pour les produits agricoles importés ; opposition à l'accord UE-Mercosur en l'état",
+          "answer_value": 1,
+          "source_title": "Nouvelle Énergie — agriculture",
+          "source_url": "https://www.unenouvelleenergie.fr/notre-programme/agriculture/",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "salaires",
+          "stance": "Baisse des cotisations pour augmenter le salaire net",
+          "answer_value": -1,
+          "source_title": "Discours de La Gagne (vidéo)",
+          "source_url": "https://www.youtube.com/watch?v=farhPyvt18Y",
+          "source_date": "2026-08-31",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "temps_travail",
+          "stance": "Temps de travail fixé par accord d'entreprise",
+          "answer_value": -1,
+          "source_title": "Discours de La Gagne (vidéo)",
+          "source_url": "https://www.youtube.com/watch?v=farhPyvt18Y",
+          "source_date": "2026-08-31",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "retraites",
+          "stance": "Âge légal à 65 ans et bascule progressive vers la capitalisation",
+          "answer_value": -2,
+          "source_title": "Nouvelle Énergie — programme",
+          "source_url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "sante",
+          "stance": "Mise en concurrence de l'assurance maladie sur le modèle néerlandais",
+          "answer_value": -2,
+          "source_title": "Nouvelle Énergie",
+          "source_url": "https://www.unenouvelleenergie.fr/questions/david-lisnard-veut-il-supprimer-la-securite-sociale/",
+          "source_date": "2026-10-03",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "securite",
+          "stance": "Présence sur le terrain des forces de sécurité portée à 50 % ; polices municipales armées et police territoriale décentralisée",
+          "answer_value": 1,
+          "source_title": "Nouvelle Énergie — sécurité",
+          "source_url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "justice",
+          "stance": "Peines planchers pour les récidivistes, perpétuité réelle, 20 000 places de prison",
+          "answer_value": 2,
+          "source_title": "Nouvelle Énergie — sécurité",
+          "source_url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "immigration",
+          "stance": "Nombre de titres de séjour divisé par huit, fin de l'automaticité du droit du sol, délit de séjour irrégulier rétabli",
+          "answer_value": -2,
+          "source_title": "Nouvelle Énergie — immigration",
+          "source_url": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "laicite",
+          "stance": "Interdiction du voile à l'université ; interdiction des Frères musulmans",
+          "answer_value": -2,
+          "source_title": "Nouvelle Énergie — sécurité",
+          "source_url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "drogues",
+          "stance": "Cellules locales anti-stupéfiants sous l'autorité du préfet",
+          "answer_value": -1,
+          "source_title": "Nouvelle Énergie — sécurité",
+          "source_url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "climat",
+          "stance": "Fiscalité carbone à prélèvements totaux constants",
+          "answer_value": -1,
+          "source_title": "Nouvelle Énergie — programme",
+          "source_url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "nucleaire",
+          "stance": "Prolongation des réacteurs, nouveaux EPR et petits réacteurs modulaires ; renouvelables ramenés au droit commun",
+          "answer_value": 2,
+          "source_title": "Nouvelle Énergie — programme",
+          "source_url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "transports",
+          "stance": "Suppression des zones à faibles émissions",
+          "answer_value": -2,
+          "source_title": "Meeting de Saint-Raphaël (vidéo)",
+          "source_url": "https://www.youtube.com/watch?v=f3-ZBwDk9a8",
+          "source_date": "2026-07-04",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "agriculture",
+          "stance": "Fin des surtranspositions et alignement sur les normes européennes ; autorisation des nouvelles techniques génomiques",
+          "answer_value": -1,
+          "source_title": "Nouvelle Énergie — agriculture",
+          "source_url": "https://www.unenouvelleenergie.fr/notre-programme/agriculture/",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "biodiversite",
+          "stance": "Remplacement du « zéro artificialisation nette » par une incitation à la densité",
+          "answer_value": -1,
+          "source_title": "Discours de La Gagne (vidéo)",
+          "source_url": "https://www.youtube.com/watch?v=farhPyvt18Y",
+          "source_date": "2026-08-31",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "constitution",
+          "stance": "Retour au septennat",
+          "answer_value": -2,
+          "source_title": "Discours de Bayeux",
+          "source_url": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf",
+          "source_date": "2026-06-17",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "referendum",
+          "stance": "Référendum ouvert à tous les sujets, référendum d'initiative populaire avec vote garanti",
+          "answer_value": 2,
+          "source_title": "Discours de Bayeux",
+          "source_url": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf",
+          "source_date": "2026-06-17",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "decentralisation",
+          "stance": "Une cinquantaine de provinces à la place des départements et régions ; subsidiarité constitutionnelle",
+          "answer_value": 2,
+          "source_title": "Discours de Bayeux",
+          "source_url": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf",
+          "source_date": "2026-06-17",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "ue",
+          "stance": "Dérogation européenne en matière d'asile et d'immigration ; coopérations de projets entre États volontaires",
+          "answer_value": -1,
+          "source_title": "Discours de Bayeux",
+          "source_url": "https://nouvelle-energie-media-prod.s3.fr-par.scw.cloud/media/legacy/2026/06/Discours-de-David-Lisnard-a-Bayeux-17062026.pdf",
+          "source_date": "2026-06-17",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "defense",
+          "stance": "Réarmement immédiat et hausse du budget de la défense",
+          "answer_value": 2,
+          "source_title": "Vidéo du 21 avril 2026",
+          "source_url": "https://www.youtube.com/watch?v=YVCjO6tb_p8",
+          "source_date": "2026-04-21",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "logement",
+          "stance": "Suppression de l'article 55 de la loi SRU",
+          "answer_value": -2,
+          "source_title": "Nouvelle Énergie — programme",
+          "source_url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        }
+      ],
       "maps": {
         "classic": null,
         "programmatic": null,
@@ -1493,7 +2187,288 @@
         "summary": "Programme présenté au Bourget le 7 novembre 2026. Ses orientations de politique étrangère incluent un retrait de l'OTAN par étapes, avec sortie immédiate du commandement intégré selon les déclarations rapportées le 4 décembre."
       },
       "key_ideas": [],
-      "positions": [],
+      "positions": [
+        {
+          "topic_id": "dette",
+          "stance": "Annulation des coupes budgétaires, 22 Md€ pour les services publics, plus de 100 Md€ de recettes nouvelles ; annulation de la dette détenue par la BCE",
+          "answer_value": 1,
+          "source_title": "« Comment nous allons remettre de l'ordre dans les comptes publics »",
+          "source_url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+          "source_date": "2026-10-14",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "impots_menages",
+          "stance": "Impôt sur le revenu à 14 tranches, ISF renforcé, taxe « Zucman » de 2 % au-delà de 100 M€, héritage maximal de 12 M€",
+          "answer_value": 2,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260829203005/https://melenchon2027.fr/programme2025/livre/chapitre6/s5/",
+          "source_date": "2026-01-22",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "impots_entreprises",
+          "stance": "Impôt sur les sociétés progressif, CVAE rétablie pour les grandes entreprises, taxe permanente sur les superprofits",
+          "answer_value": 2,
+          "source_title": "« Comment nous allons remettre de l'ordre dans les comptes publics »",
+          "source_url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+          "source_date": "2026-10-14",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "commerce",
+          "stance": "Abrogation des accords de libre-échange, veto sur les nouveaux, droits de douane écologiques",
+          "answer_value": 2,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260828111606/https://melenchon2027.fr/programme2025/livre/chapitre17/s2/",
+          "source_date": "2026-01-22",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "salaires",
+          "stance": "SMIC porté à 1 700 € nets, indexation des salaires sur l'inflation",
+          "answer_value": 2,
+          "source_title": "« Comment nous allons remettre de l'ordre dans les comptes publics »",
+          "source_url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+          "source_date": "2026-10-14",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "temps_travail",
+          "stance": "35 heures rétablies, 32 heures dans les métiers pénibles, sixième semaine de congés payés",
+          "answer_value": 1,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260829202700/https://melenchon2027.fr/programme2025/livre/chapitre8/s2/",
+          "source_date": "2026-01-22",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "retraites",
+          "stance": "Retraite à 60 ans avec 40 annuités, pensions au niveau du SMIC pour une carrière complète",
+          "answer_value": 2,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260829202700/https://melenchon2027.fr/programme2025/livre/chapitre8/s2/",
+          "source_date": "2026-01-22",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "chomage",
+          "stance": "Abrogation des réformes de l'assurance chômage et de la loi France Travail ; garantie d'emploi pour les chômeurs de longue durée",
+          "answer_value": 2,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260829202700/https://melenchon2027.fr/programme2025/livre/chapitre8/s5/",
+          "source_date": "2026-01-22",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "formation",
+          "stance": "Sécurité sociale professionnelle et 36 heures de formation par an",
+          "answer_value": 2,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260829202757/https://melenchon2027.fr/programme2025/livre/chapitre8/s6/",
+          "source_date": "2026-01-22",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "sante",
+          "stance": "« 100 % Sécu », fin de la tarification à l'activité, régulation de l'installation des médecins, pôle public du médicament",
+          "answer_value": 2,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260606164304/https://melenchon2027.fr/programme2025/livre/chapitre15/s2/",
+          "source_date": "2026-01-22",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "ecole",
+          "stance": "Classes de 19 élèves en moyenne, 10 000 postes en 2027, abrogation du « choc des savoirs »",
+          "answer_value": 1,
+          "source_title": "« Comment nous allons remettre de l'ordre dans les comptes publics »",
+          "source_url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
+          "source_date": "2026-10-14",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "enseignement_superieur",
+          "stance": "Gratuité de l'enseignement supérieur, abrogation de Parcoursup, 250 000 places supplémentaires",
+          "answer_value": 2,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260608125104/https://melenchon2027.fr/programme2025/livre/chapitre5/s6/",
+          "source_date": "2026-01-22",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "justice",
+          "stance": "Mécanisme contraignant de régulation carcérale ; abrogation du code de la justice pénale des mineurs",
+          "answer_value": -2,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260829203336/https://melenchon2027.fr/programme2025/livre/chapitre7/s7/",
+          "source_date": "2026-01-22",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "immigration",
+          "stance": "Régularisation des travailleurs sans titre, carte de séjour de dix ans, abrogation des dernières lois asile et immigration",
+          "answer_value": 2,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260821172156/https://melenchon2027.fr/programme2025/livre/chapitre16/s7/",
+          "source_date": "2026-01-22",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "laicite",
+          "stance": "Abrogation de la loi « séparatisme »",
+          "answer_value": 1,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260829203154/https://melenchon2027.fr/programme2025/livre/chapitre10/s2/",
+          "source_date": "2026-03-23",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "drogues",
+          "stance": "Favorable à la légalisation encadrée du cannabis (position recensée)",
+          "answer_value": 2,
+          "source_title": "PresiTracker2027 — Sécurité et justice",
+          "source_url": "https://presitracker2027.fr/themes/sec",
+          "source_date": "2026-12-05",
+          "evidence_status": "Position recensée par PresiTracker2027",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "climat",
+          "stance": "Baisse de 65 % des émissions de gaz à effet de serre d'ici 2033",
+          "answer_value": 2,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260905143519/https://melenchon2027.fr/programme2025/livre/chapitre12/s1/",
+          "source_date": "2026-02-23",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "nucleaire",
+          "stance": "Sortie du nucléaire, abandon des projets d'EPR, 100 % renouvelables au plus tard en 2060",
+          "answer_value": -2,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260821172237/https://melenchon2027.fr/programme2025/livre/chapitre13/s3/",
+          "source_date": "2026-01-22",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "transports",
+          "stance": "Renationalisation de la SNCF et refus de la mise en concurrence",
+          "answer_value": 1,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260509162946/https://melenchon2027.fr/programme2025/livre/chapitre13/s2/",
+          "source_date": "2026-01-22",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "agriculture",
+          "stance": "Interdiction immédiate du glyphosate et des néonicotinoïdes",
+          "answer_value": 2,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260606164247/https://melenchon2027.fr/programme2025/livre/chapitre13/s5/",
+          "source_date": "2026-01-22",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "biodiversite",
+          "stance": "Interdiction des coupes rases ; opposé à l'abandon du « zéro artificialisation nette »",
+          "answer_value": 2,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260606164247/https://melenchon2027.fr/programme2025/livre/chapitre14/s4/",
+          "source_date": "2026-01-22",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "constitution",
+          "stance": "VIe République par une Assemblée constituante, abolition de l'article 49.3",
+          "answer_value": 2,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260829200304/https://melenchon2027.fr/programme2025/livre/chapitre1/s1/",
+          "source_date": "2026-03-23",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "proportionnelle",
+          "stance": "Élection de l'Assemblée nationale au scrutin proportionnel",
+          "answer_value": 2,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260829200335/https://melenchon2027.fr/programme2025/livre/chapitre1/s2/",
+          "source_date": "2026-03-23",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "referendum",
+          "stance": "Référendum d'initiative citoyenne ; référendum obligatoire pour toute révision constitutionnelle ou nouveau traité européen",
+          "answer_value": 2,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260829200513/https://melenchon2027.fr/programme2025/livre/faire-la-revolution-citoyenne/s4/",
+          "source_date": "2026-01-22",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "ue",
+          "stance": "« Désobéissance » aux règles européennes incompatibles avec le programme ; renégociation des traités soumise à référendum",
+          "answer_value": -1,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260828111606/https://melenchon2027.fr/programme2025/livre/chapitre17/s2/",
+          "source_date": "2026-01-22",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "otan",
+          "stance": "Retrait du commandement intégré de l'OTAN, puis de l'organisation",
+          "answer_value": -2,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260826085650/https://melenchon2027.fr/programme2025/livre/chapitre16/s1/",
+          "source_date": "2026-01-22",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "diplomatie",
+          "stance": "Aide publique au développement à 0,7 % du RNB ; aucune intervention militaire sans mandat de l'ONU",
+          "answer_value": 2,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260829113911/https://melenchon2027.fr/programme2025/livre/chapitre16/s4/",
+          "source_date": "2026-01-22",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "logement",
+          "stance": "Encadrement des loyers sur tout le territoire, seuil SRU à 30 %, 400 000 logements abordables par an",
+          "answer_value": 2,
+          "source_title": "L'Avenir en commun (édition 2025)",
+          "source_url": "https://web.archive.org/web/20260504115058/https://melenchon2027.fr/programme2025/livre/chapitre7/s5/",
+          "source_date": "2026-01-22",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        }
+      ],
       "maps": {
         "classic": null,
         "programmatic": null,
@@ -1721,7 +2696,228 @@
         "summary": ""
       },
       "key_ideas": [],
-      "positions": [],
+      "positions": [
+        {
+          "topic_id": "dette",
+          "stance": "Déficit ramené à 2 % du PIB, règle d'or par référendum, non-remplacement d'un départ de fonctionnaire sur trois",
+          "answer_value": -1,
+          "source_title": "Site d'Édouard Philippe — « Pour une France plus prospère »",
+          "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "impots_menages",
+          "stance": "Moratoire fiscal sur le quinquennat ; impôt sur le revenu supprimé pendant les trois premières années de l'enfant pour les classes moyennes",
+          "answer_value": -1,
+          "source_title": "Public Sénat",
+          "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+          "source_date": "2026-11-18",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "impots_entreprises",
+          "stance": "Baisse de 50 Md€ par an des impôts de production, compensée par 50 Md€ d'aides en moins",
+          "answer_value": -1,
+          "source_title": "Site d'Édouard Philippe — « Pour une France plus prospère »",
+          "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "commerce",
+          "stance": "Protection commerciale européenne face à la Chine et prix du carbone aux frontières, dans un marché unique approfondi",
+          "answer_value": -1,
+          "source_title": "Site d'Édouard Philippe — « Pour une France plus prospère »",
+          "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "salaires",
+          "stance": "Opposition à une hausse du SMIC",
+          "answer_value": -2,
+          "source_title": "Orange Actualités (L'Express)",
+          "source_url": "https://actu.orange.fr/france/presidentielle-2027-une-primaire-de-la-division-edouard-philippe-ecarte-la-proposition-de-gabriel-attal-l-express-via-6medias-CNT000002tuZdH.html",
+          "source_date": "2026-11-01",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "temps_travail",
+          "stance": "Sortie des 35 heures ; aucune cotisation patronale au-delà de 37 heures",
+          "answer_value": -2,
+          "source_title": "Site d'Édouard Philippe — « Pour une France plus prospère »",
+          "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "retraites",
+          "stance": "Départ à 65 ans et 45 années de cotisation d'ici dix ans ; capitalisation collective obligatoire",
+          "answer_value": -2,
+          "source_title": "LCP",
+          "source_url": "https://lcp.fr/actualites/retraites-edouard-philippe-veut-porter-l-age-de-depart-a-65-ans-et-la-duree-de",
+          "source_date": "2026-09-30",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "chomage",
+          "stance": "Indemnisation du chômage limitée à 12 mois avant 50 ans",
+          "answer_value": -2,
+          "source_title": "Site d'Édouard Philippe — « Pour une France plus prospère »",
+          "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "formation",
+          "stance": "Droit à la reconversion pour les métiers menacés par l'IA",
+          "answer_value": 1,
+          "source_title": "Site d'Édouard Philippe — « Pour une France plus conquérante »",
+          "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-conquerante",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "ecole",
+          "stance": "Primaire concentré sur lire, écrire, compter ; téléphone interdit ; amende de responsabilisation des parents ; autonomie des établissements",
+          "answer_value": -1,
+          "source_title": "Site d'Édouard Philippe — « Pour une France plus attentive à ses enfants »",
+          "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-attentive-a-ses-enfants",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "enseignement_superieur",
+          "stance": "Sélection à l'université ; fermeture des formations aux faibles taux de diplomation et d'insertion",
+          "answer_value": -1,
+          "source_title": "Public Sénat",
+          "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+          "source_date": "2026-11-18",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "famille",
+          "stance": "Allocation familiale unique de 350 € dès le premier enfant ; prêt à taux zéro à chaque naissance",
+          "answer_value": 1,
+          "source_title": "Site d'Édouard Philippe — « Pour une France plus attentive à ses enfants »",
+          "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-attentive-a-ses-enfants",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "securite",
+          "stance": "Vidéoprotection avec IA, reconnaissance faciale ciblée, interdictions administratives de paraître",
+          "answer_value": 2,
+          "source_title": "Public Sénat",
+          "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+          "source_date": "2026-11-18",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "justice",
+          "stance": "Peines planchers, courtes peines dès la première infraction, 30 000 places de prison",
+          "answer_value": 2,
+          "source_title": "Public Sénat",
+          "source_url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+          "source_date": "2026-11-12",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "immigration",
+          "stance": "Immigration divisée par deux, suspension du regroupement familial, quotas pour l'immigration économique",
+          "answer_value": -2,
+          "source_title": "Site d'Édouard Philippe — « Pour une France plus sûre »",
+          "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "drogues",
+          "stance": "État d'urgence contre le narcotrafic ; levée de l'excuse de minorité pour le narcotrafic",
+          "answer_value": -1,
+          "source_title": "Site d'Édouard Philippe — « Pour une France plus sûre »",
+          "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "nucleaire",
+          "stance": "Huit EPR en plus des six prévus",
+          "answer_value": 1,
+          "source_title": "Site d'Édouard Philippe — « Pour une France plus conquérante »",
+          "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-conquerante",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "biodiversite",
+          "stance": "Favorable à l'abandon du « zéro artificialisation nette » (position recensée)",
+          "answer_value": -2,
+          "source_title": "PresiTracker2027 — Logement et territoires",
+          "source_url": "https://presitracker2027.fr/themes/log",
+          "source_date": "2026-12-05",
+          "evidence_status": "Position recensée par PresiTracker2027",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "agriculture",
+          "stance": "Aucune surtransposition des normes agricoles européennes ; développement agricole inscrit dans la Charte de l'environnement",
+          "answer_value": -1,
+          "source_title": "Site d'Édouard Philippe — « Pour une France plus prospère »",
+          "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "ue",
+          "stance": "Union des marchés de capitaux et suppression des spécifications nationales dans le marché unique",
+          "answer_value": 1,
+          "source_title": "Site d'Édouard Philippe — « Pour une France plus prospère »",
+          "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "defense",
+          "stance": "Nouvelle loi de programmation militaire « de la massification »",
+          "answer_value": 1,
+          "source_title": "Site d'Édouard Philippe — « Pour une France plus sûre »",
+          "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "logement",
+          "stance": "Opposition à l'encadrement des loyers ; suppression des frais de notaire pour les moins de 35 ans",
+          "answer_value": -1,
+          "source_title": "Public Sénat",
+          "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+          "source_date": "2026-11-18",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        }
+      ],
       "maps": {
         "classic": null,
         "programmatic": null,
@@ -1999,7 +3195,188 @@
         "summary": ""
       },
       "key_ideas": [],
-      "positions": [],
+      "positions": [
+        {
+          "topic_id": "dette",
+          "stance": "197 Md€ d'économies sur cinq ans, 400 000 départs de fonctionnaires non remplacés, règle d'or par référendum",
+          "answer_value": -2,
+          "source_title": "Public Sénat",
+          "source_url": "https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
+          "source_date": "2026-10-12",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "impots_menages",
+          "stance": "Baisse de 21 Md€ des impôts des ménages",
+          "answer_value": -2,
+          "source_title": "Public Sénat",
+          "source_url": "https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
+          "source_date": "2026-10-12",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "impots_entreprises",
+          "stance": "Baisse de 30 Md€ des impôts des entreprises",
+          "answer_value": -2,
+          "source_title": "Public Sénat",
+          "source_url": "https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
+          "source_date": "2026-10-12",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "commerce",
+          "stance": "Interdiction d'importer les produits interdits en France",
+          "answer_value": 1,
+          "source_title": "Pleinchamp",
+          "source_url": "https://www.pleinchamp.com/actualite/presidentielle-2027-bruno-retailleau-defend-le-stockage-de-l-eau-et-la-reduction-des-contraintes-agricoles",
+          "source_date": "2026-09-21",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "salaires",
+          "stance": "500 € par an rendus à chaque salarié par la baisse des cotisations",
+          "answer_value": -1,
+          "source_title": "Projet Retailleau — travail",
+          "source_url": "https://www.avecretailleau.fr/projet/theme/travail",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "temps_travail",
+          "stance": "Heures supplémentaires totalement exonérées de cotisations",
+          "answer_value": -2,
+          "source_title": "Projet Retailleau — travail",
+          "source_url": "https://www.avecretailleau.fr/projet/theme/travail",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "retraites",
+          "stance": "Départ possible dès 63 ans avec décote, taux plein à 65 ans ; capitalisation",
+          "answer_value": -2,
+          "source_title": "Projet Retailleau — retraites",
+          "source_url": "https://www.avecretailleau.fr/projet/theme/retraites",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "chomage",
+          "stance": "Indemnisation du chômage réduite et plafonnée",
+          "answer_value": -2,
+          "source_title": "Projet Retailleau — industrie et entreprises",
+          "source_url": "https://www.avecretailleau.fr/projet/theme/industrie-entreprises",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "famille",
+          "stance": "Congé de naissance de six mois payé à 70 %, plus de places en crèche, 240 € par mois et par enfant",
+          "answer_value": 1,
+          "source_title": "Projet Retailleau — famille",
+          "source_url": "https://www.avecretailleau.fr/projet/theme/famille",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "justice",
+          "stance": "Suppression du juge de l'application des peines ; réforme pénale par référendum",
+          "answer_value": 2,
+          "source_title": "Public Sénat",
+          "source_url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+          "source_date": "2026-11-12",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "immigration",
+          "stance": "Fin du droit du sol par référendum, quotas, réduction du regroupement familial, asile traité hors de France",
+          "answer_value": -2,
+          "source_title": "Public Sénat",
+          "source_url": "https://www.publicsenat.fr/actualites/economie/presidentielle-2027-bruno-retailleau-sengage-sur-un-plan-deconomies-de-pres-de-200-milliards-deuros-sil-est-elu",
+          "source_date": "2026-10-12",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "nucleaire",
+          "stance": "Réacteurs prolongés à 80 ans, construction d'EPR2, fin des subventions à l'éolien",
+          "answer_value": 2,
+          "source_title": "Projet Retailleau — électricité",
+          "source_url": "https://www.avecretailleau.fr/projet/theme/electricite",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "agriculture",
+          "stance": "Fin des doubles évaluations par l'ANSES, « un euro de coût nouveau compensé par un euro de normes supprimé », révision des seuils ICPE",
+          "answer_value": -2,
+          "source_title": "Projet Retailleau — agriculture",
+          "source_url": "https://www.avecretailleau.fr/projet/theme/agriculture",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "biodiversite",
+          "stance": "Suppression du principe de précaution par référendum ; favorable à l'abandon du « zéro artificialisation nette »",
+          "answer_value": -2,
+          "source_title": "Projet Retailleau — institutions",
+          "source_url": "https://www.avecretailleau.fr/projet/theme/institutions",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "referendum",
+          "stance": "Référendum ouvert à toutes les matières législatives ; dernier mot au peuple quand une loi est censurée",
+          "answer_value": 1,
+          "source_title": "Projet Retailleau — institutions",
+          "source_url": "https://www.avecretailleau.fr/projet/theme/institutions",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "ue",
+          "stance": "Clause de sauvegarde constitutionnelle ; droit de l'UE écarté quand il excède ses compétences",
+          "answer_value": -2,
+          "source_title": "Projet Retailleau",
+          "source_url": "https://www.avecretailleau.fr/projet",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "diplomatie",
+          "stance": "Baisse de l'aide au développement",
+          "answer_value": -2,
+          "source_title": "Lettre de Bruno Retailleau",
+          "source_url": "https://republicains.fr/wp-content/uploads/2026/04/LETTRE-BR-MAJ.pdf",
+          "source_date": "2026-04-29",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "logement",
+          "stance": "Suppression de l'encadrement des loyers et fin des quotas de la loi SRU",
+          "answer_value": -2,
+          "source_title": "Projet Retailleau — logement",
+          "source_url": "https://www.avecretailleau.fr/projet/theme/logement",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        }
+      ],
       "maps": {
         "classic": null,
         "programmatic": null,
@@ -2243,7 +3620,158 @@
         "summary": ""
       },
       "key_ideas": [],
-      "positions": [],
+      "positions": [
+        {
+          "topic_id": "dette",
+          "stance": "Recrutement de près de 500 000 fonctionnaires en cinq ans",
+          "answer_value": 1,
+          "source_title": "Public Sénat",
+          "source_url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+          "source_date": "2026-11-12",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "impots_menages",
+          "stance": "Rétablissement de l'ISF, héritages inférieurs à 200 000 € exonérés",
+          "answer_value": 2,
+          "source_title": "Discours de la Fête de l'Humanité",
+          "source_url": "https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel",
+          "source_date": "2026-09-15",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "impots_entreprises",
+          "stance": "Contribution sur les revenus financiers des entreprises et dividendes ; cotisations modulées selon l'emploi et les salaires",
+          "answer_value": 2,
+          "source_title": "Discours de la Fête de l'Humanité",
+          "source_url": "https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel",
+          "source_date": "2026-09-15",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "industrie",
+          "stance": "Nationalisation de TotalEnergies et d'Engie",
+          "answer_value": 2,
+          "source_title": "Discours de la Fête de l'Humanité",
+          "source_url": "https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel",
+          "source_date": "2026-09-15",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "salaires",
+          "stance": "SMIC porté à 1 700 € nets, rétablissement de l'échelle mobile des salaires",
+          "answer_value": 2,
+          "source_title": "Discours de l'université d'été",
+          "source_url": "https://www.pcf.fr/ue_26_discours_fr",
+          "source_date": "2026-08-26",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "retraites",
+          "stance": "Retraite à taux plein à 60 ans, aucune pension sous le SMIC, opposition à la capitalisation",
+          "answer_value": 2,
+          "source_title": "Discours de l'université d'été",
+          "source_url": "https://www.pcf.fr/ue_26_discours_fr",
+          "source_date": "2026-08-26",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "sante",
+          "stance": "Remboursement à 100 % des soins prescrits, pôle public de la santé, rétablissement des hôpitaux de proximité",
+          "answer_value": 2,
+          "source_title": "Discours de l'université d'été",
+          "source_url": "https://www.pcf.fr/ue_26_discours_fr",
+          "source_date": "2026-08-26",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "famille",
+          "stance": "Service public de la petite enfance",
+          "answer_value": 2,
+          "source_title": "PresiTracker2027 — Retraites et protection sociale",
+          "source_url": "https://presitracker2027.fr/themes/ret",
+          "source_date": "2026-12-05",
+          "evidence_status": "Position recensée par PresiTracker2027",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "securite",
+          "stance": "60 000 recrutements dans la police, la gendarmerie et les douanes, davantage de commissariats, interdiction des LBD",
+          "answer_value": 1,
+          "source_title": "Public Sénat",
+          "source_url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+          "source_date": "2026-11-12",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "climat",
+          "stance": "500 Md€ sur cinq ans pour la transition écologique, sortie des énergies fossiles en 15 ans",
+          "answer_value": 2,
+          "source_title": "Discours de l'université d'été",
+          "source_url": "https://www.pcf.fr/ue_26_discours_fr",
+          "source_date": "2026-08-26",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "nucleaire",
+          "stance": "Développement conjoint du nucléaire et des renouvelables, doublement de la production décarbonée",
+          "answer_value": 1,
+          "source_title": "Discours de la Fête de l'Humanité",
+          "source_url": "https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel",
+          "source_date": "2026-09-15",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "ue",
+          "stance": "Opposition à une Europe fédérale ; « Europe à géométrie choisie »",
+          "answer_value": -1,
+          "source_title": "Discours de l'université d'été",
+          "source_url": "https://www.pcf.fr/ue_26_discours_fr",
+          "source_date": "2026-08-26",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "defense",
+          "stance": "Opposition à la hausse de 36 Md€ du budget de la défense d'ici 2030 et à l'« économie de guerre »",
+          "answer_value": -2,
+          "source_title": "Discours de l'université d'été",
+          "source_url": "https://www.pcf.fr/ue_26_discours_fr",
+          "source_date": "2026-08-26",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "otan",
+          "stance": "Sortie du commandement intégré de l'OTAN, puis de l'Alliance",
+          "answer_value": -2,
+          "source_title": "Cahier PCF « Paix »",
+          "source_url": "https://assets.nationbuilder.com/pcf/pages/41211/attachments/original/1779954906/document_cahier_paix_ppp_stc.pdf",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "logement",
+          "stance": "Quota de logements sociaux porté à 30 % en zone urbaine",
+          "answer_value": 1,
+          "source_title": "Journal de l'Agence",
+          "source_url": "https://www.journaldelagence.com/1414457-presidentielle-2027-les-propositions-de-fabien-roussel-pour-relancer-le-logement",
+          "source_date": "2026-10-28",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        }
+      ],
       "maps": {
         "classic": null,
         "programmatic": null,
@@ -2370,7 +3898,138 @@
           "source_date": "2026-11-20"
         }
       ],
-      "positions": [],
+      "positions": [
+        {
+          "topic_id": "dette",
+          "stance": "Déficit sous 3 % du PIB en 2031 et « budget de mandat » sur cinq ans",
+          "answer_value": 0,
+          "source_title": "« Big Bang : la règle républicaine »",
+          "source_url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
+          "source_date": "2026-08-28",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "impots_menages",
+          "stance": "Impôt unique sur le patrimoine à partir de 2,2 M€, successions davantage imposées, suppression de toutes les niches",
+          "answer_value": 1,
+          "source_title": "« Big Bang : la règle républicaine »",
+          "source_url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
+          "source_date": "2026-08-28",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "impots_entreprises",
+          "stance": "Suppression des impôts de production",
+          "answer_value": -1,
+          "source_title": "La France humaniste — programme économie",
+          "source_url": "https://lafrancehumaniste.fr/programme/economie.html",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "commerce",
+          "stance": "Clauses miroirs et taxe carbone aux frontières étendue aux produits agricoles",
+          "answer_value": 1,
+          "source_title": "« Souveraineté agricole et alimentaire »",
+          "source_url": "https://lafrancehumaniste.fr/articles/souverainete-agricole-et-alimentaire.html",
+          "source_date": "2026-02-26",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "salaires",
+          "stance": "Bascule de plus de 200 Md€ de cotisations vers la CSG",
+          "answer_value": -1,
+          "source_title": "« Big Bang : la règle républicaine »",
+          "source_url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
+          "source_date": "2026-08-28",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "climat",
+          "stance": "Impôt environnemental unique fondé sur un prix du carbone redistribué ; leasing social et pompes à chaleur",
+          "answer_value": 1,
+          "source_title": "« Big Bang : la règle républicaine »",
+          "source_url": "https://lafrancehumaniste.fr/articles/big-bang-la-regle-republicaine.html",
+          "source_date": "2026-08-28",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "nucleaire",
+          "stance": "Six réacteurs EPR2 et éolien en mer industrialisé",
+          "answer_value": 1,
+          "source_title": "La France humaniste — programme économie",
+          "source_url": "https://lafrancehumaniste.fr/programme/economie.html",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "agriculture",
+          "stance": "Usage des produits phytosanitaires réduit de moitié d'ici 2030, restauration des haies",
+          "answer_value": 1,
+          "source_title": "« Souveraineté agricole et alimentaire »",
+          "source_url": "https://lafrancehumaniste.fr/articles/souverainete-agricole-et-alimentaire.html",
+          "source_date": "2026-02-26",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "referendum",
+          "stance": "Référendum d'initiative citoyenne préparé par une convention citoyenne permanente",
+          "answer_value": 2,
+          "source_title": "« Le moment français » (Sorbonne)",
+          "source_url": "https://lafrancehumaniste.fr/articles/le-moment-francais-sorbonne.html",
+          "source_date": "2026-03-27",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "decentralisation",
+          "stance": "Une compétence par collectivité et un impôt voté localement",
+          "answer_value": 1,
+          "source_title": "La France humaniste — programme économie",
+          "source_url": "https://lafrancehumaniste.fr/programme/economie.html",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "ue",
+          "stance": "Conseil de sécurité européen ; harmonisation de l'assiette de l'impôt sur les sociétés",
+          "answer_value": 1,
+          "source_title": "« Le moment européen »",
+          "source_url": "https://lafrancehumaniste.fr/articles/moment-europeen-europe-souveraine.html",
+          "source_date": "2026-03-06",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "otan",
+          "stance": "Opposé à une sortie de l'OTAN ; coexistence pacifique et nouveau traité d'Helsinki (position recensée)",
+          "answer_value": -1,
+          "source_title": "PresiTracker2027 — Défense",
+          "source_url": "https://presitracker2027.fr/themes/def",
+          "source_date": "2026-12-05",
+          "evidence_status": "Position recensée par PresiTracker2027",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "logement",
+          "stance": "500 000 logements par an, coopératives de logement social et banque publique du logement",
+          "answer_value": 1,
+          "source_title": "La France humaniste — programme économie",
+          "source_url": "https://lafrancehumaniste.fr/programme/economie.html",
+          "source_date": "non datée",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        }
+      ],
       "maps": {
         "classic": null,
         "programmatic": null,
@@ -2490,7 +4149,68 @@
         "summary": ""
       },
       "key_ideas": [],
-      "positions": [],
+      "positions": [
+        {
+          "topic_id": "dette",
+          "stance": "Plan de redressement des finances publiques de 280 Md€",
+          "answer_value": -2,
+          "source_title": "Politique Matin",
+          "source_url": "https://www.politiquematin.fr/zemmour-presidentielle-2027-confirme-candidature-tf1-programme-101126-2055",
+          "source_date": "2026-11-10",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "impots_menages",
+          "stance": "Abolition des droits de succession",
+          "answer_value": -2,
+          "source_title": "Agra",
+          "source_url": "https://www.agra.fr/articles/presidentielle-zemmour-veut-remettre-la-production-au-coeur-du-systeme",
+          "source_date": "2026-10-07",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "justice",
+          "stance": "Peines planchers, suppression des aménagements de peine, 40 000 surveillants pénitentiaires",
+          "answer_value": 2,
+          "source_title": "Public Sénat",
+          "source_url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
+          "source_date": "2026-11-12",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "immigration",
+          "stance": "« Remigration », réduction de deux millions du nombre d'immigrés sur le quinquennat",
+          "answer_value": -2,
+          "source_title": "Politique Matin",
+          "source_url": "https://www.politiquematin.fr/zemmour-presidentielle-2027-confirme-candidature-tf1-programme-101126-2055",
+          "source_date": "2026-11-10",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "nucleaire",
+          "stance": "Relance du nucléaire",
+          "answer_value": 1,
+          "source_title": "Boulevard Voltaire",
+          "source_url": "https://www.bvoltaire.fr/nous-sommes-en-train-de-manquer-notre-siecle-zemmour-lance-reconquete-vers-2027/",
+          "source_date": "2026-09-13",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "agriculture",
+          "stance": "Baisse des impôts et des normes agricoles",
+          "answer_value": -1,
+          "source_title": "Agra",
+          "source_url": "https://www.agra.fr/articles/presidentielle-zemmour-veut-remettre-la-production-au-coeur-du-systeme",
+          "source_date": "2026-10-07",
+          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        }
+      ],
       "maps": {
         "classic": null,
         "programmatic": null,
@@ -5116,6 +6836,7 @@
   },
   "notice": "Mise à jour du 5 décembre 2026. Les statuts sont ceux rapportés par les sources à la date indiquée, non une validation du Conseil constitutionnel. Les fiches qui n'ont pas de positions détaillées affichent explicitement l'absence de données plutôt qu'une inférence. Les cartes politiques ne doivent pas être interprétées comme des évaluations.",
   "changes_since_previous": [
+    "2026-12-05 : ajout de 171 positions sourcées et placées sur l'échelle du questionnaire pour Marine Le Pen, Jean-Luc Mélenchon, Raphaël Glucksmann, Édouard Philippe, David Lisnard, Bruno Retailleau, Éric Zemmour, Gabriel Attal, Dominique de Villepin et Fabien Roussel, afin d'alimenter le classement par accord.",
     "2026-12-05 : ajout des actualités des 1er au 5 décembre et mise à jour des fiches concernées.",
     "2026-12-05 : Marine Tondelier reste suivie comme personnalité pressentie / retrait envisagé, décision conditionnée au vote des adhérents écologistes du 10 au 13 décembre.",
     "2026-12-05 : Bruno Le Maire est signalé comme non-candidat depuis le 1er décembre ; ses 50 propositions ne sont pas un programme de candidature.",
