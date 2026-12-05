@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.2",
+  "schema_version": "1.3",
   "updated_at": "2026-12-05",
   "methodology": "Mise à jour du 5 décembre 2026. Répertoire de profils suivis par plusieurs observatoires indépendants, non assimilable à la liste officielle des candidats. Statut de candidature, investiture et validation institutionnelle sont distincts. Les 500 présentations et le contrôle du Conseil constitutionnel interviendront selon le calendrier légal de 2027. Les divergences entre observatoires sont signalées dans les fiches ; une annonce de candidature rapportée par une base tierce ne vaut pas validation officielle. Les positions restent vides lorsqu'aucune pièce individuelle suffisamment précise n'est associée au thème. Les propositions anciennes, de parti ou thématiques ne sont pas transformées en engagements personnels 2027.",
   "sources": [
@@ -53,6 +53,16 @@
     {
       "title": "Le Monde — rassemblements et propositions de Glucksmann, Mélenchon et Roussel",
       "url": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "Commission des sondages — notices présidentielles 2027, nos 10405, 10404, 10400, 10393 et 10375",
+      "url": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "La Petite Boussole — transcription des notices d'intentions de vote et intervalles de confiance",
+      "url": "https://www.lapetiteboussole.com/sondages",
       "date": "2026-12-05"
     }
   ],
@@ -2358,5 +2368,688 @@
   ],
   "unknown_topics": [
     "Pour la plupart des profils, aucune position individuelle suffisamment documentée n'est encore intégrée dans positions[]. Les thèmes à compléter sont notamment institutions, fiscalité, emploi, pouvoir d'achat, retraites, santé, éducation, sécurité/justice, immigration, écologie/énergie, agriculture, logement, numérique/IA, défense, Europe et politique étrangère. Une absence de donnée n'est pas une position neutre."
-  ]
+  ],
+  "polls": [
+    {
+      "id": "ifop-2026-12-01",
+      "publication_date": "2026-12-01",
+      "fieldwork_start": "2026-11-27",
+      "fieldwork_end": "2026-11-30",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "LCI, Le Figaro et Sud Radio",
+      "notice_number": "10405",
+      "round": "Premier tour",
+      "hypothesis_id": "ifop-dec01-h1",
+      "hypothesis_label": "Hypothèse 1 — offre élargie",
+      "sample_size": 1694,
+      "registered_sample": 1694,
+      "effective_sample_size": 1089,
+      "mode": "Questionnaire auto-administré en ligne",
+      "source_title": "La Petite Boussole — notice Ifop du 1er décembre 2026",
+      "source_url": "https://www.lapetiteboussole.com/sondages",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 0.5,
+          "score_label": "0,5 %",
+          "ci_low": 0.1,
+          "ci_high": 0.9
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 17,
+          "score_label": "17 %",
+          "ci_low": 14.8,
+          "ci_high": 19.2
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 1.5,
+          "score_label": "1,5 %",
+          "ci_low": 0.8,
+          "ci_high": 2.2
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": 1.2,
+          "ci_high": 2.8
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 8,
+          "score_label": "8 %",
+          "ci_low": 6.4,
+          "ci_high": 9.6
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": 2,
+          "ci_high": 4
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 8,
+          "score_label": "8 %",
+          "ci_low": 6.4,
+          "ci_high": 9.6
+        },
+        {
+          "candidate_id": "dominique-de-villepin",
+          "candidate_name": "Dominique de Villepin",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": 1.2,
+          "ci_high": 2.8
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": 2,
+          "ci_high": 4
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 15,
+          "score_label": "15 %",
+          "ci_low": 12.9,
+          "ci_high": 17.1
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 1.5,
+          "score_label": "1,5 %",
+          "ci_low": 0.8,
+          "ci_high": 2.2
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 34,
+          "score_label": "34 %",
+          "ci_low": 31.2,
+          "ci_high": 36.8
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": 1.2,
+          "ci_high": 2.8
+        },
+        {
+          "candidate_id": "natacha-polony",
+          "candidate_name": "Natacha Polony",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": 0.4,
+          "ci_high": 1.6
+        },
+        {
+          "candidate_id": "teddy-riner",
+          "candidate_name": "Teddy Riner",
+          "score": 1.5,
+          "score_label": "1,5 %",
+          "ci_low": 0.8,
+          "ci_high": 2.2
+        }
+      ]
+    },
+    {
+      "id": "cluster17-2026-11-30",
+      "publication_date": "2026-11-30",
+      "fieldwork_start": "2026-11-24",
+      "fieldwork_end": "2026-11-26",
+      "institute": "Cluster17",
+      "sponsor": "Politico",
+      "notice_number": "10404",
+      "round": "Premier tour",
+      "hypothesis_id": "cluster17-nov30-h1",
+      "hypothesis_label": "Hypothèse 1 — 16 candidatures testées",
+      "sample_size": 1640,
+      "registered_sample": 1534,
+      "effective_sample_size": 1092,
+      "mode": "Questionnaire auto-administré en ligne",
+      "source_title": "La Petite Boussole — notice Cluster17 du 30 novembre 2026",
+      "source_url": "https://www.lapetiteboussole.com/sondages/cluster17-politico-2026-11-30",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 0.5,
+          "score_label": "0,5 %",
+          "ci_low": 0.1,
+          "ci_high": 0.9
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 20,
+          "score_label": "20 %",
+          "ci_low": 17.6,
+          "ci_high": 22.4
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": 1.2,
+          "ci_high": 2.8
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": 1.2,
+          "ci_high": 2.8
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 9,
+          "score_label": "9 %",
+          "ci_low": 7.3,
+          "ci_high": 10.7
+        },
+        {
+          "candidate_id": "dominique-de-villepin",
+          "candidate_name": "Dominique de Villepin",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": 2,
+          "ci_high": 4
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 8,
+          "score_label": "8 %",
+          "ci_low": 6.4,
+          "ci_high": 9.6
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 2.5,
+          "score_label": "2,5 %",
+          "ci_low": 1.6,
+          "ci_high": 3.4
+        },
+        {
+          "candidate_id": "natacha-polony",
+          "candidate_name": "Natacha Polony",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": 1.2,
+          "ci_high": 2.8
+        },
+        {
+          "candidate_id": "teddy-riner",
+          "candidate_name": "Teddy Riner",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": 1.2,
+          "ci_high": 2.8
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 10,
+          "score_label": "10 %",
+          "ci_low": 8.2,
+          "ci_high": 11.8
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 5,
+          "score_label": "5 %",
+          "ci_low": 3.7,
+          "ci_high": 6.3
+        },
+        {
+          "candidate_id": "francois-asselineau",
+          "candidate_name": "François Asselineau",
+          "score": 1.5,
+          "score_label": "1,5 %",
+          "ci_low": 0.8,
+          "ci_high": 2.2
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": 1.2,
+          "ci_high": 2.8
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 28.5,
+          "score_label": "28,5 %",
+          "ci_low": 25.8,
+          "ci_high": 31.2
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": 1.2,
+          "ci_high": 2.8
+        }
+      ]
+    },
+    {
+      "id": "opinionway-2026-11-26",
+      "publication_date": "2026-11-26",
+      "fieldwork_start": "2026-11-25",
+      "fieldwork_end": "2026-11-26",
+      "institute": "OpinionWay",
+      "sponsor": "CNews",
+      "notice_number": "10400",
+      "round": "Premier tour",
+      "hypothesis_id": "opinionway-cnews-nov26-h1",
+      "hypothesis_label": "Hypothèse publiée — configuration CNews",
+      "sample_size": 1020,
+      "registered_sample": 1020,
+      "effective_sample_size": 632,
+      "mode": "Questionnaire auto-administré en ligne",
+      "source_title": "La Petite Boussole — sondage OpinionWay pour CNews du 26 novembre 2026",
+      "source_url": "https://www.lapetiteboussole.com/sondages",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": 0.2,
+          "ci_high": 1.8
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 16,
+          "score_label": "16 %",
+          "ci_low": 13.1,
+          "ci_high": 18.9
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": 0.9,
+          "ci_high": 3.1
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": 0.2,
+          "ci_high": 1.8
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 10,
+          "score_label": "10 %",
+          "ci_low": 7.7,
+          "ci_high": 12.3
+        },
+        {
+          "candidate_id": "karim-bouamrane",
+          "candidate_name": "Karim Bouamrane",
+          "score": null,
+          "score_label": "<1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "dominique-de-villepin",
+          "candidate_name": "Dominique de Villepin",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": 0.9,
+          "ci_high": 3.1
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": 2.5,
+          "ci_high": 5.5
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 8,
+          "score_label": "8 %",
+          "ci_low": 5.9,
+          "ci_high": 10.1
+        },
+        {
+          "candidate_id": "teddy-riner",
+          "candidate_name": "Teddy Riner",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": 0.9,
+          "ci_high": 3.1
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": 2.5,
+          "ci_high": 5.5
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 12,
+          "score_label": "12 %",
+          "ci_low": 9.5,
+          "ci_high": 14.5
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": 0.9,
+          "ci_high": 3.1
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": 1.7,
+          "ci_high": 4.3
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 33,
+          "score_label": "33 %",
+          "ci_low": 29.3,
+          "ci_high": 36.7
+        }
+      ]
+    },
+    {
+      "id": "harris-2026-11-23",
+      "publication_date": "2026-11-23",
+      "fieldwork_start": "2026-11-18",
+      "fieldwork_end": "2026-11-19",
+      "institute": "Toluna Harris Interactive",
+      "sponsor": "M6, RTL et L’Express",
+      "notice_number": "10393",
+      "round": "Premier tour",
+      "hypothesis_id": "harris-nov23-attal-philippe",
+      "hypothesis_label": "Hypothèse avec Gabriel Attal et Édouard Philippe",
+      "sample_size": 2088,
+      "registered_sample": null,
+      "effective_sample_size": 1460,
+      "mode": "Enquête en ligne",
+      "source_title": "La Petite Boussole — sondage Toluna Harris Interactive du 23 novembre 2026",
+      "source_url": "https://www.lapetiteboussole.com/sondages",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": 0.5,
+          "ci_high": 1.5
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 18,
+          "score_label": "18 %",
+          "ci_low": 16,
+          "ci_high": 20
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": 0.5,
+          "ci_high": 1.5
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": 0.5,
+          "ci_high": 1.5
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 11,
+          "score_label": "11 %",
+          "ci_low": 9.4,
+          "ci_high": 12.6
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": 3,
+          "ci_high": 5
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 9,
+          "score_label": "9 %",
+          "ci_low": 7.5,
+          "ci_high": 10.5
+        },
+        {
+          "candidate_id": "dominique-de-villepin",
+          "candidate_name": "Dominique de Villepin",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": 0.5,
+          "ci_high": 1.5
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 11,
+          "score_label": "11 %",
+          "ci_low": 9.4,
+          "ci_high": 12.6
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": 3,
+          "ci_high": 5
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": 0.5,
+          "ci_high": 1.5
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 31,
+          "score_label": "31 %",
+          "ci_low": 28.6,
+          "ci_high": 33.4
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": 2.1,
+          "ci_high": 3.9
+        },
+        {
+          "candidate_id": "teddy-riner",
+          "candidate_name": "Teddy Riner",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": 3,
+          "ci_high": 5
+        }
+      ]
+    },
+    {
+      "id": "elabe-2026-11-14",
+      "publication_date": "2026-11-14",
+      "fieldwork_start": "2026-11-12",
+      "fieldwork_end": "2026-11-13",
+      "institute": "Elabe",
+      "sponsor": "BFMTV et La Tribune Dimanche",
+      "notice_number": "10375",
+      "round": "Premier tour",
+      "hypothesis_id": "elabe-nov14-philippe-villepin-retailleau",
+      "hypothesis_label": "Configuration 1 — Philippe, de Villepin et Retailleau",
+      "sample_size": 1500,
+      "registered_sample": null,
+      "effective_sample_size": 1050,
+      "mode": "Enquête en ligne",
+      "source_title": "La Petite Boussole — sondage Elabe du 14 novembre 2026",
+      "source_url": "https://www.lapetiteboussole.com/sondages",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 0.5,
+          "score_label": "0,5 %",
+          "ci_low": 0.1,
+          "ci_high": 0.9
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": 1.2,
+          "ci_high": 2.8
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 17,
+          "score_label": "17 %",
+          "ci_low": 14.7,
+          "ci_high": 19.3
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": 2,
+          "ci_high": 4
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 13.5,
+          "score_label": "13,5 %",
+          "ci_low": 11.4,
+          "ci_high": 15.6
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 15,
+          "score_label": "15 %",
+          "ci_low": 12.8,
+          "ci_high": 17.2
+        },
+        {
+          "candidate_id": "dominique-de-villepin",
+          "candidate_name": "Dominique de Villepin",
+          "score": 2.5,
+          "score_label": "2,5 %",
+          "ci_low": 1.6,
+          "ci_high": 3.4
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 6,
+          "score_label": "6 %",
+          "ci_low": 4.6,
+          "ci_high": 7.4
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": 2,
+          "ci_high": 4
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 33,
+          "score_label": "33 %",
+          "ci_low": 30.2,
+          "ci_high": 35.8
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 4.5,
+          "score_label": "4,5 %",
+          "ci_low": 3.2,
+          "ci_high": 5.8
+        }
+      ]
+    }
+  ],
+  "polling_methodology": {
+    "description": "Mesures publiées d'intentions de vote au premier tour, recensées à partir des notices déposées à la Commission des sondages et de leur transcription sourcée. Chaque ligne conserve le scénario testé et n'est pas assimilée à une tendance comparable si la liste des candidatures varie.",
+    "chart_rule": "Le graphique affiche des points d'enquête et leurs intervalles de confiance lorsque disponibles ; il ne relie pas les points par une courbe et ne calcule aucune moyenne. Les configurations, dates de terrain, dates de publication, effectifs utiles et notices restent consultables.",
+    "uncertainty": "Les fourchettes à 95 % affichées sont celles relevées dans les notices ou leur transcription. Les chiffres sans intervalle vérifié n'en affichent pas. Une différence de score ne doit pas être interprétée comme une évolution certaine lorsque les intervalles se chevauchent ou que les hypothèses diffèrent.",
+    "news_context": "Les événements d'actualité peuvent être affichés en repères chronologiques à côté des sondages, mais aucune variation ne leur est attribuée automatiquement : une chronologie ne démontre pas un lien causal.",
+    "last_checked": "2026-12-05",
+    "official_source": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026"
+  }
 }
