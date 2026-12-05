@@ -245,6 +245,54 @@
       "url": "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=19595",
       "publisher": "Assemblée nationale",
       "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Sarah Knafo — curriculum vitæ",
+      "url": "https://www.europarl.europa.eu/meps/fr/256924/name/cv",
+      "publisher": "Parlement européen",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Thierry Breton — biographie",
+      "url": "https://commissioners.ec.europa.eu/thierry-breton_fr",
+      "publisher": "Commission européenne",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Christine Lagarde — biographie BCE",
+      "url": "https://www.ecb.europa.eu/ecb/decisions/html/cvlagarde.fr.html",
+      "publisher": "Banque centrale européenne",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Bruno Le Maire — biographie gouvernementale",
+      "url": "https://www.info.gouv.fr/personnalite/bruno-le-maire?mission=ministre-de-leconomie-des-finances-et-de-la-souverainete-industrielle-et-numerique",
+      "publisher": "Gouvernement français",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Jordan Bardella — fiche Parlement européen",
+      "url": "https://www.europarl.europa.eu/meps/fr/131580/JORDAN_BARDELLA/home",
+      "publisher": "Parlement européen",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Emmanuel Maurel — biographie",
+      "url": "https://emmanuelmaurel.eu/biographie/",
+      "publisher": "Emmanuel Maurel",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Benjamin Lucas-Lundy — fiche de député",
+      "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA795636",
+      "publisher": "Assemblée nationale",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Boris Vallaud — fiche de député",
+      "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA719930",
+      "publisher": "Assemblée nationale",
+      "checked_at": "2026-12-05"
     }
   ],
   "candidates": [
@@ -5493,18 +5541,69 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
+        "summary": "Thierry Breton est un dirigeant d’entreprise et ancien responsable public. La Commission européenne retrace une carrière à la tête de plusieurs groupes technologiques, un passage à Harvard, puis une fonction de ministre français de l’Économie avant sa nomination comme commissaire européen au Marché intérieur de 2019 à 2024.",
         "birth_year": null,
         "birth_place": null,
         "education": [],
-        "career": [],
-        "mandates": [],
-        "government_roles": [],
+        "career": [
+          {
+            "label": "Directeur de la stratégie et du développement puis directeur général de Bull",
+            "period": "1993–1997"
+          },
+          {
+            "label": "Président-directeur général de Thomson Multimedia",
+            "period": "1997–2002"
+          },
+          {
+            "label": "Président-directeur général de France Télécom",
+            "period": "2002–2005"
+          },
+          {
+            "label": "Ministre de l’Économie, des Finances et de l’Industrie",
+            "period": "2005–2007"
+          },
+          {
+            "label": "Professeur à Harvard, cours Leadership and Corporate Accountability",
+            "period": "2007–2008"
+          },
+          {
+            "label": "Président-directeur général d’Atos",
+            "period": "2008–2019"
+          },
+          {
+            "label": "Commissaire européen au Marché intérieur",
+            "period": "2019–2024"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Vice-président élu du conseil régional de Poitou-Charentes",
+            "period": "1986–1992"
+          }
+        ],
+        "government_roles": [
+          {
+            "label": "Ministre de l’Économie, des Finances et de l’Industrie",
+            "period": "2005–2007"
+          },
+          {
+            "label": "Commissaire européen au Marché intérieur",
+            "period": "2019–2024"
+          }
+        ],
         "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "current_role": "Ancien commissaire européen au Marché intérieur ; aucune fonction institutionnelle actuelle n’est établie par la source consultée.",
+        "sources": [
+          {
+            "title": "Thierry Breton — biographie officielle",
+            "url": "https://commissioners.ec.europa.eu/thierry-breton_fr",
+            "publisher": "Commission européenne",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Parcours tiré de la biographie officielle de la Commission européenne. Formation, premières fonctions et activité professionnelle depuis 2024 restent à compléter."
       },
       "programme_history": []
     },
@@ -5850,18 +5949,82 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
-        "education": [],
-        "career": [],
-        "mandates": [],
-        "government_roles": [],
+        "summary": "Bruno Le Maire est haut fonctionnaire, ancien député de l’Eure et ancien ministre de l’Agriculture puis de l’Économie et des Finances. Sa biographie gouvernementale détaille un parcours au ministère des Affaires étrangères et à la présidence de la République, ainsi que plusieurs fonctions ministérielles entre 2008 et 2026.",
+        "birth_year": 1969,
+        "birth_place": "Neuilly-sur-Seine (Hauts-de-Seine)",
+        "education": [
+          "École normale supérieure",
+          "Agrégation de lettres modernes",
+          "Institut d’études politiques de Paris",
+          "École nationale d’administration"
+        ],
+        "career": [
+          {
+            "label": "Haut fonctionnaire au ministère des Affaires étrangères",
+            "period": "Avant 2007"
+          },
+          {
+            "label": "Conseiller pour les Affaires étrangères puis conseiller politique et directeur de cabinet de Dominique de Villepin",
+            "period": "Avant 2007"
+          },
+          {
+            "label": "Député de l’Eure",
+            "period": "Depuis 2007, selon la biographie gouvernementale"
+          },
+          {
+            "label": "Conseiller régional de Haute-Normandie",
+            "period": "2010–2016"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Député de l’Eure",
+            "period": "Depuis 2007 selon la biographie gouvernementale"
+          },
+          {
+            "label": "Conseiller régional de Haute-Normandie",
+            "period": "2010–2016"
+          }
+        ],
+        "government_roles": [
+          {
+            "label": "Secrétaire d’État aux Affaires européennes",
+            "period": "2008–2009"
+          },
+          {
+            "label": "Ministre de l’Agriculture, de l’Alimentation, de la Pêche, de la Ruralité et de l’Aménagement du territoire",
+            "period": "2009–2012"
+          },
+          {
+            "label": "Ministre de l’Économie et des Finances",
+            "period": "2017–2020"
+          },
+          {
+            "label": "Ministre de l’Économie, des Finances et de la Relance",
+            "period": "2020–mai 2022"
+          },
+          {
+            "label": "Ministre de l’Économie, des Finances et de la Souveraineté industrielle et numérique",
+            "period": "Mai 2022–septembre 2024"
+          },
+          {
+            "label": "Ministre d’État, ministre des Armées et des Anciens combattants",
+            "period": "5–6 octobre 2025 et entrée d’un jour le 3 décembre 2026 dans l’historique gouvernemental consulté"
+          }
+        ],
         "party_history": [],
         "current_role": null,
-        "sources": [],
+        "sources": [
+          {
+            "title": "Bruno Le Maire — biographie et fonctions gouvernementales",
+            "url": "https://www.info.gouv.fr/personnalite/bruno-le-maire?mission=ministre-de-leconomie-des-finances-et-de-la-souverainete-industrielle-et-numerique",
+            "publisher": "Gouvernement français",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "La chronologie est celle publiée dans la biographie gouvernementale consultée le 5 décembre 2026. L’entrée du 3 décembre 2026 est indiquée comme une fonction d’une journée dans l’historique et demande une vérification complémentaire avant toute interprétation."
       },
       "programme_history": []
     },
@@ -6302,18 +6465,41 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
+        "summary": "Jordan Bardella est député français au Parlement européen et président du groupe Patriotes pour l’Europe. Le Parlement européen indique qu’il est né à Drancy le 13 septembre 1995 et siège au sein de la délégation française du Rassemblement national.",
+        "birth_year": 1995,
+        "birth_place": "Drancy (Seine-Saint-Denis)",
         "education": [],
-        "career": [],
-        "mandates": [],
+        "career": [
+          {
+            "label": "Président du groupe Patriotes pour l’Europe au Parlement européen",
+            "period": "Depuis la constitution du groupe en 2024 selon la fiche parlementaire"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Député français au Parlement européen",
+            "period": "Depuis 2024"
+          }
+        ],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Rassemblement national",
+            "period": "Affiliation indiquée sur la fiche officielle du Parlement européen"
+          }
+        ],
+        "current_role": "Député au Parlement européen et président du groupe Patriotes pour l’Europe.",
+        "sources": [
+          {
+            "title": "Jordan Bardella — fiche au Parlement européen",
+            "url": "https://www.europarl.europa.eu/meps/fr/131580/JORDAN_BARDELLA/home",
+            "publisher": "Parlement européen",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "La fiche parlementaire confirme la naissance, le mandat européen et la présidence du groupe. Les fonctions électives nationales et la formation restent à compléter."
       },
       "programme_history": []
     },
@@ -7106,18 +7292,73 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
+        "summary": "Sarah Knafo est députée française au Parlement européen depuis 2024 et vice-présidente du groupe Europe des nations souveraines. Son CV publié au Parlement européen indique qu’elle a étudié l’économie à Paris-I, les affaires publiques à Sciences Po et suivi la formation de l’ENA. Avant son élection, elle a notamment travaillé à la Cour des comptes et enseigné en préparation aux concours administratifs.",
         "birth_year": null,
         "birth_place": null,
-        "education": [],
-        "career": [],
-        "mandates": [],
+        "education": [
+          "Licence d’économie à l’Université Paris-I (2012–2014)",
+          "Master 2 Affaires publiques à Sciences Po (2015–2017)",
+          "École nationale d’administration, promotion Molière (2017–2019)",
+          "Claremont Institute (2024), selon son CV"
+        ],
+        "career": [
+          {
+            "label": "Collaboratrice parlementaire à l’Assemblée nationale",
+            "period": "2014–2015 selon son CV"
+          },
+          {
+            "label": "Haut fonctionnaire en renfort à la préfecture de Seine-Saint-Denis pendant la crise sanitaire",
+            "period": "Avril–mai 2020"
+          },
+          {
+            "label": "Magistrate à la Cour des comptes",
+            "period": "Janvier 2020–septembre 2021"
+          },
+          {
+            "label": "Enseignante en préparation aux concours administratifs",
+            "period": "2020–2024"
+          },
+          {
+            "label": "Députée au Parlement européen",
+            "period": "Depuis 2024"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Députée française au Parlement européen",
+            "period": "Depuis 2024"
+          }
+        ],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Reconquête",
+            "period": "Cofondatrice en décembre 2021, selon son CV"
+          },
+          {
+            "label": "Parents Vigilants",
+            "period": "Fondatrice en 2022, selon son CV"
+          }
+        ],
+        "current_role": "Députée au Parlement européen et vice-présidente du groupe Europe des nations souveraines.",
+        "sources": [
+          {
+            "title": "Sarah Knafo — curriculum vitæ au Parlement européen",
+            "url": "https://www.europarl.europa.eu/meps/fr/256924/name/cv",
+            "publisher": "Parlement européen",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Sarah Knafo — fiche de députée européenne",
+            "url": "https://www.europarl.europa.eu/meps/fr/256924/SARAH_KNAFO/home",
+            "publisher": "Parlement européen",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Les informations sont issues du CV déclaré par l’intéressée auprès du Parlement européen, mis à jour en mars 2025 ; les fonctions politiques et affiliations depuis cette date doivent être revérifiées."
       },
       "programme_history": []
     },
@@ -7150,18 +7391,48 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
-        "education": [],
-        "career": [],
+        "summary": "Christine Lagarde est juriste de formation et présidente de la Banque centrale européenne depuis novembre 2019. Elle a auparavant dirigé le Fonds monétaire international de 2011 à 2019 et occupé plusieurs fonctions ministérielles en France, notamment à l’Économie et aux Finances de 2007 à 2011.",
+        "birth_year": 1956,
+        "birth_place": "Paris",
+        "education": [
+          "Maîtrise de littérature américaine, École d’art d’Avignon (1977)",
+          "Maîtrise en économie et finance, Institut d’études politiques d’Aix-en-Provence (1977)",
+          "Maîtrise de droit commercial et DESS de droit commercial et du travail, Université Paris-X (1980)"
+        ],
+        "career": [
+          {
+            "label": "Avocate au sein du cabinet Baker McKenzie",
+            "period": "Avant son entrée au Gouvernement"
+          },
+          {
+            "label": "Directrice générale du Fonds monétaire international",
+            "period": "2011–2019"
+          },
+          {
+            "label": "Présidente de la Banque centrale européenne",
+            "period": "Depuis novembre 2019"
+          }
+        ],
         "mandates": [],
-        "government_roles": [],
+        "government_roles": [
+          {
+            "label": "Ministre de l’Économie et des Finances",
+            "period": "2007–2011"
+          }
+        ],
         "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "current_role": "Présidente de la Banque centrale européenne depuis novembre 2019.",
+        "sources": [
+          {
+            "title": "Christine Lagarde — biographie officielle",
+            "url": "https://www.ecb.europa.eu/ecb/decisions/html/cvlagarde.fr.html",
+            "publisher": "Banque centrale européenne",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Biographie et parcours institutionnel renseignés par la BCE ; les fonctions professionnelles antérieures au ministère de l’Économie nécessitent des sources complémentaires."
       },
       "programme_history": []
     },
@@ -7316,18 +7587,41 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
+        "summary": "Benjamin Lucas-Lundy est député de la 8e circonscription des Yvelines. La fiche de l’Assemblée nationale indique qu’il est né à Amiens le 8 octobre 1990, siège au sein du groupe Écologiste et Social et est rattaché aux Écologistes–EELV.",
+        "birth_year": 1990,
+        "birth_place": "Amiens (Somme)",
         "education": [],
-        "career": [],
-        "mandates": [],
+        "career": [
+          {
+            "label": "Député des Yvelines",
+            "period": "Depuis le 1er juillet 2024"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Député de la 8e circonscription des Yvelines",
+            "period": "Depuis juillet 2024"
+          }
+        ],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Les Écologistes – EELV",
+            "period": "Rattachement au titre du financement de la vie politique indiqué par l’Assemblée nationale"
+          }
+        ],
+        "current_role": "Député de la 8e circonscription des Yvelines ; groupe Écologiste et Social.",
+        "sources": [
+          {
+            "title": "Benjamin Lucas-Lundy — fiche de député",
+            "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA795636",
+            "publisher": "Assemblée nationale",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "La fiche parlementaire confirme la naissance, le mandat et le rattachement politique. Les fonctions militantes, la formation et le parcours professionnel restent à documenter."
       },
       "programme_history": []
     },
@@ -7360,18 +7654,72 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
-        "education": [],
-        "career": [],
-        "mandates": [],
+        "summary": "Emmanuel Maurel est député du Val-d’Oise et ancien député européen. Né à Épinay-sur-Seine en 1973, il a étudié les lettres modernes et l’histoire avant d’être diplômé de Sciences Po Paris. Il a exercé des fonctions locales et régionales en Île-de-France, puis siégé au Parlement européen de 2014 à 2024.",
+        "birth_year": 1973,
+        "birth_place": "Épinay-sur-Seine (Seine-Saint-Denis)",
+        "education": [
+          "Études de lettres modernes et d’histoire",
+          "Institut d’études politiques de Paris"
+        ],
+        "career": [
+          {
+            "label": "Assistant parlementaire et enseignant dans le supérieur",
+            "period": "Avant ses fonctions électives"
+          },
+          {
+            "label": "Éditorialiste et directeur de publication",
+            "period": "Fonctions de presse décrites dans sa biographie personnelle"
+          },
+          {
+            "label": "Député européen",
+            "period": "2014–2024"
+          },
+          {
+            "label": "Député de la 3e circonscription du Val-d’Oise",
+            "period": "Depuis 2024"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Élu municipal de Persan",
+            "period": "Période à préciser"
+          },
+          {
+            "label": "Vice-président du conseil régional d’Île-de-France",
+            "period": "Jusqu’en 2014"
+          },
+          {
+            "label": "Député européen",
+            "period": "2014–2024"
+          },
+          {
+            "label": "Député de la 3e circonscription du Val-d’Oise",
+            "period": "Depuis juillet 2024"
+          }
+        ],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Parti socialiste",
+            "period": "Ancien membre ; départ en octobre 2018"
+          },
+          {
+            "label": "Gauche républicaine et socialiste",
+            "period": "Fondateur en octobre 2018"
+          }
+        ],
+        "current_role": "Député de la 3e circonscription du Val-d’Oise ; membre de la commission des finances et de la commission des affaires européennes.",
+        "sources": [
+          {
+            "title": "Emmanuel Maurel — biographie personnelle",
+            "url": "https://emmanuelmaurel.eu/biographie/",
+            "publisher": "Site personnel d’Emmanuel Maurel",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Biographie publiée par l’intéressé ; les fonctions électives sont à recouper avec les archives de l’Assemblée nationale et du Parlement européen."
       },
       "programme_history": []
     },
@@ -7750,18 +8098,52 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
+        "summary": "Boris Vallaud est député de la 3e circonscription des Landes et président du groupe Socialistes et apparentés à l’Assemblée nationale. La fiche parlementaire le décrit comme fonctionnaire de catégorie A et retrace ses mandats successifs depuis son élection en 2017.",
+        "birth_year": 1975,
+        "birth_place": "Beyrouth (Liban)",
         "education": [],
-        "career": [],
-        "mandates": [],
+        "career": [
+          {
+            "label": "Fonctionnaire de catégorie A",
+            "period": "Profession indiquée dans la fiche parlementaire"
+          },
+          {
+            "label": "Député des Landes",
+            "period": "Depuis juin 2017"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Député de la 3e circonscription des Landes",
+            "period": "Depuis le 21 juin 2017, avec réélections en 2022 et 2024"
+          }
+        ],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Parti socialiste",
+            "period": "Rattachement au titre du financement de la vie politique indiqué par l’Assemblée nationale"
+          }
+        ],
+        "current_role": "Député de la 3e circonscription des Landes et président du groupe Socialistes et apparentés.",
+        "sources": [
+          {
+            "title": "Boris Vallaud — fiche de député",
+            "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA719930",
+            "publisher": "Assemblée nationale",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Boris Vallaud — historique des mandats",
+            "url": "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=19410",
+            "publisher": "Assemblée nationale",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "La fiche parlementaire confirme la date et le lieu de naissance, la profession et les mandats. Les formations, activités professionnelles antérieures et responsabilités partisanes détaillées restent à préciser."
       },
       "programme_history": []
     },
@@ -8037,6 +8419,22 @@
         "https://www.philippeherlin.com/",
         "https://questions.assemblee-nationale.fr/dyn/deputes/PA1567",
         "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=19595"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "category": "enrichissement_fiches",
+      "summary": "Ajout de 8 biographies supplémentaires depuis les institutions européennes, la BCE, le Gouvernement et l’Assemblée nationale, ainsi que de la biographie publiée par Emmanuel Maurel.",
+      "profiles_enriched": 8,
+      "sources": [
+        "https://www.europarl.europa.eu/meps/fr/256924/name/cv",
+        "https://commissioners.ec.europa.eu/thierry-breton_fr",
+        "https://www.ecb.europa.eu/ecb/decisions/html/cvlagarde.fr.html",
+        "https://www.info.gouv.fr/personnalite/bruno-le-maire?mission=ministre-de-leconomie-des-finances-et-de-la-souverainete-industrielle-et-numerique",
+        "https://www.europarl.europa.eu/meps/fr/131580/JORDAN_BARDELLA/home",
+        "https://emmanuelmaurel.eu/biographie/",
+        "https://www.assemblee-nationale.fr/dyn/deputes/PA795636",
+        "https://www.assemblee-nationale.fr/dyn/deputes/PA719930"
       ]
     }
   ],
