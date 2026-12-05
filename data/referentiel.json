@@ -359,6 +359,78 @@
       "url": "https://dubuisson2027.fr/",
       "publisher": "Emmanuel Dubuisson",
       "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Sébastien Bonnal — biographie d’auteur",
+      "url": "https://www.librinova.com/librairie/sebastien-bonnal/un-chemin-2",
+      "publisher": "Librinova",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Sébastien Bonnal — fiche de suivi",
+      "url": "https://sourcecivique.fr/candidats/sebastien-bonnal/",
+      "publisher": "Source Civique",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "David Saforcada — fiche de parcours",
+      "url": "https://quiz-presidentielle.fr/candidats/david-saforcada",
+      "publisher": "Quiz Présidentielle",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "David Saforcada — actualité et parcours",
+      "url": "https://www.lapetiteboussole.com/candidats/david-saforcada",
+      "publisher": "La Petite Boussole",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Matthieu Pigasse — biographie professionnelle",
+      "url": "https://www.centerviewpartners.com/team/matthieu-pigasse",
+      "publisher": "Centerview Partners",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Matthieu Pigasse — document d’enregistrement universel TERACT",
+      "url": "https://www.teract.com/wp-content/uploads/2023/10/TERACT_URD_22-23_VF-1.pdf",
+      "publisher": "TERACT",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Lucie Castets — fiche officielle de la Ville de Paris",
+      "url": "https://www.paris.fr/pages/lucie-castets-34359",
+      "publisher": "Ville de Paris",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Lucie Castets — parcours professionnel",
+      "url": "https://legrandcontinent.eu/fr/p/lucie-castets/",
+      "publisher": "Le Grand Continent",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Pierre Couchon — biographie et candidature",
+      "url": "https://www.couchonpierre.fr/biographie/",
+      "publisher": "Pierre Couchon",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Pierre Couchon — candidature 2027",
+      "url": "https://www.couchonpierre.fr/candidature/",
+      "publisher": "Pierre Couchon",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Waleed Mouhali — biographie et primaire écologiste",
+      "url": "https://www.leparisien.fr/politique/rendre-visible-les-minorites-qui-est-waleed-mouhali-le-chercheur-en-physique-candidat-surprise-a-la-primaire-ecologiste-27-10-2025-OE77REKR2NHK7L3UOPK3RQXEUI.php",
+      "publisher": "Le Parisien",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Philippe Poutou — biographie et actualités",
+      "url": "https://www.tf1info.fr/actualite/philippe-poutou-10737/",
+      "publisher": "TF1 Info",
+      "checked_at": "2026-12-05"
     }
   ],
   "candidates": [
@@ -1091,18 +1163,46 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
+        "summary": "Sébastien Bonnal est présenté par son éditeur comme ancien banquier d’entreprises et ancien haut fonctionnaire européen dans le secteur des assurances. Son livre Un chemin expose les raisons personnelles et le projet politique qu’il associe à sa candidature annoncée pour 2027. Les informations disponibles sont principalement issues de sa biographie d’auteur et de sa présentation de campagne.",
         "birth_year": null,
-        "birth_place": null,
+        "birth_place": "Cantal, selon la biographie de son éditeur",
         "education": [],
-        "career": [],
+        "career": [
+          {
+            "label": "Banquier d’entreprises",
+            "period": "Période non précisée par la biographie d’auteur"
+          },
+          {
+            "label": "Haut fonctionnaire européen dans le secteur des assurances",
+            "period": "Période non précisée par la biographie d’auteur"
+          },
+          {
+            "label": "Auteur de l’ouvrage Un chemin",
+            "period": "2026"
+          }
+        ],
         "mandates": [],
         "government_roles": [],
         "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "current_role": "Auteur et personnalité se présentant comme candidat à l’élection présidentielle 2027.",
+        "sources": [
+          {
+            "title": "Sébastien Bonnal — biographie d’auteur et ouvrage Un chemin",
+            "url": "https://www.librinova.com/librairie/sebastien-bonnal/un-chemin-2",
+            "publisher": "Librinova — biographie publiée par l’éditeur",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Sébastien Bonnal — fiche et état de candidature",
+            "url": "https://sourcecivique.fr/candidats/sebastien-bonnal/",
+            "publisher": "Source Civique — source secondaire",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Les informations de carrière proviennent de la biographie d’auteur publiée par l’éditeur et de la présentation de campagne. Aucune fonction, formation ou chronologie détaillée n’est précisée dans ces sources. Le statut de candidature est divergent selon les observatoires et doit rester daté."
       },
       "programme_history": []
     },
@@ -4978,18 +5078,55 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
+        "summary": "David Saforcada est président du mouvement bonapartiste L’Appel au Peuple. Les fiches de suivi documentaire lui attribuent également la présidence de France Bonapartiste à plusieurs périodes et un rôle de secrétaire général du mouvement au début des années 2000. Il a annoncé sa candidature à l’élection présidentielle 2027 en avril ou mai 2026 selon les dates rapportées par les sources secondaires.",
         "birth_year": null,
         "birth_place": null,
         "education": [],
-        "career": [],
+        "career": [
+          {
+            "label": "Président de L’Appel au Peuple",
+            "period": "Fonction indiquée dans les présentations du mouvement en 2023 et 2026"
+          },
+          {
+            "label": "Président de France Bonapartiste",
+            "period": "2000–200? ; périodes indiquées comme 2012–2015 et 2020 par des sources de suivi secondaire"
+          },
+          {
+            "label": "Secrétaire général de France Bonapartiste",
+            "period": "2009 selon une source de suivi secondaire"
+          }
+        ],
         "mandates": [],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "France Bonapartiste",
+            "period": "Cofondateur en 2000, secrétaire général en 2009 et président à plusieurs périodes selon les sources citées par les observatoires"
+          },
+          {
+            "label": "L’Appel au Peuple",
+            "period": "Président du mouvement ; candidature présidentielle déclarée en 2026 selon les suivis consultés"
+          }
+        ],
+        "current_role": "Président de L’Appel au Peuple et personnalité suivie comme candidate déclarée à la présidentielle 2027.",
+        "sources": [
+          {
+            "title": "David Saforcada — parcours, mandat au sein des mouvements et sources",
+            "url": "https://quiz-presidentielle.fr/candidats/david-saforcada",
+            "publisher": "Quiz Présidentielle — sources secondaires et références citées",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "David Saforcada — candidature et parcours",
+            "url": "https://www.lapetiteboussole.com/candidats/david-saforcada",
+            "publisher": "La Petite Boussole — source secondaire",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Le parcours est repris de deux observatoires documentaires qui renvoient à des publications historiques du mouvement. Les dates de chaque responsabilité doivent être vérifiées sur les archives originales de L’Appel au Peuple et de France Bonapartiste."
       },
       "programme_history": []
     },
@@ -6381,18 +6518,73 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
-        "education": [],
-        "career": [],
+        "summary": "Matthieu Pigasse est banquier d’affaires et entrepreneur dans les médias et le divertissement. Après des fonctions au ministère de l’Économie et des Finances, il a travaillé plus de quinze ans chez Lazard, où il a dirigé des activités de fusions-acquisitions et de conseil aux gouvernements. Il est aujourd’hui associé chez Centerview Partners à Paris et dirige le groupe Combat, qui rassemble notamment des activités de médias et de festivals.",
+        "birth_year": 1968,
+        "birth_place": "Clichy (Hauts-de-Seine), selon des sources biographiques secondaires",
+        "education": [
+          "Sciences Po Paris",
+          "École nationale d’administration (ENA)"
+        ],
+        "career": [
+          {
+            "label": "Fonctionnaire à la direction du Trésor",
+            "period": "Début de parcours, selon le site de Centerview Partners"
+          },
+          {
+            "label": "Conseiller au cabinet de Dominique Strauss-Kahn, ministre de l’Économie, des Finances et de l’Industrie",
+            "period": "1997–1999 selon le document d’enregistrement de TERACT"
+          },
+          {
+            "label": "Chef de cabinet de Laurent Fabius, ministre de l’Économie, des Finances et de l’Industrie",
+            "period": "2000–2002 selon le document d’enregistrement de TERACT"
+          },
+          {
+            "label": "Banquier chez Lazard",
+            "period": "Plus de quinze ans ; direction mondiale des activités M&A et Government Advisory selon Centerview Partners"
+          },
+          {
+            "label": "Associé chez Centerview Partners à Paris",
+            "period": "Depuis 2020 selon les sources de présentation professionnelle"
+          },
+          {
+            "label": "Entrepreneur et dirigeant du groupe Combat",
+            "period": "Holding créée en 2009, devenue Combat en 2021 selon Billboard France"
+          }
+        ],
         "mandates": [],
-        "government_roles": [],
+        "government_roles": [
+          {
+            "label": "Chef de cabinet du ministre de l’Économie, des Finances et de l’Industrie",
+            "period": "2000–2002"
+          }
+        ],
         "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "current_role": "Associé chez Centerview Partners à Paris et dirigeant du groupe Combat ; les sources consultées ne documentent pas de candidature présidentielle déclarée.",
+        "sources": [
+          {
+            "title": "Matthieu Pigasse — biographie professionnelle",
+            "url": "https://www.centerviewpartners.com/team/matthieu-pigasse",
+            "publisher": "Centerview Partners",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "TERACT — document d’enregistrement universel 2022/2023, notice biographique et mandats",
+            "url": "https://www.teract.com/wp-content/uploads/2023/10/TERACT_URD_22-23_VF-1.pdf",
+            "publisher": "TERACT / document d’enregistrement universel approuvé par l’AMF",
+            "publication_date": "2023-10-26",
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Matthieu Pigasse — responsabilités au sein de Combat",
+            "url": "https://fr.billboard.com/power_player/matthieu-pigasse/",
+            "publisher": "Billboard France",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Les fonctions professionnelles et la formation sont documentées par Centerview Partners et le document réglementaire de TERACT. La date et le lieu de naissance proviennent de sources biographiques secondaires. Son statut est « pressenti » dans le répertoire, sans déclaration de candidature établie par les sources consultées."
       },
       "programme_history": []
     },
@@ -7055,18 +7247,94 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
-        "education": [],
-        "career": [],
-        "mandates": [],
+        "summary": "Lucie Castets est haute fonctionnaire, maire du 12e arrondissement de Paris depuis avril 2026 et conseillère de Paris depuis mars 2026. Administratrice de l’État, elle a travaillé à la direction générale du Trésor puis au service de renseignement financier Tracfin, avant de diriger les finances et les achats de la Ville de Paris. Elle a été proposée par le Nouveau Front populaire comme candidate au poste de Première ministre en juillet 2024 et a cofondé le collectif Nos services publics en 2021.",
+        "birth_year": 1987,
+        "birth_place": "Caen (Calvados)",
+        "education": [
+          "Sciences Po Paris — affaires publiques (2006–2010 selon une source secondaire)",
+          "École nationale d’administration, promotion Jean-Zay (2012–2013)",
+          "London School of Economics — cursus et période à préciser dans les sources institutionnelles"
+        ],
+        "career": [
+          {
+            "label": "Administratrice de l’État à la direction générale du Trésor",
+            "period": "À partir de 2013/2014"
+          },
+          {
+            "label": "Responsable du département international de Tracfin",
+            "period": "2018–2020 selon les biographies consultées"
+          },
+          {
+            "label": "Conseillère économique et budgétaire au cabinet de la maire de Paris",
+            "period": "À partir de septembre 2020"
+          },
+          {
+            "label": "Directrice des finances et des achats de la Ville de Paris",
+            "period": "À partir du 1er octobre 2023"
+          },
+          {
+            "label": "Cofondatrice du collectif Nos services publics",
+            "period": "2021"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Conseillère de Paris",
+            "period": "Élue le 22 mars 2026"
+          },
+          {
+            "label": "Maire du 12e arrondissement de Paris",
+            "period": "Élue le 6 avril 2026"
+          },
+          {
+            "label": "Conseillère déléguée à la réduction des inégalités métropolitaines",
+            "period": "Fonction indiquée par la Métropole du Grand Paris en 2026"
+          }
+        ],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Nouveau Front populaire",
+            "period": "Proposée comme candidate au poste de Première ministre le 23 juillet 2024 ; cette désignation n’est pas un mandat gouvernemental"
+          },
+          {
+            "label": "Nos services publics",
+            "period": "Cofondatrice du collectif en 2021"
+          }
+        ],
+        "current_role": "Maire du 12e arrondissement de Paris et conseillère de Paris.",
+        "sources": [
+          {
+            "title": "Lucie Castets — fiche officielle de la Ville de Paris",
+            "url": "https://www.paris.fr/pages/lucie-castets-34359",
+            "publisher": "Ville de Paris",
+            "publication_date": "2026-03-26",
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Lucie Castets — fiche de la Métropole du Grand Paris",
+            "url": "https://www.metropolegrandparis.fr/fr/les-elus/lucie-castets",
+            "publisher": "Métropole du Grand Paris",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Lucie Castets — parcours professionnel et administratif",
+            "url": "https://legrandcontinent.eu/fr/p/lucie-castets/",
+            "publisher": "Le Grand Continent",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Lucie Castets — biographie et fonctions",
+            "url": "https://www.lejdd.fr/bio/lucie-castets?page=1",
+            "publisher": "Le Journal du Dimanche — source secondaire",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Les mandats municipaux et la naissance sont confirmés par la Ville de Paris, mise à jour le 26 mars 2026. La chronologie administrative et les études sont recoupées à partir de biographies de presse ; les intitulés exacts et dates de certaines fonctions restent à compléter avec les arrêtés et CV institutionnels."
       },
       "programme_history": []
     },
@@ -7208,18 +7476,69 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
-        "education": [],
-        "career": [],
+        "summary": "Pierre Couchon est entrepreneur et courtier en assurances installé à Valence. Sa biographie personnelle indique qu’il a suivi une formation en construction mécanique puis en mécanique aéronautique, avant de créer plusieurs entreprises d’assurance, de gestion immobilière et de recyclage automobile. Il a annoncé son intention de candidater à la présidentielle 2027 le 6 juin 2026 et préside une fédération départementale du Parti radical selon la presse locale.",
+        "birth_year": 1964,
+        "birth_place": "Valence (Drôme)",
+        "education": [
+          "Baccalauréat et diplôme en construction mécanique",
+          "Licence de mécanicien aéronautique, selon sa biographie personnelle"
+        ],
+        "career": [
+          {
+            "label": "Courtier d’assurances indépendant",
+            "period": "Depuis 1991 selon sa biographie personnelle"
+          },
+          {
+            "label": "Fondateur de COUCHON ASSURANCES SA et des agences ALLO ASSURANCES",
+            "period": "Dates de création non précisées"
+          },
+          {
+            "label": "Entrepreneur en gestion immobilière et location de box",
+            "period": "À partir de 2005"
+          },
+          {
+            "label": "Fondateur d’un centre de traitement et de recyclage de véhicules hors d’usage et d’une activité de récupération de métaux",
+            "period": "À partir de 2008"
+          }
+        ],
         "mandates": [],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Parti radical",
+            "period": "Adhésion environ en 2024 ; élu président de la fédération de la Drôme en septembre 2025 selon Le Dauphiné Libéré"
+          },
+          {
+            "label": "Parti Les Centristes / Républicain Démocrate",
+            "period": "Se présente comme président du parti sur sa biographie personnelle ; articulation avec le Parti radical à éclaircir"
+          }
+        ],
+        "current_role": "Courtier d’assurances et entrepreneur ; président de la fédération du Parti radical de la Drôme selon la presse locale ; candidat annoncé par son site pour 2027.",
+        "sources": [
+          {
+            "title": "Pierre Couchon — biographie personnelle",
+            "url": "https://www.couchonpierre.fr/biographie/",
+            "publisher": "Site personnel de Pierre Couchon",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Pierre Couchon — présentation de candidature",
+            "url": "https://www.couchonpierre.fr/candidature/",
+            "publisher": "Site personnel de Pierre Couchon",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Pierre Couchon à la tête du Parti radical de la Drôme",
+            "url": "https://www.ledauphine.com/politique/2025/09/25/pierre-couchon-a-la-tete-du-parti-radical-de-la-drome",
+            "publisher": "Le Dauphiné Libéré",
+            "publication_date": "2025-09-25",
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Les diplômes et fonctions entrepreneuriales sont auto-déclarés sur son site. L’élection à la tête de la fédération du Parti radical est rapportée par Le Dauphiné Libéré. L'articulation entre les structures politiques revendiquées est à clarifier."
       },
       "programme_history": []
     },
@@ -8083,18 +8402,66 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
-        "education": [],
-        "career": [],
-        "mandates": [],
+        "summary": "Waleed Mouhali est enseignant-chercheur en physique, spécialiste des énergies renouvelables, et conseiller municipal de La Garenne-Colombes. Il a participé à la désignation interne des Écologistes pour la primaire de la gauche et des écologistes de 2025, face à Marine Tondelier. Sa candidature interne a été retirée après cette procédure et ne doit pas être confondue avec une candidature déclarée à l’élection présidentielle 2027.",
+        "birth_year": 1980,
+        "birth_place": "La Garenne-Colombes (Hauts-de-Seine), ville d’origine mentionnée par Le Parisien",
+        "education": [
+          "Doctorat en mécanique des fluides et thermique, selon Le Parisien",
+          "Études de philosophie, selon Le Parisien"
+        ],
+        "career": [
+          {
+            "label": "Enseignant-chercheur en physique pour l’énergie",
+            "period": "Fonction mentionnée par le parti et Le Parisien"
+          },
+          {
+            "label": "Spécialiste des énergies renouvelables à l’école d’ingénieurs ECE Paris",
+            "period": "Situation décrite en octobre 2025"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Conseiller municipal de La Garenne-Colombes",
+            "period": "Depuis 2020 selon Le Parisien"
+          }
+        ],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Les Écologistes",
+            "period": "Candidat à la désignation interne pour la primaire de la gauche et des écologistes ; annonce de candidature interne publiée le 27 octobre 2025"
+          },
+          {
+            "label": "Les Écologistes",
+            "period": "Candidature interne retirée ou non retenue à l’issue du vote du 5 au 8 décembre 2025 ; suivi 2027 ultérieur indique retrait le 8 décembre 2025"
+          }
+        ],
+        "current_role": "Enseignant-chercheur en physique et conseiller municipal de La Garenne-Colombes, selon la presse et les sources secondaires.",
+        "sources": [
+          {
+            "title": "Waleed Mouhali — portrait et parcours",
+            "url": "https://www.leparisien.fr/politique/rendre-visible-les-minorites-qui-est-waleed-mouhali-le-chercheur-en-physique-candidat-surprise-a-la-primaire-ecologiste-27-10-2025-OE77REKR2NHK7L3UOPK3RQXEUI.php",
+            "publisher": "Le Parisien",
+            "publication_date": "2025-10-27",
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Les Écologistes — annonce de la désignation interne",
+            "url": "https://lesecologistes.fr/posts/3A0Ej5KB9Zfx7l2kad55R8/waleed-mouhali-et-marine-tondelier-candidat-es-pour-representer-les-ecologistes-a-la-primaire-de-la-gauche-et-des-ecologistes",
+            "publisher": "Les Écologistes",
+            "publication_date": "2025-10-27",
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Waleed Mouhali — statut de candidature",
+            "url": "https://presitracker2027.fr/candidats/mouhali",
+            "publisher": "PresiTracker2027 — source secondaire",
+            "publication_date": "2026-10-22",
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Le parcours universitaire et le mandat municipal sont rapportés par Le Parisien. L'annonce de la candidature interne et son périmètre proviennent du parti ; le statut ultérieur de retrait est celui de PresiTracker. L’année de naissance est déduite de l’âge de 45 ans rapporté en octobre 2025 et n’est donc pas renseignée comme fait vérifié."
       },
       "programme_history": []
     },
@@ -8127,18 +8494,71 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
+        "summary": "Philippe Poutou est un ancien ouvrier de l’usine Ford de Blanquefort en Gironde et une figure du Nouveau Parti anticapitaliste. Il a été responsable syndical à la CGT et a représenté le NPA aux élections présidentielles de 2012, 2017 et 2022. Il a siégé au conseil municipal de Bordeaux et au conseil de Bordeaux Métropole de 2020 à 2026. Le NPA-Anticapitaliste a annoncé qu’il ne présenterait pas de candidat en 2027 et souhaite soutenir une candidature de rassemblement autour de Jean-Luc Mélenchon.",
+        "birth_year": 1967,
+        "birth_place": "Villemomble (Seine-Saint-Denis)",
         "education": [],
-        "career": [],
-        "mandates": [],
+        "career": [
+          {
+            "label": "Ouvrier à l’usine Ford de Blanquefort, réparateur de machines-outils",
+            "period": "À partir de 1996 ; emploi terminé lors de la fermeture du site en 2019"
+          },
+          {
+            "label": "Responsable syndical CGT à l’usine Ford",
+            "period": "Années 2000–2019"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Conseiller municipal de Bordeaux",
+            "period": "3 juillet 2020–27 mars 2026"
+          },
+          {
+            "label": "Conseiller métropolitain de Bordeaux Métropole",
+            "period": "3 juillet 2020–27 mars 2026"
+          }
+        ],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Lutte ouvrière",
+            "period": "Militant avant 1997"
+          },
+          {
+            "label": "Ligue communiste révolutionnaire puis Nouveau Parti anticapitaliste",
+            "period": "Rejoint la LCR en 2000 ; NPA fondé en 2009"
+          },
+          {
+            "label": "NPA-Anticapitaliste",
+            "period": "Figure et porte-parole politique ; le mouvement a annoncé le 28 juin 2026 qu’il ne présenterait pas de candidat à la présidentielle 2027"
+          }
+        ],
+        "current_role": "Militant du NPA-Anticapitaliste ; ancien conseiller municipal de Bordeaux et conseiller métropolitain, mandats clos en mars 2026.",
+        "sources": [
+          {
+            "title": "Philippe Poutou — biographie et actualités",
+            "url": "https://www.tf1info.fr/actualite/philippe-poutou-10737/",
+            "publisher": "TF1 Info",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Philippe Poutou — parcours et mandats locaux",
+            "url": "https://www.politiquement.org/personnalites-politiques/philippe-poutou/",
+            "publisher": "Politiquement.org — source secondaire",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Philippe Poutou — parcours et campagnes présidentielles",
+            "url": "https://www.france24.com/fr/france/20220401-philippe-poutou-candidat-npa-à-l-élection-présidentielle-2022",
+            "publisher": "France 24",
+            "publication_date": "2022-04-01",
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "La carrière industrielle et les candidatures passées sont confirmées par les sources de presse. Le mandat municipal 2020–2026 est rapporté par une fiche secondaire ; le choix du NPA-Anticapitaliste pour 2027 est daté du 28 juin 2026 par TF1 Info."
       },
       "programme_history": []
     },
@@ -8927,6 +9347,26 @@
         "https://www.larousse.fr/encyclopedie/personnage/Marie-S%C3%A9gol%C3%A8ne_dite_S%C3%A9gol%C3%A8ne_Royal/149655",
         "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=13402",
         "https://dubuisson2027.fr/"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "category": "enrichissement_fiches",
+      "summary": "Ajout de sept fiches biographiques à partir de sources de première main, institutionnelles et de presse. Les profils Sébastien Bonnal, David Saforcada, Matthieu Pigasse, Lucie Castets, Pierre Couchon, Waleed Mouhali et Philippe Poutou sont désormais documentés avec réserves de couverture.",
+      "profiles_enriched": 7,
+      "sources": [
+        "https://www.librinova.com/librairie/sebastien-bonnal/un-chemin-2",
+        "https://sourcecivique.fr/candidats/sebastien-bonnal/",
+        "https://quiz-presidentielle.fr/candidats/david-saforcada",
+        "https://www.lapetiteboussole.com/candidats/david-saforcada",
+        "https://www.centerviewpartners.com/team/matthieu-pigasse",
+        "https://www.teract.com/wp-content/uploads/2023/10/TERACT_URD_22-23_VF-1.pdf",
+        "https://www.paris.fr/pages/lucie-castets-34359",
+        "https://legrandcontinent.eu/fr/p/lucie-castets/",
+        "https://www.couchonpierre.fr/biographie/",
+        "https://www.couchonpierre.fr/candidature/",
+        "https://www.leparisien.fr/politique/rendre-visible-les-minorites-qui-est-waleed-mouhali-le-chercheur-en-physique-candidat-surprise-a-la-primaire-ecologiste-27-10-2025-OE77REKR2NHK7L3UOPK3RQXEUI.php",
+        "https://www.tf1info.fr/actualite/philippe-poutou-10737/"
       ]
     }
   ],
