@@ -1,11 +1,14 @@
-const CACHE_NAME = "barometre-presidentielle-2027-v11";
+const CACHE_NAME = "barometre-presidentielle-2027-v12";
 const IMAGE_CACHE = "barometre-presidentielle-2027-images-v1";
 const APP_SHELL = [
   "./index.html",
   "./barometre_preferences_presidentielle_2027_v2_2.html",
   "./manifest.webmanifest",
   "./app-icon.svg",
-  "./data/referentiel.json"
+  "./data/referentiel.json",
+  "./data/actualites.json",
+  "./news-feed.js",
+  "./news-feed.css"
 ];
 
 self.addEventListener("install", (event) => {
@@ -62,7 +65,7 @@ self.addEventListener("fetch", (event) => {
 
   if (url.origin !== self.location.origin) return;
 
-  const isReference = url.pathname.endsWith("/data/referentiel.json");
+  const isReference = ["/data/referentiel.json", "/data/actualites.json", "/news-feed.js", "/news-feed.css"].some((path) => url.pathname.endsWith(path));
   const isNavigation = request.mode === "navigate";
 
   if (isReference || isNavigation) {

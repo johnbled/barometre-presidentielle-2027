@@ -1,0 +1,17 @@
+name: Check news feed
+on:
+  pull_request:
+    paths:
+      - "data/actualites.json"
+      - "data/referentiel.json"
+      - "scripts/check-news.mjs"
+      - "news-feed.js"
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate data/actualites.json
+        run: node scripts/check-news.mjs
