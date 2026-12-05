@@ -513,6 +513,45 @@ main>section[id]{scroll-margin-top:88px}
 .topic-result-empty{padding:18px;margin:14px 0;background:#fff;border-style:solid}
 .topic-result-empty strong{display:block;color:#233c56;font-size:14px;margin-bottom:5px}
 .topic-result-empty p{margin:3px 0}
+.personal-answer-summary{background:#fff;border:1px solid #dce5ef;border-radius:18px;padding:18px;margin:14px 0 20px;box-shadow:0 5px 20px #1a355208}
+.personal-summary-top{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;flex-wrap:wrap}
+.personal-summary-top h2{margin:3px 0 5px}
+.personal-summary-top p{font-size:13px;color:#66788e;margin:4px 0;max-width:620px}
+.personal-summary-stats{display:grid;grid-template-columns:repeat(3,minmax(86px,1fr));gap:7px;min-width:min(100%,300px)}
+.personal-summary-stats>div{background:#f4f7fb;border:1px solid #e4eaf2;border-radius:12px;padding:10px;text-align:center}
+.personal-summary-stats strong{display:block;color:#244b70;font-size:22px;line-height:1.15}
+.personal-summary-stats strong small{font-size:13px;color:#8090a2}
+.personal-summary-stats span{display:block;color:#687b90;font-size:10px;line-height:1.3;margin-top:3px}
+.personal-summary-priorities{border-top:1px solid #e8edf3;margin-top:16px;padding-top:13px}
+.personal-summary-priorities h3,.personal-summary-section-title h3{font-size:15px;margin:0 0 9px;color:#294965}
+.personal-summary-priority-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:7px}
+.personal-summary-priority-list li{position:relative;border:1px solid #e3eaf2;border-radius:11px;padding:9px 10px;background:#fbfcfe}
+.personal-summary-priority-list li span{display:block;font-size:10px;color:#587694;font-weight:800}
+.personal-summary-priority-list li strong{display:block;font-size:12px;color:#2d4965;margin:2px 0}
+.personal-summary-priority-list li small{display:block;font-size:10px;color:#8090a2}
+.personal-summary-priority-list li em{display:inline-block;margin-top:4px;font-size:10px;font-style:normal;font-weight:750;color:#9a513c}
+.personal-summary-themes{border-top:1px solid #e8edf3;margin-top:16px;padding-top:13px}
+.personal-summary-section-title{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.personal-summary-section-title span{font-size:11px;color:#8593a4}
+.personal-summary-theme{border:1px solid #e2e9f1;border-radius:13px;padding:12px;margin:9px 0;background:#fcfdff}
+.personal-summary-theme-head{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.personal-summary-theme-head h3{font-size:14px;margin:0 0 2px;color:#294965}
+.personal-summary-theme-head>div:first-child>span{font-size:10px;color:#8391a3}
+.personal-summary-theme-counts{display:flex;gap:6px;flex-wrap:wrap}
+.personal-summary-theme-counts span,.personal-answer-title>span{font-size:10px;color:#587694;background:#eef3f8;border-radius:99px;padding:4px 7px}
+.personal-summary-theme-counts .is-redline,.personal-answer-redline{color:#99523f;background:#fff0e9}
+.personal-answer-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:8px;margin-top:10px}
+.personal-answer-item{background:#fff;border:1px solid #e7edf4;border-radius:10px;padding:10px;min-width:0}
+.personal-answer-title{display:flex;justify-content:space-between;align-items:flex-start;gap:7px}
+.personal-answer-title h4{font-size:12px;line-height:1.35;color:#294965;margin:0}
+.personal-answer-question{font-size:10px;color:#7a899c;margin:5px 0}
+.personal-answer-choice{font-size:11px;color:#394f66;margin:6px 0}
+.personal-answer-choice strong,.personal-answer-note strong{color:#2c5276}
+.personal-answer-note{font-size:10px;color:#66788e;margin:5px 0}
+.personal-answer-redline{display:inline-block;margin-top:3px;border-radius:99px;padding:3px 7px;font-size:10px;font-weight:750}
+.personal-summary-empty{font-size:11px;color:#8794a5;margin:9px 0 2px}
+.personal-summary-privacy{font-size:10px;color:#8492a3;margin:13px 0 0}
+@media(max-width:700px){.personal-answer-summary{padding:13px}.personal-summary-stats{grid-template-columns:repeat(3,minmax(0,1fr));width:100%}.personal-summary-stats>div{padding:8px 5px}.personal-answer-list{grid-template-columns:1fr}}
 @media(max-width:700px){.topic-result-card{padding:13px}.topic-result-positions{grid-template-columns:1fr}.topic-result-summary{align-items:flex-start;flex-direction:column;gap:5px}}
 </style></head><body>
 <header class="site-header">
@@ -606,7 +645,7 @@ main>section[id]{scroll-margin-top:88px}
 <p class="small">Repères chronologiques issus du fil d’actualité ; ils ne constituent pas une explication causale des résultats.</p>
 <div id="pollEvents" class="poll-event-list"></div>
 </div><div id="candidatesGrid" class="person-grid"></div><div class="panel" style="margin-top:22px"><h2>Actualité récente</h2><p class="small">Articles publiés au cours des derniers jours. Les résumés sont descriptifs et renvoient à leur source.</p><div id="recentNews" class="news-grid"></div></div></section><section id="quiz" class="hidden"><div class="panel"><h2>Votre boussole citoyenne</h2><p>40 sujets répartis en 8 thèmes. Pour chaque question, choisissez une orientation précise, indiquez son importance et ajoutez une nuance si nécessaire. Les propositions sont propres au sujet : elles ne reposent pas sur une simple échelle générique.</p><div class="quiz-how"><span>1 · Votre position</span><span>2 · Son importance</span><span>3 · Votre nuance</span></div><div class="save-panel"><div class="save-panel-copy"><strong>Conservation de vos résultats</strong><p>Activée par défaut : vos réponses sont enregistrées localement sur cet appareil pour les retrouver lors de votre prochaine visite.</p><label class="save-toggle"><input id="saveConsent" type="checkbox" checked onchange="setAnswerPersistence(this.checked)"><span>Conserver automatiquement mes réponses sur cet appareil</span></label><div id="saveStatus" class="save-status" aria-live="polite">Conservation locale activée par défaut. Vos réponses ne quittent pas cet appareil.</div></div><div class="save-actions"><button type="button" class="secondary" id="exportAnswersBtn" data-ui-action="export-answers">Télécharger mes résultats</button><button type="button" class="secondary" data-ui-action="import">Importer un fichier</button><button type="button" class="text-action" data-ui-action="clear-answers">Désactiver et supprimer mes résultats locaux</button><input id="importAnswersFile" type="file" accept=".json,application/json" hidden onchange="importAnswersFile(this.files[0]);this.value=''"></div></div></div><div id="domainNav" class="domain-grid no-print"></div><div id="questionList"></div><div class="actions no-print"><button class="secondary" id="prevBtn" data-ui-action="previous-domain">← Précédent</button><button id="nextBtn" data-ui-action="next-domain">Suivant →</button></div></section>
-<section id="compare" class="hidden"><div class="panel"><h2>Comparer les positions</h2><p>Vos réponses sont reprises thème par thème et mises en regard des positions publiques uniquement lorsqu’elles sont documentées et sourcées. Les absences d’information sont signalées ; aucun score global, classement ou recommandation n’est calculé.</p><p><strong>Référentiel :</strong> <span id="loadedInfo">aucun</span></p></div><div id="matchResults" aria-live="polite"></div><div id="compareSelectionSummary" class="compare-selection-summary panel"><span id="compareSelectionText"></span><button type="button" id="clearCompareSelectionBtn" class="collection-btn" data-local-action="clear-compare" hidden>Effacer ma sélection</button></div><div id="comparisonResults"></div></section>
+<section id="compare" class="hidden"><div class="panel"><h2>Vos réponses et les positions publiques</h2><p>Retrouvez d’abord la synthèse fidèle de vos réponses, puis une confrontation sujet par sujet avec les positions publiques lorsqu’elles sont documentées et sourcées. Les informations absentes sont signalées.</p><p><strong>Référentiel :</strong> <span id="loadedInfo">aucun</span></p></div><div id="matchResults" aria-live="polite"></div><div id="compareSelectionSummary" class="compare-selection-summary panel"><span id="compareSelectionText"></span><button type="button" id="clearCompareSelectionBtn" class="collection-btn" data-local-action="clear-compare" hidden>Effacer ma sélection</button></div><div id="comparisonResults"></div></section>
 <section id="maps" class="hidden"><div class="panel"><h2>Deux lectures complémentaires</h2><p>La carte classique présente des repères gauche-droite et progressisme-conservatisme, établis à partir de positions publiques sourcées. La carte programmatique repose sur les propositions documentées sur les sujets du questionnaire. Les deux méthodes sont distinctes et ne constituent pas une mesure scientifique exhaustive.</p></div><div class="panel"><h3>Votre repère sur la carte classique</h3><p class="small">Ces quatre curseurs servent uniquement à situer vos propres repères généraux. Ils ne sont pas transmis et ne modifient pas vos réponses au questionnaire.</p><div class="calibration">
 <div><label>Économie : rôle de l’État</label><input id="classicX" type="range" min="-2" max="2" step="1" value="0"><div class="small">Intervention publique forte ← → Marché et initiative privée</div></div>
 <div><label>Société : normes et évolutions</label><input id="classicY" type="range" min="-2" max="2" step="1" value="0"><div class="small">Évolutions sociétales ← → Conservatisme</div></div>
@@ -893,60 +932,42 @@ function loadRef(o){reference=validateRef(o);renderHeroPortraits();document.getE
 async function loadRemoteReference(force=false){const status=document.getElementById("updateStatus");if(status)status.textContent="Récupération du dernier référentiel public…";try{const url=`./data/referentiel.json${force?"?t="+Date.now():""}`;const response=await fetch(url,{cache:force?"no-store":"default"});if(!response.ok)throw Error(`HTTP ${response.status}`);const data=await response.json();loadRef(data)}catch(e){if(status)status.textContent=reference?`Mise à jour impossible (${e.message}). Le dernier référentiel chargé reste affiché.`:`Référentiel indisponible (${e.message}). Les comparaisons seront disponibles dès la publication du premier JSON.`;renderComparison();renderMaps()}}
 function clearReference(){reference=null;renderHeroPortraits();document.getElementById("loadedInfo").textContent="aucun";document.getElementById("updateStatus").textContent="Référentiel retiré.";renderComparison();renderMaps()}
 function answerLabel(questionId,value){return (tailoredChoices[questionId]||choices).find(x=>x[0]===value)?.[1]||"Sans réponse"}
-function matchEvidenceWeight(position){
- const status=String(position?.evidence_status||"").toLowerCase().replace(/[\s-]+/g,"_");
- const factors={engagement_2027:1,proposition_parti:0.9,declaration:0.85,position_anterieure:0.55};
- return Object.prototype.hasOwnProperty.call(factors,status)?factors[status]:0;
-}
-function buildCandidateMatches(){
- const answered=questions.map(question=>{
-  const answer=answers[question.id];
-  if(!answer?.stance)return null;
-  const choice=(tailoredChoices[question.id]||choices).find(option=>option[0]===answer.stance);
-  if(!choice||!Number.isFinite(choice[2]))return null;
-  const importance=Math.max(1,Math.min(5,Number(answer.importance)||3));
-  return {question,userScore:choice[2],importance};
- }).filter(Boolean);
- const minimumTopics=Math.max(3,Math.min(5,Math.ceil(answered.length*0.25)));
- const candidates=(reference?.candidates||[]).map(candidate=>{
-  const positions=new Map((candidate.positions||[]).map(position=>[position.topic_id,position]));
-  let weightedTotal=0,totalWeight=0,matched=0;
-  answered.forEach(item=>{
-   const position=positions.get(item.question.id);
-   const candidateScore=position?.stance_score;
-   const evidenceWeight=matchEvidenceWeight(position);
-   if(!Number.isInteger(candidateScore)||candidateScore < -2||candidateScore > 2||!position?.source_url||!evidenceWeight)return;
-   const similarity=100*(1-Math.abs(item.userScore-candidateScore)/4);
-   const weight=item.importance*evidenceWeight;
-   weightedTotal+=similarity*weight;
-   totalWeight+=weight;
-   matched++;
-  });
-  return {candidate,score:totalWeight?Math.round(weightedTotal/totalWeight):null,matched,answered:answered.length,coverage:answered.length?matched/answered.length:0};
- }).filter(item=>item.score!==null&&item.matched>=minimumTopics);
- candidates.sort((a,b)=>b.score-a.score||b.matched-a.matched||a.candidate.name.localeCompare(b.candidate.name,"fr"));
- return {answered,minimumTopics,candidates,profilesWithScoredPositions:(reference?.candidates||[]).filter(candidate=>(candidate.positions||[]).some(position=>Number.isInteger(position.stance_score)&&position.stance_score>=-2&&position.stance_score<=2&&!!position.source_url&&!!matchEvidenceWeight(position))).length};
-}
-function matchRows(items){
- if(!items.length)return '<p class="match-data-note">Aucun profil ne remplit actuellement le seuil minimal de comparaison sur des positions sourcées.</p>';
- return items.map((item,index)=>{
-  const candidate=item.candidate,initials=esc((candidate.name||"?").split(/\s+/).slice(0,2).map(part=>part.charAt(0)).join("").toUpperCase());
-  const avatar=candidate.portrait_url?'<div class="match-avatar"><img loading="lazy" src="'+esc(candidate.portrait_url)+'" alt=""></div>':'<div class="match-avatar">'+initials+'</div>';
-  return '<div class="match-row"><span class="match-rank">'+(index+1)+'</span>'+avatar+'<div class="match-person"><strong>'+esc(candidate.name)+'</strong><small>'+esc(candidate.party||candidate.status_label||candidate.status||"Personnalité suivie")+'</small><div class="match-meter"><span style="width:'+item.score+'%"></span></div><div class="match-coverage">'+item.matched+' sujet(s) comparé(s) sur '+item.answered+' réponse(s) exploitables</div></div><strong class="match-percent">'+item.score+' %</strong></div>';
+function renderPersonalAnswerSummary(answered){
+ const redlines=answered.filter(question=>answers[question.id]?.redline);
+ const priorities=answered.filter(question=>(Number(answers[question.id]?.importance)||3)>=4)
+  .sort((a,b)=>(Number(answers[b.id]?.importance)||3)-(Number(answers[a.id]?.importance)||3));
+ const priorityHtml=priorities.length
+  ?'<ul class="personal-summary-priority-list">'+priorities.map(question=>'<li><span>Importance '+(Number(answers[question.id]?.importance)||3)+'/5</span><strong>'+esc(question.title)+'</strong><small>'+esc(question.domain)+'</small>'+(answers[question.id]?.redline?'<em>Ligne rouge</em>':"")+'</li>').join("")+'</ul>'
+  :'<p class="personal-summary-empty">Aucun sujet n’a été signalé avec une importance de 4 ou 5. Vous pouvez ajuster cette appréciation dans le questionnaire.</p>';
+ const themeHtml=domains.map(domain=>{
+  const themeQuestions=questions.filter(question=>question.domain_id===domain.id);
+  const themeAnswered=themeQuestions.filter(question=>answers[question.id]?.stance);
+  const themePriorities=themeAnswered.filter(question=>(Number(answers[question.id]?.importance)||3)>=4).length;
+  const themeRedlines=themeAnswered.filter(question=>answers[question.id]?.redline).length;
+  const entries=themeAnswered.map(question=>{
+   const answer=answers[question.id],importance=Number(answer.importance)||3;
+   return '<article class="personal-answer-item"><div class="personal-answer-title"><h4>'+esc(question.title)+'</h4><span>Importance '+importance+'/5</span></div><p class="personal-answer-question">'+esc(question.question)+'</p><p class="personal-answer-choice"><strong>Votre réponse :</strong> '+esc(answerLabel(question.id,answer.stance))+'</p>'+(answer.note?'<p class="personal-answer-note"><strong>Votre nuance :</strong> '+esc(answer.note)+'</p>':"")+(answer.redline?'<span class="personal-answer-redline">Ligne rouge déclarée</span>':"")+'</article>';
+  }).join("");
+  return '<section class="personal-summary-theme"><div class="personal-summary-theme-head"><div><h3>'+esc(domain.name)+'</h3><span>'+themeAnswered.length+' / '+themeQuestions.length+' sujets renseignés</span></div><div class="personal-summary-theme-counts">'+(themePriorities?'<span>'+themePriorities+' priorité(s)</span>':"")+(themeRedlines?'<span class="is-redline">'+themeRedlines+' ligne(s) rouge(s)</span>':"")+'</div></div>'+(entries?'<div class="personal-answer-list">'+entries+'</div>':'<p class="personal-summary-empty">Aucune réponse renseignée dans ce thème pour le moment.</p>')+'</section>';
  }).join("");
+ return '<section class="personal-answer-summary"><div class="personal-summary-top"><div><span class="eyebrow">SYNTHÈSE PERSONNELLE</span><h2>Ce que vous avez exprimé</h2><p>Cette synthèse reprend vos choix tels que vous les avez formulés. Elle ne leur attribue aucune étiquette politique et ne déduit pas d’intention de vote.</p></div><div class="personal-summary-stats"><div><strong>'+answered.length+'<small> / '+questions.length+'</small></strong><span>réponses renseignées</span></div><div><strong>'+priorities.length+'</strong><span>sujets importance 4 ou 5</span></div><div><strong>'+redlines.length+'</strong><span>lignes rouges déclarées</span></div></div></div><div class="personal-summary-priorities"><h3>Les sujets que vous avez vous-même jugés les plus importants</h3>'+priorityHtml+'</div><div class="personal-summary-themes"><div class="personal-summary-section-title"><h3>Vos réponses par thème</h3><span>'+domains.length+' thèmes · '+questions.length+' sujets</span></div>'+themeHtml+'</div><p class="personal-summary-privacy">Vos réponses sont lues directement dans cet appareil pour construire cette synthèse. Elles ne sont pas envoyées au serveur.</p></section>';
 }
 function renderTopicComparison(){
  const root=document.getElementById("matchResults");if(!root)return;
- if(!reference){root.innerHTML='<div class="topic-result-empty"><strong>Référentiel public en cours de chargement.</strong><p>Les positions publiques apparaîtront ici après leur vérification et leur intégration dans le référentiel.</p></div>';return;}
  const answered=questions.filter(question=>answers[question.id]?.stance);
+ const personalSummary=renderPersonalAnswerSummary(answered);
+ if(!reference){
+  root.innerHTML=personalSummary+'<div class="topic-result-empty"><strong>Comparaison des positions publiques indisponible pour le moment.</strong><p>Votre synthèse personnelle est disponible ci-dessus. Les positions des personnalités apparaîtront ici lorsqu’elles auront été intégrées avec leurs sources.</p></div>';
+  return;
+ }
  const allCandidates=reference.candidates||[];
  const documented=allCandidates.flatMap(candidate=>(candidate.positions||[])
   .filter(position=>position.topic_id&&position.stance&&position.source_url)
   .map(position=>({candidate,position})));
  const coveredTopics=new Set(documented.map(item=>item.position.topic_id));
- const header='<div class="topic-result-summary"><strong>Votre questionnaire</strong><span>'+answered.length+' sujet(s) renseigné(s) sur '+questions.length+'</span><span>'+coveredTopics.size+' thème(s) avec au moins une position publique sourcée dans le référentiel</span></div>';
+ const header='<div class="topic-result-summary"><strong>Positions publiques documentées</strong><span>'+documented.length+' position(s) avec source dans le référentiel</span><span>'+coveredTopics.size+' sujet(s) couverts sur '+questions.length+'</span></div>';
  if(!answered.length){
-  root.innerHTML=header+'<div class="topic-result-empty"><strong>Votre résultat apparaîtra au fil de vos réponses.</strong><p>Renseignez les questions qui vous intéressent : vos choix restent enregistrés localement sur cet appareil.</p></div>';
+  root.innerHTML=personalSummary+header+'<div class="topic-result-empty"><strong>Votre comparaison apparaîtra au fil de vos réponses.</strong><p>Renseignez les questions qui vous intéressent ; vos réponses restent enregistrées localement sur cet appareil.</p></div>';
   return;
  }
  const cards=answered.map(question=>{
@@ -962,10 +983,53 @@ function renderTopicComparison(){
   }).join("")+'</div>':'<p class="topic-result-missing">Aucune position suffisamment documentée et sourcée n’est encore intégrée pour ce sujet. Cela ne signifie pas que les personnalités n’ont pas de position : l’information n’est simplement pas disponible dans le référentiel consulté.</p>';
   return '<article class="topic-result-card"><div class="topic-result-heading"><div><span class="topic-result-domain">'+esc(question.domain)+'</span><h3>'+esc(question.title)+'</h3></div><div class="topic-result-tags"><span>Importance '+importance+'/5</span>'+redline+'</div></div><div class="topic-result-yours"><strong>Votre réponse</strong><p>'+esc(answerLabel(question.id,answer.stance))+'</p>'+(answer.note?'<small>Votre nuance : '+esc(answer.note)+'</small>':"")+'</div><div class="topic-result-public"><strong>Positions publiques documentées</strong><span class="topic-result-count">'+positions.length+' profil(s) avec source</span>'+positionHtml+'</div></article>';
  }).join("");
- root.innerHTML=header+'<div class="topic-result-intro">Voici le résultat de votre questionnaire, présenté par sujet. Les positions des personnalités ne sont affichées que lorsqu’une source publique est disponible. Aucune note globale, aucun classement et aucune recommandation ne sont calculés.</div><div class="topic-result-list">'+cards+'</div>';
+ root.innerHTML=personalSummary+header+'<div class="topic-result-intro">La suite confronte chaque réponse aux positions publiques disponibles, thème par thème. Les informations manquantes sont explicitement signalées. Aucun score de proximité ni classement de personnalités n’est calculé.</div><div class="topic-result-list">'+cards+'</div>';
 }
-function renderComparison(){const root=document.getElementById("comparisonResults");if(!root)return;renderTopicComparison();if(!reference){root.innerHTML='<div class="panel">Aucun référentiel chargé. Importez le JSON de la veille pour comparer vos réponses aux positions publiques.</div>';return}const selectedIds=readLocalCollections().compare;const comparisonList=selectedIds.length?reference.candidates.filter(c=>selectedIds.includes(c.id)):reference.candidates;const selectionSummary=document.getElementById("compareSelectionText");if(selectionSummary)selectionSummary.textContent=selectedIds.length?selectedIds.length+" profil(s) sélectionné(s) pour la comparaison.":"Tous les profils sont affichés. Utilisez le bouton Comparer sur une fiche pour choisir une sélection.";const clearSelection=document.getElementById("clearCompareSelectionBtn");if(clearSelection)clearSelection.hidden=!selectedIds.length;let out="";comparisonList.forEach(c=>{const initials=esc((c.name||"?").split(" ").map(x=>x[0]).slice(0,2).join("").toUpperCase());const photo=c.portrait_url?'<div class="comparison-avatar"><img loading="lazy" src="'+esc(c.portrait_url)+'" alt="Portrait de '+esc(c.name)+'"></div>':'<div class="comparison-avatar comparison-avatar-placeholder">'+initials+'</div>';out+=`<article class="candidate comparison-candidate"><div class="comparison-candidate-head">${photo}<div><h3>${esc(c.name)}</h3><span class="badge">${esc(c.status||"statut non précisé")}</span> ${c.party?`<span class="badge">${esc(c.party)}</span>`:""}</div></div>`;const map=new Map((c.positions||[]).map(p=>[p.topic_id,p]));questions.forEach(q=>{const p=map.get(q.id),a=answers[q.id];if(!p&&!a?.stance)return;out+=`<div class="position"><strong>${esc(q.title)}</strong><p><strong>Votre réponse :</strong> ${a?.stance?esc(answerLabel(q.id,a.stance)):"Non renseignée"}${a?.importance?` · importance ${a.importance}/5`:""}${a?.redline?" · Ligne rouge":""}</p>`;if(p){out+=`<p><strong>Position documentée :</strong> ${esc(p.stance)}</p><span class="badge">${esc(p.evidence_status||"statut non précisé")}</span> <span class="badge">Précision : ${esc(p.precision||"non précisée")}</span><p class="small">${esc(p.source_title||"Source non précisée")} · ${esc(p.source_date||"date non précisée")} · ${p.source_url?`<a href="${esc(p.source_url)}" target="_blank" rel="noopener">Consulter la source</a>`:"lien non fourni"}</p>`}else out+='<p class="small">Aucune position suffisamment documentée dans le référentiel importé.</p>';if(a?.note)out+=`<p class="small">Votre nuance : ${esc(a.note)}</p>`;out+="</div>"});out+="</article>"});root.innerHTML=out||'<div class="panel">Aucune réponse renseignée.</div>'}
-
+function renderComparison(){
+ const root=document.getElementById("comparisonResults");if(!root)return;
+ renderTopicComparison();
+ if(!reference){
+  root.innerHTML='<div class="panel">Aucun référentiel public chargé. Votre synthèse personnelle reste visible au-dessus ; les comparaisons seront ajoutées à mesure que les positions publiques sourcées seront intégrées.</div>';
+  return;
+ }
+ const selectedIds=readLocalCollections().compare;
+ const withPositions=(reference.candidates||[]).filter(candidate=>(candidate.positions||[]).some(position=>position.topic_id&&position.stance&&position.source_url));
+ const comparisonList=(selectedIds.length?withPositions.filter(candidate=>selectedIds.includes(candidate.id)):withPositions)
+  .slice().sort((a,b)=>a.name.localeCompare(b.name,"fr"));
+ const selectionSummary=document.getElementById("compareSelectionText");
+ if(selectionSummary)selectionSummary.textContent=selectedIds.length
+  ?comparisonList.length+" profil(s) sélectionné(s) avec au moins une position sourcée."
+  :withPositions.length+" personnalité(s) avec au moins une position publique sourcée dans le référentiel.";
+ const clearSelection=document.getElementById("clearCompareSelectionBtn");if(clearSelection)clearSelection.hidden=!selectedIds.length;
+ if(!withPositions.length){
+  root.innerHTML='<div class="panel"><h3>Les comparaisons publiques sont encore à documenter</h3><p>Le référentiel chargé ne contient actuellement aucune position de programme reliée à une source pour les sujets du questionnaire. Les fiches de personnalités restent consultables dans l’onglet « Personnalités », et votre synthèse personnelle figure au-dessus.</p></div>';
+  return;
+ }
+ if(selectedIds.length&&!comparisonList.length){
+  root.innerHTML='<div class="panel">Aucune des personnalités sélectionnées ne dispose actuellement d’une position de programme sourcée dans le référentiel.</div>';
+  return;
+ }
+ let out="";
+ comparisonList.forEach(candidate=>{
+  const initials=esc((candidate.name||"?").split(" ").map(part=>part[0]).slice(0,2).join("").toUpperCase());
+  const photo=candidate.portrait_url?'<div class="comparison-avatar"><img loading="lazy" src="'+esc(candidate.portrait_url)+'" alt="Portrait de '+esc(candidate.name)+'"></div>':'<div class="comparison-avatar comparison-avatar-placeholder">'+initials+'</div>';
+  out+='<article class="candidate comparison-candidate"><div class="comparison-candidate-head">'+photo+'<div><h3>'+esc(candidate.name)+'</h3><span class="badge">'+esc(candidate.status||"statut non précisé")+'</span> '+(candidate.party?'<span class="badge">'+esc(candidate.party)+'</span>':"")+'</div></div>';
+  const positionMap=new Map((candidate.positions||[]).map(position=>[position.topic_id,position]));
+  questions.filter(question=>answers[question.id]?.stance).forEach(question=>{
+   const position=positionMap.get(question.id),answer=answers[question.id];
+   out+='<div class="position"><strong>'+esc(question.title)+'</strong><p><strong>Votre réponse :</strong> '+esc(answerLabel(question.id,answer.stance))+' · importance '+(Number(answer.importance)||3)+'/5'+(answer.redline?' · Ligne rouge déclarée':'')+'</p>';
+   if(position?.stance&&position?.source_url){
+    out+='<p><strong>Position publique documentée :</strong> '+esc(position.stance)+'</p><span class="badge">'+esc(position.evidence_status||"statut non précisé")+'</span> <span class="badge">Précision : '+esc(position.precision||"non précisée")+'</span><p class="small">'+esc(position.source_title||"Source non précisée")+' · '+esc(position.source_date||"date non précisée")+' · <a href="'+esc(position.source_url)+'" target="_blank" rel="noopener">Consulter la source</a></p>';
+   }else{
+    out+='<p class="small">Aucune position suffisamment documentée et sourcée n’est intégrée pour ce sujet.</p>';
+   }
+   if(answer.note)out+='<p class="small">Votre nuance : '+esc(answer.note)+'</p>';
+   out+='</div>';
+  });
+  out+='</article>';
+ });
+ root.innerHTML=out||'<div class="panel">Aucune réponse renseignée.</div>';
+}
 function renderHeroPortraits(){
  const host=document.getElementById("heroPortraits");
  if(!host)return;
