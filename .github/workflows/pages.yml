@@ -37,6 +37,8 @@ jobs:
           }
           console.log("Validated " + data.candidates.length + " candidate profiles and " + data.news.length + " news entries.");
           NODE
+      - name: Validate news feed
+        run: node scripts/check-news.mjs
       - name: Configure Pages
         uses: actions/configure-pages@v5
       - name: Upload site

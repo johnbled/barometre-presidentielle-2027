@@ -19,6 +19,10 @@ Les réponses du questionnaire sont conservées par défaut dans le stockage loc
 
 Publier un nouveau `data/referentiel.json` met automatiquement à jour les comparaisons à l'ouverture du site. Une veille quotidienne peut préparer le référentiel ; sa publication doit être assurée par un processus authentifié disposant des droits d'écriture sur ce dépôt. Aucun jeton GitHub ni donnée privée n'est stocké dans le site.
 
+## Fil d'actualité
+
+L'onglet « Actualité » charge `data/actualites.json` : chaque entrée résume un article de presse identifié, renvoie vers lui et peut être filtrée par personnalité, thème, type et période. Les entrées sont reliées aux sujets du questionnaire (`topic_ids`). Format, règles éditoriales et routine de mise à jour : [docs/ACTUALITES.md](docs/ACTUALITES.md). Vérification : `node scripts/check-news.mjs`.
+
 ## Classement par accord avec vos réponses
 
 L'onglet « Comparer » classe les personnalités selon leur score d'accord avec les réponses du questionnaire. Le calcul est fait dans le navigateur ; les réponses ne sont pas transmises.

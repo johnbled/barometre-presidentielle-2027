@@ -1,0 +1,318 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-05",
+  "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
+  "editorial_rules": [
+    "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
+    "Résumé factuel en 2 à 4 phrases, au conditionnel ou au discours rapporté pour les annonces ; aucune opinion ajoutée.",
+    "candidate_ids et topic_ids reprennent uniquement les identifiants du référentiel et du questionnaire.",
+    "Une proposition rapportée n'est pas une position du comparateur : elle n'entre dans le score qu'après ajout sourcé dans data/referentiel.json.",
+    "Les statuts de candidature incertains sont signalés comme tels."
+  ],
+  "categories": {
+    "candidatures": "Candidatures",
+    "programmes": "Programmes",
+    "propositions": "Propositions",
+    "alliances": "Alliances et primaires",
+    "campagne": "Vie de campagne"
+  },
+  "items": [
+    {
+      "id": "2026-12-05-jean-luc-mlenchon-et-raphal-glucksmann-tiennent-de",
+      "date": "2026-12-05",
+      "category": "campagne",
+      "title": "Jean-Luc Mélenchon et Raphaël Glucksmann tiennent des rassemblements concurrents à gauche",
+      "summary": "Le Monde décrit les réunions prévues les 5 et 6 décembre au Havre, à Paris et à Avion. Pour Glucksmann, l'équipe met notamment en avant une proposition de hausse du salaire net par baisse de la CSG compensée par une taxation accrue des héritages. Il s'agit d'une proposition rapportée, pas d'un programme complet.",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "raphael-glucksmann",
+        "fabien-roussel",
+        "karim-bouamrane"
+      ],
+      "topic_ids": [
+        "salaires",
+        "impots_menages"
+      ],
+      "source_title": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "2026-12-04-les-positions-de-marine-le-pen-et-jean-luc-mlencho",
+      "date": "2026-12-04",
+      "category": "propositions",
+      "title": "Les positions de Marine Le Pen et Jean-Luc Mélenchon sur l'OTAN précisées",
+      "summary": "Marine Le Pen dit souhaiter quitter le commandement militaire intégré de l'OTAN après la fin de la guerre en Ukraine, tout en restant dans l'Alliance. Jean-Luc Mélenchon maintient un objectif de retrait par étapes, avec une sortie immédiate du commandement intégré. Ce sont deux propositions distinctes, rapportées à partir de déclarations récentes.",
+      "candidate_ids": [
+        "marine-le-pen",
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [
+        "otan",
+        "defense"
+      ],
+      "source_title": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/04/presidentielle-2027-les-declarations-sur-l-otan-de-marine-le-pen-et-de-jean-luc-melenchon-inquietent-les-allies-de-la-france_6818202_3210.html",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "2026-12-04-droite-et-au-centre-les-discussions-sur-une-candi",
+      "date": "2026-12-04",
+      "category": "alliances",
+      "title": "À droite et au centre, les discussions sur une candidature commune restent ouvertes",
+      "summary": "Un article du 4 décembre décrit les échanges et divergences entre responsables de la droite et du centre autour d'une éventuelle candidature commune. Il faut distinguer ces discussions de la désignation effective d'un candidat ; Édouard Philippe avait décliné l'invitation à la primaire évoquée.",
+      "candidate_ids": [
+        "gabriel-attal",
+        "david-lisnard",
+        "edouard-philippe",
+        "bruno-retailleau",
+        "xavier-bertrand",
+        "eric-zemmour"
+      ],
+      "topic_ids": [],
+      "source_title": "Fréquence Protestante",
+      "url": "https://frequenceprotestante.com/deux-salles-deux-ambiances-debut-dalliance-a-gauche-et-dialogue-de-sourds-a-droite/",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "2026-12-03-karim-bouamrane-retire-sa-candidature-et-soutient",
+      "date": "2026-12-03",
+      "category": "candidatures",
+      "title": "Karim Bouamrane retire sa candidature et soutient Raphaël Glucksmann",
+      "summary": "Le maire de Saint-Ouen a annoncé le 3 décembre sur BFMTV qu’il se retirait de la course à l’Élysée au profit de Raphaël Glucksmann. Il a également appelé François Hollande, Bernard Cazeneuve et Christiane Taubira à rejoindre cette campagne.",
+      "candidate_ids": [
+        "karim-bouamrane",
+        "raphael-glucksmann",
+        "francois-hollande",
+        "bernard-cazeneuve"
+      ],
+      "topic_ids": [],
+      "source_title": "LCP — Assemblée nationale",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "2026-12-02-gabriel-attal-prsente-un-livret-de-74-engagements",
+      "date": "2026-12-02",
+      "category": "programmes",
+      "title": "Gabriel Attal présente un livret de 74 engagements",
+      "summary": "Le 2 décembre, Gabriel Attal a présenté un livret programmatique de 70 pages intitulé « Prenons un temps d'avance », comprenant 74 engagements. Le suivi des propositions le classe comme projet évolutif plutôt que programme définitif.",
+      "candidate_ids": [
+        "gabriel-attal"
+      ],
+      "topic_ids": [],
+      "source_title": "LCP — Assemblée nationale",
+      "url": "https://www.lcp.fr/actualites/presidentielle-2027-gabriel-attal-devoile-74-engagements-pour-la-france",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "2026-12-01-dner-autour-de-grard-larcher-les-divergences-demeu",
+      "date": "2026-12-01",
+      "category": "alliances",
+      "title": "Dîner autour de Gérard Larcher : les divergences demeurent entre les candidats de droite et du centre",
+      "summary": "Le 30 novembre, Gérard Larcher a réuni Bruno Retailleau, David Lisnard, Gabriel Attal et Édouard Philippe pour tenter de définir une méthode de départage et une candidature commune. Les divergences sur la méthode et les débats préalables demeurent, selon les comptes rendus publiés le 1er décembre.",
+      "candidate_ids": [
+        "bruno-retailleau",
+        "david-lisnard",
+        "gabriel-attal",
+        "edouard-philippe"
+      ],
+      "topic_ids": [],
+      "source_title": "Le Figaro",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-les-candidats-du-centre-et-de-la-droite-autour-de-gerard-larcher-pour-sortir-de-l-impasse-20261130",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "2026-12-01-bruno-le-maire-annonce-qu-il-ne-sera-pas-candidat",
+      "date": "2026-12-01",
+      "category": "candidatures",
+      "title": "Bruno Le Maire annonce qu'il ne sera pas candidat en 2027",
+      "summary": "L'ancien ministre de l'Économie annonce qu'il ne sera pas candidat, tout en indiquant continuer à défendre un projet. Ses 50 propositions de novembre ne doivent donc pas être présentées comme un programme de candidature.",
+      "candidate_ids": [
+        "bruno-le-maire"
+      ],
+      "topic_ids": [],
+      "source_title": "Le Monde",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/bruno-le-maire-annonce-ne-pas-etre-candidat-a-l-election_6817163_6205049.html",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "2026-11-30-accord-de-coalition-annonc-entre-les-cologistes-et",
+      "date": "2026-11-30",
+      "category": "alliances",
+      "title": "Accord de coalition annoncé entre les Écologistes et La France insoumise",
+      "summary": "Le 30 novembre, Marine Tondelier et Jean-Luc Mélenchon ont annoncé un accord de coalition gouvernementale. La consultation des adhérents écologistes est prévue le 13 décembre ; TF1 précise que le retrait formel de Tondelier dépend du résultat de ce vote. D’autres bases de suivi la classent déjà retirée : son statut est donc à confirmer.",
+      "candidate_ids": [
+        "marine-tondelier",
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [],
+      "source_title": "TF1 Info",
+      "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-marine-tondelier-et-jean-luc-melenchon-d-accord-pour-une-coalition-gouvernementale-2479081.html",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "2026-11-30-teddy-riner-confront-plusieurs-dparts-dans-son-qui",
+      "date": "2026-11-30",
+      "category": "campagne",
+      "title": "Teddy Riner confronté à plusieurs départs dans son équipe de campagne",
+      "summary": "TF1-LCI rapporte le 30 novembre les départs de Cédric Viot, chargé de la recherche des parrainages, et de Sophie Baumont, responsable des relations presse, après le départ de la directrice de communication.",
+      "candidate_ids": [
+        "teddy-riner"
+      ],
+      "topic_ids": [],
+      "source_title": "TF1 Info",
+      "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-des-desaccords-profonds-sur-la-strategie-de-campagne-teddy-riner-confronte-a-plusieurs-demissions-au-sein-de-son-equipe-2479020.html",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "2026-11-27-marine-le-pen-dtaille-ses-promesses-pour-les-outre",
+      "date": "2026-11-27",
+      "category": "propositions",
+      "title": "Marine Le Pen détaille ses promesses pour les outre-mer",
+      "summary": "Marine Le Pen propose une loi de programmation de douze ans pour les outre-mer, visant l'autonomie économique et l'autosuffisance alimentaire et énergétique, ainsi qu'un « bouclier tarifaire » offrant un aller-retour annuel à prix plafonné vers l'Hexagone. Jordan Bardella annonce une hausse de 10 % de l'effort de l'État (environ 3 milliards d'euros sur le quinquennat). Pour la Guyane et Mayotte, elle évoque la suppression du droit du sol. Le texte complet de la loi n'était pas encore publié.",
+      "candidate_ids": [
+        "marine-le-pen",
+        "jordan-bardella"
+      ],
+      "topic_ids": [
+        "outremer",
+        "immigration",
+        "sante"
+      ],
+      "source_title": "LCP — Assemblée nationale",
+      "url": "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "2026-11-20-dominique-de-villepin-se-dclare-candidat-et-publie",
+      "date": "2026-11-20",
+      "category": "programmes",
+      "title": "Dominique de Villepin se déclare candidat et publie 258 propositions",
+      "summary": "Le programme s'ouvre sur une loi organique fixant une trajectoire de réduction du déficit sous 3 % du PIB d'ici 2031. Sur les retraites et l'immigration, il propose une méthode (conférences d'experts, convention citoyenne, débat parlementaire, puis référendum pour les retraites en avril 2028) plutôt qu'une réforme arrêtée. Il défend aussi le vote à 16 ans, la reconnaissance du vote blanc et des référendums réguliers.",
+      "candidate_ids": [
+        "dominique-de-villepin"
+      ],
+      "topic_ids": [
+        "dette",
+        "retraites",
+        "immigration",
+        "referendum",
+        "constitution"
+      ],
+      "source_title": "LCP — Assemblée nationale",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "2026-11-18-douard-philippe-prsente-le-premier-volume-de-son-p",
+      "date": "2026-11-18",
+      "category": "programmes",
+      "title": "Édouard Philippe présente le premier volume de son programme (142 propositions)",
+      "summary": "Édouard Philippe promet des « réformes radicales » : peines planchers, 30 000 places de prison supplémentaires, division par deux de l'immigration avec un moratoire sur le regroupement familial, déficit sous 2,5 % du PIB en 2032, hausse de 20 % du salaire des enseignants sur cinq ans et sélection à l'université. Un second volume est annoncé pour début 2027. Il refuse toujours une primaire commune.",
+      "candidate_ids": [
+        "edouard-philippe"
+      ],
+      "topic_ids": [
+        "securite",
+        "justice",
+        "immigration",
+        "dette",
+        "ecole",
+        "enseignement_superieur"
+      ],
+      "source_title": "LCP — Assemblée nationale",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "2026-11-18-les-quipes-d-attal-retailleau-et-lisnard-travaille",
+      "date": "2026-11-18",
+      "category": "alliances",
+      "title": "Les équipes d'Attal, Retailleau et Lisnard travaillent à une primaire ouverte",
+      "summary": "Le 17 novembre, les équipes de campagne de Gabriel Attal, Bruno Retailleau et David Lisnard se sont réunies pour préparer une primaire ouverte de la droite et du centre, avec une date possible fin janvier. Une nouvelle réunion devait fixer les règles, les parrainages et les débats télévisés. Édouard Philippe reste invité mais répète qu'il n'y participera pas.",
+      "candidate_ids": [
+        "gabriel-attal",
+        "bruno-retailleau",
+        "david-lisnard",
+        "edouard-philippe"
+      ],
+      "topic_ids": [],
+      "source_title": "LCP — Assemblée nationale",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-entre-gabriel-attal-bruno-retailleau-et-david-lisnard-une-primaire",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "2026-11-17-marine-le-pen-veut-engager-sa-rforme-des-retraites",
+      "date": "2026-11-17",
+      "category": "propositions",
+      "title": "Marine Le Pen veut engager sa réforme des retraites dès son arrivée au pouvoir",
+      "summary": "Marine Le Pen indique que sa réforme, qui ramènerait l'âge légal à 62 ans voire 60 ans selon les carrières, abrogerait la réforme Borne à partir du 1er janvier 2028. Le financement présenté par Jordan Bardella comprend notamment une décote portée à 2,5 % par trimestre manquant (dans la limite de 50 %) et un pilier obligatoire par capitalisation. Elle privilégie la voie parlementaire sans exclure un référendum.",
+      "candidate_ids": [
+        "marine-le-pen",
+        "jordan-bardella"
+      ],
+      "topic_ids": [
+        "retraites"
+      ],
+      "source_title": "Sud Radio (AFP)",
+      "url": "https://www.sudradio.fr/societe/le-pen-affirme-que-sa-reforme-des-retraites-sera-engagee-des-son-arrivee-au-pouvoir-et-sera-appliquee-au-1er-janvier-2028",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "2026-11-12-bruno-retailleau-propose-une-primaire-de-la-droite",
+      "date": "2026-11-12",
+      "category": "alliances",
+      "title": "Bruno Retailleau propose une primaire de la droite et du centre les 31 janvier et 7 février",
+      "summary": "Dans un courrier à Édouard Philippe, Gabriel Attal et David Lisnard, le président des Républicains propose une primaire en deux tours fin janvier et début février 2027, afin d'éviter selon lui un duel entre le Rassemblement national et La France insoumise. Le porte-parole d'Édouard Philippe a répondu qu'il n'y participerait pas.",
+      "candidate_ids": [
+        "bruno-retailleau",
+        "edouard-philippe",
+        "gabriel-attal",
+        "david-lisnard"
+      ],
+      "topic_ids": [],
+      "source_title": "LCP — Assemblée nationale",
+      "url": "https://lcp.fr/actualites/presidentielle-bruno-retailleau-propose-une-primaire-les-31-janvier-et-7-fevrier-445008",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "2026-11-10-ric-zemmour-annonce-sa-candidature-la-prsidentiell",
+      "date": "2026-11-10",
+      "category": "candidatures",
+      "title": "Éric Zemmour annonce sa candidature à la présidentielle",
+      "summary": "Sur TF1, le président de Reconquête annonce sa deuxième candidature après 2022 (7 % au premier tour). Il promet de réduire la population immigrée de deux millions de personnes d'ici la fin du mandat, notamment en expulsant les étrangers au chômage depuis plus de six mois. Le premier tour est prévu le 18 avril 2027 ; les 500 parrainages doivent parvenir au Conseil constitutionnel avant le 18 mars.",
+      "candidate_ids": [
+        "eric-zemmour"
+      ],
+      "topic_ids": [
+        "immigration"
+      ],
+      "source_title": "Euronews",
+      "url": "https://fr.euronews.com/2026/11/10/eric-zemmour-annonce-sa-candidature-a-la-presidentielle",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "id": "2026-11-06-jean-luc-mlenchon-publie-la-nouvelle-version-de-l",
+      "date": "2026-11-06",
+      "category": "programmes",
+      "title": "Jean-Luc Mélenchon publie la nouvelle version de « L'Avenir en commun »",
+      "summary": "Le programme de La France insoumise compte 1 069 mesures, dont 238 nouvelles, et s'ouvre désormais sur l'écologie (−65 % d'émissions d'ici 2033). Il reprend le SMIC à 1 700 € net, la retraite à 60 ans après 40 annuités, l'ISF climatique et l'impôt à 14 tranches, la VIe République par référendum et la sortie du commandement intégré de l'OTAN. Nouveautés : conscription citoyenne écologique et autorité d'autorisation des IA « à haut risque ».",
+      "candidate_ids": [
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [
+        "climat",
+        "salaires",
+        "retraites",
+        "impots_menages",
+        "constitution",
+        "otan",
+        "numerique"
+      ],
+      "source_title": "LCP — Assemblée nationale",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+      "checked_at": "2026-12-05"
+    }
+  ]
+}
