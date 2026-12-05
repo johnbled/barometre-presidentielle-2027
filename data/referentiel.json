@@ -5769,7 +5769,7 @@
             "period": "Président du parti de 2015 à 2017 selon les biographies publiques"
           }
         ],
-        "current_role": "Président du conseil régional des Hauts-de-France ; personnalité pressentie dans le répertoire, sans déclaration de candidature établie par les sources citées.",
+        "current_role": "Président du conseil régional des Hauts-de-France ; son statut de candidature diverge selon les sources secondaires : le référentiel interne le maintient pressenti, tandis que le jeu de données Hémicycle au 3 décembre 2026 le classe comme candidature déclarée sur la base d’une confirmation rapportée au 26 août 2026.",
         "sources": [
           {
             "title": "Xavier Bertrand — parcours et fonctions",
@@ -5784,10 +5784,17 @@
             "publisher": "PoliTrust — source secondaire",
             "publication_date": null,
             "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Hémicycle — jeu de données des candidatures au 3 décembre 2026",
+            "url": "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-partis-et-sources",
+            "publisher": "Hémicycle / data.gouv.fr",
+            "publication_date": "2026-12-03",
+            "checked_at": "2026-12-05"
           }
         ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Les principales étapes du parcours sont documentées par une biographie professionnelle et une source secondaire. Les mandats parlementaires successifs, les dates exactes et les responsabilités partisanes récentes doivent être revérifiés dans les sources institutionnelles."
+        "coverage_note": "Les principales étapes du parcours sont documentées par une biographie professionnelle et une source secondaire. Le statut de candidature doit être rapproché de la déclaration originale : le jeu de données Hémicycle du 3 décembre 2026 le classe comme déclaré, tandis que le référentiel interne le conserve pressenti."
       },
       "programme_history": []
     },
@@ -6528,8 +6535,8 @@
       },
       "presentation": {
         "summary": "Matthieu Pigasse est banquier d’affaires et entrepreneur dans les médias et le divertissement. Après des fonctions au ministère de l’Économie et des Finances, il a travaillé plus de quinze ans chez Lazard, où il a dirigé des activités de fusions-acquisitions et de conseil aux gouvernements. Il est aujourd’hui associé chez Centerview Partners à Paris et dirige le groupe Combat, qui rassemble notamment des activités de médias et de festivals.",
-        "birth_year": 1968,
-        "birth_place": "Clichy (Hauts-de-Seine), selon des sources biographiques secondaires",
+        "birth_year": null,
+        "birth_place": null,
         "education": [
           "Sciences Po Paris",
           "École nationale d’administration (ENA)"
@@ -6593,7 +6600,7 @@
           }
         ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Les fonctions professionnelles et la formation sont documentées par Centerview Partners et le document réglementaire de TERACT. La date et le lieu de naissance proviennent de sources biographiques secondaires. Son statut est « pressenti » dans le répertoire, sans déclaration de candidature établie par les sources consultées."
+        "coverage_note": "Les fonctions professionnelles et la formation sont documentées par Centerview Partners et le document réglementaire de TERACT. La date et le lieu de naissance ne sont pas repris faute de source institutionnelle ou professionnelle suffisamment probante. Son statut est « pressenti » dans le répertoire, sans déclaration de candidature établie par les sources consultées."
       },
       "programme_history": []
     },
@@ -7522,7 +7529,7 @@
             "period": "Se présente comme président du parti sur sa biographie personnelle ; articulation avec le Parti radical à éclaircir"
           }
         ],
-        "current_role": "Courtier d’assurances et entrepreneur ; président de la fédération du Parti radical de la Drôme selon la presse locale ; candidat annoncé par son site pour 2027.",
+        "current_role": "Courtier d’assurances et entrepreneur ; son site personnel continue d’afficher une intention de candidature, tandis que PresiTracker le classe comme candidature retirée au 23 octobre 2026. La divergence reste à vérifier auprès de l’intéressé ou d’une source d’actualité récente.",
         "sources": [
           {
             "title": "Pierre Couchon — biographie personnelle",
@@ -7544,10 +7551,17 @@
             "publisher": "Le Dauphiné Libéré",
             "publication_date": "2025-09-25",
             "checked_at": "2026-12-05"
+          },
+          {
+            "title": "PresiTracker2027 — statut et date de retrait",
+            "url": "https://presitracker2027.fr/candidats",
+            "publisher": "PresiTracker2027 — source secondaire",
+            "publication_date": "2026-10-23",
+            "checked_at": "2026-12-05"
           }
         ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Les diplômes et fonctions entrepreneuriales sont auto-déclarés sur son site. L’élection à la tête de la fédération du Parti radical est rapportée par Le Dauphiné Libéré. L'articulation entre les structures politiques revendiquées est à clarifier."
+        "coverage_note": "Les diplômes et fonctions entrepreneuriales sont auto-déclarés sur son site. L’élection à la tête de la fédération du Parti radical est rapportée par Le Dauphiné Libéré. Son site continue d’afficher sa candidature, alors que le suivi PresiTracker la classe retirée le 23 octobre 2026 : statut contradictoire à réconcilier."
       },
       "programme_history": []
     },
@@ -8445,7 +8459,7 @@
             "period": "Candidature interne retirée ou non retenue à l’issue du vote du 5 au 8 décembre 2025 ; suivi 2027 ultérieur indique retrait le 8 décembre 2025"
           }
         ],
-        "current_role": "Enseignant-chercheur en physique et conseiller municipal de La Garenne-Colombes, selon la presse et les sources secondaires.",
+        "current_role": "Enseignant-chercheur en physique et conseiller municipal de La Garenne-Colombes ; sa candidature à la désignation interne des Écologistes pour la primaire a pris fin en décembre 2025. Les sources consultées ne montrent pas de candidature présidentielle personnelle déclarée pour 2027.",
         "sources": [
           {
             "title": "Waleed Mouhali — portrait et parcours",
@@ -8470,7 +8484,7 @@
           }
         ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Le parcours universitaire et le mandat municipal sont rapportés par Le Parisien. L'annonce de la candidature interne et son périmètre proviennent du parti ; le statut ultérieur de retrait est celui de PresiTracker. L’année de naissance est déduite de l’âge de 45 ans rapporté en octobre 2025 et n’est donc pas renseignée comme fait vérifié."
+        "coverage_note": "Le parcours universitaire et le mandat municipal sont rapportés par Le Parisien. L'annonce de la candidature interne et son périmètre proviennent du parti ; PresiTracker indique son retrait le 8 décembre 2025. Ce retrait porte sur la désignation interne des Écologistes, pas sur une candidature présidentielle indépendante."
       },
       "programme_history": []
     },
@@ -8559,10 +8573,10 @@
             "checked_at": "2026-12-05"
           },
           {
-            "title": "Philippe Poutou — parcours et campagnes présidentielles",
-            "url": "https://www.france24.com/fr/france/20220401-philippe-poutou-candidat-npa-à-l-élection-présidentielle-2022",
-            "publisher": "France 24",
-            "publication_date": "2022-04-01",
+            "title": "Philippe Poutou — biographie et parcours politique",
+            "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2022-philippe-poutou-candidat-20211014",
+            "publisher": "Le Figaro",
+            "publication_date": "2021-10-14",
             "checked_at": "2026-12-05"
           }
         ],
@@ -9386,6 +9400,11 @@
         "https://presitracker2027.fr/candidats",
         "https://sourcecivique.fr/candidats/"
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "category": "verification_biographique",
+      "summary": "Précisions de couverture sur Matthieu Pigasse (naissance non conservée faute de source probante), Xavier Bertrand (divergence de statut déclaré/pressenti), Pierre Couchon (site de candidature vs retrait recensé), Waleed Mouhali (retrait de primaire interne) et ajout d'une source de presse à la fiche de Philippe Poutou."
     }
   ],
   "unknown_topics": [
