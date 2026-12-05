@@ -18,6 +18,28 @@
   },
   "items": [
     {
+      "id": "2026-12-01-comparatif-des-propositions-sur-les-retraites",
+      "date": "2026-12-01",
+      "category": "propositions",
+      "title": "Retraites : sept projets, des âges de départ et des financements très différents",
+      "summary": "Les Décodeurs du Monde mettent en regard les orientations de Gabriel Attal, Raphaël Glucksmann, Marine Le Pen, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe et Bruno Retailleau. Les écarts portent notamment sur l’âge de départ, la durée de cotisation, la prise en compte de la pénibilité et la place éventuelle de la capitalisation. Plusieurs modalités restent à préciser par les équipes concernées.",
+      "candidate_ids": [
+        "gabriel-attal",
+        "raphael-glucksmann",
+        "marine-le-pen",
+        "david-lisnard",
+        "jean-luc-melenchon",
+        "edouard-philippe",
+        "bruno-retailleau"
+      ],
+      "topic_ids": [
+        "retraites"
+      ],
+      "source_title": "Le Monde — Les Décodeurs",
+      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/reforme-des-retraites-que-proposent-les-candidats-a-la-presidentielle-de-2027_6816946_4355770.html",
+      "checked_at": "2026-12-05"
+    },
+    {
       "id": "2026-12-05-jean-luc-mlenchon-et-raphal-glucksmann-tiennent-de",
       "date": "2026-12-05",
       "category": "campagne",
