@@ -608,7 +608,162 @@ main>section[id]{scroll-margin-top:88px}
 .programme-tracker-link{font-size:11px;font-weight:850;color:#28785c;text-decoration:none}
 .programme-tracker-link:hover{text-decoration:underline}
 @media(max-width:700px){.programme-tracker-panel{padding:15px}.programme-tracker-heading{flex-direction:column}.programme-tracker-note{align-self:flex-start}.programme-tracker-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.programme-tracker-stats>div{padding:10px}.programme-tracker-stats strong{font-size:24px}}
-</style></head><body>
+</style>
+<style id="ui-refresh">
+/* ===== Refonte ludique & accessible (décembre 2026) ===== */
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:300;background:#18372e;color:#fff;padding:10px 16px;border-radius:999px;font-weight:800;text-decoration:none;transition:top .15s}
+.skip-link:focus{top:12px}
+main:focus{outline:none}
+:where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{outline:3px solid #2f7d5d;outline-offset:3px;border-radius:10px}
+h2[tabindex="-1"]:focus,h3[tabindex="-1"]:focus{outline:none}
+
+/* Confidentialité compacte */
+.privacy-notice{padding:0;overflow:hidden}
+.privacy-notice summary{list-style:none;display:flex;align-items:center;gap:10px;padding:12px 16px;cursor:pointer;color:#2f5241}
+.privacy-notice summary::-webkit-details-marker{display:none}
+.privacy-icon{font-size:18px}
+.privacy-more{margin-left:auto;font-size:12px;font-weight:800;color:#28785c;white-space:nowrap}
+.privacy-more:after{content:" ▾"}
+.privacy-notice[open] .privacy-more:after{content:" ▴"}
+.privacy-notice p{margin:0;padding:0 16px 14px 44px;line-height:1.55}
+
+/* Niveau dans la barre de progression */
+.level-chip{display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border-radius:999px;background:#edf6e1;color:#28553a;font-size:12px;font-weight:800;white-space:nowrap}
+.level-chip:empty{display:none}
+
+/* Sauvegarde repliable */
+.save-details{margin-top:14px;border:1px solid #e1e8dc;border-radius:16px;background:#fbfcf9}
+.save-details>summary{cursor:pointer;padding:12px 15px;font-weight:800;font-size:14px;color:#2b4a3c}
+.save-details[open]>summary{border-bottom:1px solid #e9eee5}
+.save-details .save-panel{margin:0;border:0;border-radius:0 0 16px 16px;background:transparent}
+
+/* Parcours / jauge de niveau */
+.quiz-journey{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center;margin:16px 0 4px;padding:16px 18px;border-radius:22px;background:linear-gradient(115deg,#18372e,#25523f);color:#fff;box-shadow:0 14px 34px #18372e2a}
+.journey-level{display:flex;align-items:center;gap:11px}
+.journey-level-icon{display:grid;place-items:center;width:50px;height:50px;border-radius:16px;background:#c8f169;font-size:26px;box-shadow:inset 0 -4px 0 #0001}
+.journey-level small{display:block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#cfe7c0;font-weight:800}
+.journey-level strong{font-size:18px;line-height:1.2}
+.journey-meter-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;margin-bottom:8px}
+.journey-meter-head span{color:#d8ead0}
+.journey-bar{position:relative;height:14px;border-radius:999px;background:#ffffff26}
+.journey-bar>i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,#c8f169,#f2c66d);transition:width .5s cubic-bezier(.3,1.4,.6,1);min-width:14px}
+.journey-milestone{position:absolute;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#2c5a47;border:2px solid #ffffff55;font-size:12px;filter:grayscale(1);opacity:.75}
+.journey-milestone.is-reached{background:#fff;border-color:#c8f169;filter:none;opacity:1}
+.mode-toggle{display:inline-flex;align-items:center;gap:9px;padding:9px 13px;border-radius:999px;border:1px solid #ffffff40;background:#ffffff14;color:#fff;font-weight:800;font-size:13px;cursor:pointer}
+.mode-toggle-track{position:relative;width:38px;height:22px;border-radius:999px;background:#ffffff40;transition:background .2s}
+.mode-toggle-track i{position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .2s}
+.mode-toggle[aria-pressed="true"] .mode-toggle-track{background:#c8f169}
+.mode-toggle[aria-pressed="true"] .mode-toggle-track i{transform:translateX(16px);background:#18372e}
+
+/* Tuiles de thème avec anneau de progression */
+.domain-art{position:relative;overflow:visible}
+.domain-ring{position:absolute;inset:-4px;border-radius:18px;padding:3px;background:conic-gradient(#3f9b6e calc(var(--p)*1%),#e3eadf 0);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.domain-done{position:absolute;right:-7px;bottom:-7px;display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#2f7d5d;color:#fff;font-size:12px;font-weight:900;border:2px solid #fff}
+.domain-tile.is-complete{background:linear-gradient(135deg,#fff,#f2fae8)}
+.domain-tile.is-complete em{color:#2f7d5d}
+
+/* En-tête de thème */
+.quiz-section-head{display:grid!important;grid-template-columns:64px minmax(0,1fr) 180px;align-items:center!important;flex-direction:row!important}
+.quiz-section-art{width:64px;height:64px;border-radius:18px;background:#fff;display:grid;place-items:center;box-shadow:0 6px 16px #18372e12}
+.quiz-section-art svg{width:52px;height:46px}
+.section-progress{width:100%!important;height:12px!important}
+.section-progress span{background:linear-gradient(90deg,#3f9b6e,#c8f169)!important}
+
+/* Mode « une question à la fois » */
+.question-stepper{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:8px;margin:4px 0 12px}
+.stepper-dot{display:flex;flex-direction:column;align-items:center;gap:5px;padding:8px 4px;border:1px solid #e2e8de;border-radius:14px;background:#fff;color:#5d6e63;cursor:pointer;min-width:0;transition:transform .15s,border-color .15s}
+.stepper-dot:hover{transform:translateY(-2px);border-color:#b9d1ad}
+.stepper-dot span{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#eef2ea;font-weight:900;font-size:13px}
+.stepper-dot small{font-size:11px;line-height:1.25;font-weight:700;max-width:100%;overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;text-align:center}
+.stepper-dot.is-done span{background:#2f7d5d;color:#fff}
+.stepper-dot.is-current{border-color:#18372e;box-shadow:0 0 0 2px #18372e;color:#18372e}
+.stepper-dot.is-current span{background:#c8f169;color:#18372e}
+#questionList.focus-mode .question{display:none}
+#questionList.focus-mode .question.is-current{display:block;animation:card-in .35s ease both}
+@keyframes card-in{from{opacity:0;transform:translateY(12px) scale(.985)}to{opacity:1;transform:none}}
+.question.is-answered:before{background:linear-gradient(180deg,#3f9b6e,#c8f169)!important;width:6px!important}
+.question h3{font-size:22px}
+.choice-fieldset{border:0;margin:0;padding:0;min-width:0}
+.opt{transition:transform .15s,border-color .15s,box-shadow .15s,background .15s}
+.opt:has(input:checked){border-color:#2f7d5d!important;background:linear-gradient(105deg,#eef8e6,#fbfff6)!important;box-shadow:0 0 0 2px #cfe8bf!important}
+.opt:has(input:checked) .opt-check{background:#2f7d5d!important;color:#fff!important;animation:pop .3s ease}
+.opt:has(input:focus-visible){outline:3px solid #2f7d5d;outline-offset:2px}
+.opt input{accent-color:#2f7d5d!important}
+@keyframes pop{0%{transform:scale(.6)}60%{transform:scale(1.2)}100%{transform:scale(1)}}
+.importance-label{display:block;font-weight:750;font-size:13px;margin-bottom:8px;color:#2b4a3c}
+.importance-choices{gap:6px!important}
+.importance-choice{width:42px!important;height:42px!important;border-radius:13px!important;background:#f1f4ee!important;border:1px solid #dde5d8!important;color:#4a5e51!important;transition:transform .15s,background .15s}
+.importance-choice:hover{transform:translateY(-2px)}
+.importance-choice.is-filled{background:linear-gradient(135deg,#ffd27a,#ff9b6b)!important;border-color:#f0a36f!important;color:#5a2b12!important}
+.importance-choice.active{box-shadow:0 0 0 3px #ffe3c9,0 5px 12px #ff876b40!important;transform:scale(1.06)}
+.importance-hints{display:flex;justify-content:space-between;align-items:center;gap:6px;max-width:234px}
+.importance-current{font-size:12px;color:#a2502a;font-weight:800}
+.question-footer{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:16px;padding-top:14px;border-top:1px dashed #e0e7dc}
+.question-footer button{border-radius:999px;padding:11px 18px;font-weight:800}
+.question-next{background:#18372e;color:#fff;border:0}
+.question-next.is-ready{background:#2f7d5d;animation:nudge 1.6s ease-in-out 2}
+@keyframes nudge{0%,100%{transform:none}50%{transform:translateX(4px)}}
+
+/* Badges */
+.badges-panel{margin:16px 0}
+.badge-count{align-self:flex-start;padding:7px 12px;border-radius:999px;background:#18372e;color:#c8f169;font-weight:800;font-size:13px;white-space:nowrap}
+.badge-grid{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+@media(max-width:980px){.badge-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.badge-item{display:flex;gap:11px;align-items:flex-start;padding:12px;border-radius:16px;border:1px dashed #d8e0d3;background:#fafbf8;color:#66736b}
+.badge-item .badge-icon{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:14px;background:#eef1ec;font-size:22px;filter:grayscale(1);opacity:.55}
+.badge-item b{display:block;color:#3d4c43;font-size:14px}
+.badge-item small{display:block;font-size:12px;line-height:1.35}
+.badge-progress{display:block;height:5px;border-radius:9px;background:#e6ebe2;margin:7px 0 4px;overflow:hidden}
+.badge-progress i{display:block;height:100%;background:#9cc58a}
+.badge-state{font-size:11px;font-weight:800}
+.badge-item.is-unlocked{border-style:solid;border-color:#cfe2c0;background:linear-gradient(135deg,#fff,#f1f9e8);color:#3f5a48}
+.badge-item.is-unlocked .badge-icon{filter:none;opacity:1;background:#c8f169;box-shadow:0 6px 14px #8fbf4d40}
+.badge-item.is-unlocked .badge-state{color:#2f7d5d}
+.badge-item.is-unlocked .badge-progress{display:none}
+
+/* Célébrations */
+.celebration-toast{position:fixed;left:50%;top:96px;z-index:250;transform:translate(-50%,-30px);width:max-content;max-width:min(92vw,520px);padding:14px 20px;border-radius:18px;background:#18372e;color:#fff;font-weight:800;box-shadow:0 18px 40px #0003;opacity:0;transition:transform .35s cubic-bezier(.3,1.4,.6,1),opacity .25s;pointer-events:none;text-align:center}
+.celebration-toast.is-visible{transform:translate(-50%,0);opacity:1}
+.confetti-layer{position:fixed;inset:0;pointer-events:none;z-index:240;overflow:hidden}
+.confetti-layer i{position:absolute;top:-14px;width:9px;height:14px;border-radius:3px;animation:confetti-fall 1.8s cubic-bezier(.2,.6,.4,1) forwards}
+@keyframes confetti-fall{to{transform:translate(var(--drift),105vh) rotate(var(--spin));opacity:.2}}
+
+/* Mobile */
+@media(max-width:700px){
+ .quiz-journey{grid-template-columns:auto minmax(0,1fr);gap:12px;padding:14px;border-radius:18px}
+ .journey-meter{grid-column:1/-1;grid-row:2}
+ .journey-mode{grid-column:2;grid-row:1;justify-self:end}
+ .mode-toggle{padding:7px 10px;font-size:11px}
+ .journey-level-icon{width:42px;height:42px;font-size:22px}
+ .journey-level strong{font-size:15px}
+ #domainNav.domain-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;margin:12px -4px 14px;padding:4px 4px 10px}
+ #domainNav .domain-tile{flex:0 0 74%;scroll-snap-align:center}
+ .quiz-section-head{grid-template-columns:52px minmax(0,1fr)!important}
+ .quiz-section-head .section-progress{grid-column:1/-1}
+ .quiz-section-art{width:52px;height:52px;border-radius:15px}
+ .quiz-section-art svg{width:42px;height:38px}
+ .question-stepper{gap:5px}
+ .stepper-dot{padding:6px 2px}
+ .stepper-dot small{display:none}
+ .question h3{font-size:19px}
+ .importance-choice{width:44px!important;height:44px!important}
+ .importance-hints{max-width:240px}
+ .question-footer button{padding:11px 14px;font-size:14px}
+ .question-footer .secondary{font-size:13px}
+ .celebration-toast{top:16px}
+ .mobile-bottom-nav button b{font-size:10px!important}
+ .mobile-bottom-nav button{min-height:48px}
+ .privacy-more{display:none}
+ .quiz-focus #quiz>.actions{display:none}
+ .privacy-notice p{padding-left:16px}
+ .badge-grid{grid-template-columns:1fr 1fr}
+ .badge-item{flex-direction:column;gap:7px}
+}
+@media(prefers-reduced-motion:reduce){.confetti-layer{display:none}}
+@media print{.quiz-journey,.question-stepper,.question-footer,.celebration-toast,.confetti-layer,.skip-link,.badges-panel{display:none!important}#questionList.focus-mode .question{display:block!important}.privacy-notice p{display:block}}
+</style>
+</head><body><a class="skip-link" href="#main-content">Aller au contenu principal</a>
 <header class="site-header">
  <div class="topbar wrap">
   <a class="brand-lockup" href="./" aria-label="Vos repères 2027, accueil">
@@ -640,9 +795,9 @@ main>section[id]{scroll-margin-top:88px}
   </div>
  </div>
 </header>
-<main>
-<div class="notice"><strong>Confidentialité :</strong> par défaut, vos réponses sont conservées sur cet appareil dans le stockage local de votre navigateur. Elles ne sont transmises ni à nos serveurs, ni à GitHub, ni à un tiers. Vous pouvez désactiver cette conservation à tout moment ; la copie locale est alors supprimée. Vous pouvez aussi exporter vos résultats. Le référentiel importé ne contient que des informations publiques sur les candidats.</div>
-<div class="toolbar no-print"><div class="progress"><div id="progressBar"></div></div><span class="small" id="progressText" aria-live="polite">0 / 40 sujets renseignés</span><button class="secondary" data-ui-action="print">Imprimer</button><button class="secondary" data-ui-action="reset">Effacer mes réponses</button></div>
+<main id="main-content" tabindex="-1">
+<details class="notice privacy-notice"><summary><span class="privacy-icon" aria-hidden="true">🔒</span><span><strong>Confidentialité :</strong> vos réponses restent sur cet appareil.</span><span class="privacy-more">En savoir plus</span></summary><p>Par défaut, vos réponses sont conservées sur cet appareil dans le stockage local de votre navigateur. Elles ne sont transmises ni à nos serveurs, ni à GitHub, ni à un tiers. Vous pouvez désactiver cette conservation à tout moment ; la copie locale est alors supprimée. Vous pouvez aussi exporter vos résultats. Le référentiel importé ne contient que des informations publiques sur les candidats.</p></details>
+<div class="toolbar no-print"><div class="progress"><div id="progressBar"></div></div><span id="progressLevel" class="level-chip" aria-hidden="true"></span><span class="small" id="progressText" aria-live="polite">0 / 40 sujets renseignés</span><button class="secondary" data-ui-action="print">Imprimer</button><button class="secondary" data-ui-action="reset">Effacer mes réponses</button></div>
 <div class="install-panel no-print" id="installPanel"><div class="install-copy"><strong>Emporter le baromètre sur votre téléphone</strong><p>Ajoutez-le à l’écran d’accueil pour l’ouvrir comme une application.</p></div><button class="secondary" id="installAppButton" type="button" data-ui-action="install" hidden>Installer l’application</button><details class="install-help"><summary>Comment l’ajouter ?</summary><p><strong>Sur iPhone ou iPad :</strong> ouvrez cette page dans Safari, touchez le bouton Partager, puis « Sur l’écran d’accueil ».</p><p><strong>Sur Android :</strong> ouvrez cette page dans Chrome, puis choisissez « Installer l’application » ou « Ajouter à l’écran d’accueil » dans le menu.</p></details></div><div class="tabs no-print primary-nav"><button class="tab active" id="tabHome" data-ui-tab="home">Mon espace</button><button class="tab" id="tabCandidates" data-ui-tab="candidates">Personnalités</button><button class="tab" id="tabQuiz" data-ui-tab="quiz">Questionnaire</button><button class="tab" id="tabCompare" data-ui-tab="compare">Comparer</button><button class="tab" id="tabMaps" data-ui-tab="maps">Cartes</button><button class="tab" id="tabUpdate" data-ui-tab="update">Données</button></div>
 <section id="home">
  <div class="dashboard-hero panel">
@@ -663,6 +818,7 @@ main>section[id]{scroll-margin-top:88px}
   </div>
  </div>
  <div id="personalDashboard" class="personal-dashboard"></div>
+ <div id="dashboardBadges" class="panel badges-panel" aria-labelledby="badgesTitle"></div>
  <div class="dashboard-lower-grid">
   <div class="panel dashboard-priorities">
    <div class="dashboard-section-heading"><div><span class="eyebrow">VOTRE BOUSSOLE</span><h2>Vos sujets clés</h2></div><button class="text-link" type="button" data-ui-tab="quiz">Modifier ↗</button></div>
@@ -699,7 +855,7 @@ main>section[id]{scroll-margin-top:88px}
 <h3 style="margin-top:18px">Actualité à mettre en regard</h3>
 <p class="small">Repères chronologiques issus du fil d’actualité ; ils ne constituent pas une explication causale des résultats.</p>
 <div id="pollEvents" class="poll-event-list"></div>
-</div><div id="candidatesGrid" class="person-grid"></div><div class="panel" style="margin-top:22px"><h2>Actualité récente</h2><p class="small">Articles publiés au cours des derniers jours. Les résumés sont descriptifs et renvoient à leur source.</p><div id="recentNews" class="news-grid"></div></div></section><section id="quiz" class="hidden"><div class="panel"><h2>Votre boussole citoyenne</h2><p>40 sujets répartis en 8 thèmes. Pour chaque question, choisissez une orientation précise, indiquez son importance et ajoutez une nuance si nécessaire. Les propositions sont propres au sujet : elles ne reposent pas sur une simple échelle générique.</p><div class="quiz-how"><span>1 · Votre position</span><span>2 · Son importance</span><span>3 · Votre nuance</span></div><div class="save-panel"><div class="save-panel-copy"><strong>Conservation de vos résultats</strong><p>Activée par défaut : vos réponses sont enregistrées localement sur cet appareil pour les retrouver lors de votre prochaine visite.</p><label class="save-toggle"><input id="saveConsent" type="checkbox" checked onchange="setAnswerPersistence(this.checked)"><span>Conserver automatiquement mes réponses sur cet appareil</span></label><div id="saveStatus" class="save-status" aria-live="polite">Conservation locale activée par défaut. Vos réponses ne quittent pas cet appareil.</div></div><div class="save-actions"><button type="button" class="secondary" id="exportAnswersBtn" data-ui-action="export-answers">Télécharger mes résultats</button><button type="button" class="secondary" data-ui-action="import">Importer un fichier</button><button type="button" class="text-action" data-ui-action="clear-answers">Désactiver et supprimer mes résultats locaux</button><input id="importAnswersFile" type="file" accept=".json,application/json" hidden onchange="importAnswersFile(this.files[0]);this.value=''"></div></div></div><div id="domainNav" class="domain-grid no-print"></div><div id="questionList"></div><div class="actions no-print"><button class="secondary" id="prevBtn" data-ui-action="previous-domain">← Précédent</button><button id="nextBtn" data-ui-action="next-domain">Suivant →</button></div></section>
+</div><div id="candidatesGrid" class="person-grid"></div><div class="panel" style="margin-top:22px"><h2>Actualité récente</h2><p class="small">Articles publiés au cours des derniers jours. Les résumés sont descriptifs et renvoient à leur source.</p><div id="recentNews" class="news-grid"></div></div></section><section id="quiz" class="hidden"><div class="panel"><h2>Votre boussole citoyenne</h2><p>40 sujets répartis en 8 thèmes. Pour chaque question, choisissez une orientation précise, indiquez son importance et ajoutez une nuance si nécessaire. Les propositions sont propres au sujet : elles ne reposent pas sur une simple échelle générique.</p><div class="quiz-how"><span>1 · Votre position</span><span>2 · Son importance</span><span>3 · Votre nuance</span></div><details class="save-details"><summary><span aria-hidden="true">💾</span> Sauvegarde, export et import de vos réponses</summary><div class="save-panel"><div class="save-panel-copy"><strong>Conservation de vos résultats</strong><p>Activée par défaut : vos réponses sont enregistrées localement sur cet appareil pour les retrouver lors de votre prochaine visite.</p><label class="save-toggle"><input id="saveConsent" type="checkbox" checked onchange="setAnswerPersistence(this.checked)"><span>Conserver automatiquement mes réponses sur cet appareil</span></label><div id="saveStatus" class="save-status" aria-live="polite">Conservation locale activée par défaut. Vos réponses ne quittent pas cet appareil.</div></div><div class="save-actions"><button type="button" class="secondary" id="exportAnswersBtn" data-ui-action="export-answers">Télécharger mes résultats</button><button type="button" class="secondary" data-ui-action="import">Importer un fichier</button><button type="button" class="text-action" data-ui-action="clear-answers">Désactiver et supprimer mes résultats locaux</button><input id="importAnswersFile" type="file" accept=".json,application/json" hidden onchange="importAnswersFile(this.files[0]);this.value=''"></div></div></details></div><div id="quizJourney" class="quiz-journey no-print" aria-label="Votre progression dans le questionnaire"></div><div id="domainNav" class="domain-grid no-print"></div><div id="questionList"></div><div class="actions no-print"><button class="secondary" id="prevBtn" data-ui-action="previous-domain">← Précédent</button><button id="nextBtn" data-ui-action="next-domain">Suivant →</button></div></section>
 <section id="compare" class="hidden"><div class="panel"><h2>Vos réponses et les positions publiques</h2><p>Retrouvez d’abord le classement des personnalités selon leur accord avec vos réponses, puis la synthèse fidèle de vos réponses, puis une confrontation sujet par sujet avec les positions publiques lorsqu’elles sont documentées et sourcées. Les informations absentes sont signalées.</p><p><strong>Référentiel :</strong> <span id="loadedInfo">aucun</span></p></div><div id="rankingResults" aria-live="polite"></div><div id="matchResults" aria-live="polite"></div><div id="compareSelectionSummary" class="compare-selection-summary panel"><span id="compareSelectionText"></span><button type="button" id="clearCompareSelectionBtn" class="collection-btn" data-local-action="clear-compare" hidden>Effacer ma sélection</button></div><div id="comparisonResults"></div></section>
 <section id="maps" class="hidden"><div class="panel"><h2>Deux lectures complémentaires</h2><p>La carte classique présente des repères gauche-droite et progressisme-conservatisme, établis à partir de positions publiques sourcées. La carte programmatique repose sur les propositions documentées sur les sujets du questionnaire. Les deux méthodes sont distinctes et ne constituent pas une mesure scientifique exhaustive.</p></div><div class="panel"><h3>Votre repère sur la carte classique</h3><p class="small">Ces quatre curseurs servent uniquement à situer vos propres repères généraux. Ils ne sont pas transmis et ne modifient pas vos réponses au questionnaire.</p><div class="calibration">
 <div><label>Économie : rôle de l’État</label><input id="classicX" type="range" min="-2" max="2" step="1" value="0"><div class="small">Intervention publique forte ← → Marché et initiative privée</div></div>
@@ -708,7 +864,7 @@ main>section[id]{scroll-margin-top:88px}
 <div id="mapsOutput" class="mapgrid"></div><div id="mapMethod" class="panel small"></div></section>
 <section id="update" class="hidden"><div class="panel"><h2>Actualisation automatique des programmes</h2><p>À chaque ouverture, l’application récupère le dernier référentiel public publié dans ce dépôt. Vos réponses sont conservées par défaut dans le stockage local de votre navigateur. Elles ne sont transmises ni à nos serveurs, ni à GitHub, ni à aucun tiers. Vous pouvez désactiver cette conservation dans le questionnaire ; la copie locale est alors supprimée.</p><div id="updateStatus" class="small" aria-live="polite">Chargement du référentiel…</div><div class="actions"><button class="secondary" data-ui-action="refresh-reference">Actualiser maintenant</button></div><p class="small">Source : <a href="./data/referentiel.json" target="_blank" rel="noopener">référentiel public JSON</a>.</p></div></section>
 <footer>Baromètre citoyen — Présidentielle 2027 · Questionnaire indépendant. Les cartes dépendent des données publiques disponibles, de leur qualité et de la méthode déclarée. Un candidat sans données suffisantes n’est pas placé artificiellement.</footer><nav class="mobile-bottom-nav no-print" aria-label="Navigation principale"><button type="button" id="mobileNavHome" class="active" data-ui-tab="home"><span>⌂</span><b>Mon espace</b></button><button type="button" id="mobileNavCandidates" data-ui-tab="candidates"><span>◉</span><b>Profils</b></button><button type="button" id="mobileNavQuiz" data-ui-tab="quiz"><span>☷</span><b>Questionnaire</b></button><button type="button" id="mobileNavCompare" data-ui-tab="compare"><span>⇄</span><b>Comparer</b></button><button type="button" id="mobileNavFavorites" data-ui-tab="home-favorites"><span>☆</span><b>Favoris</b></button></nav>
-</main>
+</main><div id="celebrationToast" class="celebration-toast" role="status" aria-live="polite"></div><div id="confettiLayer" class="confetti-layer" aria-hidden="true"></div>
 <script id="navigation-fallback">
 (function(){
  const views=["home","candidates","quiz","compare","maps","update"];
@@ -916,9 +1072,63 @@ function showTab(t){
  };
  return art[id]||'<svg viewBox="0 0 80 70" aria-hidden="true"><circle cx="40" cy="35" r="25" fill="#d9d3ff"/></svg>';
 }
+const DOMAIN_SHORT_NAMES={economie:"Économie",travail:"Travail",services:"Santé & école",securite:"Sécurité",ecologie:"Environnement",institutions:"Institutions",international:"Europe & monde",avenir:"Logement & numérique"};
+const IMPORTANCE_LABELS={1:"Secondaire",2:"Modérée",3:"Importante",4:"Très importante",5:"Décisive"};
+const PROGRESS_LEVELS=[[0,"Curieux·se","🌱"],[5,"Éclaireur·se","🧭"],[15,"Engagé·e","🔥"],[25,"Éclairé·e","💡"],[35,"Expert·e citoyen·ne","🎓"],[40,"Boussole complète","🏆"]];
+const UI_PREF_KEY="barometre-presidentielle-2027.ui.v1";
+const currentQuestionByDomain={};
+let quizFocusMode=readUiPreference("focusMode",true);
+function readUiPreference(key,fallback){try{const prefs=JSON.parse(localStorage.getItem(UI_PREF_KEY)||"{}");return key in prefs?prefs[key]:fallback}catch(error){return fallback}}
+function writeUiPreference(key,value){try{const prefs=JSON.parse(localStorage.getItem(UI_PREF_KEY)||"{}");prefs[key]=value;localStorage.setItem(UI_PREF_KEY,JSON.stringify(prefs))}catch(error){}}
+function prefersReducedMotion(){return window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches}
+function answeredCount(){return questions.filter(q=>answers[q.id]&&answers[q.id].stance).length}
+function domainProgress(domainId){const items=questions.filter(q=>q.domain_id===domainId);return {total:items.length,done:items.filter(q=>answers[q.id]?.stance).length}}
+function progressLevel(done){let level=PROGRESS_LEVELS[0];PROGRESS_LEVELS.forEach(item=>{if(done>=item[0])level=item});return level}
+function nextProgressLevel(done){return PROGRESS_LEVELS.find(item=>item[0]>done)}
+function domainQuestions(index){const d=domains[index];return questions.filter(q=>q.domain_id===d.id)}
+function currentQuestionIndex(){
+ const d=domains[activeDomain],items=domainQuestions(activeDomain);
+ if(!Number.isInteger(currentQuestionByDomain[d.id])){
+  const firstOpen=items.findIndex(q=>!answers[q.id]?.stance);
+  currentQuestionByDomain[d.id]=firstOpen<0?0:firstOpen;
+ }
+ return Math.max(0,Math.min(items.length-1,currentQuestionByDomain[d.id]));
+}
+function goToQuestion(index,options={}){
+ const d=domains[activeDomain];
+ currentQuestionByDomain[d.id]=index;
+ renderQuestions();
+ const card=document.querySelector("#questionList .question.is-current");
+ if(card){
+  card.scrollIntoView({behavior:prefersReducedMotion()?"auto":"smooth",block:"start"});
+  if(options.focus!==false){const title=card.querySelector("h3");if(title)title.focus({preventScroll:true});}
+ }
+}
+function selectDomain(index){
+ activeDomain=Math.max(0,Math.min(domains.length-1,index));
+ renderQuestions();
+ persistAnswers();
+}
+function setQuizFocusMode(enabled){
+ quizFocusMode=Boolean(enabled);writeUiPreference("focusMode",quizFocusMode);
+ renderQuestions();
+ const toggle=document.getElementById("quizModeToggle");if(toggle)toggle.focus({preventScroll:true});
+}
+function renderJourney(){
+ const root=document.getElementById("quizJourney");if(!root)return;
+ const done=answeredCount(),total=questions.length,level=progressLevel(done),next=nextProgressLevel(done),percent=Math.round(done/total*100);
+ const hint=next?"Encore "+(next[0]-done)+" sujet"+(next[0]-done>1?"s":"")+" pour atteindre « "+next[2]+" "+next[1]+" »":"Bravo, vous avez exploré tous les sujets !";
+ root.innerHTML='<div class="journey-level"><span class="journey-level-icon" aria-hidden="true">'+level[2]+'</span><div><small>Votre niveau</small><strong>'+esc(level[1])+'</strong></div></div>'+
+  '<div class="journey-meter"><div class="journey-meter-head"><b>'+done+' / '+total+' sujets · '+percent+' %</b><span>'+esc(hint)+'</span></div><div class="journey-bar" role="progressbar" aria-label="Sujets renseignés" aria-valuemin="0" aria-valuemax="'+total+'" aria-valuenow="'+done+'" aria-valuetext="'+done+' sujets renseignés sur '+total+'"><i style="width:'+percent+'%"></i>'+PROGRESS_LEVELS.slice(1,-1).map(item=>'<span class="journey-milestone'+(done>=item[0]?" is-reached":"")+'" style="left:'+(item[0]/total*100)+'%" title="'+esc(item[1])+'" aria-hidden="true">'+item[2]+'</span>').join("")+'</div></div>'+
+  '<div class="journey-mode"><button type="button" id="quizModeToggle" class="mode-toggle" aria-pressed="'+(quizFocusMode?"true":"false")+'"><span class="mode-toggle-track" aria-hidden="true"><i></i></span><span>Une question à la fois</span></button></div>';
+ root.querySelector("#quizModeToggle").addEventListener("click",()=>setQuizFocusMode(!quizFocusMode));
+ const chip=document.getElementById("progressLevel");
+ if(chip)chip.textContent=level[2]+" "+level[1];
+}
 function renderNav(){
  const n=document.getElementById("domainNav");if(!n)return;
  n.innerHTML="";
+ n.setAttribute("role","group");n.setAttribute("aria-label","Thèmes du questionnaire");
  const descriptions={
   economie:"Impôts, dette, industrie et pouvoir d’achat",
   travail:"Salaires, retraites, emploi et formation",
@@ -930,57 +1140,133 @@ function renderNav(){
   avenir:"Logement, numérique, recherche et territoires"
  };
  domains.forEach((d,i)=>{
-  const b=document.createElement("button"),count=questions.filter(q=>q.domain_id===d.id).length;
-  b.type="button";b.className="domain-tile"+(i===activeDomain?" active":"");
+  const b=document.createElement("button"),stats=domainProgress(d.id),complete=stats.total>0&&stats.done===stats.total,pct=stats.total?Math.round(stats.done/stats.total*100):0;
+  b.type="button";b.className="domain-tile"+(i===activeDomain?" active":"")+(complete?" is-complete":"");
   b.setAttribute("aria-pressed",i===activeDomain?"true":"false");
-  b.innerHTML='<span class="domain-art theme-'+d.id+'">'+domainArtwork(d.id)+'</span><span class="domain-tile-copy"><strong>'+esc(d.name)+'</strong><small>'+esc(descriptions[d.id]||"Explorer les sujets de ce thème")+'</small><em>'+count+' sujets <b>↗</b></em></span>';
-  b.addEventListener("click",()=>{activeDomain=i;renderQuestions();});
+  b.setAttribute("aria-label","Thème "+(i+1)+" : "+d.name+". "+stats.done+" sujet(s) renseigné(s) sur "+stats.total+(complete?", thème complété":""));
+  b.innerHTML='<span class="domain-art theme-'+d.id+'">'+domainArtwork(d.id)+'<span class="domain-ring" style="--p:'+pct+'" aria-hidden="true"></span>'+(complete?'<span class="domain-done" aria-hidden="true">✓</span>':"")+'</span><span class="domain-tile-copy"><strong>'+esc(d.name)+'</strong><small>'+esc(descriptions[d.id]||"Explorer les sujets de ce thème")+'</small><em>'+(complete?"Thème complété ✓":stats.done+" / "+stats.total+" sujets")+' <b aria-hidden="true">↗</b></em></span>';
+  b.addEventListener("click",()=>selectDomain(i));
   n.appendChild(b);
  });
+ const active=n.querySelector(".domain-tile.active");
+ if(active&&n.scrollWidth>n.clientWidth)n.scrollLeft=Math.max(0,active.offsetLeft-n.clientWidth/2+active.offsetWidth/2);
 }
 function renderQuestions(){
  renderNav();
  const d=domains[activeDomain],list=document.getElementById("questionList");
  const items=questions.filter(q=>q.domain_id===d.id);
  const completed=items.filter(q=>answers[q.id]?.stance).length;
- list.innerHTML=`<div class="quiz-section-head"><div><span class="eyebrow">Votre parcours · thème ${activeDomain+1} sur ${domains.length}</span><h2>${esc(d.name)}</h2><p class="small">${completed} sujet(s) sur ${items.length} renseigné(s) dans ce thème</p></div><div class="section-progress" aria-label="Progression du thème"><span style="width:${items.length?completed/items.length*100:0}%"></span></div></div>`;
+ const current=currentQuestionIndex();
+ const isLastDomain=activeDomain===domains.length-1;
+ list.classList.toggle("focus-mode",quizFocusMode);document.body.classList.toggle("quiz-focus",quizFocusMode);
+ list.innerHTML=`<div class="quiz-section-head"><span class="quiz-section-art theme-${d.id}" aria-hidden="true">${domainArtwork(d.id)}</span><div><span class="eyebrow">Votre parcours · thème ${activeDomain+1} sur ${domains.length}</span><h2>${esc(d.name)}</h2><p class="small">${completed===items.length?"Thème complété : bravo !":completed+" sujet(s) sur "+items.length+" renseigné(s) dans ce thème"}</p></div><div class="section-progress" role="progressbar" aria-label="Progression du thème" aria-valuemin="0" aria-valuemax="${items.length}" aria-valuenow="${completed}"><span style="width:${items.length?completed/items.length*100:0}%"></span></div></div>`+
+ (quizFocusMode?`<nav class="question-stepper" aria-label="Sujets du thème">${items.map((q,i)=>`<button type="button" class="stepper-dot${i===current?" is-current":""}${answers[q.id]?.stance?" is-done":""}" data-step="${i}" ${i===current?'aria-current="step"':""} aria-label="Sujet ${i+1} : ${esc(q.title)}${answers[q.id]?.stance?" (répondu)":""}"><span aria-hidden="true">${answers[q.id]?.stance?"✓":i+1}</span><small>${esc(q.title)}</small></button>`).join("")}</nav>`:"");
+ list.querySelectorAll("[data-step]").forEach(btn=>btn.addEventListener("click",()=>goToQuestion(Number(btn.dataset.step))));
  items.forEach((q,index)=>{
   const a=answers[q.id]||{},card=document.createElement("article");
-  card.className="question";
+  card.className="question"+(index===current?" is-current":"")+(a.stance?" is-answered":"");
+  card.setAttribute("aria-labelledby","t_"+q.id);
   const tip=explanations[q.id]||"Cette question porte sur un choix de politique publique. Les mesures possibles peuvent avoir des effets différents selon leur financement, leur mise en œuvre et les publics concernés.";
   const options=tailoredChoices[q.id]||choices;
-  const selected=options.find(x=>x[0]===a.stance);
-  card.innerHTML=`<div class="question-topline"><span class="question-number">SUJET ${index+1} / ${items.length}</span><span class="question-status ${a.stance?"is-done":""}">${a.stance?"Réponse choisie":"À renseigner"}</span></div>
-  <h3>${esc(q.title)}</h3>
+  const importance=Number(a.importance)||0;
+  const isLast=index===items.length-1;
+  const nextLabel=isLast?(isLastDomain?"Voir mes résultats →":"Thème suivant →"):"Sujet suivant →";
+  card.innerHTML=`<div class="question-topline"><span class="question-number">SUJET ${index+1} / ${items.length}</span><span class="question-status ${a.stance?"is-done":""}">${a.stance?"✓ Réponse choisie":"À renseigner"}</span></div>
+  <h3 id="t_${q.id}" tabindex="-1">${esc(q.title)}</h3>
   <p class="question-prompt">${esc(q.question)}</p>
-  <details class="question-help"><summary>Comprendre les enjeux de cette question</summary><p>${esc(tip)}</p></details>
-  <div class="choice-heading"><strong>Quelle orientation vous correspond le mieux ?</strong><span>Choisissez une seule réponse</span></div>
-  <div class="options">${options.map(([v,t,score],i)=>`<label class="opt opt-${i} ${a.stance===v?"is-selected":""}"><input type="radio" name="s_${q.id}" value="${v}" ${a.stance===v?"checked":""}><span class="opt-copy">${esc(t)}</span><span class="opt-check" aria-hidden="true">✓</span></label>`).join("")}</div>
+  <details class="question-help"><summary>💡 Comprendre les enjeux de cette question</summary><p>${esc(tip)}</p></details>
+  <fieldset class="choice-fieldset"><legend class="sr-only">${esc(q.title)} : quelle orientation vous correspond le mieux ?</legend>
+  <div class="choice-heading" aria-hidden="true"><strong>Quelle orientation vous correspond le mieux ?</strong><span>Choisissez une seule réponse</span></div>
+  <div class="options">${options.map(([v,t,score],i)=>`<label class="opt opt-${i} ${a.stance===v?"is-selected":""}" for="s_${q.id}_${i}"><input type="radio" id="s_${q.id}_${i}" name="s_${q.id}" value="${v}" ${a.stance===v?"checked":""}><span class="opt-copy">${esc(t)}</span><span class="opt-check" aria-hidden="true">✓</span></label>`).join("")}</div></fieldset>
   <div class="answer-extras">
-   <div class="importance-block"><label>Quelle importance ce sujet a-t-il pour vous ?</label><div class="importance-choices" role="group" aria-label="Importance du sujet">${[1,2,3,4,5].map(n=>`<button type="button" class="importance-choice ${Number(a.importance)===n?"active":""}" data-importance="${n}" aria-pressed="${Number(a.importance)===n?"true":"false"}">${n}</button>`).join("")}</div><div class="importance-hints"><span>Secondaire</span><span>Décisive</span></div></div>
+   <div class="importance-block"><span class="importance-label" id="il_${q.id}">Quelle importance ce sujet a-t-il pour vous ?</span><div class="importance-choices" role="group" aria-labelledby="il_${q.id}">${[1,2,3,4,5].map(n=>`<button type="button" id="i_${q.id}_${n}" class="importance-choice ${importance===n?"active":""} ${importance&&n<=importance?"is-filled":""}" data-importance="${n}" aria-pressed="${importance===n?"true":"false"}" aria-label="${n} sur 5 : ${IMPORTANCE_LABELS[n]}" title="${IMPORTANCE_LABELS[n]}">${n}</button>`).join("")}</div><div class="importance-hints"><span>Secondaire</span><b class="importance-current">${importance?importance+"/5 · "+IMPORTANCE_LABELS[importance]:"Non précisée"}</b><span>Décisive</span></div></div>
    <div class="nuance-block"><label for="n_${q.id}">Une nuance, une condition ou une priorité ? <span class="optional">(facultatif)</span></label><input id="n_${q.id}" type="text" value="${esc(a.note||"")}" placeholder="Ex. : à condition de protéger les petites entreprises"></div>
   </div>
-  <label class="redline"><input type="checkbox" id="r_${q.id}" ${a.redline?"checked":""}><span><strong>Ma ligne rouge</strong><small>Ce sujet est déterminant pour mon appréciation d’un programme.</small></span></label>`;
+  <label class="redline"><input type="checkbox" id="r_${q.id}" ${a.redline?"checked":""}><span><strong>🚩 Ma ligne rouge</strong><small>Ce sujet est déterminant pour mon appréciation d’un programme.</small></span></label>
+  ${quizFocusMode?`<div class="question-footer no-print">${index>0?`<button type="button" class="secondary" data-question-nav="${index-1}">← Sujet précédent</button>`:"<span></span>"}<button type="button" class="question-next${a.stance?" is-ready":""}" data-question-nav="${isLast?"next-domain":index+1}">${nextLabel}</button></div>`:""}`;
   list.appendChild(card);
   card.querySelectorAll(`input[name="s_${q.id}"]`).forEach(el=>el.addEventListener("change",()=>{
+   const before=snapshotProgress();
    getA(q.id).stance=el.value;
    renderQuestions();
+   restoreFocus(el.id);
    updateProgress();
+   celebrateProgress(before,snapshotProgress());
   }));
   card.querySelectorAll("[data-importance]").forEach(btn=>btn.addEventListener("click",()=>{
-   getA(q.id).importance=Number(btn.dataset.importance);
+   const value=Number(btn.dataset.importance);
+   getA(q.id).importance=Number(answers[q.id]?.importance)===value?undefined:value;
+   if(getA(q.id).importance===undefined)delete answers[q.id].importance;
    renderQuestions();
+   restoreFocus(btn.id);
+  }));
+  card.querySelectorAll("[data-question-nav]").forEach(btn=>btn.addEventListener("click",()=>{
+   const target=btn.dataset.questionNav;
+   if(target==="next-domain")moveDomain(1);else goToQuestion(Number(target));
   }));
   card.querySelector(`#n_${q.id}`).addEventListener("input",e=>{getA(q.id).note=e.target.value;persistAnswers()});
+  card.querySelector(`#n_${q.id}`).addEventListener("change",()=>renderDashboard());
   card.querySelector(`#r_${q.id}`).addEventListener("change",e=>{getA(q.id).redline=e.target.checked;updateProgress()});
  });
  document.getElementById("prevBtn").disabled=activeDomain===0;
- document.getElementById("nextBtn").textContent=activeDomain===domains.length-1?"Voir les résultats →":"Thème suivant →";
+ document.getElementById("nextBtn").textContent=isLastDomain?"Voir les résultats →":"Thème suivant →";
  updateProgress();
 }
+function restoreFocus(id){const el=document.getElementById(id);if(el)el.focus({preventScroll:true})}
+function snapshotProgress(){return {done:answeredCount(),domains:Object.fromEntries(domains.map(d=>[d.id,domainProgress(d.id).done]))}}
+function celebrateProgress(before,after){
+ if(after.done<=before.done)return;
+ const total=questions.length;
+ if(after.done===total){showCelebration("🏆 Boussole complète ! Vos 40 réponses sont prêtes à être comparées.",true);return}
+ const finished=domains.find(d=>{const t=domainProgress(d.id).total;return before.domains[d.id]<t&&after.domains[d.id]===t});
+ if(finished){showCelebration("🎉 Thème « "+finished.name+" » complété !",true);return}
+ const oldLevel=progressLevel(before.done),newLevel=progressLevel(after.done);
+ if(newLevel[0]!==oldLevel[0]){showCelebration(newLevel[2]+" Nouveau niveau : "+newLevel[1],false);return}
+ if(after.done===1)showCelebration("🌱 Premier sujet renseigné : c’est parti !",false);
+}
+let celebrationTimer=null;
+function showCelebration(message,withConfetti){
+ const toast=document.getElementById("celebrationToast");if(!toast)return;
+ toast.textContent=message;toast.classList.add("is-visible");
+ clearTimeout(celebrationTimer);celebrationTimer=setTimeout(()=>toast.classList.remove("is-visible"),3800);
+ if(withConfetti)launchConfetti();
+}
+function launchConfetti(){
+ if(prefersReducedMotion())return;
+ const layer=document.getElementById("confettiLayer");if(!layer)return;
+ const colors=["#c8f169","#d9d3ff","#ff876b","#f2c66d","#6ab09a","#9fd3ff"];
+ layer.innerHTML=Array.from({length:42},(_,i)=>'<i style="left:'+(Math.random()*100)+'%;background:'+colors[i%colors.length]+';animation-delay:'+(Math.random()*.35).toFixed(2)+'s;--drift:'+(Math.random()*160-80).toFixed(0)+'px;--spin:'+(Math.random()*720-360).toFixed(0)+'deg"></i>').join("");
+ setTimeout(()=>{layer.innerHTML=""},2200);
+}
+function badgeDefinitions(){
+ const done=answeredCount();
+ const themesDone=domains.filter(d=>{const s=domainProgress(d.id);return s.total&&s.done===s.total}).length;
+ const themesTouched=domains.filter(d=>domainProgress(d.id).done>0).length;
+ const notes=questions.filter(q=>String(answers[q.id]?.note||"").trim()).length;
+ const importances=questions.filter(q=>answers[q.id]?.importance).length;
+ const redlines=questions.filter(q=>answers[q.id]?.redline).length;
+ const favorites=(localCollections.favorites||[]).length;
+ return [
+  ["🌱","Premier pas","Renseigner un premier sujet",done,1],
+  ["🧩","Thème bouclé","Compléter un thème entier",themesDone,1],
+  ["🗺️","Tour d’horizon","Répondre dans chacun des 8 thèmes",themesTouched,domains.length],
+  ["⚖️","À mi-parcours","Renseigner 20 sujets",done,Math.ceil(questions.length/2)],
+  ["🎚️","Hiérarchie claire","Indiquer l’importance de 10 sujets",importances,10],
+  ["✍️","Tout en nuances","Ajouter 3 nuances personnelles",notes,3],
+  ["🚩","Ligne rouge","Déclarer un sujet déterminant",redlines,1],
+  ["⭐","Curiosité","Enregistrer un favori",favorites,1],
+  ["🏆","Boussole complète","Renseigner les "+questions.length+" sujets",done,questions.length]
+ ];
+}
+function renderBadges(){
+ const root=document.getElementById("dashboardBadges");if(!root)return;
+ const badges=badgeDefinitions(),unlocked=badges.filter(b=>b[3]>=b[4]).length;
+ root.innerHTML='<div class="dashboard-section-heading"><div><span class="eyebrow">VOTRE PARCOURS</span><h2 id="badgesTitle">Vos badges</h2><p>Des étapes pour explorer tous les enjeux. Ils récompensent votre curiosité, jamais une orientation politique.</p></div><span class="badge-count">'+unlocked+' / '+badges.length+' débloqués</span></div>'+
+  '<ul class="badge-grid">'+badges.map(([icon,name,desc,value,goal])=>{const ok=value>=goal,pct=Math.min(100,Math.round(value/goal*100));return '<li class="badge-item'+(ok?" is-unlocked":"")+'"><span class="badge-icon" aria-hidden="true">'+icon+'</span><div><b>'+esc(name)+'</b><small>'+esc(desc)+'</small><span class="badge-progress" aria-hidden="true"><i style="width:'+pct+'%"></i></span><span class="badge-state">'+(ok?"Débloqué ✓":"En cours : "+Math.min(value,goal)+" / "+goal)+'</span></div></li>'}).join("")+'</ul>';
+}
 function getA(id){if(!answers[id])answers[id]={};return answers[id]}
-function moveDomain(delta){if(activeDomain===domains.length-1&&delta>0){showTab("compare");return}activeDomain=Math.max(0,Math.min(domains.length-1,activeDomain+delta));renderQuestions();window.scrollTo({top:0,behavior:"smooth"})}
-function updateProgress(){const done=questions.filter(q=>answers[q.id]&&answers[q.id].stance).length;document.getElementById("progressBar").style.width=(done/questions.length*100)+"%";document.getElementById("progressText").textContent=`${done} / ${questions.length} sujets renseignés`;persistAnswers();renderDashboard()}
+function moveDomain(delta){if(activeDomain===domains.length-1&&delta>0){showTab("compare");return}activeDomain=Math.max(0,Math.min(domains.length-1,activeDomain+delta));renderQuestions();const target=document.getElementById(quizFocusMode?"questionList":"quiz");if(target)target.scrollIntoView({behavior:prefersReducedMotion()?"auto":"smooth",block:"start"});const title=document.querySelector("#questionList .quiz-section-head h2");if(title){title.setAttribute("tabindex","-1");title.focus({preventScroll:true})}}
+function updateProgress(){const done=answeredCount();document.getElementById("progressBar").style.width=(done/questions.length*100)+"%";document.getElementById("progressText").textContent=`${done} / ${questions.length} sujets renseignés`;renderJourney();persistAnswers();renderDashboard()}
 function resetAll(){if(!confirm("Effacer toutes vos réponses et la sauvegarde correspondante sur cet appareil ?"))return;Object.keys(answers).forEach(k=>delete answers[k]);try{localStorage.removeItem(ANSWER_STORAGE_KEY)}catch(error){}renderQuestions();renderComparison();renderMaps();renderDashboard();renderDashboard();if(persistenceEnabled)storageStatus("Vos réponses ont été effacées. La conservation locale reste activée pour vos prochaines réponses.","neutral");else storageStatus("Vos réponses ont été effacées. La conservation locale reste désactivée.","neutral")}
 function validateRef(o){if(!o||!Array.isArray(o.candidates))throw Error("Format invalide : tableau candidates requis.");o.candidates.forEach(c=>{if(!c.id||!c.name||!Array.isArray(c.positions))throw Error("Chaque candidat doit contenir id, name et positions.");});return o}
 function loadRef(o){reference=validateRef(o);renderHeroPortraits();document.getElementById("loadedInfo").textContent=`${o.candidates.length} profil(s) · ${o.updated_at||"date non précisée"}`;document.getElementById("updateStatus").textContent=`Référentiel actualisé : ${o.updated_at||"date non précisée"} · ${o.candidates.length} profil(s).`;renderCandidates();renderDashboard();renderPollChart();renderComparison();renderMaps()}
@@ -1234,6 +1520,7 @@ function renderDashboard(){
  const root=document.getElementById("personalDashboard");
  if(!root)return;
  localCollections=readLocalCollections();
+ renderBadges();
  const done=questions.filter(q=>answers[q.id]&&answers[q.id].stance).length;
  const redlines=questions.filter(q=>answers[q.id]?.redline);
  const answered=questions.filter(q=>answers[q.id]?.stance);
