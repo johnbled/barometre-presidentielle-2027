@@ -293,6 +293,72 @@
       "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA719930",
       "publisher": "Assemblée nationale",
       "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Karim Bouamrane — maire de Saint-Ouen",
+      "url": "https://www.saint-ouen.fr/municipalite/le-maire-et-les-elus/le-maire-et-ses-adjoints/",
+      "publisher": "Ville de Saint-Ouen-sur-Seine",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Karim Bouamrane — profil de l’OCDE",
+      "url": "https://www.oecd.org/content/dam/oecd/en/about/programmes/cfe/oecd-champion-mayors-for-inclusive-growth/mayor-profiles/Saint-Ouen-sur-Seine-Bouamrane-Karim.pdf",
+      "publisher": "OCDE",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Rémi Revillon d’Apreval — site REVODEMO",
+      "url": "https://revodemo.fr/",
+      "publisher": "REVODEMO",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Erwan Rohou — annonce de candidature MEI",
+      "url": "https://les-ecologistes-mei.org/erwan-rohou-candidat-du-mei-aux-elections-presidentielles/",
+      "publisher": "Mouvement écologiste indépendant",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Xavier Bertrand — parcours professionnel",
+      "url": "https://www.ccifrancebelgique.be/agenda/nos-intervenants/s/speaker/xavier-bertrand-0.html",
+      "publisher": "CCI France Belgique",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Laurent Berger — biographie",
+      "url": "https://www.jean-jaures.org/expert/laurent-berger/",
+      "publisher": "Fondation Jean-Jaurès",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Yannick Jadot — fiche sénatoriale",
+      "url": "https://www.senat.fr/senateur/jadot_yannick21093m.html",
+      "publisher": "Sénat",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Ségolène Royal — archives parlementaires",
+      "url": "https://www2.assemblee-nationale.fr/sycomore/fiche/6174",
+      "publisher": "Assemblée nationale",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Ségolène Royal — biographie",
+      "url": "https://www.larousse.fr/encyclopedie/personnage/Marie-S%C3%A9gol%C3%A8ne_dite_S%C3%A9gol%C3%A8ne_Royal/149655",
+      "publisher": "Larousse",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Laurent Wauquiez — archives parlementaires",
+      "url": "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=13402",
+      "publisher": "Assemblée nationale",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Emmanuel Dubuisson — site de campagne",
+      "url": "https://dubuisson2027.fr/",
+      "publisher": "Emmanuel Dubuisson",
+      "checked_at": "2026-12-05"
     }
   ],
   "candidates": [
@@ -1069,18 +1135,75 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
+        "summary": "Karim Bouamrane est maire de Saint-Ouen-sur-Seine depuis 2020 et a été réélu en mars 2026. Il a exercé des responsabilités au Parti socialiste et dans les instances départementales de la Seine-Saint-Denis. Il a annoncé une candidature à la présidentielle en juin 2026, puis son retrait le 3 décembre 2026 en faveur de Raphaël Glucksmann, selon les actualités intégrées au référentiel.",
+        "birth_year": 1973,
+        "birth_place": "Saint-Ouen-sur-Seine (Seine-Saint-Denis)",
         "education": [],
-        "career": [],
-        "mandates": [],
+        "career": [
+          {
+            "label": "Élu municipal à Saint-Ouen-sur-Seine",
+            "period": "Depuis 1995 selon le profil de l’OCDE"
+          },
+          {
+            "label": "Maire de Saint-Ouen-sur-Seine",
+            "period": "Depuis 2020 ; réélu en mars 2026"
+          },
+          {
+            "label": "Vice-président du conseil départemental de la Seine-Saint-Denis, délégué à la culture",
+            "period": "Depuis 2021 selon le profil de l’OCDE"
+          },
+          {
+            "label": "Président du conseil de surveillance de la Société des grands projets",
+            "period": "Depuis 2023 selon le profil de l’OCDE"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Conseiller municipal de Saint-Ouen-sur-Seine",
+            "period": "Depuis 1995 selon le profil de l’OCDE"
+          },
+          {
+            "label": "Maire de Saint-Ouen-sur-Seine",
+            "period": "Depuis 2020"
+          },
+          {
+            "label": "Conseiller départemental de la Seine-Saint-Denis",
+            "period": "Depuis 2021"
+          }
+        ],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Parti socialiste",
+            "period": "Porte-parole en 2016 selon le profil de l’OCDE"
+          }
+        ],
+        "current_role": "Maire de Saint-Ouen-sur-Seine ; candidature présidentielle retirée le 3 décembre 2026, selon les actualités du référentiel.",
+        "sources": [
+          {
+            "title": "Karim Bouamrane — biographie et fonctions locales",
+            "url": "https://www.saint-ouen.fr/municipalite/le-maire-et-les-elus/le-maire-et-ses-adjoints/",
+            "publisher": "Ville de Saint-Ouen-sur-Seine",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Karim Bouamrane — profil de maire",
+            "url": "https://www.oecd.org/content/dam/oecd/en/about/programmes/cfe/oecd-champion-mayors-for-inclusive-growth/mayor-profiles/Saint-Ouen-sur-Seine-Bouamrane-Karim.pdf",
+            "publisher": "OCDE",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Karim Bouamrane — parcours et candidature",
+            "url": "https://www.tf1info.fr/actualite/karim-bouamrane-15069/",
+            "publisher": "TF1 Info",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Les fonctions municipales et locales sont étayées par la ville et le profil de l’OCDE. Le retrait du 3 décembre est distinct du parcours biographique et doit rester associé à une source d’actualité datée."
       },
       "programme_history": []
     },
@@ -1284,18 +1407,26 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
+        "summary": "Emmanuel Dubuisson se présente comme candidat indépendant et porteur du projet MRDS, présenté sur son site comme un modèle de réorganisation institutionnelle. Sa biographie de campagne indique être né au Sri Lanka, avoir été adopté en France et avoir grandi dans le Jura puis le Pays de Gex. Le site insiste surtout sur son projet politique et ne fournit pas de chronologie détaillée de ses études, de sa carrière ou de mandats antérieurs.",
         "birth_year": null,
-        "birth_place": null,
+        "birth_place": "Sri Lanka, selon sa présentation personnelle",
         "education": [],
         "career": [],
         "mandates": [],
         "government_roles": [],
         "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "current_role": "Candidat présenté sur le site Dubuisson 2027 comme porteur du projet MRDS.",
+        "sources": [
+          {
+            "title": "Emmanuel Dubuisson — site de candidature et présentation du projet",
+            "url": "https://dubuisson2027.fr/",
+            "publisher": "Site de campagne d’Emmanuel Dubuisson",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Source primaire auto-publiée par le candidat. Les études, la carrière professionnelle, les mandats et les engagements politiques antérieurs ne sont pas renseignés dans les sources consultées."
       },
       "programme_history": []
     },
@@ -4407,18 +4538,40 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
+        "summary": "Rémi Revillon d’Apreval est présenté par le collectif REVODEMO comme l’initiateur d’un projet de démocratie dite ascendante et pyramidale. Sa présentation publique le décrit comme architecte systèmes et évoque des travaux personnels dans la musique, la 3D, la logistique, la physique et la sociologie. Les sources consultées ne documentent pas de mandat électif antérieur.",
         "birth_year": null,
         "birth_place": null,
         "education": [],
-        "career": [],
+        "career": [
+          {
+            "label": "Architecte systèmes",
+            "period": "Profession indiquée dans la présentation du collectif"
+          },
+          {
+            "label": "Travaux de recherche indépendants",
+            "period": "Musique, 3D, logistique, physique et sociologie, selon sa présentation publique"
+          }
+        ],
         "mandates": [],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "REVODEMO",
+            "period": "Initiateur du collectif et du projet de Constitution de la Démocratie Ascendante Pyramidale, selon le site du mouvement"
+          }
+        ],
+        "current_role": "Initiateur du projet REVODEMO et personnalité présentée dans le répertoire comme candidat déclaré.",
+        "sources": [
+          {
+            "title": "REVODEMO — présentation du mouvement et de son initiateur",
+            "url": "https://revodemo.fr/",
+            "publisher": "REVODEMO",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Source primaire publiée par le mouvement de l’intéressé. Le parcours professionnel détaillé, la formation, les mandats et les dates du projet restent à documenter indépendamment."
       },
       "programme_history": []
     },
@@ -4527,18 +4680,46 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
+        "summary": "Erwan Rohou est ingénieur de formation et dirige des activités de maintenance de tramway au Luxembourg. Le Mouvement écologiste indépendant indique qu’il a travaillé 25 ans à la SNCF et qu’il siège depuis cinq ans au bureau national du mouvement. Le MEI l’a présenté comme son candidat à l’élection présidentielle 2027.",
         "birth_year": null,
-        "birth_place": null,
-        "education": [],
-        "career": [],
+        "birth_place": "Bretagne (région d’origine indiquée par le MEI)",
+        "education": [
+          "Formation d’ingénieur, sans établissement précisé par la source du MEI"
+        ],
+        "career": [
+          {
+            "label": "Ingénieur",
+            "period": "Formation de base indiquée par le MEI"
+          },
+          {
+            "label": "Salarié de la SNCF",
+            "period": "25 ans selon le MEI"
+          },
+          {
+            "label": "Directeur de maintenance tramway au Luxembourg",
+            "period": "Fonction actuelle indiquée par le MEI"
+          }
+        ],
         "mandates": [],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Mouvement écologiste indépendant (MEI)",
+            "period": "Membre du bureau national depuis cinq ans selon le mouvement ; candidat du MEI annoncé pour 2027"
+          }
+        ],
+        "current_role": "Directeur de maintenance tramway au Luxembourg et candidat présenté par le MEI.",
+        "sources": [
+          {
+            "title": "Erwan Rohou — annonce de candidature du MEI",
+            "url": "https://les-ecologistes-mei.org/erwan-rohou-candidat-du-mei-aux-elections-presidentielles/",
+            "publisher": "Mouvement écologiste indépendant",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Les éléments biographiques proviennent de la présentation publiée par son mouvement politique. Le parcours professionnel précis, l’établissement de formation et les dates d’exercice doivent être recoupés."
       },
       "programme_history": []
     },
@@ -5379,18 +5560,88 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
-        "education": [],
-        "career": [],
-        "mandates": [],
-        "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "summary": "Xavier Bertrand est président du conseil régional des Hauts-de-France depuis décembre 2015 et ancien maire de Saint-Quentin. Il a été député de l’Aisne, secrétaire d’État à l’Assurance maladie, puis ministre de la Santé et ministre du Travail. Il a également dirigé Les Républicains avant de quitter la présidence du parti en 2017.",
+        "birth_year": 1965,
+        "birth_place": "Châlons-sur-Marne (aujourd’hui Châlons-en-Champagne)",
+        "education": [
+          "Maîtrise de droit public",
+          "DESS d’administration locale"
+        ],
+        "career": [
+          {
+            "label": "Assistant parlementaire",
+            "period": "À partir de 1987 selon sa biographie professionnelle"
+          },
+          {
+            "label": "Agent général d’assurance",
+            "period": "Activité professionnelle mentionnée dans sa biographie"
+          },
+          {
+            "label": "Maire de Saint-Quentin",
+            "period": "2010–2016"
+          },
+          {
+            "label": "Président du conseil régional des Hauts-de-France",
+            "period": "Depuis décembre 2015"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Député de l’Aisne",
+            "period": "Depuis 2002, avec plusieurs interruptions liées aux fonctions gouvernementales"
+          },
+          {
+            "label": "Maire de Saint-Quentin",
+            "period": "2010–2016"
+          },
+          {
+            "label": "Président du conseil régional des Hauts-de-France",
+            "period": "Depuis décembre 2015"
+          }
+        ],
+        "government_roles": [
+          {
+            "label": "Secrétaire d’État à l’Assurance maladie",
+            "period": "2004–2005"
+          },
+          {
+            "label": "Ministre de la Santé et des Solidarités",
+            "period": "2005–2007"
+          },
+          {
+            "label": "Ministre du Travail, des Relations sociales, de la Famille, de la Solidarité et de la Ville",
+            "period": "2007–2009"
+          },
+          {
+            "label": "Ministre du Travail, de l’Emploi et de la Santé",
+            "period": "2010–2012"
+          }
+        ],
+        "party_history": [
+          {
+            "label": "Les Républicains",
+            "period": "Président du parti de 2015 à 2017 selon les biographies publiques"
+          }
+        ],
+        "current_role": "Président du conseil régional des Hauts-de-France ; personnalité pressentie dans le répertoire, sans déclaration de candidature établie par les sources citées.",
+        "sources": [
+          {
+            "title": "Xavier Bertrand — parcours et fonctions",
+            "url": "https://www.ccifrancebelgique.be/agenda/nos-intervenants/s/speaker/xavier-bertrand-0.html",
+            "publisher": "CCI France Belgique",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Xavier Bertrand — fiche biographique",
+            "url": "https://www.politrust.fr/elus/xavier-bertrand",
+            "publisher": "PoliTrust — source secondaire",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Les principales étapes du parcours sont documentées par une biographie professionnelle et une source secondaire. Les mandats parlementaires successifs, les dates exactes et les responsabilités partisanes récentes doivent être revérifiés dans les sources institutionnelles."
       },
       "programme_history": []
     },
@@ -6655,18 +6906,52 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
+        "summary": "Laurent Berger a été secrétaire général de la CFDT de 2012 à juin 2023. Il avait auparavant exercé des responsabilités syndicales en Loire-Atlantique et au niveau régional, après un engagement au sein de la Jeunesse ouvrière chrétienne. Depuis février 2024, il dirige l’Institut mutualiste pour l’environnement et la solidarité du Crédit Mutuel Alliance Fédérale.",
         "birth_year": null,
         "birth_place": null,
         "education": [],
-        "career": [],
+        "career": [
+          {
+            "label": "Responsabilités à la Jeunesse ouvrière chrétienne",
+            "period": "À partir de 1996 selon la Fondation Jean-Jaurès"
+          },
+          {
+            "label": "Responsable régional CFDT en Pays de la Loire",
+            "period": "Étape antérieure à son entrée au bureau national"
+          },
+          {
+            "label": "Membre du bureau national de la CFDT",
+            "period": "Depuis 2003"
+          },
+          {
+            "label": "Secrétaire général de la CFDT",
+            "period": "2012–21 juin 2023"
+          },
+          {
+            "label": "Directeur de l’Institut mutualiste pour l’environnement et la solidarité du Crédit Mutuel Alliance Fédérale",
+            "period": "Depuis février 2024"
+          }
+        ],
         "mandates": [],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "CFDT",
+            "period": "Responsabilités syndicales ; secrétaire général de 2012 à juin 2023"
+          }
+        ],
+        "current_role": "Directeur de l’Institut mutualiste pour l’environnement et la solidarité du Crédit Mutuel Alliance Fédérale depuis février 2024.",
+        "sources": [
+          {
+            "title": "Laurent Berger — biographie et fonctions",
+            "url": "https://www.jean-jaures.org/expert/laurent-berger/",
+            "publisher": "Fondation Jean-Jaurès",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "La Fondation Jean-Jaurès documente les fonctions syndicales et l’activité professionnelle actuelle. La formation et les premières étapes de carrière restent à compléter."
       },
       "programme_history": []
     },
@@ -7248,18 +7533,64 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
+        "summary": "Yannick Jadot est sénateur de Paris depuis septembre 2023 et membre du groupe Écologiste – Solidarité et Territoires. Économiste de formation, il a travaillé dans des organisations non gouvernementales de défense de l’environnement puis a été député européen de 2009 à 2023. Il a exercé des responsabilités nationales au sein des Verts et d’Europe Écologie–Les Verts.",
+        "birth_year": 1967,
+        "birth_place": "Clacy-et-Thierret (Aisne)",
         "education": [],
-        "career": [],
-        "mandates": [],
+        "career": [
+          {
+            "label": "Activités dans des organisations de solidarité internationale et environnementales",
+            "period": "Avant 2009"
+          },
+          {
+            "label": "Directeur des campagnes de Greenpeace France",
+            "period": "2002–2008 selon une source biographique secondaire"
+          },
+          {
+            "label": "Député européen",
+            "period": "2009–2023"
+          },
+          {
+            "label": "Sénateur de Paris",
+            "period": "Depuis septembre 2023"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Député au Parlement européen",
+            "period": "2009–2023"
+          },
+          {
+            "label": "Sénateur de Paris",
+            "period": "Depuis septembre 2023"
+          }
+        ],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Les Verts / Europe Écologie–Les Verts",
+            "period": "Responsabilités nationales et candidature à la primaire écologiste de 2016, selon les sources publiques"
+          }
+        ],
+        "current_role": "Sénateur de Paris ; membre de la commission des affaires économiques et du groupe Écologiste – Solidarité et Territoires.",
+        "sources": [
+          {
+            "title": "Yannick Jadot — fiche sénatoriale",
+            "url": "https://www.senat.fr/senateur/jadot_yannick21093m.html",
+            "publisher": "Sénat",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Yannick Jadot — parcours biographique",
+            "url": "https://www.politrust.fr/elus/yannick-jadot-7e7e662d",
+            "publisher": "PoliTrust — source secondaire",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Le mandat et les fonctions actuelles sont vérifiés dans la fiche du Sénat. Les étapes antérieures dans les ONG et au Parlement européen proviennent d'une source secondaire et doivent être rapprochées des archives institutionnelles."
       },
       "programme_history": []
     },
@@ -7840,18 +8171,96 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
-        "education": [],
-        "career": [],
-        "mandates": [],
-        "government_roles": [],
-        "party_history": [],
+        "summary": "Ségolène Royal est une ancienne députée et ancienne ministre française. Elle a exercé plusieurs mandats parlementaires, a été ministre de l’Environnement, ministre déléguée à l’Enseignement scolaire puis ministre déléguée à la Famille, à l’Enfance et aux Personnes handicapées. Elle a été candidate à l’élection présidentielle de 2007.",
+        "birth_year": 1953,
+        "birth_place": "Dakar (Sénégal)",
+        "education": [
+          "Institut d’études politiques de Paris",
+          "École nationale d’administration (promotion Voltaire)"
+        ],
+        "career": [
+          {
+            "label": "Conseillère à la présidence de la République",
+            "period": "1982–1988 selon Larousse"
+          },
+          {
+            "label": "Députée des Deux-Sèvres",
+            "period": "À partir de 1988, avec plusieurs mandats successifs"
+          },
+          {
+            "label": "Ministre de l’Environnement",
+            "period": "1992–1993"
+          },
+          {
+            "label": "Ministre déléguée chargée de l’Enseignement scolaire",
+            "period": "1997–2000"
+          },
+          {
+            "label": "Ministre déléguée chargée de la Famille, de l’Enfance et des Personnes handicapées",
+            "period": "2000–2002"
+          },
+          {
+            "label": "Présidente du conseil régional de Poitou-Charentes",
+            "period": "2004–2014 selon les sources biographiques"
+          },
+          {
+            "label": "Ministre de l’Environnement, de l’Énergie et de la Mer",
+            "period": "2014–2017"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Députée des Deux-Sèvres",
+            "period": "1988–1993 puis 1997–2007, selon la base historique de l’Assemblée nationale"
+          },
+          {
+            "label": "Présidente du conseil régional de Poitou-Charentes",
+            "period": "2004–2014"
+          }
+        ],
+        "government_roles": [
+          {
+            "label": "Ministre de l’Environnement",
+            "period": "1992–1993"
+          },
+          {
+            "label": "Ministre déléguée chargée de l’Enseignement scolaire",
+            "period": "1997–2000"
+          },
+          {
+            "label": "Ministre déléguée chargée de la Famille, de l’Enfance et des Personnes handicapées",
+            "period": "2000–2002"
+          },
+          {
+            "label": "Ministre de l’Environnement, de l’Énergie et de la Mer",
+            "period": "2014–2017"
+          }
+        ],
+        "party_history": [
+          {
+            "label": "Parti socialiste",
+            "period": "Adhésion en 1978 selon Larousse ; responsabilités et candidature à la primaire présidentielle de 2006"
+          }
+        ],
         "current_role": null,
-        "sources": [],
+        "sources": [
+          {
+            "title": "Ségolène Royal — fiche historique des députés",
+            "url": "https://www2.assemblee-nationale.fr/sycomore/fiche/6174",
+            "publisher": "Assemblée nationale",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Ségolène Royal — biographie",
+            "url": "https://www.larousse.fr/encyclopedie/personnage/Marie-S%C3%A9gol%C3%A8ne_dite_S%C3%A9gol%C3%A8ne_Royal/149655",
+            "publisher": "Larousse",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "La base historique de l’Assemblée nationale et Larousse documentent les grandes fonctions et la formation. Les activités professionnelles et fonctions publiques postérieures à 2017 ne sont pas détaillées faute de sources actualisées."
       },
       "programme_history": []
     },
@@ -8176,18 +8585,82 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
+        "summary": "Laurent Wauquiez est député de la Haute-Loire et président du groupe Droite républicaine à l’Assemblée nationale. Il a exercé des mandats parlementaires successifs depuis 2004 et a dirigé la région Auvergne-Rhône-Alpes de 2016 à 2022. Son parcours gouvernemental comprend des fonctions ministérielles dans l’enseignement supérieur, les affaires européennes et les collectivités territoriales.",
+        "birth_year": 1975,
+        "birth_place": "Lyon (Rhône)",
         "education": [],
-        "career": [],
-        "mandates": [],
-        "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "career": [
+          {
+            "label": "Député de la Haute-Loire",
+            "period": "Depuis 2004, avec des interruptions liées aux fonctions gouvernementales"
+          },
+          {
+            "label": "Secrétaire d’État chargé de l’Emploi",
+            "period": "2008–2010"
+          },
+          {
+            "label": "Ministre de l’Enseignement supérieur et de la Recherche",
+            "period": "2011–2012"
+          },
+          {
+            "label": "Président du conseil régional d’Auvergne-Rhône-Alpes",
+            "period": "2016–2022"
+          },
+          {
+            "label": "Président du groupe Droite républicaine à l’Assemblée nationale",
+            "period": "Depuis 2024"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Député de la Haute-Loire",
+            "period": "2004–2007, puis mandats successifs documentés dans la base historique"
+          },
+          {
+            "label": "Président du conseil régional d’Auvergne-Rhône-Alpes",
+            "period": "2016–2022"
+          },
+          {
+            "label": "Député de la Haute-Loire",
+            "period": "Depuis 2024"
+          }
+        ],
+        "government_roles": [
+          {
+            "label": "Secrétaire d’État chargé de l’Emploi",
+            "period": "2008–2010"
+          },
+          {
+            "label": "Ministre de l’Enseignement supérieur et de la Recherche",
+            "period": "2011–2012"
+          },
+          {
+            "label": "Ministre délégué chargé des Affaires européennes",
+            "period": "2011"
+          },
+          {
+            "label": "Ministre chargé des Collectivités territoriales",
+            "period": "2010–2011"
+          }
+        ],
+        "party_history": [
+          {
+            "label": "Les Républicains",
+            "period": "Responsabilités nationales et président de la région ; président du groupe Droite républicaine à l’Assemblée nationale"
+          }
+        ],
+        "current_role": "Député de la Haute-Loire et président du groupe Droite républicaine à l’Assemblée nationale.",
+        "sources": [
+          {
+            "title": "Laurent Wauquiez — base historique des députés",
+            "url": "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=13402",
+            "publisher": "Assemblée nationale",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "La base historique de l’Assemblée nationale atteste la naissance et les mandats parlementaires. Les fonctions régionales et gouvernementales, ainsi que l’activité partisane actuelle, nécessitent des sources complémentaires pour préciser toutes les dates."
       },
       "programme_history": []
     }
@@ -8435,6 +8908,25 @@
         "https://emmanuelmaurel.eu/biographie/",
         "https://www.assemblee-nationale.fr/dyn/deputes/PA795636",
         "https://www.assemblee-nationale.fr/dyn/deputes/PA719930"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "category": "enrichissement_fiches",
+      "summary": "Ajout de neuf fiches biographiques à partir de sources institutionnelles, associatives, journalistiques ou de sites officiels de campagne ; Karim Bouamrane est décrit comme maire et ancien candidat ayant retiré sa candidature le 3 décembre.",
+      "profiles_enriched": 9,
+      "sources": [
+        "https://www.saint-ouen.fr/municipalite/le-maire-et-les-elus/le-maire-et-ses-adjoints/",
+        "https://www.oecd.org/content/dam/oecd/en/about/programmes/cfe/oecd-champion-mayors-for-inclusive-growth/mayor-profiles/Saint-Ouen-sur-Seine-Bouamrane-Karim.pdf",
+        "https://revodemo.fr/",
+        "https://les-ecologistes-mei.org/erwan-rohou-candidat-du-mei-aux-elections-presidentielles/",
+        "https://www.ccifrancebelgique.be/agenda/nos-intervenants/s/speaker/xavier-bertrand-0.html",
+        "https://www.jean-jaures.org/expert/laurent-berger/",
+        "https://www.senat.fr/senateur/jadot_yannick21093m.html",
+        "https://www2.assemblee-nationale.fr/sycomore/fiche/6174",
+        "https://www.larousse.fr/encyclopedie/personnage/Marie-S%C3%A9gol%C3%A8ne_dite_S%C3%A9gol%C3%A8ne_Royal/149655",
+        "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=13402",
+        "https://dubuisson2027.fr/"
       ]
     }
   ],
