@@ -20,9 +20,9 @@
       <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#102b4c" flood-opacity=".18"/>
     </filter>
   </defs>
-  <rect x="12" y="12" width="488" height="488" rx="112" fill="url(#paper)" stroke="#dce4ee" stroke-width="4"/>
-  <circle cx="256" cy="256" r="190" fill="none" stroke="#0756b8" stroke-width="15" stroke-dasharray="390 805" transform="rotate(135 256 256)"/>
-  <circle cx="256" cy="256" r="190" fill="none" stroke="#e51e35" stroke-width="15" stroke-dasharray="390 805" transform="rotate(-45 256 256)"/>
+  <rect x="12" y="12" width="488" height="488" rx="112" fill="#174b3a" stroke="#103b2e" stroke-width="4"/>
+  <circle cx="256" cy="256" r="190" fill="none" stroke="#ffffff" stroke-width="15" stroke-dasharray="390 805" transform="rotate(135 256 256)"/>
+  <circle cx="256" cy="256" r="190" fill="none" stroke="#f2f5f8" stroke-width="15" stroke-dasharray="390 805" transform="rotate(-45 256 256)"/>
   <circle cx="256" cy="256" r="165" fill="none" stroke="url(#navy)" stroke-width="17"/>
   <g stroke="#183a61" stroke-linecap="round">
     <path d="M256 102v22 M256 388v22 M102 256h22 M388 256h22" stroke-width="8"/>
