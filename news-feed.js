@@ -97,13 +97,19 @@
   return '<div class="nf-topics"><span class="nf-label">Sujets du questionnaire</span>'+chips+'</div>'+(learn?'<details class="nf-learn"><summary>Comprendre l’enjeu en 1 minute</summary>'+learn+'</details>':"");
  }
 
+ function explainerBlock(n){
+  const x=n.explainer;if(!x)return "";
+  const sections=[["Ce qui s’est passé",x.what],["Ce que cela signifie",x.meaning],["Les positions rapportées",x.positions],["Ce qu’il faut surveiller",x.watch],["Point de méthode",x.caveat]];
+  return '<details class="nf-explainer"><summary><span>Comprendre en 2 minutes</span><small>Décryptage · faits et analyse distingués</small></summary><div class="nf-explainer-body">'+sections.filter(v=>v[1]).map(v=>'<section><h4>'+escape(v[0])+'</h4><p>'+escape(v[1])+'</p></section>').join("")+'</div></details>';
+ }
+
  function card(n,prio){
   const cats=categories(),cat=n.category&&cats[n.category]?n.category:"";
   const related=(n.candidate_ids||[]).map(candidateById).filter(c=>c&&c.portrait_url).slice(0,3);
   const visual=related.length?'<div class="news-visual" aria-hidden="true">'+related.map(c=>'<div class="news-visual-person"><img loading="lazy" src="'+escape(c.portrait_url)+'" alt=""><span>'+escape(c.name)+'</span></div>').join("")+'</div>':'<div class="news-visual news-visual-abstract" aria-hidden="true"><span>'+escape((categories()[cat]||"Actualité").toUpperCase())+'<br>2027</span><i>✦</i></div>';
   return '<article class="news-card nf-card'+(cat?" nf-cat-"+cat:"")+'" id="actu-'+escape(n.id||"")+'">'+visual+'<div class="news-card-body">'+
    '<div class="nf-card-top">'+(cat?'<span class="nf-badge">'+(CATEGORY_ICONS[cat]||"")+' '+escape(cats[cat])+'</span>':"")+'<span class="news-date">'+escape(n.date||"")+'</span>'+(typeof collectionButton==="function"?collectionButton("favorite","news",n.url):"")+'</div>'+
-   '<h3 class="news-title">'+escape(n.title||"Actualité")+'</h3><p class="small">'+escape(n.summary||"")+'</p>'+
+   '<h3 class="news-title">'+escape(n.title||"Actualité")+'</h3><p class="small">'+escape(n.summary||"")+'</p>'+explainerBlock(n)+
    ((n.candidate_ids||[]).length?'<div class="nf-people">'+personChips(n)+'</div>':"")+
    topicBlock(n,prio)+
    '<a class="nf-source" href="'+escape(n.url||"#")+'" target="_blank" rel="noopener">Lire la source : '+escape(n.source_title||"article")+' ↗</a>'+
