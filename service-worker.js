@@ -1,4 +1,5 @@
-const CACHE_NAME = "barometre-presidentielle-2027-v2";
+const CACHE_NAME = "barometre-presidentielle-2027-v3";
+const IMAGE_CACHE = "barometre-presidentielle-2027-images-v1";
 const APP_SHELL = [
   "./index.html",
   "./barometre_preferences_presidentielle_2027_v2_2.html",
@@ -19,7 +20,7 @@ self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches.keys()
       .then((keys) => Promise.all(
-        keys.filter((key) => key.startsWith("barometre-presidentielle-2027-") && key !== CACHE_NAME)
+        keys.filter((key) => key.startsWith("barometre-presidentielle-2027-") && key !== CACHE_NAME && key !== IMAGE_CACHE)
           .map((key) => caches.delete(key))
       ))
       .then(() => self.clients.claim())
@@ -31,6 +32,34 @@ self.addEventListener("fetch", (event) => {
   if (request.method !== "GET") return;
 
   const url = new URL(request.url);
+
+  // Cache public HTTPS images already viewed, including portraits hosted off-site.
+  // This image cache survives application-shell updates.
+  const isExternalImage = request.destination === "image"
+    && url.protocol === "https:"
+    && url.origin !== self.location.origin;
+
+  if (isExternalImage) {
+    event.respondWith(
+      caches.open(IMAGE_CACHE).then(async (cache) => {
+        const cached = await cache.match(request);
+        if (cached) return cached;
+        try {
+          const response = await fetch(request);
+          if (response && (response.ok || response.type === "opaque")) {
+            await cache.put(request, response.clone());
+            const keys = await cache.keys();
+            if (keys.length > 120) await cache.delete(keys[0]);
+          }
+          return response;
+        } catch (error) {
+          return Response.error();
+        }
+      })
+    );
+    return;
+  }
+
   if (url.origin !== self.location.origin) return;
 
   const isReference = url.pathname.endsWith("/data/referentiel.json");
