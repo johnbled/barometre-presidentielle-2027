@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-05",
+  "notice": "Dates clés de l'élection présidentielle 2027. Chaque date renvoie à sa source. Les dates marquées « prévue » ou « au plus tard » dépendent de textes encore à publier et seront mises à jour.",
+  "sources": {
+    "touteleurope": {"titre": "Présidentielle 2027 : inscription, candidats, vote… le calendrier complet (Toute l'Europe)", "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/"},
+    "sp_inscription": {"titre": "Jusqu'à quand s'inscrire sur les listes électorales pour la présidentielle 2027 ? (Service-Public.fr)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34240"},
+    "sp_inscription_en_ligne": {"titre": "Demande d'inscription en ligne sur les listes électorales (Service-Public.fr)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R16396"},
+    "sp_verifier": {"titre": "Vérifier votre inscription électorale et votre bureau de vote (Service-Public.fr)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34852/1?idFicheParent=N47"},
+    "sp_procuration": {"titre": "Vote par procuration (Service-Public.fr)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1604"},
+    "maprocuration": {"titre": "Maprocuration, le service officiel en ligne", "url": "https://www.maprocuration.gouv.fr/"}
+  },
+  "events": [
+    {"id": "decret", "date": "2027-02-07", "precision": "au plus tard", "emoji": "📜", "kind": "institution", "title": "Décret de convocation des électeurs", "text": "Il officialise l'élection au moins dix semaines avant le premier tour et lance la collecte des parrainages.", "source": "touteleurope"},
+    {"id": "inscription", "date": "2027-03-12", "emoji": "🗳️", "kind": "action", "title": "Dernier jour pour s'inscrire sur les listes électorales", "text": "En ligne ou en mairie. Par courrier, la mairie doit avoir reçu la demande à cette date.", "action": {"label": "S'inscrire en ligne", "source": "sp_inscription_en_ligne"}, "source": "sp_inscription"},
+    {"id": "parrainages", "date": "2027-03-12", "emoji": "✍️", "kind": "institution", "title": "Fin des parrainages (18 h)", "text": "Chaque candidat doit réunir au moins 500 signatures d'élus venant d'au moins 30 départements ou collectivités d'outre-mer.", "source": "touteleurope"},
+    {"id": "liste", "date": "2027-03-16", "precision": "prévue", "emoji": "📋", "kind": "institution", "title": "Publication de la liste officielle des candidats", "text": "Le Conseil constitutionnel publie la liste au Journal officiel, au plus tard le 26 mars 2027.", "source": "touteleurope"},
+    {"id": "campagne", "date": "2027-04-05", "emoji": "📣", "kind": "institution", "title": "Début de la campagne officielle", "text": "Égalité stricte du temps de parole dans les médias audiovisuels et affiches officielles devant les bureaux de vote.", "source": "touteleurope"},
+    {"id": "inscription_derogatoire", "date": "2027-04-08", "emoji": "🎂", "kind": "action", "title": "Inscription possible dans certains cas", "text": "Pour les jeunes qui ont 18 ans entre le 13 mars et le 17 avril 2027, un déménagement professionnel, une naturalisation ou un droit de vote retrouvé après le 12 mars.", "source": "sp_inscription"},
+    {"id": "tour1", "date": "2027-04-18", "emoji": "🇫🇷", "kind": "vote", "title": "Premier tour", "text": "Le samedi 17 avril en Guadeloupe, Martinique, Guyane, Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et Polynésie française.", "source": "touteleurope"},
+    {"id": "tour2", "date": "2027-05-02", "emoji": "🇫🇷", "kind": "vote", "title": "Second tour", "text": "Entre les deux candidats arrivés en tête, si personne n'obtient la majorité absolue au premier tour. Le samedi 1er mai dans les mêmes territoires.", "source": "touteleurope"}
+  ],
+  "checklist": [
+    {"id": "verifier", "title": "Je vérifie que je suis inscrit·e et où je vote", "text": "En deux minutes avec la commune de naissance et l'état civil : le service indique aussi ton bureau de vote.", "source": "sp_verifier"},
+    {"id": "inscrire", "title": "Si besoin, je m'inscris avant le 12 mars 2027", "text": "En ligne avec un justificatif de domicile de moins de 3 mois et une pièce d'identité, ou en mairie.", "source": "sp_inscription"},
+    {"id": "dispo", "title": "Je vérifie que je suis disponible le 18 avril et le 2 mai", "text": "Vacances, travail, déplacement : sinon, la procuration permet à une personne de confiance de voter à ta place.", "source": "sp_procuration"},
+    {"id": "procuration", "title": "Si je suis absent·e, je fais ma procuration tôt", "text": "En ligne sur Maprocuration puis vérification d'identité au commissariat, à la gendarmerie ou avec France Identité. Possible jusqu'au jour du vote, mais mieux vaut anticiper.", "source": "maprocuration"},
+    {"id": "candidats", "title": "Je consulte la liste officielle des candidats", "text": "Publiée vers le 16 mars 2027. Avant, les personnalités suivies ici ne sont que déclarées ou pressenties.", "source": "touteleurope"},
+    {"id": "piece", "title": "Le jour J, j'emporte une pièce d'identité", "text": "La carte électorale est utile mais pas obligatoire. Dans les communes de 1 000 habitants et plus, une pièce d'identité est exigée : emporte-la dans tous les cas.", "source": "sp_verifier"}
+  ],
+  "faq": [
+    {"q": "Comment se passe le vote ?", "a": "Au bureau de vote, tu prends une enveloppe et plusieurs bulletins, tu passes obligatoirement dans l'isoloir, puis tu glisses l'enveloppe dans l'urne et tu signes la liste d'émargement."},
+    {"q": "Pourquoi deux tours ?", "a": "Pour être élu, il faut la majorité absolue des suffrages exprimés. Si personne ne l'obtient au premier tour, les deux candidats arrivés en tête s'affrontent au second tour, deux semaines plus tard."},
+    {"q": "Vote blanc, vote nul, abstention : quelle différence ?", "a": "Le vote blanc (enveloppe vide ou bulletin blanc) est compté à part mais n'entre pas dans les suffrages exprimés. Un vote nul est un bulletin raturé ou non conforme. L'abstention, c'est ne pas se déplacer."},
+    {"q": "Je viens d'avoir 18 ans, suis-je inscrit·e ?", "a": "Normalement oui, si tu as fait ton recensement citoyen à 16 ans. Vérifie quand même ton inscription en ligne, surtout si tu as déménagé depuis."}
+  ]
+}

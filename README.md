@@ -53,3 +53,14 @@ L'onglet « Cartes » place les personnalités et l'utilisateur sur une carte é
 - l'utilisateur est placé de la même façon à partir de ses réponses (hors « compromis » et « sans avis ») ; à défaut, deux curseurs manuels servent de repère.
 
 Ajouter des positions sourcées dans `positions[]` suffit à faire apparaître ou à affiner un placement.
+
+## Compagnon citoyen
+
+`js/compagnon.js` transforme l'accueil en compagnon de campagne, sans compte et sans rien transmettre :
+
+- **Accueil guidé** à la première visite (3 écrans : bienvenue, objectif, promesses de neutralité, confidentialité et sources). Ajouter `?sans-accueil` à l'URL pour le désactiver.
+- **Ton point du jour** en tête de « Mon espace » : la prochaine étape conseillée selon la progression et l'objectif choisi, la prochaine date clé, et « Depuis ta dernière visite » (actualités et positions sourcées ajoutées depuis la visite précédente, sujets prioritaires en premier).
+- **Question du jour** : un sujet non répondu tiré chaque jour, la réponse rejoint le questionnaire, suivie de la fiche « Ce que ça implique » ; série de jours d'affilée.
+- **Rubrique « Voter »** : compte à rebours, dates clés sourcées et check-list « Suis-je prêt·e à voter ? », alimentées par `data/calendrier.json`. Mettre à jour ce fichier (dates, sources, débats) suffit à actualiser la rubrique.
+
+L'état (dernière visite, objectif, question du jour, check-list) est conservé dans le stockage local de l'appareil.
