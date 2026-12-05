@@ -35,7 +35,7 @@
 @media(max-width:720px){.mapgrid{grid-template-columns:1fr}.plot{height:330px}.meta,.calibration{grid-template-columns:1fr}.tooltip{left:auto;right:0;top:27px}}
 @media print{header{background:white;color:#111;padding:0}header p{color:#333}.toolbar,.tabs,.actions,.no-print{display:none!important}body{background:white}.panel,.question,.candidate,.mapcard{box-shadow:none;break-inside:avoid}main{max-width:none;padding:8px}}
 </style></head><body>
-<header><div class="wrap"><div class="kicker">Outil citoyen indépendant · version 2.3</div><h1>Vos repères pour 2027</h1><p>Comprendre les enjeux, préciser vos préférences et visualiser les positions publiques des candidats, sans classement ni recommandation de vote.</p></div></header>
+<header><div class="wrap"><div class="kicker">Outil citoyen indépendant · version 2.4</div><h1>Vos repères pour 2027</h1><p>Comprendre les enjeux, préciser vos préférences et visualiser les positions publiques des candidats, sans classement ni recommandation de vote.</p></div></header>
 <main>
 <div class="notice"><strong>Confidentialité :</strong> aucune réponse n’est envoyée ou enregistrée par l’application. Tout reste dans la mémoire de cet onglet et disparaît à sa fermeture ou à son actualisation. Le référentiel importé ne contient que des informations publiques sur les candidats.</div>
 <div class="toolbar no-print"><div class="progress"><div id="progressBar"></div></div><span class="small" id="progressText">0 / 40 sujets renseignés</span><button class="secondary" onclick="window.print()">Imprimer</button><button class="secondary" onclick="resetAll()">Effacer mes réponses</button></div>
@@ -154,7 +154,7 @@ function renderPollChart(){
  const color=id=>colors[Math.max(0,ids.indexOf(id))%colors.length];
  const W=1000,H=440,L=62,R=25,T=28,B=92,plotW=W-L-R,plotH=H-T-B;
  const minT=Math.min(start.getTime(),new Date(dates[0]+"T00:00:00Z").getTime()),maxT=end.getTime();
- const xScale=date=>L+(maxT===minT?.5:(new Date(date+"T12:00:00Z").getTime()-minT)/(maxT-minT))*plotW;
+ const xScale=date=>L+(maxT===minT?0.5:((new Date(date+"T12:00:00Z").getTime()-minT)/(maxT-minT)))*plotW;
  const yScale=v=>T+plotH-(v/40)*plotH;
  let svg='<svg viewBox="0 0 '+W+' '+H+'" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sondages publiés, pourcentages et intervalles de confiance">';
  [0,10,20,30,40].forEach(v=>{const y=yScale(v);svg+='<line x1="'+L+'" y1="'+y+'" x2="'+(W-R)+'" y2="'+y+'" stroke="#e1e7ef" stroke-width="1"/><text x="'+(L-12)+'" y="'+(y+4)+'" text-anchor="end" fill="#667085" font-size="12">'+v+' %</text>'});
