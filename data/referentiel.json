@@ -6329,7 +6329,7 @@
       "name": "Bruno Le Maire",
       "party": "Renaissance",
       "family": "Centre et majorité sortante",
-      "status": "pressenti",
+      "status": "retiré",
       "status_label": "A annoncé ne pas être candidat (1er décembre 2026)",
       "status_detail": "Le 1er décembre 2026, Bruno Le Maire a annoncé qu'il ne serait pas candidat à l'élection présidentielle de 2027. Il a toutefois indiqué continuer à défendre un projet. Ses 50 propositions de novembre sont donc à classer comme propositions politiques, non comme programme de candidature.",
       "source_title": "PresiTracker2027 — données du 4 décembre 2026",
@@ -9162,17 +9162,6 @@
       ]
     },
     {
-      "date": "2026-12-03",
-      "title": "Karim Bouamrane retire sa candidature et soutient Raphaël Glucksmann",
-      "summary": "Le maire de Saint-Ouen annonce son retrait et son soutien à Raphaël Glucksmann. Cette évolution doit être reflétée dans les listes de candidats et dans l'historique des soutiens.",
-      "source_title": "LCP — Assemblée nationale",
-      "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-apporte-son-soutien-a-raphael-glucksmann",
-      "candidate_ids": [
-        "karim-bouamrane",
-        "raphael-glucksmann"
-      ]
-    },
-    {
       "date": "2026-12-02",
       "title": "Gabriel Attal présente un livret de 74 engagements",
       "summary": "Le 2 décembre, Gabriel Attal a présenté un livret programmatique de 70 pages intitulé « Prenons un temps d'avance », comprenant 74 engagements. Le suivi des propositions le classe comme projet évolutif plutôt que programme définitif.",
@@ -10113,8 +10102,8 @@
       "profiles_tracked": 74,
       "status_counts": {
         "déclaré": 37,
-        "retiré": 24,
-        "pressenti": 13
+        "retiré": 25,
+        "pressenti": 12
       },
       "source_title": "Répertoire éditorial du baromètre citoyen",
       "source_url": "https://github.com/johnbled/barometre-presidentielle-2027/blob/main/data/referentiel.json",
@@ -10130,7 +10119,7 @@
         "declared": 37,
         "pressenti": 12,
         "withdrawn": 25,
-        "note": "Compteurs affichés par l’observatoire au 5 décembre 2026. La répartition diffère d’un profil avec le référentiel interne (37 déclarés, 13 pressentis, 24 retirés) ; une réconciliation profil par profil est à effectuer à la prochaine revue."
+        "note": "Compteurs affichés par l’observatoire au 5 décembre 2026. Après reclassement de Bruno Le Maire en « retiré » (annonce de non-candidature du 1er décembre 2026), la répartition correspond au référentiel interne (37 déclarés, 12 pressentis, 25 retirés)."
       },
       {
         "source": "Swipe Your President / data.gouv.fr",

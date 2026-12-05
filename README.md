@@ -13,7 +13,7 @@ Pour la première mise en service, ouvrir **Settings → Pages** dans le dépôt
 
 L'application charge automatiquement `data/referentiel.json` à son ouverture. Le JSON ne doit contenir que des informations publiques sourcées sur les candidats/personnalités et leurs positions documentées. Il ne contient jamais de réponses aux questionnaires.
 
-Les réponses du questionnaire restent dans la mémoire de l'onglet du navigateur et ne sont ni stockées ni transmises.
+Les réponses du questionnaire sont conservées par défaut dans le stockage local du navigateur (désactivable dans le questionnaire, ce qui efface la copie locale). Elles ne sont jamais transmises à un serveur ni publiées dans le référentiel.
 
 ## Actualisation
 
