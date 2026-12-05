@@ -10,7 +10,7 @@
   "display_override": ["standalone", "minimal-ui"],
   "orientation": "portrait-primary",
   "background_color": "#f6f7f1",
-  "theme_color": "#18372e",
+  "theme_color": "#102b4c",
   "categories": ["education", "news"],
   "icons": [
     {
