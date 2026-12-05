@@ -80,6 +80,96 @@
       "publisher": "LCP",
       "checked_at": "2026-12-05",
       "role": "Recoupement journalistique des statuts et des incertitudes"
+    },
+    {
+      "title": "Sandrine Rousseau — fiche parlementaire",
+      "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA795076",
+      "publisher": "Assemblée nationale",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Marine Tondelier — fonctions dans le parti",
+      "url": "https://lesecologistes.fr/trombinoscope",
+      "publisher": "Les Écologistes",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Éric Zemmour — biographie et candidature 2027",
+      "url": "https://www.tf1info.fr/actualite/eric-zemmour-11186/",
+      "publisher": "TF1 Info",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Teddy Riner — biographie sportive officielle",
+      "url": "https://www.teddyriner.com/l-athlete/",
+      "publisher": "Teddy Riner",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Natacha Polony — biographie personnelle",
+      "url": "https://www.npolony.fr/natacha-polony",
+      "publisher": "Natacha Polony",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Gilles Platret — parcours",
+      "url": "https://www.gillesplatret.fr/%C3%A0-propos",
+      "publisher": "Gilles Platret",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Francis Lalanne — parcours biographique",
+      "url": "https://www.politrust.fr/elus/francis-lalanne",
+      "publisher": "PoliTrust",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Lydie Massard — responsables UDB",
+      "url": "https://www.udb.bzh/qui-sommes-nous/nos-referents/",
+      "publisher": "UDB",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Manolo Mlekuz — équipe Trajectoire",
+      "url": "https://trajectoire2027.fr/equipe",
+      "publisher": "Trajectoire",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Mélody Delmur — annonce de candidature",
+      "url": "https://parti-asdecoeur.fr/melody-delmur-candidate/",
+      "publisher": "As de Cœur",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Benoît Mathieu — site de campagne",
+      "url": "https://www.benoitmathieu2027.fr/",
+      "publisher": "Benoît Mathieu",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Sylvain Durif — parcours et situation électorale",
+      "url": "https://www.komunemedia.fr/comparateur/candidats/sylvain-durif/",
+      "publisher": "Komune",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Olivier Becht — fiche parlementaire",
+      "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA642935",
+      "publisher": "Assemblée nationale",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Mira Markovic — communiqué du Parti animaliste",
+      "url": "https://parti-animaliste.fr/news/communique-de-presse/mira-markovic-representera-le-parti-animaliste-a-la-presidentielle",
+      "publisher": "Parti animaliste",
+      "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Jean-François Legendre — site de campagne",
+      "url": "https://www.anousmaintenant.fr/",
+      "publisher": "À nous maintenant",
+      "checked_at": "2026-12-05"
     }
   ],
   "candidates": [
@@ -680,18 +770,75 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
-        "education": [],
-        "career": [],
-        "mandates": [],
-        "government_roles": [],
+        "summary": "Olivier Becht est magistrat administratif de formation et député du Haut-Rhin. Il a également été maire de Rixheim et a exercé des fonctions gouvernementales au Commerce extérieur, à l’Attractivité et aux Français de l’étranger entre 2022 et 2024. Sa biographie gouvernementale mentionne une formation à Sciences Po et à l’ENA.",
+        "birth_year": 1976,
+        "birth_place": "Strasbourg (Bas-Rhin)",
+        "education": [
+          "Institut d’études politiques de Paris / Sciences Po (selon sa biographie de campagne)",
+          "École nationale d’administration, promotion Senghor (2002), selon la biographie gouvernementale"
+        ],
+        "career": [
+          {
+            "label": "Magistrat administratif",
+            "period": "Profession d’origine"
+          },
+          {
+            "label": "Maître de conférences en droit, géopolitique et finances publiques à l’Université de Haute-Alsace",
+            "period": "Depuis septembre 2008 selon sa biographie gouvernementale"
+          },
+          {
+            "label": "Maire de Rixheim",
+            "period": "Jusqu’en 2017"
+          },
+          {
+            "label": "Député du Haut-Rhin",
+            "period": "Depuis juin 2017, avec interruptions de mandat"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Député de la 5e circonscription du Haut-Rhin",
+            "period": "2017–2022"
+          },
+          {
+            "label": "Député de la 5e circonscription du Haut-Rhin",
+            "period": "2022–août 2022 puis février–juin 2024"
+          },
+          {
+            "label": "Député de la 5e circonscription du Haut-Rhin",
+            "period": "Depuis le 8 juillet 2024"
+          },
+          {
+            "label": "Maire de Rixheim",
+            "period": "Jusqu’en 2017"
+          }
+        ],
+        "government_roles": [
+          {
+            "label": "Ministre délégué chargé du Commerce extérieur, de l’Attractivité et des Français de l’étranger",
+            "period": "4 juillet 2022–8 janvier 2024"
+          }
+        ],
         "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "current_role": "Député de la 5e circonscription du Haut-Rhin ; membre de la commission du développement durable et de l’aménagement du territoire.",
+        "sources": [
+          {
+            "title": "Olivier Becht — fiche de député",
+            "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA642935",
+            "publisher": "Assemblée nationale",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Olivier Becht — biographie gouvernementale",
+            "url": "https://www.info.gouv.fr/personnalite/olivier-becht?mission=ministre-delegue-aupres-de-la-ministre-de-leurope-et-des-affaires-etrangeres-charge-du-commerce-exterieur-de-lattractivite-et-des-francais-de-letranger&url=%2Fdeputes%2Ffiche%2FOMC_PA719472",
+            "publisher": "Gouvernement français",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Les mandats et fonctions gouvernementales sont documentés par l’Assemblée nationale et le Gouvernement. La carrière d’élu local antérieure est à détailler avec une source municipale."
       },
       "programme_history": []
     },
@@ -873,18 +1020,31 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
+        "summary": "Mélody Delmur est présentée par le parti As de Cœur comme sa présidente et comme sa candidate à l’élection présidentielle de 2027. Le parti a officialisé cette candidature le 5 septembre 2025 en présentant les grandes orientations de son projet politique. Les sources consultées ne fournissent pas encore de parcours biographique détaillé.",
         "birth_year": null,
         "birth_place": null,
         "education": [],
         "career": [],
         "mandates": [],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "As de Cœur",
+            "period": "Présidente du parti et candidate annoncée pour 2027 selon le communiqué du 5 septembre 2025"
+          }
+        ],
+        "current_role": "Présidente du parti As de Cœur, selon le communiqué de candidature.",
+        "sources": [
+          {
+            "title": "As de Cœur — officialisation de la candidature de Mélody Delmur",
+            "url": "https://parti-asdecoeur.fr/melody-delmur-candidate/",
+            "publisher": "As de Cœur",
+            "publication_date": "2025-09-05",
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Le communiqué du parti confirme l’annonce de candidature et les responsabilités revendiquées par le mouvement ; les données personnelles, la formation et le parcours professionnel ne sont pas suffisamment documentés."
       },
       "programme_history": []
     },
@@ -1070,18 +1230,47 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
+        "summary": "Sylvain Durif est un vidéaste et le fondateur de la société Elvita, selon un profil secondaire consacré à la présidentielle 2027. Ce profil rapporte une candidature antérieure en 2017, puis une annonce de candidature pour 2027 faite sur Instagram le 23 août 2026. Les sources institutionnelles consultées dans ce suivi ne font pas état de mandat parlementaire, gouvernemental ou local.",
         "birth_year": null,
         "birth_place": null,
         "education": [],
-        "career": [],
+        "career": [
+          {
+            "label": "Vidéaste",
+            "period": "Profession rapportée par une source secondaire"
+          },
+          {
+            "label": "Fondateur de la société Elvita",
+            "period": "2004, selon une source secondaire"
+          }
+        ],
         "mandates": [],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Elvita",
+            "period": "Structure présentée par le candidat comme un projet de gouvernance ; éléments à attribuer au candidat et à vérifier indépendamment"
+          }
+        ],
+        "current_role": "Vidéaste et fondateur d’Elvita, selon un profil secondaire.",
+        "sources": [
+          {
+            "title": "Sylvain Durif — parcours et situation électorale",
+            "url": "https://www.komunemedia.fr/comparateur/candidats/sylvain-durif/",
+            "publisher": "Komune — source secondaire",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Sylvain Durif — repères de candidature et sources citées",
+            "url": "https://www.komunemedia.fr/comparateur/candidats/sylvain-durif/",
+            "publisher": "Komune — source secondaire",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Les informations disponibles proviennent surtout d'une fiche secondaire qui cite Unadfi, Public Sénat et LCP. La déclaration originale et les éléments de carrière doivent être recoupés auprès des sources primaires."
       },
       "programme_history": []
     },
@@ -1561,18 +1750,40 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
+        "summary": "Francis Lalanne est auteur-compositeur-interprète et chanteur. Une fiche biographique secondaire retrace le début de sa carrière musicale en 1979 et mentionne une activité politique plus récente, notamment une liste aux élections européennes de 2024 et une candidature présidentielle annoncée pour 2027.",
+        "birth_year": 1958,
         "birth_place": null,
         "education": [],
-        "career": [],
+        "career": [
+          {
+            "label": "Auteur-compositeur-interprète",
+            "period": "Depuis 1979 selon une source biographique secondaire"
+          },
+          {
+            "label": "Tête de liste France Libre aux élections européennes",
+            "period": "2024, selon une source biographique secondaire"
+          }
+        ],
         "mandates": [],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "France Libre",
+            "period": "Étiquette politique mentionnée pour la liste européenne de 2024 et son activité politique récente"
+          }
+        ],
+        "current_role": "Auteur-compositeur-interprète ; activité politique déclarée recensée par des observatoires de la présidentielle.",
+        "sources": [
+          {
+            "title": "Francis Lalanne — parcours biographique et activité politique",
+            "url": "https://www.politrust.fr/elus/francis-lalanne",
+            "publisher": "PoliTrust — source secondaire",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Fiche secondaire utilisée pour établir les repères chronologiques ; le détail de la carrière artistique, les responsabilités politiques et la déclaration de candidature doivent être recoupés auprès de sources originales."
       },
       "programme_history": []
     },
@@ -1853,18 +2064,31 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
+        "summary": "Jean-François Legendre est présenté sur le site du mouvement À nous maintenant comme un citoyen engagé et observateur des fractures sociales. Sa présentation personnelle indique qu’il travaille depuis plusieurs années à une proposition de réforme institutionnelle articulée autour du référendum et du rôle des territoires ruraux. Le parcours professionnel et les responsabilités publiques ne sont pas détaillés dans les sources consultées.",
         "birth_year": null,
         "birth_place": null,
         "education": [],
         "career": [],
         "mandates": [],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "À nous maintenant",
+            "period": "Porte le manifeste et le projet politique publiés sur le site du mouvement"
+          }
+        ],
+        "current_role": "Personnalité présentée par le mouvement À nous maintenant comme candidat à la présidentielle 2027.",
+        "sources": [
+          {
+            "title": "À nous maintenant — site du mouvement et présentation de Jean-François Legendre",
+            "url": "https://www.anousmaintenant.fr/",
+            "publisher": "À nous maintenant",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Présentation issue du site du mouvement, donc source primaire de campagne. Aucune information biographique indépendante, formation ou mandat n’a été ajoutée faute de source vérifiée."
       },
       "programme_history": []
     },
@@ -2240,18 +2464,52 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
+        "summary": "Mira Markovic a été présentée par le Parti animaliste le 2 octobre 2026 comme sa candidate à l’élection présidentielle de 2027. Le communiqué du parti la présente comme cofondatrice du mouvement en 2016, membre de son bureau national depuis sa création et militante de la protection animale depuis 25 ans. Il indique également une expérience professionnelle de psychologue et des mandats municipaux à Paris.",
         "birth_year": null,
         "birth_place": null,
         "education": [],
-        "career": [],
-        "mandates": [],
+        "career": [
+          {
+            "label": "Psychologue",
+            "period": "Plus de 17 ans d’exercice selon le communiqué du Parti animaliste"
+          },
+          {
+            "label": "Engagement pour la protection animale",
+            "period": "Environ 25 ans selon le communiqué du parti"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Conseillère de Paris et élue municipale dans le 18e arrondissement",
+            "period": "2014–2020 selon le communiqué du Parti animaliste"
+          }
+        ],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Parti animaliste",
+            "period": "Cofondatrice en 2016 ; membre du bureau national depuis sa création ; candidate présentée en octobre 2026"
+          }
+        ],
+        "current_role": "Candidate présentée par le Parti animaliste pour la présidentielle 2027, selon le communiqué du parti.",
+        "sources": [
+          {
+            "title": "Parti animaliste — Mira Markovic représentera le Parti animaliste à la présidentielle",
+            "url": "https://parti-animaliste.fr/news/communique-de-presse/mira-markovic-representera-le-parti-animaliste-a-la-presidentielle",
+            "publisher": "Parti animaliste",
+            "publication_date": "2026-10-02",
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Le Parisien — qui est Mira Markovic, candidate du Parti animaliste ?",
+            "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-qui-est-mira-markovic-candidate-du-parti-animaliste-02-10-2026-RJSPJSR3BNCCLC22YRC7VDAPMU.php",
+            "publisher": "Le Parisien",
+            "publication_date": "2026-10-02",
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Les éléments biographiques proviennent principalement du communiqué de son parti, attribué explicitement à cette source, et d'un portrait du Parisien. La formation et le parcours professionnel détaillé restent à compléter."
       },
       "programme_history": []
     },
@@ -2284,18 +2542,44 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
+        "summary": "Benoît Mathieu est présenté comme un candidat citoyen indépendant. Dans un article publié le 22 octobre 2026, Le Parisien le décrit comme un ingénieur de formation et ancien professeur contractuel de mathématiques, âgé alors de 27 ans, engagé dans un tour de France à vélo pour rencontrer des élus et recueillir des promesses de parrainage. Son site de campagne présente une démarche axée sur la participation citoyenne et une proposition de Constitution soumise au référendum.",
         "birth_year": null,
-        "birth_place": null,
-        "education": [],
-        "career": [],
+        "birth_place": "Chauffailles (Saône-et-Loire), ville d’origine mentionnée par Le Parisien",
+        "education": [
+          "Formation d’ingénieur ; spécialité agroalimentaire selon Le Parisien"
+        ],
+        "career": [
+          {
+            "label": "Professeur contractuel de mathématiques",
+            "period": "Avant la campagne présidentielle, selon Le Parisien"
+          },
+          {
+            "label": "Candidat citoyen indépendant",
+            "period": "Campagne présidentielle 2027 ; tour de France à vélo commencé le 30 mars 2026 selon Le Parisien"
+          }
+        ],
         "mandates": [],
         "government_roles": [],
         "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "current_role": "Candidat citoyen indépendant, selon son site de campagne et la presse.",
+        "sources": [
+          {
+            "title": "Benoît Mathieu — site officiel de candidature",
+            "url": "https://www.benoitmathieu2027.fr/",
+            "publisher": "Site de campagne de Benoît Mathieu",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Le Parisien — portrait de Benoît Mathieu en tournée à vélo",
+            "url": "https://www.leparisien.fr/eure-et-loir-28/on-doit-faire-de-la-politique-sans-les-partis-ce-candidat-citoyen-a-la-presidentielle-2027-sillonne-la-france-a-velo-pour-convaincre-les-maires-ruraux-22-10-2026-7I2EJO6DLRB2FCNM5IS7DLS6NM.php",
+            "publisher": "Le Parisien",
+            "publication_date": "2026-10-22",
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Parcours fondé sur la présentation du candidat et un portrait de presse daté ; la formation exacte, les établissements et l'expérience professionnelle détaillée restent à confirmer par des sources institutionnelles ou un CV public."
       },
       "programme_history": []
     },
@@ -2795,18 +3079,48 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
+        "summary": "Manolo Mlekuz est présenté par le mouvement Trajectoire comme son candidat à l’élection présidentielle 2027. Dans sa présentation personnelle, il rapporte un engagement politique commencé au Parti socialiste, un passage en stage à La France insoumise puis un militantisme dans le Nouveau Front populaire en Seine-Saint-Denis. Il explique que son intérêt pour la Convention citoyenne pour le climat a nourri son projet de mouvement citoyen.",
         "birth_year": null,
         "birth_place": null,
         "education": [],
-        "career": [],
+        "career": [
+          {
+            "label": "Engagement politique au Parti socialiste",
+            "period": "Début d’engagement décrit dans sa présentation personnelle"
+          },
+          {
+            "label": "Stage à La France insoumise",
+            "period": "Période non précisée dans sa présentation personnelle"
+          },
+          {
+            "label": "Militantisme sous les couleurs du Nouveau Front populaire en Seine-Saint-Denis",
+            "period": "Période non précisée dans sa présentation personnelle"
+          },
+          {
+            "label": "Candidat de Trajectoire",
+            "period": "Présidentielle 2027, selon le site de campagne"
+          }
+        ],
         "mandates": [],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Trajectoire",
+            "period": "Candidat présenté par le mouvement, dont l’équipe est composée de six personnes selon son site"
+          }
+        ],
+        "current_role": "Candidat présenté par le mouvement citoyen Trajectoire, selon le site de campagne.",
+        "sources": [
+          {
+            "title": "Trajectoire — équipe et présentation de Manolo Mlekuz",
+            "url": "https://trajectoire2027.fr/equipe",
+            "publisher": "Site de campagne Trajectoire",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Les éléments biographiques de carrière politique proviennent du récit personnel publié par le mouvement ; aucun mandat électif n’est ajouté sans source institutionnelle."
       },
       "programme_history": []
     },
@@ -3252,18 +3566,48 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
+        "summary": "Gilles Platret est historien et élu local en Bourgogne. Sa biographie personnelle indique qu’il est maire de Chalon-sur-Saône depuis 2014 et conseiller régional. Il présente également plusieurs ouvrages consacrés à l’histoire locale et nationale.",
         "birth_year": null,
         "birth_place": null,
         "education": [],
-        "career": [],
-        "mandates": [],
+        "career": [
+          {
+            "label": "Historien et auteur",
+            "period": "Publications historiques à partir de 2004"
+          },
+          {
+            "label": "Maire de Chalon-sur-Saône",
+            "period": "Depuis 2014, selon sa biographie personnelle"
+          },
+          {
+            "label": "Conseiller régional",
+            "period": "Fonction mentionnée par sa biographie personnelle"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Maire de Chalon-sur-Saône",
+            "period": "Depuis 2014"
+          },
+          {
+            "label": "Conseiller régional de Bourgogne-Franche-Comté",
+            "period": "Période à préciser"
+          }
+        ],
         "government_roles": [],
         "party_history": [],
-        "current_role": null,
-        "sources": [],
-        "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "current_role": "Maire de Chalon-sur-Saône et conseiller régional, selon sa biographie personnelle.",
+        "sources": [
+          {
+            "title": "Gilles Platret — à propos et parcours",
+            "url": "https://www.gillesplatret.fr/%C3%A0-propos",
+            "publisher": "Site personnel de Gilles Platret",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
+        "coverage_note": "Biographie publiée par l'intéressé. Les dates précises du mandat régional, la formation et les responsabilités partisanes restent à recouper.",
+        "checked_at": "2026-12-05"
       },
       "programme_history": []
     },
@@ -3296,18 +3640,39 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
-        "education": [],
-        "career": [],
+        "summary": "Natacha Polony est journaliste et essayiste, après avoir commencé sa carrière comme enseignante. Dans sa biographie personnelle, elle indique être née à Paris en 1975 et avoir obtenu l’agrégation de lettres modernes en 1999. Elle y décrit son passage de l’enseignement à la presse et aux médias.",
+        "birth_year": 1975,
+        "birth_place": "Paris",
+        "education": [
+          "Classes préparatoires littéraires",
+          "Études de lettres",
+          "Agrégation de lettres modernes (1999)"
+        ],
+        "career": [
+          {
+            "label": "Enseignante de lettres",
+            "period": "Début de parcours professionnel ; affectation au lycée Jacques-Feyder d’Épinay-sur-Seine après l’agrégation"
+          },
+          {
+            "label": "Journaliste et essayiste",
+            "period": "Parcours ultérieur décrit dans sa biographie personnelle"
+          }
+        ],
         "mandates": [],
         "government_roles": [],
         "party_history": [],
-        "current_role": null,
-        "sources": [],
-        "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "current_role": "Journaliste et essayiste, selon sa biographie personnelle.",
+        "sources": [
+          {
+            "title": "Natacha Polony — biographie personnelle",
+            "url": "https://www.npolony.fr/natacha-polony",
+            "publisher": "Site personnel de Natacha Polony",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
+        "coverage_note": "Les informations sont issues de la biographie publiée par l’intéressée. Les fonctions médiatiques détaillées et ses responsabilités au sein de Nous sommes la France nécessitent des sources complémentaires.",
+        "checked_at": "2026-12-05"
       },
       "programme_history": []
     },
@@ -3678,18 +4043,50 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
+        "summary": "Teddy Riner est un judoka français né à Pointe-à-Pitre. Son site officiel présente son parcours sportif, ses titres mondiaux et ses engagements publics auprès de l’Institut Imagine et de l’UNICEF. Les sources biographiques consultées documentent essentiellement sa carrière sportive ; elles ne suffisent pas à établir des fonctions politiques antérieures.",
+        "birth_year": 1989,
+        "birth_place": "Pointe-à-Pitre (Guadeloupe)",
         "education": [],
-        "career": [],
+        "career": [
+          {
+            "label": "Judoka de haut niveau",
+            "period": "Carrière internationale depuis les années 2000"
+          },
+          {
+            "label": "Membre du Paris Saint-Germain Judo",
+            "period": "Club indiqué sur son site officiel"
+          },
+          {
+            "label": "Champion du monde de judo",
+            "period": "11 titres mondiaux selon son site officiel"
+          },
+          {
+            "label": "Médaillé olympique",
+            "period": "7 médailles olympiques selon son site officiel"
+          }
+        ],
         "mandates": [],
         "government_roles": [],
         "party_history": [],
-        "current_role": null,
-        "sources": [],
-        "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "current_role": "Judoka de haut niveau ; son site officiel mentionne également des engagements auprès de l’Institut Imagine et de l’UNICEF France.",
+        "sources": [
+          {
+            "title": "Teddy Riner — l’athlète et son parcours",
+            "url": "https://www.teddyriner.com/l-athlete/",
+            "publisher": "Site officiel de Teddy Riner",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Teddy Riner — site officiel",
+            "url": "https://www.teddyriner.com/",
+            "publisher": "Site officiel de Teddy Riner",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
+        "coverage_note": "Biographie sportive et engagements associatifs issus du site officiel. Le référencement comme personnalité suivie pour 2027 est distinct de son parcours sportif ; aucune fonction politique antérieure n'est ajoutée sans source.",
+        "checked_at": "2026-12-05"
       },
       "programme_history": []
     },
@@ -4357,18 +4754,53 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
-        "education": [],
-        "career": [],
+        "summary": "Éric Zemmour est journaliste, essayiste et homme politique. Après une carrière dans la presse écrite et les médias audiovisuels, il a fondé le parti Reconquête en 2021 et a participé à l’élection présidentielle de 2022. TF1 Info rapporte qu’il a officialisé une nouvelle candidature pour 2027 le 17 septembre 2026.",
+        "birth_year": 1958,
+        "birth_place": "Montreuil",
+        "education": [
+          "Institut d’études politiques de Paris (diplôme rapporté par une source biographique secondaire)"
+        ],
+        "career": [
+          {
+            "label": "Journaliste politique",
+            "period": "À partir de 1986, notamment au Quotidien de Paris puis au Figaro, selon une source biographique secondaire"
+          },
+          {
+            "label": "Chroniqueur dans des médias audiovisuels",
+            "period": "Années 2000–2021, selon une source biographique secondaire"
+          },
+          {
+            "label": "Essayiste et auteur",
+            "period": "Plusieurs ouvrages publiés depuis les années 2000"
+          }
+        ],
         "mandates": [],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
-        "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "party_history": [
+          {
+            "label": "Reconquête",
+            "period": "Fondateur en 2021 ; président du parti selon une source biographique secondaire"
+          }
+        ],
+        "current_role": "Fondateur et dirigeant de Reconquête ; candidature présidentielle 2027 annoncée selon TF1 Info.",
+        "sources": [
+          {
+            "title": "Éric Zemmour — actualités et biographie",
+            "url": "https://www.tf1info.fr/actualite/eric-zemmour-11186/",
+            "publisher": "TF1 Info",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Éric Zemmour — parcours biographique",
+            "url": "https://www.politrust.fr/elus/eric-zemmour",
+            "publisher": "PoliTrust — source secondaire",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
+        "coverage_note": "La candidature 2027 est rapportée par TF1 Info. Les détails chronologiques de carrière et certaines fonctions partisanes proviennent d'une fiche secondaire ; ils doivent être recoupés auprès de sources primaires.",
+        "checked_at": "2026-12-05"
       },
       "programme_history": []
     },
@@ -5102,18 +5534,47 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
+        "summary": "Lydie Massard est une responsable de l’Union démocratique bretonne. Le site officiel de l’UDB la présente comme co-porte-parole et membre du service des affaires extérieures au sein du Conseil politique du mouvement. Son parcours électoral et ses fonctions locales sont à compléter à partir de sources institutionnelles.",
         "birth_year": null,
         "birth_place": null,
         "education": [],
-        "career": [],
+        "career": [
+          {
+            "label": "Bibliothécaire",
+            "period": "Profession antérieure rapportée par une source secondaire"
+          },
+          {
+            "label": "Co-porte-parole de l’Union démocratique bretonne",
+            "period": "Fonction indiquée dans l’organigramme actuel du parti"
+          }
+        ],
         "mandates": [],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Union démocratique bretonne",
+            "period": "Co-porte-parole ; membre du service des affaires extérieures selon le site officiel"
+          }
+        ],
+        "current_role": "Co-porte-parole de l’Union démocratique bretonne, selon le site officiel du parti.",
+        "sources": [
+          {
+            "title": "Union démocratique bretonne — responsables et Conseil politique",
+            "url": "https://www.udb.bzh/qui-sommes-nous/nos-referents/",
+            "publisher": "Union démocratique bretonne",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Lydie Massard — parcours et mandats",
+            "url": "https://www.komunemedia.fr/comparateur/candidats/lydie-massard/",
+            "publisher": "Komune — source secondaire",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "La fonction partisane est confirmée par le site de l’UDB. Le parcours électoral et les éventuels mandats européens ou locaux rapportés par des sources secondaires doivent être contrôlés avant intégration détaillée. Le statut de candidature doit être vérifié séparément."
       },
       "programme_history": []
     },
@@ -5190,18 +5651,56 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
+        "summary": "Économiste et universitaire de formation, Sandrine Rousseau est députée de Paris depuis 2022. La fiche de l’Assemblée nationale la décrit comme professeure dans une profession scientifique et indique son rattachement aux Écologistes–EELV.",
+        "birth_year": 1972,
+        "birth_place": "Maisons-Alfort (Val-de-Marne)",
         "education": [],
-        "career": [],
-        "mandates": [],
+        "career": [
+          {
+            "label": "Professeure, profession scientifique",
+            "period": "Profession indiquée dans la fiche parlementaire"
+          },
+          {
+            "label": "Députée de Paris",
+            "period": "Depuis juin 2022"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Députée de la 9e circonscription de Paris",
+            "period": "22 juin 2022–9 juin 2024"
+          },
+          {
+            "label": "Députée de la 9e circonscription de Paris",
+            "period": "Depuis le 1er juillet 2024"
+          }
+        ],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
-        "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "party_history": [
+          {
+            "label": "Les Écologistes – EELV",
+            "period": "Rattachement au titre du financement de la vie politique indiqué par l’Assemblée nationale"
+          }
+        ],
+        "current_role": "Députée de la 9e circonscription de Paris ; membre du groupe Écologiste et Social.",
+        "sources": [
+          {
+            "title": "Sandrine Rousseau — fiche de députée",
+            "url": "https://www.assemblee-nationale.fr/dyn/deputes/PA795076",
+            "publisher": "Assemblée nationale",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Sandrine Rousseau — historique des mandats",
+            "url": "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=19788",
+            "publisher": "Assemblée nationale",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
+        "coverage_note": "La fiche parlementaire confirme le mandat, la profession et le rattachement politique. Les diplômes, fonctions professionnelles antérieures et responsabilités partisanes détaillées restent à documenter.",
+        "checked_at": "2026-12-05"
       },
       "programme_history": []
     },
@@ -6721,18 +7220,62 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
-        "education": [],
-        "career": [],
-        "mandates": [],
+        "summary": "Marine Tondelier est secrétaire nationale des Écologistes. Sa biographie publique la rattache au mouvement écologiste depuis 2009 et à des mandats locaux dans le Pas-de-Calais puis dans les Hauts-de-France. Les sources consultées distinguent le programme collectif du parti et sa situation personnelle dans la perspective présidentielle.",
+        "birth_year": 1986,
+        "birth_place": "Bois-Bernard (Pas-de-Calais)",
+        "education": [
+          "Institut d’études politiques de Lille (formation rapportée par une source biographique secondaire)"
+        ],
+        "career": [
+          {
+            "label": "Conseillère municipale d’Hénin-Beaumont et conseillère communautaire d’Hénin-Carvin",
+            "period": "Depuis 2014, selon une source biographique secondaire"
+          },
+          {
+            "label": "Conseillère régionale des Hauts-de-France",
+            "period": "Depuis 2021, selon une source biographique secondaire"
+          },
+          {
+            "label": "Secrétaire nationale des Écologistes",
+            "period": "Depuis décembre 2022 ; réélue en avril 2025 selon une source biographique secondaire"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Conseillère municipale d’Hénin-Beaumont",
+            "period": "Depuis 2014, selon une source biographique secondaire"
+          },
+          {
+            "label": "Conseillère régionale des Hauts-de-France",
+            "period": "Depuis 2021, selon une source biographique secondaire"
+          }
+        ],
         "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "party_history": [
+          {
+            "label": "Les Écologistes – EELV",
+            "period": "Engagée depuis 2009 selon une source biographique secondaire ; secrétaire nationale depuis décembre 2022"
+          }
+        ],
+        "current_role": "Secrétaire nationale des Écologistes, selon le trombinoscope officiel du parti.",
+        "sources": [
+          {
+            "title": "Les Écologistes — trombinoscope des élu·es et du secrétariat national",
+            "url": "https://lesecologistes.fr/trombinoscope",
+            "publisher": "Les Écologistes",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Marine Tondelier — fiche biographique et parcours",
+            "url": "https://www.politrust.fr/elus/marine-tondelier",
+            "publisher": "PoliTrust — source secondaire",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "La fonction de secrétaire nationale est confirmée par le site officiel du parti. Les éléments de naissance, de formation et le détail du parcours local proviennent d'une source secondaire et doivent être recoupés par des sources institutionnelles."
       },
       "programme_history": [
         {
@@ -7018,6 +7561,29 @@
       "date": "2026-12-05",
       "category": "programmes",
       "summary": "Déduplication des versions de suivi qui renvoyaient au même document ; conservation d'une entrée par document et de son historique de modifications."
+    },
+    {
+      "date": "2026-12-05",
+      "category": "enrichissement_fiches",
+      "summary": "Ajout de 13 nouvelles fiches de présentation à partir de sources parlementaires, institutionnelles, partisanes ou de biographies publiées par les intéressés ; les sources secondaires et auto-publiées sont attribuées et les lacunes précisées.",
+      "profiles_enriched": 15,
+      "sources": [
+        "https://www.assemblee-nationale.fr/dyn/deputes/PA795076",
+        "https://lesecologistes.fr/trombinoscope",
+        "https://www.tf1info.fr/actualite/eric-zemmour-11186/",
+        "https://www.teddyriner.com/l-athlete/",
+        "https://www.npolony.fr/natacha-polony",
+        "https://www.gillesplatret.fr/%C3%A0-propos",
+        "https://www.politrust.fr/elus/francis-lalanne",
+        "https://www.udb.bzh/qui-sommes-nous/nos-referents/",
+        "https://trajectoire2027.fr/equipe",
+        "https://parti-asdecoeur.fr/melody-delmur-candidate/",
+        "https://www.benoitmathieu2027.fr/",
+        "https://www.komunemedia.fr/comparateur/candidats/sylvain-durif/",
+        "https://www.assemblee-nationale.fr/dyn/deputes/PA642935",
+        "https://parti-animaliste.fr/news/communique-de-presse/mira-markovic-representera-le-parti-animaliste-a-la-presidentielle",
+        "https://www.anousmaintenant.fr/"
+      ]
     }
   ],
   "unknown_topics": [
