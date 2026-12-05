@@ -842,7 +842,7 @@ async function loadRemoteReference(force=false){const status=document.getElement
 function clearReference(){reference=null;renderHeroPortraits();document.getElementById("loadedInfo").textContent="aucun";document.getElementById("updateStatus").textContent="Référentiel retiré.";renderComparison();renderMaps()}
 function answerLabel(questionId,value){return (tailoredChoices[questionId]||choices).find(x=>x[0]===value)?.[1]||"Sans réponse"}
 function matchEvidenceWeight(position){
- const status=String(position?.evidence_status||"").toLowerCase().replace(/[\\s-]+/g,"_");
+ const status=String(position?.evidence_status||"").toLowerCase().replace(/[\s-]+/g,"_");
  const factors={engagement_2027:1,proposition_parti:0.9,declaration:0.85,position_anterieure:0.55};
  return Object.prototype.hasOwnProperty.call(factors,status)?factors[status]:0;
 }
@@ -878,7 +878,7 @@ function buildCandidateMatches(){
 function matchRows(items){
  if(!items.length)return '<p class="match-data-note">Aucun profil ne remplit actuellement le seuil minimal de comparaison sur des positions sourcées.</p>';
  return items.map((item,index)=>{
-  const candidate=item.candidate,initials=esc((candidate.name||"?").split(/\\s+/).slice(0,2).map(part=>part.charAt(0)).join("").toUpperCase());
+  const candidate=item.candidate,initials=esc((candidate.name||"?").split(/\s+/).slice(0,2).map(part=>part.charAt(0)).join("").toUpperCase());
   const avatar=candidate.portrait_url?'<div class="match-avatar"><img loading="lazy" src="'+esc(candidate.portrait_url)+'" alt=""></div>':'<div class="match-avatar">'+initials+'</div>';
   return '<div class="match-row"><span class="match-rank">'+(index+1)+'</span>'+avatar+'<div class="match-person"><strong>'+esc(candidate.name)+'</strong><small>'+esc(candidate.party||candidate.status_label||candidate.status||"Personnalité suivie")+'</small><div class="match-meter"><span style="width:'+item.score+'%"></span></div><div class="match-coverage">'+item.matched+' sujet(s) comparé(s) sur '+item.answered+' réponse(s) exploitables</div></div><strong class="match-percent">'+item.score+' %</strong></div>';
  }).join("");
