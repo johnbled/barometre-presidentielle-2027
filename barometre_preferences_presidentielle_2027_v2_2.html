@@ -553,6 +553,31 @@ main>section[id]{scroll-margin-top:88px}
 .personal-summary-privacy{font-size:10px;color:#8492a3;margin:13px 0 0}
 @media(max-width:700px){.personal-answer-summary{padding:13px}.personal-summary-stats{grid-template-columns:repeat(3,minmax(0,1fr));width:100%}.personal-summary-stats>div{padding:8px 5px}.personal-answer-list{grid-template-columns:1fr}}
 @media(max-width:700px){.topic-result-card{padding:13px}.topic-result-positions{grid-template-columns:1fr}.topic-result-summary{align-items:flex-start;flex-direction:column;gap:5px}}
+
+.bio-details,.programme-history{margin-top:10px;padding:10px 12px;border:1px solid #e5ecdf;border-radius:13px;background:#fbfcf8}
+.bio-details summary,.programme-history summary{color:#2d7554;font-weight:850;font-size:12px;cursor:pointer}
+.bio-meta{font-size:10px;color:#829080;margin-bottom:8px;letter-spacing:.02em}
+.bio-summary{font-size:12px;line-height:1.55;color:#42564a;margin:5px 0 12px}
+.bio-current{border-left:3px solid #c8f169;background:#f3f8e9;padding:9px 11px;border-radius:0 10px 10px 0;margin:8px 0 12px}
+.bio-current strong{font-size:11px;color:#315b3c}.bio-current p{margin:4px 0 0;font-size:12px;color:#43594a}
+.bio-details .person-detail-content>strong,.programme-history .person-detail-content>strong{display:block;color:#385542;font-size:11px;margin:12px 0 4px}
+.bio-list,.bio-sources{padding-left:17px;margin:4px 0 11px}
+.bio-list li,.bio-sources li{font-size:11px;color:#56685c;line-height:1.45;margin:5px 0}
+.bio-list li>span{display:inline-block;color:#839181;font-size:10px}
+.bio-list li p{margin:3px 0 0}
+.bio-sources a,.programme-history-links a{font-weight:750;color:#28785c;text-decoration:none}
+.bio-sources a:hover,.programme-history-links a:hover{text-decoration:underline}
+.bio-coverage{background:#f2f5ee;padding:8px 10px;border-radius:9px;font-size:10px;color:#788676;margin:10px 0 0}
+.programme-history{background:#f9fbf4}
+.programme-history ol{padding-left:20px;margin:8px 0}
+.programme-history-item{padding:9px 0;border-bottom:1px solid #e8eee1}
+.programme-history-item:last-child{border-bottom:0}
+.programme-history-date{font-size:9px;font-weight:850;text-transform:uppercase;letter-spacing:.07em;color:#80927d;margin-bottom:4px}
+.programme-history-item>strong{font-size:12px;color:#254436}
+.programme-history-item p{font-size:11px;line-height:1.45;color:#627267;margin:5px 0}
+.programme-history-links{font-size:10px}
+.programme-history-item ul{padding-left:16px;margin:6px 0}
+.programme-history-item li{font-size:10px;color:#768477}
 </style></head><body>
 <header class="site-header">
  <div class="topbar wrap">
@@ -1174,6 +1199,36 @@ function renderCandidates(){
  document.getElementById("candidateCounts").textContent=filtered.length+" profil(s) affiché(s) sur "+all.length+" · "+count("déclaré")+" déclarés · "+count("pressenti")+" pressentis · "+count("à confirmer")+" à confirmer · "+count("retiré")+" retirés.";
  const ideasHtml=items=>items.length?"<ul>"+items.map(x=>typeof x==="string"?"<li>"+esc(x)+"</li>":"<li><strong>"+esc(x.title||x.topic||"Proposition")+"</strong> — "+esc(x.summary||x.text||"")+(x.source_url?' <a href="'+esc(x.source_url)+'" target="_blank" rel="noopener">Source</a>':"")+"</li>").join("")+"</ul>":"<p class='small'>Aucune synthèse d’idées suffisamment sourcée n’est encore intégrée à cette fiche.</p>";
  const posHtml=p=>"<li><strong>"+esc(p.topic_title||p.topic_id||"Position")+"</strong> — "+esc(p.stance||"Position à préciser")+(p.source_url?' <a href="'+esc(p.source_url)+'" target="_blank" rel="noopener">Source</a>':"")+"</li>";
+ const bioList=(items,kind)=>items?.length?"<ul class='bio-list'>"+items.map(x=>{
+  if(typeof x==="string")return "<li>"+esc(x)+"</li>";
+  return "<li><strong>"+esc(x.label||x.title||"Repère")+"</strong>"+(x.period?" <span>"+esc(x.period)+"</span>":"")+(x.detail?"<p>"+esc(x.detail)+"</p>":"")+"</li>";
+ }).join("")+"</ul>":"<p class='small'>"+(kind==="education"?"Formation non documentée dans les sources consultées.":"Aucun élément vérifié renseigné dans cette rubrique.")+"</p>";
+ const bioHtml=b=>{
+  if(!b)return "";
+  const sources=(b.sources||[]).map(s=>"<li><a href='"+esc(s.url)+"' target='_blank' rel='noopener'>"+esc(s.title||s.publisher||"Source")+"</a>"+(s.publisher?" · "+esc(s.publisher):"")+(s.publication_date?" · "+esc(s.publication_date):"")+"</li>").join("");
+  const facts=[b.birth_year?"Né(e) en "+esc(b.birth_year):"",b.birth_place?esc(b.birth_place):""].filter(Boolean).join(" · ");
+  const current=b.current_role?"<div class='bio-current'><strong>Fonction actuelle indiquée</strong><p>"+esc(b.current_role)+"</p></div>":"";
+  const meta="<div class='bio-meta'>"+(facts?facts+" · ":"")+"Vérifiée le "+esc(b.checked_at||"date non précisée")+"</div>";
+  const summary=b.summary?"<p class='bio-summary'>"+esc(b.summary)+"</p>":"<p class='small'>La synthèse biographique détaillée n’a pas encore été vérifiée.</p>";
+  return "<details class='person-details bio-details'><summary>Présentation et parcours</summary><div class='person-detail-content'>"+meta+summary+current+
+   "<strong>Formation</strong>"+bioList(b.education,"education")+
+   "<strong>Parcours professionnel et public</strong>"+bioList(b.career,"career")+
+   "<strong>Mandats électifs</strong>"+bioList(b.mandates,"mandates")+
+   "<strong>Fonctions gouvernementales</strong>"+bioList(b.government_roles,"government")+
+   "<strong>Responsabilités et affiliations politiques</strong>"+bioList(b.party_history,"party")+
+   "<strong>Sources biographiques</strong>"+(sources?"<ul class='bio-sources'>"+sources+"</ul>":"<p class='small'>Aucune source biographique détaillée n’est encore intégrée.</p>")+
+   "<p class='bio-coverage'>"+esc(b.coverage_note||"Couverture documentaire en cours.")+"</p></div></details>";
+ };
+ const programmeHistoryHtml=items=>{
+  const rows=(items||[]).slice().sort((a,b)=>String(b.date||"").localeCompare(String(a.date||""))).map(x=>{
+   const date=x.date?esc(x.date)+" · ":"";
+   const link=x.url?"<a href='"+esc(x.url)+"' target='_blank' rel='noopener'>Document original ↗</a>":"";
+   const source=x.source_url?"<a href='"+esc(x.source_url)+"' target='_blank' rel='noopener'>"+esc(x.source_title||"Source du suivi")+"</a>":"";
+   const changes=Array.isArray(x.changes)&&x.changes.length?"<ul>"+x.changes.map(v=>"<li>"+esc(v)+"</li>").join("")+"</ul>":"";
+   return "<li class='programme-history-item'><div class='programme-history-date'>"+date+esc(x.document_type||x.status||"Publication")+"</div><strong>"+esc(x.title||"Document de campagne")+"</strong><p>"+esc(x.summary||"")+"</p><div class='programme-history-links'>"+link+(link&&source?" · ":"")+source+"</div>"+changes+"</li>";
+  }).join("");
+  return rows?"<details class='person-details programme-history'><summary>Évolution des programmes et publications ("+rows.length+")</summary><div class='person-detail-content'><ol>"+rows+"</ol></div></details>":"";
+ };
  grid.innerHTML=filtered.map(c=>{
   const prog=c.programme||{},ideas=c.key_ideas||prog.key_ideas||[],positions=c.positions||[];
   const candNews=news.filter(n=>(n.candidate_ids||[]).includes(c.id)).slice(0,4);
@@ -1187,7 +1242,7 @@ function renderCandidates(){
   const nhtml=candNews.length?candNews.map(n=>'<div class="person-news"><div class="news-date">'+esc(n.date||"")+'</div><strong>'+esc(n.title||"")+'</strong><p>'+esc(n.summary||"")+'</p><a href="'+esc(n.url||"#")+'" target="_blank" rel="noopener">'+esc(n.source_title||"Lire la source")+'</a></div>').join(""):'<p class="small">Aucune actualité récente attribuée dans le référentiel à cette personnalité.</p>';
   const src=c.source_url?'<p class="small">Statut : <a href="'+esc(c.source_url)+'" target="_blank" rel="noopener">'+esc(c.source_title||"Source")+'</a>'+(c.source_date?' · '+esc(c.source_date):"")+'</p>':"";
   const credit=c.portrait_source_url?'<p class="small">Photo : <a href="'+esc(c.portrait_source_url)+'" target="_blank" rel="noopener">provenance</a></p>':"";
-  return '<article class="person-card"><div class="person-card-actions">'+collectionButton("favorite","candidate",c.id)+collectionButton("compare","candidate",c.id)+'</div><div class="person-head">'+photo+'<div><div class="person-name">'+esc(c.name)+'</div><div class="person-party">'+esc(c.party||"Affiliation non renseignée")+'</div><div>'+tags+'</div></div></div><p class="person-short">'+esc(c.status_detail||c.campaign_summary||"Statut suivi dans le référentiel public.")+'</p>'+program+'<details class="person-details"><summary>Idées, positions sourcées et actualité</summary><div class="person-detail-content"><strong>Idées et propositions identifiées</strong>'+ideasHtml(ideas)+'<strong>Positions documentées</strong>'+(positions.length?'<ul>'+positions.slice(0,8).map(posHtml).join("")+'</ul>':'<p class="small">Aucune position détaillée n’est encore renseignée dans le comparateur.</p>')+'<strong>Actualité récente</strong>'+nhtml+src+credit+(c.profile_url?'<p><a href="'+esc(c.profile_url)+'" target="_blank" rel="noopener">Consulter la fiche de suivi</a></p>':"")+'</div></details></article>';
+  return '<article class="person-card"><div class="person-card-actions">'+collectionButton("favorite","candidate",c.id)+collectionButton("compare","candidate",c.id)+'</div><div class="person-head">'+photo+'<div><div class="person-name">'+esc(c.name)+'</div><div class="person-party">'+esc(c.party||"Affiliation non renseignée")+'</div><div>'+tags+'</div></div></div><p class="person-short">'+esc(c.status_detail||c.campaign_summary||"Statut suivi dans le référentiel public.")+'</p>'+bioHtml(c.presentation)+program+programmeHistoryHtml(c.programme_history)+'<details class="person-details"><summary>Idées, positions sourcées et actualité</summary><div class="person-detail-content"><strong>Idées et propositions identifiées</strong>'+ideasHtml(ideas)+'<strong>Positions documentées</strong>'+(positions.length?'<ul>'+positions.slice(0,8).map(posHtml).join("")+'</ul>':'<p class="small">Aucune position détaillée n’est encore renseignée dans le comparateur.</p>')+'<strong>Actualité récente</strong>'+nhtml+src+credit+(c.profile_url?'<p><a href="'+esc(c.profile_url)+'" target="_blank" rel="noopener">Consulter la fiche de suivi</a></p>':"")+'</div></details></article>';
  }).join("")||'<div class="panel">Aucun profil ne correspond à cette recherche.</div>';
  const sorted=news.slice().sort((a,b)=>String(b.date||"").localeCompare(String(a.date||"")));
  const candidateIndex=new Map(all.map(c=>[c.id,c]));
