@@ -85,3 +85,16 @@
  .nf-brief-list{border-left:0;border-top:1px solid #dfe8d8;padding:15px 18px}
  .nf-spotlight-copy{padding:19px}
 }
+
+/* Décryptages éditoriaux des actualités */
+.nf-explainer{margin:12px 0 6px;border:1px solid #dfe8d8;border-radius:13px;background:#fbfdf8;overflow:hidden}
+.nf-explainer summary{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 13px;cursor:pointer;list-style:none;color:#1b4738;font-size:13px;font-weight:850}
+.nf-explainer summary::-webkit-details-marker{display:none}
+.nf-explainer summary:after{content:"＋";font-size:18px;color:#43815a}
+.nf-explainer[open] summary:after{content:"−"}
+.nf-explainer summary small{font-size:10px;font-weight:700;color:#7a887c;text-align:right}
+.nf-explainer-body{padding:0 13px 12px;border-top:1px solid #e8eee3}
+.nf-explainer-body section{padding-top:10px}
+.nf-explainer-body h4{margin:0 0 3px;color:#315d42;font-size:12px}
+.nf-explainer-body p{margin:0;color:#526257;font-size:12px;line-height:1.55}
+@media(max-width:520px){.nf-explainer summary{align-items:flex-start;flex-wrap:wrap}.nf-explainer summary small{width:100%;text-align:left}}
