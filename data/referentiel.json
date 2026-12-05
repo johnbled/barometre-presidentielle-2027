@@ -154,18 +154,80 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
-        "education": [],
-        "career": [],
-        "mandates": [],
-        "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "summary": "Inspecteur général des finances de formation, François Asselineau a travaillé à Bercy et dans plusieurs cabinets ministériels avant de fonder l’Union populaire républicaine (UPR) le 25 mars 2007. Il a notamment été conseiller de Paris et délégué général à l’intelligence économique. Il s’est présenté à l’élection présidentielle de 2017.",
+        "birth_year": 1957,
+        "birth_place": "Paris",
+        "education": [
+          "HEC Paris (diplômé en 1980, selon la biographie publiée par l’UPR)",
+          "École nationale d’administration — promotion Léonard de Vinci (1985, selon la biographie publiée par l’UPR)"
+        ],
+        "career": [
+          {
+            "label": "Inspection générale des finances",
+            "period": "À partir de 1985"
+          },
+          {
+            "label": "Conseiller aux affaires internationales au cabinet de Gérard Longuet",
+            "period": "1993"
+          },
+          {
+            "label": "Directeur de cabinet au ministère du Tourisme",
+            "period": "1995"
+          },
+          {
+            "label": "Directeur de cabinet de Charles Pasqua au conseil général des Hauts-de-Seine",
+            "period": "2000–2004"
+          },
+          {
+            "label": "Délégué général à l’intelligence économique à Bercy",
+            "period": "À partir de 2004"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Conseiller de Paris (19e arrondissement)",
+            "period": "Élu en mars 2001"
+          }
+        ],
+        "government_roles": [
+          {
+            "label": "Conseiller aux affaires internationales au ministère de l’Industrie et du Commerce extérieur",
+            "period": "1993"
+          },
+          {
+            "label": "Délégué général à l’intelligence économique",
+            "period": "À partir de 2004"
+          }
+        ],
+        "party_history": [
+          {
+            "label": "Rassemblement pour la France (RPF)",
+            "period": "Adhésion en 1999 ; directeur des études et porte-parole selon la biographie UPR"
+          },
+          {
+            "label": "Union populaire républicaine (UPR)",
+            "period": "Fondateur le 25 mars 2007 ; président-fondateur selon le site du mouvement"
+          }
+        ],
+        "current_role": "Président-fondateur de l’Union populaire républicaine (UPR), selon le site du mouvement.",
+        "sources": [
+          {
+            "title": "François Asselineau — biographie",
+            "url": "https://upr.fr/francois-asselineau",
+            "publisher": "Union populaire républicaine (biographie publiée par le parti)",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "UPR — historique du mouvement",
+            "url": "https://upr.fr/qui-sommes-nous",
+            "publisher": "Union populaire républicaine",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "La biographie utilisée est publiée par le parti de l’intéressé : les éléments de carrière sont attribués à cette source et devront être recoupés par des sources institutionnelles indépendantes."
       },
       "programme_history": []
     },
@@ -337,18 +399,81 @@
         "positionability": "non_positionnable"
       },
       "presentation": {
-        "summary": null,
-        "birth_year": null,
-        "birth_place": null,
+        "summary": "Cadre territoriale et députée des Deux-Sèvres, Delphine Batho a été élue à l’Assemblée nationale en 2007 puis réélue lors de plusieurs législatures. Elle a également exercé des fonctions gouvernementales, notamment comme ministre de l’Écologie, du Développement durable et de l’Énergie en 2012–2013. Elle siège à nouveau à l’Assemblée nationale depuis juillet 2024.",
+        "birth_year": 1973,
+        "birth_place": "Paris",
         "education": [],
-        "career": [],
-        "mandates": [],
-        "government_roles": [],
-        "party_history": [],
-        "current_role": null,
-        "sources": [],
+        "career": [
+          {
+            "label": "Députée des Deux-Sèvres",
+            "period": "2007–2012"
+          },
+          {
+            "label": "Députée des Deux-Sèvres",
+            "period": "2012–2017, avec interruption du mandat"
+          },
+          {
+            "label": "Députée des Deux-Sèvres",
+            "period": "2017–2024"
+          },
+          {
+            "label": "Députée de la 2e circonscription des Deux-Sèvres",
+            "period": "Depuis le 8 juillet 2024"
+          }
+        ],
+        "mandates": [
+          {
+            "label": "Députée des Deux-Sèvres",
+            "period": "2007–2012"
+          },
+          {
+            "label": "Députée des Deux-Sèvres",
+            "period": "2012–2017"
+          },
+          {
+            "label": "Députée des Deux-Sèvres",
+            "period": "2017–2022"
+          },
+          {
+            "label": "Députée des Deux-Sèvres",
+            "period": "2022–9 juin 2024"
+          },
+          {
+            "label": "Députée de la 2e circonscription des Deux-Sèvres",
+            "period": "Depuis le 8 juillet 2024"
+          }
+        ],
+        "government_roles": [
+          {
+            "label": "Ministre de l’Écologie, du Développement durable et de l’Énergie",
+            "period": "2012–2013"
+          }
+        ],
+        "party_history": [
+          {
+            "label": "Les Écologistes – EELV",
+            "period": "Rattachement au titre du financement de la vie politique indiqué par l’Assemblée nationale"
+          }
+        ],
+        "current_role": "Députée de la 2e circonscription des Deux-Sèvres ; membre du groupe Écologiste et Social.",
+        "sources": [
+          {
+            "title": "Delphine Batho — fiche de députée",
+            "url": "https://questions.assemblee-nationale.fr/dyn/deputes/PA335999",
+            "publisher": "Assemblée nationale",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          },
+          {
+            "title": "Delphine Batho — historique des mandats",
+            "url": "https://www2.assemblee-nationale.fr/sycomore/fiche/17264",
+            "publisher": "Assemblée nationale",
+            "publication_date": null,
+            "checked_at": "2026-12-05"
+          }
+        ],
         "checked_at": "2026-12-05",
-        "coverage_note": "Fiche biographique à documenter. Aucun parcours détaillé n’a été ajouté sans source suffisamment vérifiée dans cette première passe."
+        "coverage_note": "Biographie parlementaire consultée le 5 décembre 2026. Le parcours professionnel et les responsabilités partisanes détaillées restent à compléter."
       },
       "programme_history": []
     },
@@ -1502,7 +1627,7 @@
       "presentation": {
         "summary": "Jean-Luc Mélenchon a exercé plusieurs mandats parlementaires, notamment comme sénateur de l’Essonne et député européen, et a été ministre délégué à l’Enseignement professionnel. Il est à l’origine du mouvement La France insoumise, lancé en 2016.",
         "birth_year": 1951,
-        "birth_place": "Tanger (Maroc)",
+        "birth_place": null,
         "education": [],
         "career": [
           {
@@ -5132,6 +5257,16 @@
         "https://hemicycle-france.fr/presidentielle-2027/candidats-declares",
         "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
         "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president"
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "category": "enrichissement_fiches",
+      "summary": "Ajout de deux fiches biographiques supplémentaires : Delphine Batho (Assemblée nationale) et François Asselineau (site officiel de l'UPR, source partisane explicitement attribuée).",
+      "profiles_enriched": 2,
+      "sources": [
+        "https://questions.assemblee-nationale.fr/dyn/deputes/PA335999",
+        "https://upr.fr/francois-asselineau"
       ]
     }
   ],
