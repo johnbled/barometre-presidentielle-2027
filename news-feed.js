@@ -135,11 +135,32 @@
   const period=document.getElementById("newsPeriod");if(period)period.value=f.period;
  }
 
- function render(){
+ function renderOverview(all,shown,prio){
+  const host=document.getElementById("newsOverview");if(!host)return;
+  const cats=categories(),latest=all[0],people=new Set(all.flatMap(n=>n.candidate_ids||[]));
+  const topicCount=new Set(all.flatMap(n=>n.topic_ids||[])).size;
+  if(!latest){host.innerHTML="";return}
+  const leadPeople=(latest.candidate_ids||[]).map(candidateById).filter(Boolean).slice(0,3);
+  const portraits=leadPeople.map(c=>c.portrait_url?'<img src="'+escape(c.portrait_url)+'" alt="" loading="lazy">':'<span>'+escape((c.name||"?").slice(0,1))+'</span>').join("");
+  const other=all.slice(1,3).map(n=>'<a class="nf-brief-item" href="#actu-'+escape(n.id||"")+'"><span class="nf-brief-date">'+escape(n.date||"")+' · '+escape(cats[n.category]||"Actualité")+'</span><strong>'+escape(n.title||"")+'</strong><small>'+escape(n.source_title||"Source non précisée")+'</small></a>').join("");
+  host.innerHTML='<div class="nf-stats">'+
+   '<div><strong>'+all.length+'</strong><span>informations suivies</span></div>'+
+   '<div><strong>'+people.size+'</strong><span>personnalités citées</span></div>'+
+   '<div><strong>'+topicCount+'</strong><span>sujets reliés</span></div>'+
+   '<div><strong>'+Object.keys(cats).length+'</strong><span>rubriques éditoriales</span></div></div>'+
+   '<div class="nf-spotlight"><div class="nf-spotlight-copy"><span class="nf-kicker">À LA UNE · '+escape(cats[latest.category]||"ACTUALITÉ").toUpperCase()+'</span>'+
+   '<span class="nf-spotlight-date">'+escape(formatDay(latest.date))+'</span><h3>'+escape(latest.title||"Actualité")+'</h3><p>'+escape(latest.summary||"")+'</p>'+
+   '<div class="nf-spotlight-meta">'+(portraits?'<span class="nf-spotlight-portraits">'+portraits+'</span>':"")+'<span>'+escape(latest.source_title||"Source non précisée")+'</span></div>'+
+   '<a href="'+escape(latest.url||"#")+'" target="_blank" rel="noopener" class="nf-spotlight-link">Lire l’article source ↗</a></div>'+
+   '<div class="nf-brief-list"><span class="nf-kicker">À SUIVRE AUSSI</span>'+(other||'<p class="small">Les prochaines informations apparaîtront ici.</p>')+'</div></div>';
+ }
+ 
+ function render(){ 
   const feed=document.getElementById("newsFeed");if(!feed)return;
   const all=items(),prio=priorityTopics(),f=state.filters;
   renderControls(all);
   const shown=all.filter(n=>matches(n,f,prio));
+  renderOverview(all,shown,prio);
   const meta=document.getElementById("newsMeta");
   if(meta){
    const updated=state.data?.updated_at||ref()?.updated_at;
