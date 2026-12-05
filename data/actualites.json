@@ -35,7 +35,14 @@
       ],
       "source_title": "Le Monde",
       "url": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html",
-      "checked_at": "2026-12-05"
+      "checked_at": "2026-12-05",
+      "explainer": {
+        "what": "Deux responsables de gauche cherchent à installer leur dynamique propre, avec des rassemblements organisés séparément. L’article rapporte aussi une proposition économique portée par l’équipe de Raphaël Glucksmann.",
+        "meaning": "Cette séquence rend visibles les concurrences au sein de la gauche. Elle ne permet pas, à elle seule, de conclure à une candidature définitivement arbitrée ni à l’existence de deux programmes complets.",
+        "positions": "Pour Raphaël Glucksmann, l’article mentionne une hausse du salaire net financée par une baisse de la CSG et une taxation accrue des héritages. Jean-Luc Mélenchon tient un rassemblement distinct ; ne pas déduire de cet article une comparaison exhaustive de leurs programmes.",
+        "watch": "Les suites données à ces rassemblements, les éventuelles propositions détaillées, les soutiens annoncés et les possibilités de rapprochement ou de concurrence durable.",
+        "caveat": "Une proposition rapportée dans un article n’équivaut pas à un programme officiel complet."
+      }
     },
     {
       "id": "2026-12-04-les-positions-de-marine-le-pen-et-jean-luc-mlencho",
@@ -53,7 +60,14 @@
       ],
       "source_title": "Le Monde",
       "url": "https://www.lemonde.fr/international/article/2026/12/04/presidentielle-2027-les-declarations-sur-l-otan-de-marine-le-pen-et-de-jean-luc-melenchon-inquietent-les-allies-de-la-france_6818202_3210.html",
-      "checked_at": "2026-12-05"
+      "checked_at": "2026-12-05",
+      "explainer": {
+        "what": "Marine Le Pen et Jean-Luc Mélenchon défendent deux trajectoires différentes concernant la place de la France dans les structures militaires de l’OTAN.",
+        "meaning": "Le sujet touche aux alliances militaires, à la marge d’autonomie stratégique de la France et à la relation avec ses partenaires. Il faut distinguer l’Alliance atlantique du commandement militaire intégré.",
+        "positions": "Marine Le Pen souhaite quitter le commandement intégré après la fin de la guerre en Ukraine tout en restant dans l’Alliance. Jean-Luc Mélenchon défend une sortie par étapes de l’OTAN et une sortie immédiate du commandement intégré, selon les déclarations rapportées.",
+        "watch": "Les calendriers proposés, les conséquences diplomatiques envisagées et la manière dont chaque équipe formalise ces orientations dans un projet de défense.",
+        "caveat": "Il s’agit de déclarations rapportées à une date donnée ; leur formulation peut évoluer."
+      }
     },
     {
       "id": "2026-12-04-droite-et-au-centre-les-discussions-sur-une-candi",
@@ -72,7 +86,14 @@
       "topic_ids": [],
       "source_title": "Fréquence Protestante",
       "url": "https://frequenceprotestante.com/deux-salles-deux-ambiances-debut-dalliance-a-gauche-et-dialogue-de-sourds-a-droite/",
-      "checked_at": "2026-12-05"
+      "checked_at": "2026-12-05",
+      "explainer": {
+        "what": "Des responsables de droite et du centre poursuivent des échanges sur une éventuelle candidature commune, sans qu’un mécanisme de désignation ait abouti.",
+        "meaning": "Une candidature commune pourrait modifier l’offre électorale de cet espace politique. Des discussions, invitations ou réunions ne valent toutefois ni accord final ni investiture.",
+        "positions": "Les personnalités citées participent aux échanges à des degrés différents. Édouard Philippe avait décliné la primaire évoquée ; cela ne suffit pas à résumer toutes les options de coopération possibles.",
+        "watch": "Les règles d’une éventuelle primaire, les participants confirmés, le calendrier, les soutiens de partis et toute annonce formelle de candidature.",
+        "caveat": "Ne pas confondre dialogue politique, accord de coalition et désignation officielle."
+      }
     },
     {
       "id": "2026-12-04-cinq-candidats-debattent-d-une-ia-souveraine",
@@ -90,7 +111,14 @@
       "topic_ids": [],
       "source_title": "Le Monde",
       "url": "https://www.lemonde.fr/politique/article/2026/12/04/presidentielle-2027-les-candidats-s-accordent-sur-le-besoin-d-une-ia-souveraine-malgre-quelques-divergences_6818293_823448.html",
-      "checked_at": "2026-12-05"
+      "checked_at": "2026-12-05",
+      "explainer": {
+        "what": "Cinq responsables politiques ont défendu le développement de capacités françaises en intelligence artificielle et la formation, tout en exprimant des divergences sur plusieurs sujets.",
+        "meaning": "La souveraineté numérique recouvre plusieurs choix : financement de la recherche et des infrastructures, régulation, usages publics et militaires, protection des libertés et effets sur l’emploi.",
+        "positions": "Les désaccords rapportés concernent notamment l’emploi public, la fiscalité de l’IA, la régulation européenne et la reconnaissance faciale. Le résumé disponible ne permet pas d’attribuer ici une position précise à chacun sur chaque point.",
+        "watch": "La publication de propositions chiffrées, les moyens consacrés à la recherche et aux infrastructures, les règles d’usage de l’IA et les garanties concernant les libertés publiques.",
+        "caveat": "Un accord général sur la souveraineté numérique ne signifie pas un accord sur les moyens ni sur les limites à poser."
+      }
     },
     {
       "id": "2026-12-03-karim-bouamrane-retire-sa-candidature-et-soutient",
@@ -107,7 +135,14 @@
       "topic_ids": [],
       "source_title": "LCP — Assemblée nationale",
       "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
-      "checked_at": "2026-12-05"
+      "checked_at": "2026-12-05",
+      "explainer": {
+        "what": "Karim Bouamrane a annoncé retirer sa candidature et apporter son soutien à Raphaël Glucksmann.",
+        "meaning": "Ce retrait réduit le nombre de démarches concurrentes dans cet espace politique et constitue un soutien public. Son effet électoral réel dépendra de sa traduction en dynamique militante et politique.",
+        "positions": "Karim Bouamrane appelle également François Hollande, Bernard Cazeneuve et Christiane Taubira à rejoindre cette campagne. Cet appel ne signifie pas que ces personnalités ont accepté.",
+        "watch": "La confirmation éventuelle de nouveaux ralliements, la forme concrète du soutien de Karim Bouamrane et les réactions des autres responsables de gauche.",
+        "caveat": "Seul le retrait de Karim Bouamrane et son soutien annoncé sont établis par l’information résumée ici ; les ralliements sollicités restent distincts."
+      }
     },
     {
       "id": "2026-12-02-gabriel-attal-prsente-un-livret-de-74-engagements",
@@ -121,7 +156,14 @@
       "topic_ids": [],
       "source_title": "LCP — Assemblée nationale",
       "url": "https://www.lcp.fr/actualites/presidentielle-2027-gabriel-attal-devoile-74-engagements-pour-la-france",
-      "checked_at": "2026-12-05"
+      "checked_at": "2026-12-05",
+      "explainer": {
+        "what": "Gabriel Attal a présenté un document de 70 pages regroupant 74 engagements, intitulé « Prenons un temps d’avance ».",
+        "meaning": "La publication donne une première matière à examiner et à comparer. Elle ne doit pas être automatiquement assimilée à un programme présidentiel définitif : le document est présenté comme évolutif.",
+        "positions": "Les 74 engagements constituent les propositions annoncées dans ce livret. Leur portée dépendra de leur précision, de leur calendrier, de leur financement et de leur éventuelle évolution.",
+        "watch": "Les mesures détaillées, les chiffrages, les priorités, les modalités de mise en œuvre et les éventuelles versions ultérieures du document.",
+        "caveat": "Le nombre d’engagements ne renseigne pas, à lui seul, sur leur degré de précision ni sur leur faisabilité."
+      }
     },
     {
       "id": "2026-12-01-comparatif-des-propositions-sur-les-retraites",
@@ -143,7 +185,14 @@
       ],
       "source_title": "Le Monde — Les Décodeurs",
       "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/reforme-des-retraites-que-proposent-les-candidats-a-la-presidentielle-de-2027_6816946_4355770.html",
-      "checked_at": "2026-12-05"
+      "checked_at": "2026-12-05",
+      "explainer": {
+        "what": "Une comparaison journalistique met en regard les orientations de sept personnalités sur les retraites.",
+        "meaning": "La réforme des retraites combine plusieurs paramètres : âge légal, durée de cotisation, carrières longues, pénibilité, niveau des pensions et financement. Une mesure isolée ne suffit donc pas à comparer deux projets.",
+        "positions": "Les différences rapportées portent sur l’âge de départ, la durée de cotisation, la prise en compte de la pénibilité et la place éventuelle de la capitalisation. Plusieurs modalités restent à préciser.",
+        "watch": "Les conditions d’éligibilité, les transitions entre générations, les hypothèses financières, les effets sur les pensions et les sources de financement.",
+        "caveat": "Comparer les orientations ne remplace pas l’examen des textes détaillés et des chiffrages complets de chaque équipe."
+      }
     },
     {
       "id": "2026-12-01-dner-autour-de-grard-larcher-les-divergences-demeu",
