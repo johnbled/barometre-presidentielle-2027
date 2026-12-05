@@ -11074,12 +11074,13 @@
     }
   ],
   "polling_methodology": {
-    "description": "Mesures publiées d'intentions de vote au premier tour, recensées à partir des notices déposées à la Commission des sondages et de leur transcription sourcée. Chaque ligne conserve le scénario testé et n'est pas assimilée à une tendance comparable si la liste des candidatures varie.",
+    "description": "Les données distinguent les intentions de vote du premier tour, présentées enquête par enquête, et les hypothèses de duel du second tour, présentées séparément. Chaque résultat conserve sa date, son institut, son terrain, son échantillon lorsqu’il est disponible, son scénario et sa notice. Aucune moyenne n’est calculée entre des configurations différentes.",
     "chart_rule": "Le graphique affiche des points d'enquête et leurs intervalles de confiance lorsque disponibles ; il ne relie pas les points par une courbe et ne calcule aucune moyenne. Les configurations, dates de terrain, dates de publication, effectifs utiles et notices restent consultables.",
     "uncertainty": "Les fourchettes à 95 % affichées sont celles relevées dans les notices ou leur transcription. Les chiffres sans intervalle vérifié n'en affichent pas. Une différence de score ne doit pas être interprétée comme une évolution certaine lorsque les intervalles se chevauchent ou que les hypothèses diffèrent.",
     "news_context": "Les événements d'actualité peuvent être affichés en repères chronologiques à côté des sondages, mais aucune variation ne leur est attribuée automatiquement : une chronologie ne démontre pas un lien causal.",
     "last_checked": "2026-12-05",
-    "official_source": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026"
+    "official_source": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026",
+    "second_round_rule": "Les duels de second tour sont affichés comme des hypothèses distinctes. Les résultats d’un duel ne doivent pas être comparés à ceux d’un autre duel comme s’il s’agissait d’un classement. Les scores sont exprimés en pourcentage des suffrages exprimés."
   },
   "programme_tracking": {
     "checked_at": "2026-12-05",
