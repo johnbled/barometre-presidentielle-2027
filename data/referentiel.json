@@ -11151,5 +11151,77 @@
       }
     ],
     "methodology_note": "Les écarts entre répertoires proviennent de différences de périmètre, de dates et de critères d’inclusion. Les annonces, candidatures déclarées, désignations partisanes, candidatures pressenties et retraits sont conservés comme statuts distincts. Les 74 profils du baromètre constituent un répertoire éditorial élargi. Aucune base indépendante ne remplace la liste officielle du Conseil constitutionnel après clôture et contrôle des parrainages."
-  }
+  },
+  "second_round_polls": [
+    {
+      "id": "toluna-harris-2026-11-23",
+      "publication_date": "2026-11-23",
+      "fieldwork_start": "2026-11-18",
+      "fieldwork_end": "2026-11-19",
+      "institute": "Toluna – Harris Interactive",
+      "sponsor": "M6, RTL et L’Express",
+      "sample_size": 2088,
+      "registered_sample": 2088,
+      "source_title": "Notice Toluna – Harris Interactive du 23 novembre 2026",
+      "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf#page=51",
+      "notice_number": "10393",
+      "base": "Inscrits certains d’aller voter et ayant exprimé une intention de vote, en % des suffrages exprimés",
+      "methodology": "Évolution du duel Marine Le Pen – Jean-Luc Mélenchon ; terrain du 18 au 19 novembre 2026.",
+      "matchups": [
+        {
+          "id": "mlp-melenchon",
+          "candidate_a": "marine-le-pen",
+          "candidate_a_name": "Marine Le Pen",
+          "score_a": 65,
+          "candidate_b": "jean-luc-melenchon",
+          "candidate_b_name": "Jean-Luc Mélenchon",
+          "score_b": 35
+        }
+      ]
+    },
+    {
+      "id": "toluna-harris-2026-11-09",
+      "publication_date": "2026-11-09",
+      "fieldwork_start": "2026-11-05",
+      "fieldwork_end": "2026-11-06",
+      "institute": "Toluna – Harris Interactive",
+      "sponsor": "M6 et RTL",
+      "sample_size": null,
+      "registered_sample": null,
+      "source_title": "Notice Toluna – Harris Interactive du 9 novembre 2026",
+      "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf#page=53",
+      "notice_number": "10362",
+      "base": "Inscrits sur les listes électorales, en % des suffrages exprimés",
+      "methodology": "Trois hypothèses de duel publiées dans la notice ; résultats relevés dans le tableau de synthèse.",
+      "matchups": [
+        {
+          "id": "mlp-melenchon",
+          "candidate_a": "marine-le-pen",
+          "candidate_a_name": "Marine Le Pen",
+          "score_a": 68,
+          "candidate_b": "jean-luc-melenchon",
+          "candidate_b_name": "Jean-Luc Mélenchon",
+          "score_b": 32
+        },
+        {
+          "id": "mlp-glucksmann",
+          "candidate_a": "marine-le-pen",
+          "candidate_a_name": "Marine Le Pen",
+          "score_a": 60,
+          "candidate_b": "raphael-glucksmann",
+          "candidate_b_name": "Raphaël Glucksmann",
+          "score_b": 40
+        },
+        {
+          "id": "mlp-philippe",
+          "candidate_a": "marine-le-pen",
+          "candidate_a_name": "Marine Le Pen",
+          "score_a": 58,
+          "candidate_b": "edouard-philippe",
+          "candidate_b_name": "Édouard Philippe",
+          "score_b": 42
+        }
+      ]
+    }
+  ]
 }
