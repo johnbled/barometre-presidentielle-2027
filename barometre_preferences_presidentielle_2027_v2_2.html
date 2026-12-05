@@ -797,7 +797,7 @@ h2[tabindex="-1"]:focus,h3[tabindex="-1"]:focus{outline:none}
 @media(max-width:700px){.classic-plot{height:360px;margin:16px 2px 52px 34px}.classic-plot .dot{width:60px}.classic-plot .dot img,.classic-plot .dot .initial{width:34px;height:34px}.classic-plot .dot span.name{font-size:9px}.map-side{grid-template-columns:1fr}.strip-track{margin:8px 18px 0}.classic-plot .axisy{left:-36px}}
 @media(prefers-reduced-motion:reduce){#maps *{transition:none!important}}
 </style>
-<link rel="stylesheet" href="./news-feed.css"></head><body><a class="skip-link" href="#main-content">Aller au contenu principal</a>
+<link rel="stylesheet" href="./news-feed.css"><link rel="stylesheet" href="./css/implications.css"><script src="./js/implications.js" defer></script></head><body><a class="skip-link" href="#main-content">Aller au contenu principal</a>
 <header class="site-header">
  <div class="topbar wrap">
   <a class="brand-lockup" href="./" aria-label="Ta Boussole Citoyenne, accueil">
@@ -1215,6 +1215,7 @@ function renderQuestions(){
   <h3 id="t_${q.id}" tabindex="-1">${esc(q.title)}</h3>
   <p class="question-prompt">${esc(q.question)}</p>
   <details class="question-help"><summary>💡 Comprendre les enjeux de cette question</summary><p>${esc(tip)}</p></details>
+  <div class="implication-slot" data-implication="${q.id}"></div>
   <fieldset class="choice-fieldset"><legend class="sr-only">${esc(q.title)} : quelle orientation vous correspond le mieux ?</legend>
   <div class="choice-heading" aria-hidden="true"><strong>Quelle orientation vous correspond le mieux ?</strong><span>Choisissez une seule réponse</span></div>
   <div class="options">${options.map(([v,t,score],i)=>`<label class="opt opt-${i} ${a.stance===v?"is-selected":""}" for="s_${q.id}_${i}"><input type="radio" id="s_${q.id}_${i}" name="s_${q.id}" value="${v}" ${a.stance===v?"checked":""}><span class="opt-copy">${esc(t)}</span><span class="opt-check" aria-hidden="true">✓</span></label>`).join("")}</div></fieldset>
@@ -1413,7 +1414,7 @@ function renderTopicComparison(){
    const meta=[candidate.party,candidate.status_label||candidate.status].filter(Boolean).map(esc).join(" · ");
    return '<div class="topic-result-position"><div><strong>'+esc(candidate.name)+'</strong><small>'+meta+'</small></div><p>'+esc(position.stance)+'</p><small>'+esc(position.source_title||"Source")+(position.source_date?" · "+esc(position.source_date):"")+' · <a href="'+esc(position.source_url)+'" target="_blank" rel="noopener">Voir la source</a></small></div>';
   }).join("")+'</div>':'<p class="topic-result-missing">Aucune position suffisamment documentée et sourcée n’est encore intégrée pour ce sujet. Cela ne signifie pas que les personnalités n’ont pas de position : l’information n’est simplement pas disponible dans le référentiel consulté.</p>';
-  return '<article class="topic-result-card"><div class="topic-result-heading"><div><span class="topic-result-domain">'+esc(question.domain)+'</span><h3>'+esc(question.title)+'</h3></div><div class="topic-result-tags"><span>Importance '+importance+'/5</span>'+redline+'</div></div><div class="topic-result-yours"><strong>Votre réponse</strong><p>'+esc(answerLabel(question.id,answer.stance))+'</p>'+(answer.note?'<small>Votre nuance : '+esc(answer.note)+'</small>':"")+'</div><div class="topic-result-public"><strong>Positions publiques documentées</strong><span class="topic-result-count">'+positions.length+' profil(s) avec source</span>'+positionHtml+'</div></article>';
+  return '<article class="topic-result-card"><div class="topic-result-heading"><div><span class="topic-result-domain">'+esc(question.domain)+'</span><h3>'+esc(question.title)+'</h3></div><div class="topic-result-tags"><span>Importance '+importance+'/5</span>'+redline+'</div></div><div class="topic-result-yours"><strong>Votre réponse</strong><p>'+esc(answerLabel(question.id,answer.stance))+'</p>'+(answer.note?'<small>Votre nuance : '+esc(answer.note)+'</small>':"")+'</div><div class="implication-slot" data-implication="'+esc(question.id)+'"></div><div class="topic-result-public"><strong>Positions publiques documentées</strong><span class="topic-result-count">'+positions.length+' profil(s) avec source</span>'+positionHtml+'</div></article>';
  }).join("");
  root.innerHTML=personalSummary+header+'<div class="topic-result-intro">La suite confronte chaque réponse aux positions publiques disponibles, thème par thème. Les informations manquantes sont explicitement signalées. Le classement d’accord figure en haut de cette page.</div><div class="topic-result-list">'+cards+'</div>';
 }

@@ -1,0 +1,2427 @@
+{
+ "schema_version": 1,
+ "updated_at": "2026-12-05",
+ "notice": "Fiches pédagogiques neutres. Les arguments présentés sont ceux avancés dans le débat public par les partisans de chaque orientation ; ils ne constituent ni un avis ni une recommandation. Les chiffres sont repris de sources publiques citées ; quand aucun chiffrage indépendant n'existe, la fiche le signale.",
+ "methodology": "Pour chaque sujet du questionnaire : une explication en mots simples, des chiffres clés datés et sourcés, un ordre de grandeur du coût quand il existe, puis, pour chacune des deux orientations opposées du questionnaire, les publics qui y gagneraient ou y perdraient plutôt, ainsi que les principaux atouts et risques avancés. Sources privilégiées : INSEE, Cour des comptes, COR, DREES, DARES, SSMSI, rapports parlementaires, organismes publics ; à défaut, articles de presse citant ces sources.",
+ "sources": {
+  "insee_dette": {
+   "titre": "INSEE – Dette publique fin du 2e trimestre 2026 (Informations rapides n°239)",
+   "url": "https://www.insee.fr/fr/statistiques/9053525",
+   "date": "2026-09-29"
+  },
+  "insee_deficit25": {
+   "titre": "INSEE – En 2025, le déficit public s'élève à 5,1 % du PIB",
+   "url": "https://www.insee.fr/fr/statistiques/8956575",
+   "date": "2026-03"
+  },
+  "plf27_interets": {
+   "titre": "PLF 2027 : la charge d'intérêts dépasserait 100 Md€ dès 2028 (Renseignement économique)",
+   "url": "https://renseignementeconomique.fr/la-charge-d-interets-de-la-dette-francaise-depassera-100-milliards-des-2028-selon-le-plf-2027",
+   "date": "2026-10"
+  },
+  "ir_2025": {
+   "titre": "Impôt sur le revenu 2025 : 47,7 % des foyers imposés, 92,6 Md€ collectés (Upside, d'après la DGFiP)",
+   "url": "https://www.upside24.com/articles/impot-sur-le-revenu-2025-92-6-milliards-d-euros-collectes-47-7-de-foyers-imposes-403472",
+   "date": "2026-11"
+  },
+  "eurostat_po": {
+   "titre": "La France de nouveau le pays le plus taxé d'Europe en 2025 selon Eurostat (iFRAP)",
+   "url": "https://www.ifrap.org/budget-et-fiscalite/la-france-de-nouveau-le-pays-le-plus-taxe-deurope-en-2025-selon-eurostat",
+   "date": "2026"
+  },
+  "senat_aides": {
+   "titre": "Sénat – Rapport de la commission d'enquête sur les aides publiques aux entreprises (n°808)",
+   "url": "https://www.senat.fr/rap/r24-808-1/r24-808-1_mono.html",
+   "date": "2025-07"
+  },
+  "fipeco_allegements": {
+   "titre": "FIPECO – Les allègements de cotisations sociales patronales sur les bas salaires",
+   "url": "https://fipeco.fr/fiche/Les-all%C3%A8gements-de-cotisations-sociales-patronales-sur-les-bas-salaires",
+   "date": ""
+  },
+  "bozio_wasmer": {
+   "titre": "Rapport Bozio-Wasmer sur les exonérations de cotisations sociales (France Stratégie)",
+   "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/rapport_vffff_241003.pdf",
+   "date": "2024-10"
+  },
+  "insee_industrie": {
+   "titre": "Blog de l'INSEE – Quel est vraiment le poids de l'industrie en France et en Allemagne ?",
+   "url": "https://blog.insee.fr/combien-pese-l-industrie-en-france-et-en-allemagne/",
+   "date": ""
+  },
+  "commerce_2025": {
+   "titre": "Le déficit commercial de la France repasse sous les 70 milliards (ABC Bourse, d'après les Douanes)",
+   "url": "https://www.abcbourse.com/marches/le-deficit-commercial%E2%80%AFde-la-france-repasse-sous-les-70-milliards-malgre-la-guerr_688144",
+   "date": "2026-02"
+  },
+  "smic_2026": {
+   "titre": "Gouvernement – Le SMIC revalorisé au 1er janvier 2026",
+   "url": "https://www.info.gouv.fr/actualite/le-smic-revalorise-au-1er-janvier-2026",
+   "date": "2025-12"
+  },
+  "insee_duree": {
+   "titre": "INSEE – Durée du travail (Emploi, chômage, revenus du travail)",
+   "url": "https://www.insee.fr/fr/statistiques/8733071",
+   "date": ""
+  },
+  "dares_duree": {
+   "titre": "DARES – La durée du travail, principaux indicateurs",
+   "url": "https://dares.travail-emploi.gouv.fr/publications/la-duree-du-travail-principaux-indicateurs",
+   "date": ""
+  },
+  "cor_2026": {
+   "titre": "COR – Rapport annuel 2026, synthèse",
+   "url": "https://www.cor-retraites.fr/sites/default/files/2026-06/Synth%C3%A8se_RA_2026.pdf",
+   "date": "2026-06"
+  },
+  "lfss26": {
+   "titre": "Vie publique – Loi de financement de la sécurité sociale 2026 (suspension de la réforme des retraites)",
+   "url": "https://www.vie-publique.fr/loi/300445-loi-de-financement-de-la-securite-sociale-2026-retraites-lfss",
+   "date": "2025-12"
+  },
+  "franceinfo_suspension": {
+   "titre": "Franceinfo – La suspension de la réforme des retraites coûtera 1,4 Md€ en 2027",
+   "url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/la-suspension-de-la-reforme-des-retraites-coutera-1-4-milliard-d-euros-en-2027-les-complementaires-sante-et-les-retraites-mis-a-contribution_7570171.html",
+   "date": "2025"
+  },
+  "insee_chomage": {
+   "titre": "INSEE – Chômage au 3e trimestre 2026",
+   "url": "https://insee.fr/fr/statistiques/9118603",
+   "date": "2026-11"
+  },
+  "unedic_2026": {
+   "titre": "Unédic – Prévisions financières, juin 2026",
+   "url": "https://www.unedic.org/publications/previsions-financieres-de-lunedic-juin-2026",
+   "date": "2026-06"
+  },
+  "ccomptes_apprentissage": {
+   "titre": "La Cour des comptes épingle fraudes et abus dans l'essor de l'apprentissage (Boursorama/AFP)",
+   "url": "https://www.boursorama.com/actualite-economique/actualites/la-cour-des-comptes-epingle-fraudes-et-abus-dans-l-essor-non-controle-de-l-apprentissage-a1287c50c0c808164f93770f731e752a",
+   "date": "2026-11-25"
+  },
+  "ccomptes_medecin": {
+   "titre": "Plus de 6 millions de Français sans médecin traitant, selon la Cour des comptes (Rupture)",
+   "url": "https://rupture-mag.fr/a-la-une/plus-de-6-millions-de-francais-sans-medecin-traitant-la-cour-des-comptes-veut-imposer-aux-generalistes-un-seuil-minimal-de-patients/",
+   "date": "2026"
+  },
+  "drees_2025": {
+   "titre": "DREES – Les dépenses de santé en 2025, comptes de la santé (Hospitalia)",
+   "url": "https://www.hospitalia.fr/DREES-les-depenses-de-sante-en-2025-Resultats-des-comptes-de-la-sante-Edition-2026_a5269.html",
+   "date": "2026-09"
+  },
+  "pisa_2025": {
+   "titre": "OCDE – Résultats du PISA 2025, note pays France",
+   "url": "https://www.oecd.org/content/dam/oecd/fr/publications/reports/2026/09/pisa-2025-results-volume-i-country-notes_88d1164e/france_69779694/9840dc6b-fr.pdf",
+   "date": "2026-09"
+  },
+  "depp_pisa": {
+   "titre": "DEPP – PISA 2025 : les acquis des élèves de 15 ans",
+   "url": "https://www.education.gouv.fr/sites/default/files/document/depp-ni-2026-40pisa-mathspdf-520231.pdf",
+   "date": "2026-09"
+  },
+  "sies_etudiants": {
+   "titre": "SIES – Les effectifs étudiants dans l'enseignement supérieur en 2025-2026",
+   "url": "https://www.enseignementsup-recherche.gouv.fr/fr/les-effectifs-etudiants-dans-l-enseignement-superieur-en-2025-2026-103242",
+   "date": "2026-07"
+  },
+  "insee_demo25": {
+   "titre": "INSEE – Bilan démographique 2025",
+   "url": "https://www.insee.fr/fr/statistiques/8719824",
+   "date": "2026-01"
+  },
+  "insee_ecart_sal": {
+   "titre": "INSEE Focus n°377 – Écart de salaire entre femmes et hommes en 2024",
+   "url": "https://www.insee.fr/fr/statistiques/8743657",
+   "date": "2026"
+  },
+  "ssmsi_2025": {
+   "titre": "SSMSI – Insécurité et délinquance en 2025 : bilan statistique",
+   "url": "https://statistiques.interieur.gouv.fr/ssmsi/publications/insecurite-et-delinquance-en-2025-bilan-statistique-et-atlas-departemental",
+   "date": "2026-07"
+  },
+  "prisons_oct26": {
+   "titre": "Surpopulation carcérale : 90 937 détenus au 1er octobre 2026 (ICI, d'après le ministère de la Justice)",
+   "url": "https://www.ici.fr/infos/faits-divers-justice/surpopulation-carcerale-90-937-detenus-en-france-au-1er-octobre-un-nouveau-record-1201068",
+   "date": "2026-10"
+  },
+  "prisons_fev26": {
+   "titre": "Franceinfo – 86 645 détenus et prisons remplies à 137 % en moyenne au 1er février 2026",
+   "url": "https://www.franceinfo.fr/societe/justice/prisons-avec-86-645-detenus-en-france-au-1er-fevrier-2026-la-surpopulation-carcerale-s-eleve-a-136-en-moyenne-un-nouveau-record_7840730.html",
+   "date": "2026-02"
+  },
+  "dgef_2025": {
+   "titre": "Ministère de l'Intérieur (DGEF) – Les titres de séjour en 2025",
+   "url": "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/titres-de-sejour-en-2025-protections-subsidiaires-ont-plus-que-double.html",
+   "date": "2026"
+  },
+  "cnews_titres": {
+   "titre": "384 230 premiers titres de séjour délivrés en 2025 (CNews, d'après le ministère de l'Intérieur)",
+   "url": "https://www.cnews.fr/france/2026-01-27/immigration-384230-premiers-titres-de-sejour-delivres-en-2025-les-eloignements",
+   "date": "2026-01-27"
+  },
+  "loi1905": {
+   "titre": "Légifrance – Loi du 9 décembre 1905 concernant la séparation des Églises et de l'État",
+   "url": "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006070169",
+   "date": ""
+  },
+  "ofdt_cout": {
+   "titre": "OFDT – Le coût social des drogues : estimation en France en 2019",
+   "url": "https://www.ofdt.fr/publication/2023/le-cout-social-des-drogues-estimation-en-france-en-2019-511",
+   "date": "2023"
+  },
+  "ofdt_2025": {
+   "titre": "OFDT – Drogues et addictions, chiffres clés 2025",
+   "url": "https://www.ofdt.fr/publication/2025/drogues-et-addictions-chiffres-cles-2025-2474",
+   "date": "2025"
+  },
+  "citepa_2025": {
+   "titre": "Ministère de la Transition écologique – Baromètre Citepa : la baisse des émissions se poursuit en 2025",
+   "url": "https://www.ecologie.gouv.fr/presse/barometre-citepa-baisse-emissions-gaz-effet-serre-france-se-poursuit-2025-laction-0",
+   "date": "2026"
+  },
+  "hcc_2026": {
+   "titre": "Haut Conseil pour le climat – Rapport annuel 2026, suivi des émissions",
+   "url": "https://www.hautconseilclimat.fr/wp-content/uploads/2026/07/RANC2026-Chapitre-4.pdf",
+   "date": "2026-07"
+  },
+  "rte_2025": {
+   "titre": "RTE – Bilan électrique 2025, principaux résultats",
+   "url": "https://assets.rte-france.com/prod/public/2026-02/Bilan-electrique-2025-principaux-resultats.pdf",
+   "date": "2026-02"
+  },
+  "epr2_cout": {
+   "titre": "EPR2 : 72,8 milliards d'euros, décision finale attendue fin 2026 (Le Quotidien de l'énergie)",
+   "url": "https://www.quotidiendelenergie.fr/entreprises-innovation/epr2-cout-72-milliards-decision-finale-fin-2026/",
+   "date": "2026"
+  },
+  "sdes_transports": {
+   "titre": "SDES – Chiffres clés des transports, édition 2026",
+   "url": "https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-transports/fr/pdf/chiffres-cles-des-transports-2026.pdf",
+   "date": "2026-04"
+  },
+  "agreste_expl": {
+   "titre": "Agreste – Graph'Agri 2025 : exploitations, foncier, installation",
+   "url": "https://agreste.agriculture.gouv.fr/agreste-web/download/publication/publie/GraFra2025Chap2.1/GraphAgri2025_exploitations-en-france.pdf",
+   "date": "2025"
+  },
+  "commerce_agri": {
+   "titre": "Le déficit commercial se réduit en 2025, l'agriculture continue de souffrir (TIME France)",
+   "url": "https://www.timefrance.fr/business/le-deficit-commercial-de-la-france-se-reduit-en-2025-lagriculture-continue-de-souffrir/",
+   "date": "2026"
+  },
+  "zan": {
+   "titre": "Ministère de la Transition écologique – Zéro artificialisation nette, fascicule 1",
+   "url": "https://artificialisation.developpement-durable.gouv.fr/sites/artificialisation/files/fichiers/2025/08/ZAN_FASCICULE_1_44P_v20250801.pdf",
+   "date": "2025-08"
+  },
+  "zan_2024": {
+   "titre": "AEF – L'artificialisation des sols continue de baisser en 2024, mais pas assez au regard de la cible ZAN",
+   "url": "https://www.aefinfo.fr/depeche/753529-lartificialisation-des-sols-continue-de-baisser-en-2024-mais-pas-assez-au-regard-de-la-cible-zan",
+   "date": "2025"
+  },
+  "constitution": {
+   "titre": "Conseil constitutionnel – Texte intégral de la Constitution du 4 octobre 1958",
+   "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
+   "date": ""
+  },
+  "ccomptes_local": {
+   "titre": "Cour des comptes – Les finances publiques locales : résultats 2025 et perspectives 2026",
+   "url": "https://www.ccomptes.fr/fr/publications/les-finances-publiques-locales-resultats-2025-et-perspectives-2026",
+   "date": "2026-07"
+  },
+  "hcsp_local": {
+   "titre": "Haut-commissariat à la Stratégie et au Plan – Dépenses locales : pour un nouveau contrat entre collectivités et État",
+   "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2026/2026-04-01%20-%20NA%20159%20-%20D%C3%A9penses%20locales/HCSP-2026-NA159-D%C3%A9penses-locales-1avril18h-FINAL.pdf",
+   "date": "2026-04"
+  },
+  "hatvp": {
+   "titre": "HATVP – Haute Autorité pour la transparence de la vie publique",
+   "url": "https://www.hatvp.fr/",
+   "date": ""
+  },
+  "senat_ue": {
+   "titre": "Sénat – PLF 2026, participation de la France au budget de l'Union européenne",
+   "url": "https://www.senat.fr/rap/l25-139-22/l25-139-221.pdf",
+   "date": "2025-11"
+  },
+  "senat_lpm": {
+   "titre": "Sénat – Projet de loi actualisant la programmation militaire 2024-2030",
+   "url": "https://www.senat.fr/rap/l25-666/l25-666_mono.html",
+   "date": "2026"
+  },
+  "minarm_plf26": {
+   "titre": "Ministère des Armées – PLF 2026, LPM année 3",
+   "url": "https://www.defense.gouv.fr/sites/default/files/ministere-armees/Projet%20de%20Loi%20de%20Finances%202026%20-%20LPM%20ann%C3%A9e%203%20(31%2010%202025).pdf",
+   "date": "2025-10"
+  },
+  "nato": {
+   "titre": "OTAN – Textes officiels (déclaration du sommet de La Haye, juin 2025)",
+   "url": "https://www.nato.int/cps/en/natohq/official_texts.htm",
+   "date": "2025-06"
+  },
+  "apd_2025": {
+   "titre": "Coordination SUD – Aide publique au développement en 2025 : décrochage pour la France",
+   "url": "https://www.coordinationsud.org/communique-de-presse/aide-publique-au-developpement-en-2025-recul-confirme-au-niveau-mondial-decrochage-catastrophique-pour-la-france/",
+   "date": "2026"
+  },
+  "senat_apd27": {
+   "titre": "Sénat – PLF 2027 : Aide publique au développement",
+   "url": "https://www.senat.fr/rap/l26-156-34/l26-156-340.html",
+   "date": "2026-11"
+  },
+  "ush_2025": {
+   "titre": "Union sociale pour l'habitat – La demande et les attributions de logement social à fin 2025",
+   "url": "https://www.union-habitat.org/centre-de-ressources/economie-financement/la-demande-et-les-attributions-de-logement-social-fin-0",
+   "date": "2026"
+  },
+  "ai_act": {
+   "titre": "Règlement européen sur l'intelligence artificielle (UE) 2024/1689 – EUR-Lex",
+   "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+   "date": "2024-07"
+  },
+  "sies_dird": {
+   "titre": "SIES – Dépenses de R&D en France : résultats détaillés 2024 et estimations 2025",
+   "url": "https://www.enseignementsup-recherche.gouv.fr/fr/depenses-de-recherche-et-developpement-experimental-en-france-resultats-detailles-pour-2024-et-104571",
+   "date": "2026"
+  },
+  "culture_27": {
+   "titre": "Culture : 3,6 milliards d'euros de crédits en 2027 et un pass Culture ramené à 137,5 millions (Comptes publics)",
+   "url": "https://comptespublics.fr/articles/culture-3-6-milliards-pass-culture-reforme",
+   "date": "2026-10"
+  },
+  "senat_audiovisuel": {
+   "titre": "Sénat – PLF 2026 : Audiovisuel et avances à l'audiovisuel public",
+   "url": "https://www.senat.fr/rap/a25-144-41/a25-144-416.html",
+   "date": "2025-11"
+  },
+  "insee_dom_prix": {
+   "titre": "INSEE Première n°1958 – En 2022, les prix restent plus élevés dans les DOM, en particulier pour l'alimentaire",
+   "url": "https://www.insee.fr/fr/statistiques/7648939",
+   "date": "2023-07"
+  },
+  "insee_guadeloupe": {
+   "titre": "INSEE – En Guadeloupe, les produits alimentaires sont 42 % plus chers qu'en métropole",
+   "url": "https://www.insee.fr/fr/statistiques/7649044",
+   "date": "2023-07"
+  },
+  "senat_viechere": {
+   "titre": "Sénat – La lutte contre la vie chère outre-mer : pansements ou vrais remèdes ?",
+   "url": "https://www.senat.fr/rap/r24-514/r24-5147.html",
+   "date": "2025"
+  },
+  "insee_ges": {
+   "titre": "INSEE Première n°2130 – Émissions de gaz à effet de serre et empreinte carbone de la France en 2025",
+   "url": "https://www.insee.fr/fr/statistiques/9074153",
+   "date": "2026"
+  },
+  "vp_scrutin": {
+   "titre": "Vie publique – La diversité des modes de scrutin (parole d'expert, Mathieu Mugnier)",
+   "url": "https://www.vie-publique.fr/parole-dexpert/295712-la-diversite-des-modes-de-scrutin-par-mathieu-mugnier",
+   "date": ""
+  },
+  "vp_rip": {
+   "titre": "Vie publique – En quoi consiste le référendum d'initiative partagée ?",
+   "url": "https://vie-publique.fr/fiches/23968-en-quoi-consiste-le-referendum-dinitiative-partagee",
+   "date": ""
+  },
+  "vp_referendums": {
+   "titre": "Vie publique – Les référendums de la Ve République et leurs résultats",
+   "url": "https://www.vie-publique.fr/fiches/23970-les-referendums-de-la-ve-republique-et-leurs-resultats",
+   "date": ""
+  }
+ },
+ "fiches": [
+  {
+   "topic_id": "dette",
+   "emoji": "💶",
+   "en_bref": "L'État dépense plus qu'il ne gagne depuis des décennies et emprunte la différence. La dette, c'est le total de ces emprunts : il faut payer des intérêts chaque année. La question : faut-il d'abord rembourser, ou d'abord financer les services et les investissements ?",
+   "chiffres": [
+    {
+     "valeur": "3 595 Md€",
+     "libelle": "Dette publique fin juin 2026, soit 119 % de la richesse produite en un an (PIB)",
+     "source": "insee_dette"
+    },
+    {
+     "valeur": "5,1 %",
+     "libelle": "Déficit public 2025 rapporté au PIB (la règle européenne vise 3 %)",
+     "source": "insee_deficit25"
+    }
+   ],
+   "cout": "La charge d'intérêts augmente : le projet de budget 2027 prévoit qu'elle dépasse 100 Md€ par an dès 2028. Chaque point de déficit en moins représente environ 30 Md€ d'économies ou de recettes nouvelles à trouver (ordre de grandeur : 1 % du PIB).",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Réduire vite la dette",
+     "gagnants": "Les générations futures et les contribuables de demain, qui paieraient moins d'intérêts.",
+     "perdants": "Les usagers et agents des services publics, les bénéficiaires d'aides si les dépenses baissent ; les contribuables si les impôts montent.",
+     "atouts": [
+      "Libère à terme des marges : moins d'argent part en intérêts.",
+      "Rassure les prêteurs et limite le risque de hausse des taux."
+     ],
+     "risques": [
+      "Un freinage brutal peut ralentir l'activité et l'emploi.",
+      "Des économies rapides touchent souvent l'investissement utile à long terme."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Emprunter pour investir",
+     "gagnants": "Les secteurs qui reçoivent les investissements (transition, santé, éducation) et leurs usagers.",
+     "perdants": "Les contribuables futurs, si les investissements ne rapportent pas assez.",
+     "atouts": [
+      "Un investissement rentable (formation, énergie) peut se rembourser par la croissance.",
+      "Évite de couper dans des services déjà sous tension."
+     ],
+     "risques": [
+      "Les intérêts pèsent déjà lourd et les taux peuvent monter.",
+      "La France est en procédure européenne pour déficit excessif."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "La charge d'intérêts devient l'un des premiers postes de dépense de l'État, devant de nombreux ministères.",
+    "source": "plf27_interets"
+   },
+   "sources": [
+    "insee_dette",
+    "insee_deficit25",
+    "plf27_interets"
+   ]
+  },
+  {
+   "topic_id": "impots_menages",
+   "emoji": "🧾",
+   "en_bref": "Les ménages paient l'impôt sur le revenu, mais aussi la TVA sur leurs achats, la CSG sur leurs revenus, des taxes locales… Ces prélèvements financent les services publics et les aides. Le débat porte sur leur niveau total et sur qui doit contribuer le plus.",
+   "chiffres": [
+    {
+     "valeur": "47,7 %",
+     "libelle": "Part des foyers fiscaux qui paient l'impôt sur le revenu en 2025 (les autres en sont exonérés)",
+     "source": "ir_2025"
+    },
+    {
+     "valeur": "92,6 Md€",
+     "libelle": "Recettes de l'impôt sur le revenu en 2025 ; la TVA, payée par tous, rapporte beaucoup plus",
+     "source": "ir_2025"
+    },
+    {
+     "valeur": "N°1",
+     "libelle": "La France a le plus haut niveau de prélèvements obligatoires de l'UE en 2025 (Eurostat)",
+     "source": "eurostat_po"
+    }
+   ],
+   "cout": "Une baisse d'impôt coûte à l'État ce qu'elle rend aux ménages : elle doit être compensée par des économies, d'autres impôts ou plus de dette. À l'inverse, les recettes attendues d'une taxation accrue des hauts revenus dépendent beaucoup des comportements (départs, optimisation) et sont souvent discutées.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Baisser les impôts",
+     "gagnants": "Les ménages imposés, notamment classes moyennes et familles si la baisse les cible.",
+     "perdants": "Les usagers des services financés, si la baisse est compensée par des économies.",
+     "atouts": [
+      "Augmente le revenu disponible et peut soutenir la consommation.",
+      "Peut rendre le travail plus rémunérateur."
+     ],
+     "risques": [
+      "Réduit les recettes alors que le déficit est élevé.",
+      "Profite peu aux foyers non imposables à l'impôt sur le revenu."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Taxer plus les hauts revenus",
+     "gagnants": "Les ménages modestes et moyens, via davantage de services et de redistribution.",
+     "perdants": "Les foyers aux revenus ou patrimoines élevés.",
+     "atouts": [
+      "Réduit les inégalités de revenus après impôts.",
+      "Fait contribuer davantage ceux qui ont la plus grande capacité à payer."
+     ],
+     "risques": [
+      "Risque d'exil fiscal ou d'optimisation, qui réduit le rendement réel.",
+      "Peut décourager l'investissement ou l'entrepreneuriat selon ses critiques."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Moins d'un foyer sur deux paie l'impôt sur le revenu, mais tout le monde paie la TVA, première recette de l'État.",
+    "source": "ir_2025"
+   },
+   "sources": [
+    "ir_2025",
+    "eurostat_po"
+   ]
+  },
+  {
+   "topic_id": "impots_entreprises",
+   "emoji": "🏭",
+   "en_bref": "Les entreprises paient l'impôt sur leurs bénéfices, des cotisations sur les salaires et des impôts de production. En sens inverse, elles reçoivent de nombreuses aides publiques. Le débat : alléger pour être plus compétitif, ou demander plus et conditionner les aides ?",
+   "chiffres": [
+    {
+     "valeur": "≥ 211 Md€",
+     "libelle": "Aides publiques aux entreprises par an, selon le Sénat (exonérations, crédits d'impôt, subventions)",
+     "source": "senat_aides"
+    }
+   ],
+   "cout": "Les montants en jeu sont considérables mais leur efficacité est peu évaluée, selon la commission d'enquête du Sénat. Le rendement réel d'une hausse d'impôt sur les grandes entreprises dépend de leur capacité à déplacer leurs profits à l'étranger : il n'existe pas de chiffrage indépendant unique.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Alléger les entreprises",
+     "gagnants": "Les entreprises, surtout exportatrices et industrielles ; potentiellement l'emploi.",
+     "perdants": "Les finances publiques, si la baisse n'est pas compensée.",
+     "atouts": [
+      "Rapproche la France de ses voisins et attire les investissements.",
+      "Peut favoriser l'embauche et les salaires."
+     ],
+     "risques": [
+      "Coût élevé pour l'État, effets sur l'emploi incertains.",
+      "Peut profiter surtout aux actionnaires selon ses critiques."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Faire contribuer et conditionner",
+     "gagnants": "Les finances publiques ; les PME si l'effort cible les grands groupes.",
+     "perdants": "Les grandes entreprises et leurs actionnaires.",
+     "atouts": [
+      "Mieux évaluer et cibler 211 Md€ d'aides peu contrôlées.",
+      "Rééquilibre l'effort entre ménages et entreprises."
+     ],
+     "risques": [
+      "Risque de délocalisation des profits ou des sièges.",
+      "Peut peser sur l'investissement et la compétitivité."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Le Sénat a recensé au moins 211 Md€ d'aides par an, un montant supérieur au budget de l'Éducation nationale.",
+    "source": "senat_aides"
+   },
+   "sources": [
+    "senat_aides"
+   ]
+  },
+  {
+   "topic_id": "industrie",
+   "emoji": "⚙️",
+   "en_bref": "La France a perdu une grande partie de ses usines depuis les années 1980. Réindustrialiser, c'est produire à nouveau sur place pour créer des emplois et dépendre moins de l'étranger (médicaments, puces, batteries…). Reste à savoir qui décide et qui paie : l'État ou le marché.",
+   "chiffres": [
+    {
+     "valeur": "≈ 10 %",
+     "libelle": "Poids de l'industrie manufacturière dans la richesse produite en France, nettement moins qu'en Allemagne",
+     "source": "insee_industrie"
+    }
+   ],
+   "cout": "Les politiques industrielles coûtent cher en aides, prêts et commandes publiques. Il n'existe pas de chiffrage global indépendant des programmes proposés par les candidats : leur coût dépend des filières choisies.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Laisser faire le marché",
+     "gagnants": "Les consommateurs (prix bas des produits importés) ; les finances publiques.",
+     "perdants": "Les territoires industriels et salariés des secteurs concurrencés.",
+     "atouts": [
+      "Évite de subventionner des projets non rentables.",
+      "Les entreprises connaissent mieux leurs marchés que l'État."
+     ],
+     "risques": [
+      "Dépendance accrue envers des pays tiers en cas de crise.",
+      "Désertification industrielle de certains territoires."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Planifier et protéger",
+     "gagnants": "Salariés et territoires industriels, filières stratégiques.",
+     "perdants": "Contribuables ; consommateurs si les prix augmentent.",
+     "atouts": [
+      "Sécurise l'approvisionnement (santé, énergie, défense).",
+      "Crée des emplois qualifiés hors des métropoles."
+     ],
+     "risques": [
+      "Coût budgétaire élevé et risque de mauvais choix de l'État.",
+      "Les protections peuvent entraîner des représailles commerciales."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "L'industrie pèse environ 10 % de l'économie mais une part bien plus grande des exportations et de la recherche privée.",
+    "source": "insee_industrie"
+   },
+   "sources": [
+    "insee_industrie"
+   ]
+  },
+  {
+   "topic_id": "commerce",
+   "emoji": "🚢",
+   "en_bref": "La France achète plus à l'étranger qu'elle ne vend. Ouvrir les frontières fait baisser les prix mais met certains secteurs en concurrence avec des pays aux normes plus faibles. Le débat : plus de libre-échange, ou plus de protections (droits de douane, clauses miroirs) ?",
+   "chiffres": [
+    {
+     "valeur": "< 70 Md€",
+     "libelle": "Déficit commercial de la France en 2025 (biens), en réduction par rapport à 2024",
+     "source": "commerce_2025"
+    }
+   ],
+   "cout": "Une hausse des droits de douane rapporte des recettes mais renchérit les produits importés pour les consommateurs et les entreprises. La politique commerciale relève de l'Union européenne : la France seule ne peut pas fixer ses droits de douane.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Libre-échange",
+     "gagnants": "Consommateurs (prix), entreprises exportatrices (luxe, aéronautique, vins).",
+     "perdants": "Secteurs exposés à la concurrence : agriculture, textile, certaines industries.",
+     "atouts": [
+      "Prix plus bas et plus de choix.",
+      "Débouchés pour les exportateurs français."
+     ],
+     "risques": [
+      "Concurrence jugée déloyale quand les normes diffèrent.",
+      "Pertes d'emplois concentrées dans certains territoires."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Protéger davantage",
+     "gagnants": "Agriculteurs et industries concurrencées ; normes sociales et environnementales.",
+     "perdants": "Consommateurs (prix) et exportateurs exposés aux représailles.",
+     "atouts": [
+      "Impose aux importations les mêmes règles qu'aux producteurs français.",
+      "Protège des filières jugées stratégiques."
+     ],
+     "risques": [
+      "Hausse des prix pour les ménages.",
+      "Risque de représailles contre les exportations françaises."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Les droits de douane sont décidés au niveau européen : c'est l'UE qui négocie les accords commerciaux.",
+    "source": "commerce_2025"
+   },
+   "sources": [
+    "commerce_2025",
+    "commerce_agri"
+   ]
+  },
+  {
+   "topic_id": "salaires",
+   "emoji": "💰",
+   "en_bref": "Pour gagner plus, plusieurs leviers : augmenter le SMIC, baisser les cotisations sur les salaires, inciter les entreprises à négocier, ou verser des primes. Chacun a un coût, payé soit par les entreprises, soit par l'État.",
+   "chiffres": [
+    {
+     "valeur": "1 823 €",
+     "libelle": "SMIC brut mensuel à temps plein au 1er janvier 2026 (12,02 € de l'heure, +1,18 %)",
+     "source": "smic_2026"
+    }
+   ],
+   "cout": "Les allègements de cotisations sur les bas salaires coûtent plusieurs dizaines de milliards d'euros par an à la Sécurité sociale (compensés par l'État). Le rapport Bozio-Wasmer (2024) note qu'ils peuvent freiner la progression des salaires juste au-dessus du SMIC (« smicardisation »).",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Négociation et allègements",
+     "gagnants": "Entreprises de main-d'œuvre, emplois peu qualifiés.",
+     "perdants": "Finances publiques ; les salariés si les hausses de salaire sont freinées.",
+     "atouts": [
+      "Favorise l'embauche des moins qualifiés.",
+      "Préserve la compétitivité des entreprises."
+     ],
+     "risques": [
+      "Coûte cher à l'État.",
+      "Peut enfermer des salariés autour du SMIC."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Hausse du SMIC et partage",
+     "gagnants": "Salariés modestes, consommation.",
+     "perdants": "Entreprises à faibles marges (commerce, restauration, PME).",
+     "atouts": [
+      "Améliore directement le pouvoir d'achat.",
+      "Valorise le travail par rapport aux aides."
+     ],
+     "risques": [
+      "Peut freiner l'embauche des moins qualifiés.",
+      "Peut être répercutée sur les prix."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Le SMIC est revalorisé automatiquement chaque 1er janvier selon l'inflation et les salaires ; le gouvernement peut ajouter un « coup de pouce ».",
+    "source": "smic_2026"
+   },
+   "sources": [
+    "smic_2026",
+    "bozio_wasmer",
+    "fipeco_allegements"
+   ]
+  },
+  {
+   "topic_id": "temps_travail",
+   "emoji": "⏱️",
+   "en_bref": "La durée légale est de 35 heures par semaine : au-delà, ce sont des heures supplémentaires mieux payées. Faut-il travailler moins pour mieux vivre et partager l'emploi, ou plus pour produire et gagner davantage ?",
+   "chiffres": [
+    {
+     "valeur": "35 h",
+     "libelle": "Durée légale hebdomadaire du travail ; la durée réelle des temps complets est plus élevée (heures sup, cadres au forfait)",
+     "source": "dares_duree"
+    }
+   ],
+   "cout": "Travailler plus augmente la production et les recettes, mais les effets dépendent de la façon dont c'est organisé (heures sup défiscalisées, jours fériés, âge de départ). Réduire le temps de travail sans baisse de salaire augmente le coût horaire pour les employeurs : aucun chiffrage indépendant récent ne fait consensus.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Travailler plus",
+     "gagnants": "Salariés qui veulent faire des heures sup ; production et recettes publiques.",
+     "perdants": "Salariés aux métiers pénibles ; équilibre vie privée et professionnelle.",
+     "atouts": [
+      "Augmente la production et le revenu de ceux qui le souhaitent.",
+      "Améliore le financement de la protection sociale."
+     ],
+     "risques": [
+      "Fatigue et santé des salariés.",
+      "Peut réduire les embauches si le travail est concentré."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Travailler moins",
+     "gagnants": "Salariés (temps libre, santé), potentiellement chômeurs si le travail est partagé.",
+     "perdants": "Entreprises (coût horaire), production nationale.",
+     "atouts": [
+      "Améliore la qualité de vie et la santé.",
+      "Peut partager l'emploi selon ses défenseurs."
+     ],
+     "risques": [
+      "Hausse du coût du travail.",
+      "L'effet sur l'emploi des 35 h reste débattu chez les économistes."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Les 35 heures sont la durée légale, pas un maximum : la limite est de 48 heures sur une semaine.",
+    "source": "dares_duree"
+   },
+   "sources": [
+    "dares_duree",
+    "insee_duree"
+   ]
+  },
+  {
+   "topic_id": "retraites",
+   "emoji": "👵",
+   "en_bref": "En France, les cotisations des actifs paient les pensions des retraités d'aujourd'hui. Comme on vit plus longtemps et qu'il y a moins d'actifs par retraité, il faut choisir : partir plus tard, cotiser plus, ou toucher un peu moins.",
+   "chiffres": [
+    {
+     "valeur": "≈ 14 %",
+     "libelle": "Part de la richesse nationale (PIB) consacrée aux retraites",
+     "source": "cor_2026"
+    },
+    {
+     "valeur": "62 ans et 9 mois",
+     "libelle": "Âge légal gelé par la suspension de la réforme de 2023 (LFSS 2026)",
+     "source": "lfss26"
+    }
+   ],
+   "cout": "La suspension de la réforme de 2023 coûterait environ 1,4 Md€ en 2027. Revenir à 62 ans ou 60 ans coûterait beaucoup plus ; reculer l'âge rapporte des économies. Les montants exacts dépendent des scénarios du COR.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Partir plus tard / cotiser plus",
+     "gagnants": "Équilibre financier du système ; jeunes générations qui financent.",
+     "perdants": "Seniors, notamment aux carrières longues ou pénibles.",
+     "atouts": [
+      "Équilibre le système sans baisser les pensions.",
+      "Augmente l'emploi des seniors et les recettes."
+     ],
+     "risques": [
+      "Pénalise ceux qui ont commencé tôt ou ont un métier dur.",
+      "Certains seniors se retrouvent au chômage avant la retraite."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Partir plus tôt",
+     "gagnants": "Actifs proches de la retraite, métiers pénibles.",
+     "perdants": "Finances publiques ; actifs, si les cotisations augmentent.",
+     "atouts": [
+      "Plus de temps de retraite en bonne santé.",
+      "Reconnaît la pénibilité des carrières longues."
+     ],
+     "risques": [
+      "Coût élevé à financer par des cotisations ou impôts.",
+      "Pèse sur les jeunes générations."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Le COR publie chaque année des projections : le déficit dépend fortement de la croissance et de l'emploi.",
+    "source": "cor_2026"
+   },
+   "sources": [
+    "cor_2026",
+    "lfss26",
+    "franceinfo_suspension"
+   ]
+  },
+  {
+   "topic_id": "chomage",
+   "emoji": "📉",
+   "en_bref": "L'assurance chômage verse une allocation aux personnes qui ont perdu leur emploi, financée surtout par les cotisations des employeurs. Le débat : durcir les règles pour inciter à reprendre un emploi, ou mieux protéger les chômeurs ?",
+   "chiffres": [
+    {
+     "valeur": "8,2 %",
+     "libelle": "Taux de chômage au 3e trimestre 2026 (définition du BIT)",
+     "source": "insee_chomage"
+    }
+   ],
+   "cout": "L'Unédic, qui gère le régime, prévoit un déficit en 2026 et souligne que l'État prélève une partie de ses ressources. Durcir les règles produit des économies ; les assouplir a un coût, chiffré au cas par cas par l'Unédic.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Durcir les règles",
+     "gagnants": "Finances du régime ; entreprises qui recrutent dans les métiers en tension.",
+     "perdants": "Chômeurs, surtout précaires et seniors.",
+     "atouts": [
+      "Incite à reprendre un emploi plus vite.",
+      "Réduit le coût du régime."
+     ],
+     "risques": [
+      "Augmente la pauvreté des chômeurs.",
+      "Peu efficace s'il n'y a pas d'emplois disponibles."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Mieux protéger",
+     "gagnants": "Demandeurs d'emploi, travailleurs précaires.",
+     "perdants": "Employeurs (cotisations) ou finances publiques.",
+     "atouts": [
+      "Laisse le temps de trouver un emploi adapté.",
+      "Amortit les crises économiques."
+     ],
+     "risques": [
+      "Coût plus élevé.",
+      "Peut retarder le retour à l'emploi selon ses critiques."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Le taux de chômage de l'INSEE (BIT) et le nombre d'inscrits à France Travail sont deux mesures différentes.",
+    "source": "insee_chomage"
+   },
+   "sources": [
+    "insee_chomage",
+    "unedic_2026"
+   ]
+  },
+  {
+   "topic_id": "formation",
+   "emoji": "🎓",
+   "en_bref": "La formation professionnelle et l'apprentissage permettent d'apprendre un métier ou d'en changer. L'État a beaucoup aidé l'apprentissage depuis 2018 : la question est de savoir combien y consacrer et comment éviter les abus.",
+   "chiffres": [
+    {
+     "valeur": "3 Md€",
+     "libelle": "Aides à l'apprentissage qui pourraient être détournées chaque année, selon la Cour des comptes (nov. 2026)",
+     "source": "ccomptes_apprentissage"
+    }
+   ],
+   "cout": "L'aide à l'embauche d'apprentis coûte plusieurs milliards par an. La Cour des comptes recommande de réduire le soutien de l'État et de mieux contrôler les organismes de formation.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Réduire et cibler",
+     "gagnants": "Finances publiques.",
+     "perdants": "Jeunes et entreprises qui bénéficiaient des aides.",
+     "atouts": [
+      "Économies et lutte contre la fraude.",
+      "Concentre l'argent sur les formations les moins qualifiées."
+     ],
+     "risques": [
+      "Risque de baisse du nombre d'apprentis.",
+      "Moins de reconversions possibles."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Investir davantage",
+     "gagnants": "Jeunes, salariés en reconversion, entreprises qui manquent de main-d'œuvre.",
+     "perdants": "Contribuables.",
+     "atouts": [
+      "Répond aux pénuries de compétences.",
+      "L'apprentissage favorise l'insertion des jeunes."
+     ],
+     "risques": [
+      "Coût élevé et effets d'aubaine.",
+      "Contrôle qualité difficile des organismes."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Un apprenti alterne école et entreprise : il est salarié et payé un pourcentage du SMIC selon son âge.",
+    "source": "ccomptes_apprentissage"
+   },
+   "sources": [
+    "ccomptes_apprentissage"
+   ]
+  },
+  {
+   "topic_id": "sante",
+   "emoji": "🩺",
+   "en_bref": "Hôpitaux saturés, déserts médicaux, urgences fermées la nuit… L'accès aux soins se dégrade dans certains territoires. Faut-il plus de moyens publics, plus de régulation des médecins, ou plus de place au privé ?",
+   "chiffres": [
+    {
+     "valeur": "6 millions",
+     "libelle": "Personnes sans médecin traitant, selon la Cour des comptes",
+     "source": "ccomptes_medecin"
+    },
+    {
+     "valeur": "≈ 495 €",
+     "libelle": "Reste à charge moyen par habitant en 2025 après Sécurité sociale et mutuelles",
+     "source": "drees_2025"
+    }
+   ],
+   "cout": "Les dépenses de santé sont financées surtout par l'Assurance maladie, dont le budget est voté chaque année (ONDAM). Augmenter les moyens de l'hôpital se chiffre en milliards ; la régulation de l'installation des médecins coûte peu mais son efficacité est débattue.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Maîtriser les dépenses",
+     "gagnants": "Finances de la Sécurité sociale.",
+     "perdants": "Patients (délais, reste à charge), personnels hospitaliers.",
+     "atouts": [
+      "Limite le déficit de l'Assurance maladie.",
+      "Pousse à réduire les actes inutiles."
+     ],
+     "risques": [
+      "Dégradation de l'accès aux soins.",
+      "Épuisement des soignants."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Plus de moyens et de régulation",
+     "gagnants": "Patients des déserts médicaux, hôpital public.",
+     "perdants": "Contribuables ; médecins libéraux si leur installation est encadrée.",
+     "atouts": [
+      "Meilleur accès aux soins partout.",
+      "Plus d'attractivité pour les soignants."
+     ],
+     "risques": [
+      "Coût élevé.",
+      "Former des médecins prend environ 10 ans."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Le reste à charge des Français est l'un des plus faibles d'Europe, grâce à la Sécu et aux mutuelles.",
+    "source": "drees_2025"
+   },
+   "sources": [
+    "ccomptes_medecin",
+    "drees_2025"
+   ]
+  },
+  {
+   "topic_id": "ecole",
+   "emoji": "🏫",
+   "en_bref": "L'école doit apprendre à lire, écrire, compter et réduire les inégalités d'origine sociale. Les résultats des élèves français baissent dans les comparaisons internationales. Les pistes divergent : un cadre national commun avec plus d'évaluations, ou plus de moyens et de liberté pédagogique pour les équipes.",
+   "chiffres": [
+    {
+     "valeur": "Au plus bas",
+     "libelle": "Résultats des élèves français de 15 ans en mathématiques et compréhension de l'écrit dans PISA 2025",
+     "source": "pisa_2025"
+    }
+   ],
+   "cout": "L'Éducation nationale est le premier budget de l'État. Revaloriser les enseignants ou réduire la taille des classes coûte plusieurs milliards selon l'ampleur ; la baisse du nombre d'élèves libère en partie des moyens.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Cadre national et évaluations",
+     "gagnants": "Élèves qui ont besoin d'un cadre clair ; familles qui veulent comparer.",
+     "perdants": "Équipes qui souhaitent adapter leurs méthodes à leurs élèves.",
+     "atouts": [
+      "Mêmes exigences et mêmes programmes partout.",
+      "Les évaluations repèrent tôt les élèves en difficulté."
+     ],
+     "risques": [
+      "Peu de souplesse face à des publics très différents.",
+      "Risque de « bachotage » pour les tests."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Plus de moyens et d'autonomie",
+     "gagnants": "Enseignants, élèves des quartiers et zones rurales défavorisés.",
+     "perdants": "Contribuables ; égalité entre établissements si l'autonomie creuse les écarts.",
+     "atouts": [
+      "Rend le métier plus attractif face à la pénurie de professeurs.",
+      "Permet aux équipes d'adapter leur pédagogie."
+     ],
+     "risques": [
+      "Coût élevé.",
+      "Les moyens seuls n'améliorent pas toujours les résultats."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "PISA évalue tous les 3 ou 4 ans des élèves de 15 ans dans plus de 80 pays.",
+    "source": "depp_pisa"
+   },
+   "sources": [
+    "pisa_2025",
+    "depp_pisa"
+   ]
+  },
+  {
+   "topic_id": "enseignement_superieur",
+   "emoji": "🏛️",
+   "en_bref": "Universités, BTS, grandes écoles : plus de 3 millions d'étudiants. L'université publique est quasi gratuite, mais beaucoup d'établissements manquent de moyens. Faut-il plus d'argent public, plus de sélection, ou des frais d'inscription plus élevés ?",
+   "chiffres": [
+    {
+     "valeur": "> 3 millions",
+     "libelle": "Étudiants dans l'enseignement supérieur en 2025-2026",
+     "source": "sies_etudiants"
+    }
+   ],
+   "cout": "Le coût d'une hausse des moyens dépend du nombre d'étudiants et des formations visées ; aucune estimation indépendante ne s'impose. Des frais d'inscription plus élevés rapporteraient des ressources mais pèseraient sur les familles.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Sélection et frais",
+     "gagnants": "Établissements (ressources propres), finances publiques.",
+     "perdants": "Étudiants modestes, familles.",
+     "atouts": [
+      "Plus de moyens par étudiant.",
+      "Orientation plus réaliste vers les filières qui recrutent."
+     ],
+     "risques": [
+      "Barrière financière pour les étudiants modestes.",
+      "Endettement étudiant, comme dans d'autres pays."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Plus de moyens publics",
+     "gagnants": "Étudiants, chercheurs, universités.",
+     "perdants": "Contribuables.",
+     "atouts": [
+      "Accès égal aux études quelles que soient les ressources.",
+      "Meilleures conditions d'étude et taux de réussite."
+     ],
+     "risques": [
+      "Coût élevé pour l'État.",
+      "Le taux d'échec en licence ne dépend pas que des moyens."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Plus de la moitié des étudiants sont inscrits à l'université (environ 1,67 million en 2025-2026).",
+    "source": "sies_etudiants"
+   },
+   "sources": [
+    "sies_etudiants"
+   ]
+  },
+  {
+   "topic_id": "famille",
+   "emoji": "👶",
+   "en_bref": "La natalité baisse : moins de bébés, plus de décès. Les politiques familiales (allocations, crèches, congés parentaux, quotient familial) aident les parents et peuvent influencer le désir d'enfant. Faut-il les renforcer, et sous quelle forme ?",
+   "chiffres": [
+    {
+     "valeur": "1,56",
+     "libelle": "Enfants par femme en 2025, loin du seuil de renouvellement (environ 2,05)",
+     "source": "insee_demo25"
+    },
+    {
+     "valeur": "1re fois",
+     "libelle": "En 2025, la France a compté plus de décès que de naissances, une première depuis la Seconde Guerre mondiale",
+     "source": "insee_demo25"
+    }
+   ],
+   "cout": "Créer des places de crèche, allonger un congé parental mieux payé ou augmenter les allocations coûte de quelques centaines de millions à plusieurs milliards d'euros selon l'ampleur. L'effet sur la natalité est réel mais limité selon la plupart des études.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Recentrer et économiser",
+     "gagnants": "Finances publiques.",
+     "perdants": "Familles, surtout nombreuses ou aisées si les aides universelles sont réduites.",
+     "atouts": [
+      "Cible les familles qui en ont le plus besoin.",
+      "Économies sur des aides peu efficaces."
+     ],
+     "risques": [
+      "Peut accentuer la baisse de la natalité.",
+      "Fragilise les familles monoparentales."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Politique familiale ambitieuse",
+     "gagnants": "Parents, jeunes enfants, femmes actives (modes de garde).",
+     "perdants": "Contribuables.",
+     "atouts": [
+      "Aide à concilier travail et enfants.",
+      "Soutient la natalité et le financement futur des retraites."
+     ],
+     "risques": [
+      "Coût élevé.",
+      "Effet incertain sur le nombre de naissances."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Le nombre de naissances baisse presque chaque année depuis 2010.",
+    "source": "insee_demo25"
+   },
+   "sources": [
+    "insee_demo25"
+   ]
+  },
+  {
+   "topic_id": "egalite",
+   "emoji": "⚖️",
+   "en_bref": "Inégalités entre femmes et hommes, discriminations à l'embauche selon l'origine, le handicap ou l'adresse… Les choix portent sur la force des outils : sensibilisation, sanctions, quotas ou contrôles.",
+   "chiffres": [
+    {
+     "valeur": "≈ 14 %",
+     "libelle": "Écart de salaire femmes-hommes à temps de travail identique dans le privé (2024)",
+     "source": "insee_ecart_sal"
+    }
+   ],
+   "cout": "La plupart des mesures (contrôles, testings, index) coûtent peu à l'État ; les obligations nouvelles représentent surtout un coût administratif pour les entreprises. Aucun chiffrage global indépendant.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Moins de contraintes",
+     "gagnants": "Entreprises (moins d'obligations).",
+     "perdants": "Personnes discriminées si les contrôles reculent.",
+     "atouts": [
+      "Évite une bureaucratie lourde.",
+      "Privilégie l'égalité des droits sans distinction de groupe."
+     ],
+     "risques": [
+      "Les discriminations persistent sans contrôle.",
+      "Progrès plus lents."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Outils plus contraignants",
+     "gagnants": "Femmes, personnes discriminées.",
+     "perdants": "Entreprises (obligations, sanctions).",
+     "atouts": [
+      "Les sanctions et quotas ont fait progresser la parité dans les conseils d'administration.",
+      "Rend les discriminations visibles et mesurables."
+     ],
+     "risques": [
+      "Coûts administratifs.",
+      "Les quotas sont critiqués comme contraires au mérite."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "L'écart de salaire s'explique en partie par le temps partiel et les métiers occupés, mais une part reste inexpliquée.",
+    "source": "insee_ecart_sal"
+   },
+   "sources": [
+    "insee_ecart_sal"
+   ]
+  },
+  {
+   "topic_id": "securite",
+   "emoji": "🚓",
+   "en_bref": "La sécurité repose sur la police, la gendarmerie, les polices municipales, mais aussi la prévention (éducation, médiation). Le débat oppose plus de présence et de fermeté, ou plus de prévention et d'action sur les causes.",
+   "chiffres": [
+    {
+     "valeur": "En hausse",
+     "libelle": "Plusieurs indicateurs de violences enregistrées (physiques, sexuelles, tentatives d'homicide) en 2025",
+     "source": "ssmsi_2025"
+    }
+   ],
+   "cout": "Recruter des policiers ou gendarmes coûte environ le salaire et l'équipement de chaque agent ; les programmes de prévention sont moins coûteux mais leurs effets sont plus lents à mesurer. Chiffrages au cas par cas.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Prévention d'abord",
+     "gagnants": "Jeunes des quartiers, associations, travail social.",
+     "perdants": "Victimes, si la réponse immédiate est jugée insuffisante.",
+     "atouts": [
+      "Agit sur les causes de la délinquance.",
+      "Moins coûteux à long terme."
+     ],
+     "risques": [
+      "Effets lents et difficiles à mesurer.",
+      "Sentiment d'impunité selon ses critiques."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Présence et fermeté",
+     "gagnants": "Habitants des zones touchées, victimes.",
+     "perdants": "Contribuables ; libertés publiques si les contrôles se multiplient.",
+     "atouts": [
+      "Effet dissuasif et réponse rapide.",
+      "Rassure la population."
+     ],
+     "risques": [
+      "Coût élevé et engorgement des tribunaux et prisons.",
+      "N'agit pas sur les causes."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Une hausse des faits enregistrés peut aussi refléter plus de plaintes, pas seulement plus de délits.",
+    "source": "ssmsi_2025"
+   },
+   "sources": [
+    "ssmsi_2025"
+   ]
+  },
+  {
+   "topic_id": "justice",
+   "emoji": "🏛️",
+   "en_bref": "La justice manque de magistrats et de greffiers, les délais sont longs, et les prisons débordent. Faut-il construire plus de places de prison, développer les peines alternatives, ou d'abord recruter ?",
+   "chiffres": [
+    {
+     "valeur": "90 937",
+     "libelle": "Détenus au 1er octobre 2026, un record",
+     "source": "prisons_oct26"
+    },
+    {
+     "valeur": "137 %",
+     "libelle": "Taux d'occupation moyen des prisons au 1er février 2026",
+     "source": "prisons_fev26"
+    }
+   ],
+   "cout": "Une place de prison coûte cher à construire et à faire fonctionner ; les peines alternatives (bracelet, travail d'intérêt général) sont moins chères. Les programmes de construction annoncés prennent plusieurs années.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Peines alternatives",
+     "gagnants": "Finances publiques, personnes condamnées pour délits mineurs.",
+     "perdants": "Victimes qui attendent une sanction ferme.",
+     "atouts": [
+      "Désengorge les prisons.",
+      "Réduit la récidive selon plusieurs études."
+     ],
+     "risques": [
+      "Perçues comme laxistes.",
+      "Contrôle difficile à grande échelle."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Plus de prisons et de fermeté",
+     "gagnants": "Victimes, sentiment de sécurité.",
+     "perdants": "Contribuables ; détenus si les conditions restent indignes.",
+     "atouts": [
+      "Exécution effective des peines.",
+      "Écarte les délinquants dangereux."
+     ],
+     "risques": [
+      "Coût élevé et délais de construction.",
+      "La prison peut favoriser la récidive."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "La France a été condamnée par la Cour européenne des droits de l'homme pour ses conditions de détention.",
+    "source": "prisons_fev26"
+   },
+   "sources": [
+    "prisons_oct26",
+    "prisons_fev26"
+   ]
+  },
+  {
+   "topic_id": "immigration",
+   "emoji": "🛂",
+   "en_bref": "L'immigration recouvre les étudiants, le regroupement familial, le travail et l'asile. Le débat porte sur le nombre d'entrées, les conditions d'accès aux droits et les moyens d'intégration (langue, emploi).",
+   "chiffres": [
+    {
+     "valeur": "384 230",
+     "libelle": "Premiers titres de séjour délivrés en 2025 (+11 %), dont beaucoup d'étudiants",
+     "source": "cnews_titres"
+    }
+   ],
+   "cout": "Les effets budgétaires de l'immigration dépendent de l'âge et de l'emploi des personnes ; les études économiques concluent en général à un impact modeste, positif ou négatif selon les hypothèses. Aucun chiffre unique ne fait consensus.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Restreindre",
+     "gagnants": "Ceux qui craignent la concurrence sur l'emploi ou les services publics.",
+     "perdants": "Étudiants, familles, secteurs qui recrutent à l'étranger (santé, BTP, restauration).",
+     "atouts": [
+      "Meilleure maîtrise des flux.",
+      "Moyens d'intégration concentrés sur moins de personnes."
+     ],
+     "risques": [
+      "Pénuries de main-d'œuvre dans certains métiers.",
+      "Atteintes possibles au droit d'asile et à la vie familiale."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Ouvrir davantage",
+     "gagnants": "Entreprises en pénurie, personnes migrantes.",
+     "perdants": "Territoires où les services sont déjà saturés.",
+     "atouts": [
+      "Répond aux besoins de main-d'œuvre et au vieillissement.",
+      "Respect des droits fondamentaux."
+     ],
+     "risques": [
+      "Difficultés d'intégration si les moyens ne suivent pas.",
+      "Tensions politiques et sociales."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Le droit d'asile est garanti par la Constitution et par des conventions internationales : il ne dépend pas de quotas.",
+    "source": "dgef_2025"
+   },
+   "sources": [
+    "cnews_titres",
+    "dgef_2025"
+   ]
+  },
+  {
+   "topic_id": "laicite",
+   "emoji": "🕊️",
+   "en_bref": "La laïcité, c'est la neutralité de l'État face aux religions et la liberté de croire ou de ne pas croire. Le débat porte sur son application : signes religieux, écoles, services publics, accompagnatrices scolaires…",
+   "chiffres": [
+    {
+     "valeur": "1905",
+     "libelle": "Loi de séparation des Églises et de l'État : l'État ne reconnaît ni ne finance aucun culte",
+     "source": "loi1905"
+    }
+   ],
+   "cout": "Les mesures sur la laïcité ont généralement un faible coût budgétaire ; l'enjeu est juridique (conformité à la Constitution et à la Convention européenne des droits de l'homme).",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Application stricte",
+     "gagnants": "Défenseurs d'un espace commun neutre.",
+     "perdants": "Croyants visibles, en particulier les femmes voilées.",
+     "atouts": [
+      "Règles claires et égales pour tous.",
+      "Protège les personnes des pressions religieuses."
+     ],
+     "risques": [
+      "Risque de sanction constitutionnelle ou européenne.",
+      "Sentiment de discrimination."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Application souple",
+     "gagnants": "Croyants qui souhaitent exprimer leur foi.",
+     "perdants": "Ceux qui veulent un espace public plus neutre.",
+     "atouts": [
+      "Protège la liberté religieuse.",
+      "Évite de stigmatiser une religion."
+     ],
+     "risques": [
+      "Pressions communautaires possibles.",
+      "Règles floues pour les agents."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "La neutralité s'impose à l'État et aux agents publics, pas aux usagers dans la rue (sauf règles particulières, comme à l'école depuis 2004).",
+    "source": "loi1905"
+   },
+   "sources": [
+    "loi1905"
+   ]
+  },
+  {
+   "topic_id": "drogues",
+   "emoji": "💊",
+   "en_bref": "Faut-il punir plus sévèrement la consommation et le trafic, ou traiter les drogues comme un problème de santé publique, voire légaliser le cannabis comme d'autres pays ?",
+   "chiffres": [
+    {
+     "valeur": "156 Md€",
+     "libelle": "Coût social du tabac en 2019 (vies perdues, soins, production)",
+     "source": "ofdt_cout"
+    },
+    {
+     "valeur": "102 Md€",
+     "libelle": "Coût social de l'alcool en 2019",
+     "source": "ofdt_cout"
+    },
+    {
+     "valeur": "7,7 Md€",
+     "libelle": "Coût social des drogues illicites en 2019",
+     "source": "ofdt_cout"
+    }
+   ],
+   "cout": "La répression mobilise police et justice ; une légalisation encadrée rapporterait des taxes mais demanderait un système de contrôle. Les recettes avancées dans le débat varient fortement selon les hypothèses.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Répression",
+     "gagnants": "Habitants des quartiers touchés par les trafics.",
+     "perdants": "Consommateurs ; police et justice déjà saturées.",
+     "atouts": [
+      "Message clair d'interdit.",
+      "Lutte frontale contre les réseaux."
+     ],
+     "risques": [
+      "Coût élevé et résultats limités jusqu'ici.",
+      "Prisons encore plus pleines."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Santé publique / légalisation",
+     "gagnants": "Consommateurs (moins de pénalisation), finances publiques (taxes).",
+     "perdants": "Réseaux de trafic.",
+     "atouts": [
+      "Affaiblit les trafiquants et contrôle la qualité.",
+      "Libère du temps de police et de justice."
+     ],
+     "risques": [
+      "Risque de hausse de consommation chez les jeunes.",
+      "Le marché noir peut persister."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Le tabac et l'alcool, légaux, coûtent bien plus à la société que les drogues illicites.",
+    "source": "ofdt_cout"
+   },
+   "sources": [
+    "ofdt_cout",
+    "ofdt_2025"
+   ]
+  },
+  {
+   "topic_id": "climat",
+   "emoji": "🌍",
+   "en_bref": "Pour limiter le réchauffement, la France s'est engagée à la neutralité carbone en 2050. Il faut changer la façon de se chauffer, se déplacer, produire. Le débat : à quel rythme, avec quelles obligations et qui paie ?",
+   "chiffres": [
+    {
+     "valeur": "En baisse",
+     "libelle": "Les émissions de gaz à effet de serre ont continué de baisser en 2025, mais moins vite que nécessaire",
+     "source": "citepa_2025"
+    },
+    {
+     "valeur": "2050",
+     "libelle": "Objectif de neutralité carbone de la France",
+     "source": "hcc_2026"
+    }
+   ],
+   "cout": "La transition demande des investissements publics et privés importants (rénovation, véhicules, énergie). Ne rien faire a aussi un coût : dégâts climatiques, importations de pétrole et gaz.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Ralentir le rythme",
+     "gagnants": "Ménages et entreprises dépendants des énergies fossiles à court terme.",
+     "perdants": "Générations futures, territoires exposés aux catastrophes.",
+     "atouts": [
+      "Moins de contraintes et de coûts immédiats.",
+      "Laisse le temps à l'innovation."
+     ],
+     "risques": [
+      "Coûts plus élevés plus tard.",
+      "Non-respect des engagements européens."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Accélérer",
+     "gagnants": "Générations futures, filières vertes.",
+     "perdants": "Ménages modestes dépendants de la voiture ou d'un chauffage fioul/gaz si non accompagnés.",
+     "atouts": [
+      "Réduit la dépendance aux importations d'énergie.",
+      "Limite les dégâts climatiques futurs."
+     ],
+     "risques": [
+      "Coût élevé et risque de rejet social (gilets jaunes).",
+      "Concurrence de pays moins exigeants."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Le Haut Conseil pour le climat, indépendant, évalue chaque année si la France tient sa trajectoire.",
+    "source": "hcc_2026"
+   },
+   "sources": [
+    "citepa_2025",
+    "hcc_2026",
+    "insee_ges"
+   ]
+  },
+  {
+   "topic_id": "nucleaire",
+   "emoji": "⚛️",
+   "en_bref": "La France produit surtout son électricité avec le nucléaire, complété par l'hydraulique, l'éolien et le solaire. Faut-il construire de nouveaux réacteurs, miser sur les renouvelables, ou combiner les deux ?",
+   "chiffres": [
+    {
+     "valeur": "≈ 2/3",
+     "libelle": "Part du nucléaire dans la production d'électricité française",
+     "source": "rte_2025"
+    },
+    {
+     "valeur": "92,3 TWh",
+     "libelle": "Exportations nettes d'électricité en 2025, un record",
+     "source": "rte_2025"
+    },
+    {
+     "valeur": "72,8 Md€",
+     "libelle": "Coût estimé des 6 nouveaux réacteurs EPR2, décision finale attendue fin 2026",
+     "source": "epr2_cout"
+    }
+   ],
+   "cout": "Le nucléaire neuf demande de gros investissements sur 15-20 ans ; les renouvelables coûtent moins par projet mais nécessitent du stockage et des réseaux. Les comparaisons de coûts complets restent débattues entre RTE, la Cour des comptes et les acteurs du secteur.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Plutôt renouvelables",
+     "gagnants": "Filières solaire et éolienne, territoires qui accueillent les projets.",
+     "perdants": "Filière nucléaire et ses emplois.",
+     "atouts": [
+      "Déploiement rapide et coûts en baisse.",
+      "Pas de déchets radioactifs à long terme."
+     ],
+     "risques": [
+      "Production variable selon la météo.",
+      "Opposition locale aux éoliennes."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Plutôt nucléaire",
+     "gagnants": "Filière nucléaire, industrie (électricité stable).",
+     "perdants": "Contribuables si les coûts dérapent.",
+     "atouts": [
+      "Électricité pilotable et bas-carbone.",
+      "Savoir-faire industriel français."
+     ],
+     "risques": [
+      "Chantiers longs et coûts qui dérapent (Flamanville).",
+      "Gestion des déchets et risque d'accident."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "En 2025, la France a battu son record d'exportations d'électricité : elle en vend à ses voisins.",
+    "source": "rte_2025"
+   },
+   "sources": [
+    "rte_2025",
+    "epr2_cout"
+   ]
+  },
+  {
+   "topic_id": "transports",
+   "emoji": "🚆",
+   "en_bref": "Se déplacer au quotidien dépend souvent de la voiture, surtout hors des grandes villes. Le débat : investir dans les trains et transports en commun, entretenir les routes, aider à passer à l'électrique, et qui paie ?",
+   "chiffres": [
+    {
+     "valeur": "≈ 1/3",
+     "libelle": "Part des transports dans les émissions de gaz à effet de serre : premier secteur émetteur",
+     "source": "sdes_transports"
+    }
+   ],
+   "cout": "Les investissements ferroviaires se comptent en dizaines de milliards sur dix ans ; les aides à la voiture électrique coûtent chaque année des centaines de millions. Aucun chiffrage indépendant global des programmes.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Priorité route et voiture",
+     "gagnants": "Ménages ruraux et périurbains qui dépendent de la voiture.",
+     "perdants": "Usagers des trains du quotidien, climat.",
+     "atouts": [
+      "Répond à la réalité des déplacements hors des villes.",
+      "Évite de pénaliser ceux qui n'ont pas d'alternative."
+     ],
+     "risques": [
+      "Émissions élevées.",
+      "Dépendance au pétrole importé."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Priorité transports collectifs",
+     "gagnants": "Usagers des trains et bus, villes moyennes, climat.",
+     "perdants": "Contribuables ; automobilistes si la voiture est taxée.",
+     "atouts": [
+      "Réduit les émissions et les embouteillages.",
+      "Moins de dépenses de carburant pour les ménages."
+     ],
+     "risques": [
+      "Investissements lourds et longs.",
+      "Peu adapté aux zones peu denses."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Les émissions des transports ont beaucoup moins baissé depuis 1990 que celles de l'industrie ou de l'énergie.",
+    "source": "sdes_transports"
+   },
+   "sources": [
+    "sdes_transports"
+   ]
+  },
+  {
+   "topic_id": "agriculture",
+   "emoji": "🌾",
+   "en_bref": "Les agriculteurs nourrissent le pays mais beaucoup peinent à vivre de leur travail. Il faut concilier revenus, prix abordables, concurrence étrangère et protection de l'environnement (pesticides, eau).",
+   "chiffres": [
+    {
+     "valeur": "≈ 390 000",
+     "libelle": "Exploitations agricoles en 2020 ; leur nombre baisse et leur taille augmente",
+     "source": "agreste_expl"
+    }
+   ],
+   "cout": "L'agriculture française reçoit chaque année plusieurs milliards d'euros d'aides européennes (PAC). Les changements de normes ont surtout un coût pour les exploitants ou les consommateurs, rarement chiffré de façon indépendante.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Moins de normes",
+     "gagnants": "Exploitants, compétitivité face aux importations.",
+     "perdants": "Environnement, santé si les pesticides sont moins encadrés.",
+     "atouts": [
+      "Réduit les coûts et la paperasse.",
+      "Limite la concurrence jugée déloyale."
+     ],
+     "risques": [
+      "Pollution de l'eau et perte de biodiversité.",
+      "Risques sanitaires."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Transition et protection",
+     "gagnants": "Environnement, consommateurs, agriculture bio.",
+     "perdants": "Exploitants si la transition n'est pas financée.",
+     "atouts": [
+      "Protège l'eau, les sols et la santé.",
+      "Valorise des produits de qualité."
+     ],
+     "risques": [
+      "Hausse des coûts de production.",
+      "Concurrence d'importations moins exigeantes."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Le nombre d'exploitations diminue à chaque recensement : le renouvellement des générations est un défi majeur.",
+    "source": "agreste_expl"
+   },
+   "sources": [
+    "agreste_expl",
+    "commerce_agri"
+   ]
+  },
+  {
+   "topic_id": "biodiversite",
+   "emoji": "🦋",
+   "en_bref": "Protéger les espèces, l'eau et les sols suppose des règles : limiter la construction sur les terres naturelles, encadrer les prélèvements d'eau, restaurer des milieux. Ces règles protègent mais contraignent les élus, agriculteurs et entreprises.",
+   "chiffres": [
+    {
+     "valeur": "ZAN 2050",
+     "libelle": "Objectif « zéro artificialisation nette » des sols, fixé par la loi Climat et résilience",
+     "source": "zan"
+    }
+   ],
+   "cout": "Restaurer la nature coûte, mais sa dégradation aussi (inondations, sécheresses, pollinisation). Les contraintes du ZAN pèsent surtout sur les communes qui veulent construire.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Assouplir",
+     "gagnants": "Communes rurales qui veulent se développer, constructeurs.",
+     "perdants": "Nature, terres agricoles.",
+     "atouts": [
+      "Permet de construire logements et zones d'activité.",
+      "Laisse plus de liberté aux élus locaux."
+     ],
+     "risques": [
+      "Perte de terres agricoles et naturelles.",
+      "Risques accrus d'inondation."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Protéger davantage",
+     "gagnants": "Biodiversité, ressources en eau, générations futures.",
+     "perdants": "Agriculteurs, promoteurs, communes en croissance.",
+     "atouts": [
+      "Préserve des services rendus gratuitement par la nature.",
+      "Limite l'étalement urbain."
+     ],
+     "risques": [
+      "Freine la construction de logements.",
+      "Contraintes fortes pour certains territoires."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "L'artificialisation des sols baisse depuis plusieurs années, mais pas assez vite pour atteindre la cible.",
+    "source": "zan_2024"
+   },
+   "sources": [
+    "zan",
+    "zan_2024"
+   ]
+  },
+  {
+   "topic_id": "constitution",
+   "emoji": "📜",
+   "en_bref": "La Ve République donne beaucoup de pouvoir au président. Certains veulent renforcer le Parlement (fin du 49.3, plus de contrôle), d'autres préfèrent un exécutif fort pour pouvoir décider vite.",
+   "chiffres": [
+    {
+     "valeur": "Art. 49.3",
+     "libelle": "Permet au gouvernement de faire adopter un texte sans vote, sauf motion de censure",
+     "source": "constitution"
+    }
+   ],
+   "cout": "Les réformes institutionnelles coûtent peu d'argent ; elles nécessitent une révision de la Constitution (vote du Congrès ou référendum).",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Exécutif fort",
+     "gagnants": "Stabilité gouvernementale.",
+     "perdants": "Parlement, oppositions.",
+     "atouts": [
+      "Permet de décider vite et d'éviter les blocages.",
+      "A donné une stabilité inédite depuis 1958."
+     ],
+     "risques": [
+      "Concentration du pouvoir.",
+      "Sentiment que le Parlement est contourné."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Rééquilibrer vers le Parlement",
+     "gagnants": "Députés, sénateurs, oppositions.",
+     "perdants": "Rapidité de décision de l'exécutif.",
+     "atouts": [
+      "Meilleur contrôle démocratique.",
+      "Oblige à construire des compromis."
+     ],
+     "risques": [
+      "Risque d'instabilité et de blocage.",
+      "Sans majorité claire, les gouvernements tombent plus souvent."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "La Constitution de 1958 a été révisée plus de 20 fois, par exemple pour passer au quinquennat en 2000.",
+    "source": "constitution"
+   },
+   "sources": [
+    "constitution"
+   ]
+  },
+  {
+   "topic_id": "proportionnelle",
+   "emoji": "🗳️",
+   "en_bref": "Les députés sont élus au scrutin majoritaire par circonscription : le gagnant prend tout. Avec la proportionnelle, chaque parti a un nombre de sièges proche de son score national.",
+   "chiffres": [
+    {
+     "valeur": "1986",
+     "libelle": "Seule élection législative de la Ve République à la proportionnelle",
+     "source": "vp_scrutin"
+    }
+   ],
+   "cout": "Changer le mode de scrutin des députés se fait par une loi ordinaire, sans coût budgétaire notable.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Garder le scrutin majoritaire",
+     "gagnants": "Grands partis, lien député-territoire.",
+     "perdants": "Petits partis, sous-représentés.",
+     "atouts": [
+      "Lien direct avec un député de sa circonscription.",
+      "Favorise des majorités claires."
+     ],
+     "risques": [
+      "Écart entre les voix et les sièges.",
+      "Sentiment de non-représentation."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Plus de proportionnelle",
+     "gagnants": "Petits et moyens partis, électeurs de ces partis.",
+     "perdants": "Partis dominants.",
+     "atouts": [
+      "Assemblée plus représentative.",
+      "Encourage les coalitions et compromis."
+     ],
+     "risques": [
+      "Risque de fragmentation et d'instabilité.",
+      "Députés plus dépendants des partis."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Les élections européennes et régionales se font déjà à la proportionnelle.",
+    "source": "vp_scrutin"
+   },
+   "sources": [
+    "vp_scrutin"
+   ]
+  },
+  {
+   "topic_id": "referendum",
+   "emoji": "✋",
+   "en_bref": "Faut-il donner plus souvent la parole directement aux citoyens, par des référendums, des conventions citoyennes tirées au sort ou un référendum d'initiative citoyenne (RIC) ?",
+   "chiffres": [
+    {
+     "valeur": "2005",
+     "libelle": "Dernier référendum national (traité constitutionnel européen)",
+     "source": "vp_referendums"
+    }
+   ],
+   "cout": "Organiser un référendum national coûte un budget comparable à celui d'une élection nationale. Une convention citoyenne coûte beaucoup moins, mais ses propositions ne s'imposent pas au Parlement.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Démocratie représentative",
+     "gagnants": "Élus, stabilité des décisions.",
+     "perdants": "Citoyens qui veulent décider directement.",
+     "atouts": [
+      "Les élus ont le temps d'étudier les sujets complexes.",
+      "Évite les décisions sous le coup de l'émotion."
+     ],
+     "risques": [
+      "Défiance envers les élus.",
+      "Faible participation entre deux élections."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Plus de participation directe",
+     "gagnants": "Citoyens, mouvements sociaux.",
+     "perdants": "Élus et partis.",
+     "atouts": [
+      "Redonne confiance et légitimité aux décisions.",
+      "Implique les citoyens au-delà du vote."
+     ],
+     "risques": [
+      "Questions complexes réduites à oui/non.",
+      "Risque de remise en cause des droits des minorités."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Le référendum d'initiative partagée existe depuis 2008 mais n'a jamais abouti à un vote.",
+    "source": "vp_rip"
+   },
+   "sources": [
+    "vp_referendums",
+    "vp_rip"
+   ]
+  },
+  {
+   "topic_id": "decentralisation",
+   "emoji": "🗺️",
+   "en_bref": "Communes, départements, régions gèrent écoles, routes, transports, aides sociales. Faut-il leur donner plus de pouvoirs et d'argent, ou recentrer les décisions sur l'État ?",
+   "chiffres": [
+    {
+     "valeur": "≈ 35 000",
+     "libelle": "Communes en France, un nombre parmi les plus élevés d'Europe",
+     "source": "ccomptes_local"
+    }
+   ],
+   "cout": "Les collectivités portent une grande partie de l'investissement public. Leur demander des économies, comme dans le budget 2026, réduit leurs dépenses mais peut freiner cet investissement.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Recentraliser",
+     "gagnants": "Égalité entre territoires.",
+     "perdants": "Élus locaux.",
+     "atouts": [
+      "Mêmes règles partout.",
+      "Simplifie le millefeuille administratif."
+     ],
+     "risques": [
+      "Décisions éloignées du terrain.",
+      "Moins d'adaptation aux besoins locaux."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Décentraliser davantage",
+     "gagnants": "Collectivités, élus locaux.",
+     "perdants": "Territoires pauvres si la solidarité recule.",
+     "atouts": [
+      "Décisions plus proches des citoyens.",
+      "Innovation locale."
+     ],
+     "risques": [
+      "Inégalités entre territoires riches et pauvres.",
+      "Doublons et complexité."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Les collectivités doivent voter des budgets à l'équilibre : elles ne peuvent emprunter que pour investir.",
+    "source": "ccomptes_local"
+   },
+   "sources": [
+    "ccomptes_local",
+    "hcsp_local"
+   ]
+  },
+  {
+   "topic_id": "transparence",
+   "emoji": "🔍",
+   "en_bref": "Conflits d'intérêts, lobbying, emplois fictifs… Faut-il renforcer les contrôles sur les élus et hauts fonctionnaires, ou considérer que les règles actuelles suffisent ?",
+   "chiffres": [
+    {
+     "valeur": "2013",
+     "libelle": "Création de la Haute Autorité pour la transparence de la vie publique (HATVP)",
+     "source": "hatvp"
+    }
+   ],
+   "cout": "Les mesures de transparence coûtent peu (moyens de contrôle de la HATVP, du parquet financier).",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Règles actuelles",
+     "gagnants": "Élus et décideurs (moins de contraintes).",
+     "perdants": "Confiance des citoyens.",
+     "atouts": [
+      "Évite de décourager les vocations politiques.",
+      "Les règles ont déjà été fortement renforcées depuis 2013."
+     ],
+     "risques": [
+      "Défiance persistante.",
+      "Zones grises du lobbying."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Contrôles renforcés",
+     "gagnants": "Citoyens, intégrité publique.",
+     "perdants": "Élus, lobbies.",
+     "atouts": [
+      "Restaure la confiance.",
+      "Prévient les scandales."
+     ],
+     "risques": [
+      "Lourdeurs administratives.",
+      "Suspicion généralisée envers les élus."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Les ministres et parlementaires déclarent leur patrimoine et leurs intérêts à la HATVP.",
+    "source": "hatvp"
+   },
+   "sources": [
+    "hatvp"
+   ]
+  },
+  {
+   "topic_id": "ue",
+   "emoji": "🇪🇺",
+   "en_bref": "L'Union européenne décide de nombreuses règles communes (marché unique, commerce, concurrence, environnement). Faut-il aller vers plus d'intégration (défense, budget commun) ou rendre des compétences aux États ?",
+   "chiffres": [
+    {
+     "valeur": "Contributeur net",
+     "libelle": "La France verse plus au budget européen qu'elle n'en reçoit directement",
+     "source": "senat_ue"
+    }
+   ],
+   "cout": "La contribution de la France au budget européen se chiffre en dizaines de milliards d'euros par an. Les bénéfices du marché unique (exportations, prix) sont plus difficiles à chiffrer et ne figurent pas dans ce solde.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Moins d'Europe",
+     "gagnants": "Souveraineté nationale, secteurs gênés par les normes européennes.",
+     "perdants": "Exportateurs, agriculteurs bénéficiaires de la PAC, étudiants Erasmus.",
+     "atouts": [
+      "Décisions plus proches des citoyens français.",
+      "Moins de normes imposées d'en haut."
+     ],
+     "risques": [
+      "Perte de poids face aux États-Unis et à la Chine.",
+      "Risque juridique et économique d'une sortie des règles communes."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Plus d'Europe",
+     "gagnants": "Défense et industrie européennes, grands projets communs.",
+     "perdants": "Pouvoir des parlements nationaux.",
+     "atouts": [
+      "Plus de poids dans le monde (commerce, défense, climat).",
+      "Mutualise les coûts de grands investissements."
+     ],
+     "risques": [
+      "Éloignement démocratique.",
+      "Décisions à 27 lentes et complexes."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Le budget européen représente environ 1 % de la richesse de l'UE, beaucoup moins que les budgets nationaux.",
+    "source": "senat_ue"
+   },
+   "sources": [
+    "senat_ue"
+   ]
+  },
+  {
+   "topic_id": "euro",
+   "emoji": "💶",
+   "en_bref": "Avec l'euro, la France partage sa monnaie et sa banque centrale avec 20 autres pays et s'engage à respecter des règles budgétaires (déficit et dette). Faut-il reprendre des marges nationales, ou au contraire intégrer davantage la zone euro (budget commun, emprunts communs) ?",
+   "chiffres": [
+    {
+     "valeur": "3 % / 60 %",
+     "libelle": "Plafonds européens de déficit et de dette (en % du PIB) ; la France est au-dessus des deux",
+     "source": "insee_deficit25"
+    }
+   ],
+   "cout": "Respecter les règles impose des économies ou des hausses d'impôts ; s'en affranchir peut faire monter les taux d'intérêt payés par la France. Les emprunts européens communs répartissent l'effort entre pays. Aucun chiffrage indépendant unique de ces options.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Reprendre de l'autonomie",
+     "gagnants": "Marges budgétaires et choix économiques nationaux.",
+     "perdants": "Épargnants et emprunteurs si les taux d'intérêt montent ; partenaires européens.",
+     "atouts": [
+      "Politique budgétaire adaptée à la situation française.",
+      "Liberté d'investir sans contrainte européenne."
+     ],
+     "risques": [
+      "Hausse possible des taux d'intérêt payés par la France.",
+      "Isolement en Europe et risques juridiques."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Plus d'intégration européenne",
+     "gagnants": "Pays de la zone euro en difficulté, projets communs financés ensemble.",
+     "perdants": "Souveraineté budgétaire des parlements nationaux.",
+     "atouts": [
+      "Solidarité face aux crises (emprunts communs, comme le plan de relance de 2020).",
+      "Monnaie plus solide et taux d'intérêt plus bas."
+     ],
+     "risques": [
+      "Décisions plus éloignées des citoyens.",
+      "Les pays « frugaux » refusent de payer pour les autres."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "La France fait l'objet d'une procédure européenne pour déficit excessif depuis 2024.",
+    "source": "insee_deficit25"
+   },
+   "sources": [
+    "insee_deficit25"
+   ]
+  },
+  {
+   "topic_id": "defense",
+   "emoji": "🛡️",
+   "en_bref": "Avec la guerre en Ukraine, la défense est revenue au premier plan. La France prévoit d'augmenter fortement ses dépenses militaires. Jusqu'où aller, et avec quel financement ?",
+   "chiffres": [
+    {
+     "valeur": "413 Md€",
+     "libelle": "Budget prévu par la loi de programmation militaire 2024-2030, actualisée en 2026",
+     "source": "senat_lpm"
+    }
+   ],
+   "cout": "Chaque hausse de dépense de défense doit être financée par des économies ailleurs, des impôts ou de la dette. La loi de programmation 2024-2030 a été réévaluée en 2026 pour tenir compte de la menace.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Effort modéré",
+     "gagnants": "Autres budgets (social, éducation, transition).",
+     "perdants": "Armées, industrie de défense.",
+     "atouts": [
+      "Préserve d'autres priorités.",
+      "Privilégie la diplomatie."
+     ],
+     "risques": [
+      "Capacités insuffisantes face aux menaces.",
+      "Dépendance aux alliés."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Effort renforcé",
+     "gagnants": "Armées, industrie de défense et ses emplois.",
+     "perdants": "Autres dépenses publiques, contribuables.",
+     "atouts": [
+      "Dissuasion et autonomie stratégique.",
+      "Emplois industriels et technologiques."
+     ],
+     "risques": [
+      "Coût élevé dans un budget contraint.",
+      "Course aux armements."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "La France est la seule puissance nucléaire de l'Union européenne.",
+    "source": "minarm_plf26"
+   },
+   "sources": [
+    "senat_lpm",
+    "minarm_plf26"
+   ]
+  },
+  {
+   "topic_id": "otan",
+   "emoji": "🤝",
+   "en_bref": "L'OTAN est l'alliance militaire entre l'Europe et l'Amérique du Nord : une attaque contre un membre est une attaque contre tous. Faut-il s'y engager davantage, ou prendre de la distance au profit d'une défense européenne ?",
+   "chiffres": [
+    {
+     "valeur": "5 % du PIB",
+     "libelle": "Objectif de dépenses de défense et de sécurité fixé par les alliés pour 2035 (sommet de La Haye, 2025)",
+     "source": "nato"
+    }
+   ],
+   "cout": "L'objectif de 5 % (dont 3,5 % pour la défense au sens strict) représenterait pour la France une hausse de dépenses de plusieurs dizaines de milliards d'euros par an par rapport à aujourd'hui.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Prendre de la distance",
+     "gagnants": "Indépendance diplomatique.",
+     "perdants": "Sécurité collective, pays d'Europe de l'Est.",
+     "atouts": [
+      "Évite d'être entraîné dans des conflits décidés ailleurs.",
+      "Pousse à une défense européenne autonome."
+     ],
+     "risques": [
+      "Affaiblit la dissuasion collective.",
+      "La défense européenne n'est pas prête à remplacer l'OTAN."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Renforcer l'alliance",
+     "gagnants": "Sécurité collective, alliés exposés.",
+     "perdants": "Autonomie de décision de la France.",
+     "atouts": [
+      "Protection maximale grâce aux États-Unis.",
+      "Coordination éprouvée des armées."
+     ],
+     "risques": [
+      "Dépendance aux choix américains.",
+      "Coût élevé de l'objectif de 5 %."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "La France a quitté le commandement intégré de l'OTAN en 1966 et l'a réintégré en 2009.",
+    "source": "nato"
+   },
+   "sources": [
+    "nato"
+   ]
+  },
+  {
+   "topic_id": "diplomatie",
+   "emoji": "🌐",
+   "en_bref": "La diplomatie défend les intérêts de la France dans le monde. L'aide au développement finance la santé, l'éducation ou le climat dans les pays pauvres. Son budget a été fortement réduit ces dernières années.",
+   "chiffres": [
+    {
+     "valeur": "En forte baisse",
+     "libelle": "L'aide publique au développement de la France a nettement reculé en 2025",
+     "source": "apd_2025"
+    }
+   ],
+   "cout": "Les coupes dans l'aide au développement produisent des économies immédiates ; leurs effets (santé mondiale, migrations, influence) sont difficiles à chiffrer.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Réduire l'aide",
+     "gagnants": "Finances publiques.",
+     "perdants": "Pays bénéficiaires, ONG, influence française.",
+     "atouts": [
+      "Économies dans un budget contraint.",
+      "Concentration sur les priorités nationales."
+     ],
+     "risques": [
+      "Perte d'influence au profit d'autres puissances.",
+      "Moins d'action sur les causes des migrations."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Renforcer",
+     "gagnants": "Pays bénéficiaires, influence française.",
+     "perdants": "Contribuables.",
+     "atouts": [
+      "Solidarité et stabilité mondiale.",
+      "Influence diplomatique."
+     ],
+     "risques": [
+      "Efficacité parfois contestée.",
+      "Coût budgétaire."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "L'ONU fixe depuis 1970 un objectif de 0,7 % du revenu national pour l'aide au développement.",
+    "source": "senat_apd27"
+   },
+   "sources": [
+    "apd_2025",
+    "senat_apd27"
+   ]
+  },
+  {
+   "topic_id": "logement",
+   "emoji": "🏠",
+   "en_bref": "Loyers élevés, accession à la propriété difficile, logements sociaux saturés : la crise touche jeunes, familles et classes moyennes. Faut-il construire plus, encadrer les loyers, aider les acheteurs ?",
+   "chiffres": [
+    {
+     "valeur": "≈ 2,9 millions",
+     "libelle": "Demandes de logement social en attente fin 2025, un record",
+     "source": "ush_2025"
+    }
+   ],
+   "cout": "Les aides au logement (APL, aides à la pierre, avantages fiscaux) représentent plusieurs dizaines de milliards d'euros par an. L'encadrement des loyers coûte peu à l'État mais son effet sur l'offre est débattu.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Laisser jouer le marché",
+     "gagnants": "Propriétaires, investisseurs, promoteurs.",
+     "perdants": "Locataires modestes dans les zones tendues.",
+     "atouts": [
+      "Relance l'investissement locatif.",
+      "Simplifie les règles de construction."
+     ],
+     "risques": [
+      "Loyers élevés dans les grandes villes.",
+      "Exclusion des ménages modestes."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Encadrer et construire public",
+     "gagnants": "Locataires, demandeurs de logement social.",
+     "perdants": "Propriétaires bailleurs, contribuables.",
+     "atouts": [
+      "Protège le pouvoir d'achat des locataires.",
+      "Répond à la demande de logement social."
+     ],
+     "risques": [
+      "Les bailleurs peuvent se retirer du marché.",
+      "Coût élevé de la construction publique."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Le nombre de demandeurs de logement social n'a jamais été aussi élevé.",
+    "source": "ush_2025"
+   },
+   "sources": [
+    "ush_2025"
+   ]
+  },
+  {
+   "topic_id": "numerique",
+   "emoji": "🤖",
+   "en_bref": "L'intelligence artificielle et les grandes plateformes transforment le travail, l'information et la vie privée. Faut-il réguler fortement, au risque de freiner l'innovation, ou laisser plus de liberté pour rattraper les États-Unis et la Chine ?",
+   "chiffres": [
+    {
+     "valeur": "2024",
+     "libelle": "Adoption du règlement européen sur l'IA (AI Act), appliqué par étapes jusqu'en 2027",
+     "source": "ai_act"
+    }
+   ],
+   "cout": "La régulation coûte surtout aux entreprises (mise en conformité). Le soutien public à l'IA se chiffre en milliards d'euros de fonds publics et d'investissements privés annoncés.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Priorité à l'innovation",
+     "gagnants": "Start-up, entreprises du numérique.",
+     "perdants": "Utilisateurs (vie privée, désinformation).",
+     "atouts": [
+      "Compétitivité face aux géants américains et chinois.",
+      "Création d'emplois qualifiés."
+     ],
+     "risques": [
+      "Abus des plateformes et risques pour les droits.",
+      "Dépendance aux technologies étrangères."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Régulation forte",
+     "gagnants": "Utilisateurs, enfants, démocratie.",
+     "perdants": "Entreprises tech, en particulier les petites.",
+     "atouts": [
+      "Protège la vie privée et lutte contre la désinformation.",
+      "Fixe des règles éthiques pour l'IA."
+     ],
+     "risques": [
+      "Peut freiner l'innovation européenne.",
+      "Règles difficiles à appliquer aux géants étrangers."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "Les règles sur l'IA et les plateformes sont surtout fixées au niveau européen.",
+    "source": "ai_act"
+   },
+   "sources": [
+    "ai_act"
+   ]
+  },
+  {
+   "topic_id": "recherche",
+   "emoji": "🔬",
+   "en_bref": "La recherche prépare les innovations, médicaments et technologies de demain. La France investit moins que ses voisins comparables. Faut-il dépenser plus, et comment (crédits d'impôt aux entreprises ou budgets des laboratoires publics) ?",
+   "chiffres": [
+    {
+     "valeur": "≈ 2,2 %",
+     "libelle": "Dépense de recherche en % du PIB, loin de l'objectif européen de 3 %",
+     "source": "sies_dird"
+    }
+   ],
+   "cout": "Atteindre 3 % du PIB demanderait environ 0,8 point de PIB de plus, soit de l'ordre de 25 Md€ supplémentaires par an (publics et privés). Le crédit d'impôt recherche coûte plusieurs milliards par an à l'État ; son efficacité fait débat.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Efficacité et ciblage",
+     "gagnants": "Finances publiques.",
+     "perdants": "Laboratoires et entreprises dépendant des aides.",
+     "atouts": [
+      "Concentre les moyens sur les meilleurs projets.",
+      "Évite les effets d'aubaine."
+     ],
+     "risques": [
+      "Recherche fondamentale fragilisée.",
+      "Fuite des chercheurs."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Investir massivement",
+     "gagnants": "Chercheurs, entreprises innovantes.",
+     "perdants": "Contribuables.",
+     "atouts": [
+      "Prépare les emplois et la souveraineté de demain.",
+      "Rend les carrières de chercheur plus attractives."
+     ],
+     "risques": [
+      "Coût élevé.",
+      "Résultats à très long terme."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "L'objectif de consacrer 3 % du PIB à la recherche date de la stratégie de Lisbonne, en 2000.",
+    "source": "sies_dird"
+   },
+   "sources": [
+    "sies_dird"
+   ]
+  },
+  {
+   "topic_id": "culture",
+   "emoji": "🎭",
+   "en_bref": "Musées, spectacles, cinéma, audiovisuel public, sport : l'État finance une grande partie de la culture. Faut-il maintenir ou augmenter ces soutiens, ou réduire les dépenses et laisser plus de place au privé ?",
+   "chiffres": [
+    {
+     "valeur": "3,6 Md€",
+     "libelle": "Crédits prévus pour la Culture dans le projet de budget 2027",
+     "source": "culture_27"
+    },
+    {
+     "valeur": "137,5 M€",
+     "libelle": "Budget prévu pour le pass Culture en 2027, en forte baisse",
+     "source": "culture_27"
+    }
+   ],
+   "cout": "Les dépenses culturelles représentent une petite part du budget de l'État. L'audiovisuel public est financé depuis 2022 par une part de TVA après la suppression de la redevance.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Réduire et privatiser",
+     "gagnants": "Finances publiques.",
+     "perdants": "Artistes, structures culturelles, publics éloignés.",
+     "atouts": [
+      "Économies.",
+      "Le privé finance déjà une grande partie de la culture."
+     ],
+     "risques": [
+      "Moins d'accès pour les publics modestes et ruraux.",
+      "Moins de diversité culturelle."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Soutenir davantage",
+     "gagnants": "Artistes, publics, territoires.",
+     "perdants": "Contribuables.",
+     "atouts": [
+      "Accès à la culture pour tous.",
+      "Rayonnement et tourisme."
+     ],
+     "risques": [
+      "Coût budgétaire.",
+      "Risque de saupoudrage."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "La redevance audiovisuelle a été supprimée en 2022 : l'audiovisuel public est désormais financé par une part de TVA.",
+    "source": "senat_audiovisuel"
+   },
+   "sources": [
+    "culture_27",
+    "senat_audiovisuel"
+   ]
+  },
+  {
+   "topic_id": "outremer",
+   "emoji": "🏝️",
+   "en_bref": "Les territoires d'outre-mer cumulent prix élevés, chômage plus fort et services publics moins accessibles. Comment réduire ces écarts avec l'Hexagone ?",
+   "chiffres": [
+    {
+     "valeur": "+42 %",
+     "libelle": "Prix des produits alimentaires en Guadeloupe par rapport à la métropole (2022)",
+     "source": "insee_guadeloupe"
+    }
+   ],
+   "cout": "Les mesures contre la vie chère (baisse de l'octroi de mer, aides au fret, contrôle des marges) ont un coût pour l'État ou les collectivités ; le Sénat juge les dispositifs existants insuffisants.",
+   "directions": [
+    {
+     "cote": "moins",
+     "titre": "Laisser jouer le marché local",
+     "gagnants": "Finances publiques.",
+     "perdants": "Habitants confrontés à la vie chère.",
+     "atouts": [
+      "Évite les effets d'aubaine des aides.",
+      "Encourage la production locale."
+     ],
+     "risques": [
+      "Les écarts de prix persistent.",
+      "Tensions sociales récurrentes."
+     ]
+    },
+    {
+     "cote": "moins",
+     "titre": "Rattrapage volontariste",
+     "gagnants": "Habitants des outre-mer.",
+     "perdants": "Contribuables, distributeurs en situation dominante.",
+     "atouts": [
+      "Égalité réelle entre citoyens.",
+      "Réduit les tensions sociales."
+     ],
+     "risques": [
+      "Coût budgétaire.",
+      "Difficile de casser les monopoles."
+     ]
+    }
+   ],
+   "le_saviez_vous": {
+    "texte": "En Martinique, l'alimentation coûtait 40 % de plus qu'en métropole en 2022.",
+    "source": "insee_dom_prix"
+   },
+   "sources": [
+    "insee_dom_prix",
+    "insee_guadeloupe",
+    "senat_viechere"
+   ]
+  }
+ ]
+}

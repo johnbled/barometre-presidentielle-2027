@@ -65,7 +65,7 @@ self.addEventListener("fetch", (event) => {
 
   if (url.origin !== self.location.origin) return;
 
-  const isReference = ["/data/referentiel.json", "/data/actualites.json", "/news-feed.js", "/news-feed.css"].some((path) => url.pathname.endsWith(path));
+  const isReference = ["/data/referentiel.json", "/data/actualites.json", "/news-feed.js", "/news-feed.css", "/data/implications.json", "/js/implications.js", "/css/implications.css"].some((path) => url.pathname.endsWith(path));
   const isNavigation = request.mode === "navigate";
 
   if (isReference || isNavigation) {
