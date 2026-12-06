@@ -80,3 +80,12 @@ L'état (dernière visite, objectif, question du jour, check-list) est conservé
 - **Ce que je reçois** : aides estimées et valeur moyenne des services publics (soins, école), avec les sources DREES et DEPP.
 
 Mettre à jour les barèmes ou ajouter une mesure se fait dans `data/foyer.json`. Vérification : `node scripts/check-foyer.mjs`.
+
+## Fluidité du parcours
+
+`js/parcours.js` et `css/parcours.css` :
+
+- **Menu « Plus » sur mobile** : la barre du bas garde 6 entrées ; « Plus » ouvre Actualité, Cartes, Voter, Mes favoris, le transfert entre appareils et Données.
+- **Page « Comparer »** : sommaire (classement, mes réponses, sujet par sujet, par personnalité) ; les sujets, les thèmes de la synthèse et les personnalités sont repliés et s'ouvrent d'un toucher. Un score calculé sur moins de 8 sujets comparés porte la mention « Base fragile ».
+- **Portraits** : si une photo ne charge pas (hors ligne, hébergeur indisponible), les initiales la remplacent.
+- **Personnalités** : affichage par lots (8 sur mobile, 24 sur ordinateur) tant qu'aucune recherche n'est faite.
