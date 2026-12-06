@@ -1,0 +1,116 @@
+{
+ "schema_version": 1,
+ "updated_at": "2026-12-06",
+ "notice": "Estimations indicatives calculées dans ton navigateur à partir des barèmes officiels et des mesures publiées par les candidats. Rien n'est envoyé ni enregistré sur un serveur. Seules les mesures assez précises pour être chiffrées sont calculées ; leur financement (économies, hausses d'autres impôts) et leurs effets indirects ne sont pas comptés. Ce n'est ni un simulateur officiel ni une consigne de vote.",
+ "sources": {
+  "ir_bareme": {"titre": "Service-Public.fr – Barème 2026 de l'impôt sur le revenu (revenus 2025), loi n° 2026-103 du 19 février 2026", "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18045", "date": "2026-02-23"},
+  "ir_aide_memoire": {"titre": "impots.gouv.fr – Brochure IR 2026, aide-mémoire (abattements, quotient familial, décote)", "url": "https://www.impots.gouv.fr/www2/fichiers/documentation/brochure/ir_2026/pdf_som/aide_memoire.pdf", "date": "2026"},
+  "caf_af": {"titre": "Caf – Barème des allocations familiales au 1er avril 2026", "url": "https://www.caf.fr/professionnels/offres-et-services/accompagnement-des-allocataires/bareme-allocations-familiales", "date": "2026-04-01"},
+  "sp_ars": {"titre": "Service-Public.fr – Allocation de rentrée scolaire 2026", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1878", "date": "2026"},
+  "sp_smic": {"titre": "Service-Public.fr – SMIC revalorisé au 1er décembre 2026", "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17008", "date": "2026-11-26"},
+  "insee_cofog": {"titre": "Insee Première n° 2093 – Usage de l'argent public : les dépenses publiques par fonction en 2024", "url": "https://www.insee.fr/fr/statistiques/fichier/8735252/IP2093.pdf", "date": "2026-02"},
+  "insee_redistribution": {"titre": "Insee – Finances publiques, redistribution et services publics : quelques questions", "url": "https://www.insee.fr/fr/statistiques/8996930", "date": "2026-10-15"},
+  "depp_eleve": {"titre": "DEPP, Note d'information n° 26.42 – En 2025, 199,2 milliards d'euros consacrés à l'éducation", "url": "https://www.education.gouv.fr/sites/default/files/document/educationnationaledepp-ni-2026-42pdf-520993.pdf", "date": "2026-09"},
+  "drees_csbm": {"titre": "DREES – Comptes de la santé, fiche 01 : la consommation de soins et de biens médicaux en 2024", "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/CNS%20-%20Fiche%2001%20-%20La%20consommation%20de%20soins%20et%20de%20biens%20m%C3%A9dicaux.pdf", "date": "2025-12"},
+  "drees_panorama": {"titre": "DREES – Les dépenses de santé en 2024 (financement public : 79,4 % de la CSBM)", "url": "https://drees.solidarites-sante.gouv.fr/publications-communique-de-presse-infographie-documents-de-reference/250930-Panorama-depenses-de-sante", "date": "2025-09-30"},
+  "ir_rendement": {"titre": "Impôt sur le revenu 2025 : 47,7 % des foyers imposés, 92,6 Md€ collectés (Upside, d'après la DGFiP)", "url": "https://www.upside24.com/articles/impot-sur-le-revenu-2025-92-6-milliards-d-euros-collectes-47-7-de-foyers-imposes-403472", "date": "2026-11"},
+  "lepen_budget": {"titre": "Rassemblement national – Contre-budget 2026 (part fiscale pleine dès le 2e enfant)", "url": "https://rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf", "date": "2025"},
+  "lepen_jeunes": {"titre": "LCP – Exonération d'impôt jusqu'à 30 ans : comment le RN veut convaincre les jeunes", "url": "https://lcp.fr/actualites/permis-de-conduire-gratuit-exoneration-d-impot-jusqu-a-30-ans-comment-le-rn-veut", "date": "2026-10-06"},
+  "retailleau_famille": {"titre": "Bruno Retailleau – Projet, thème Famille (revenu familial)", "url": "https://www.avecretailleau.fr/projet/theme/famille", "date": "2026"},
+  "publicsenat_famille": {"titre": "Public Sénat – Politique familiale : ce que proposent les candidats à la présidentielle", "url": "https://www.publicsenat.fr/actualites/politique/politique-familiale-allocations-creches-que-proposent-les-candidats-a-la-presidentielle", "date": "2026-10-09"},
+  "retailleau_travail": {"titre": "Bruno Retailleau – Projet, thème Travail (« Rendre 500 euros par an à tous les salariés »)", "url": "https://www.avecretailleau.fr/projet/theme/travail", "date": "2026"},
+  "philippe_famille": {"titre": "Édouard Philippe – Programme Famille", "url": "https://www.edouardphilippe.fr/programme/famille", "date": "2026"},
+  "attal_csg": {"titre": "Economie Matin – Supprimer la CSG sur les salaires : ce que recouvrent les 270 euros avancés par Gabriel Attal", "url": "https://www.economiematin.fr/?p=242146", "date": "2026-11-17"},
+  "melenchon_smic": {"titre": "« Comment nous allons remettre de l'ordre dans les comptes publics » (LFI)", "url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf", "date": "2026-10-14"},
+  "roussel_smic": {"titre": "PCF – Discours de Fabien Roussel à l'université d'été 2026", "url": "https://www.pcf.fr/ue_26_discours_fr", "date": "2026-08-26"},
+  "arthaud_smic": {"titre": "Lutte ouvrière – Discours de Nathalie Arthaud, meeting du 26 septembre 2026", "url": "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html", "date": "2026-09-26"},
+  "kazib_smic": {"titre": "Révolution permanente – Anasse Kazib veut faire entendre la voix de la nouvelle classe ouvrière", "url": "https://www.revolutionpermanente.fr/Presidentielle-2027-Anasse-Kazib-veut-faire-entendre-la-voix-de-la-nouvelle-classe-ouvriere", "date": "2026-06-01"},
+  "tondelier_smic": {"titre": "AFP / L'Info Durable – Tondelier présente ses mesures pour « travailler mieux »", "url": "https://www.linfodurable.fr/presidentielle-tondelier-presente-ses-mesures-pour-travailler-mieux-59648", "date": "2026-11-04"},
+  "nda_smic": {"titre": "Economie Matin – Smic à 1 600 euros nets : le projet de Nicolas Dupont-Aignan", "url": "https://www.economiematin.fr/?p=243809", "date": "2026-11-22"}
+ },
+ "parametres": {
+  "ir": {
+   "annee": "Impôt 2026 sur les revenus 2025",
+   "tranches": [[11600, 0], [29579, 0.11], [84577, 0.30], [181917, 0.41], [null, 0.45]],
+   "plafond_demi_part": 1807,
+   "plafond_parent_isole": 4262,
+   "decote": {"seuil_seul": 1982, "seuil_couple": 3277, "forfait_seul": 897, "forfait_couple": 1483, "taux": 0.4525},
+   "abattement_salaires": {"taux": 0.10, "min": 509, "max": 14555},
+   "abattement_pensions": {"taux": 0.10, "min": 454, "max": 4439},
+   "net_imposable_sur_net_paye": 1.03,
+   "source": ["ir_bareme", "ir_aide_memoire"],
+   "note": "Le salaire net imposable est estimé à partir du net payé (+3 % environ de CSG non déductible et de CRDS). Les autres revenus, réductions et crédits d'impôt (dons, emploi à domicile, garde d'enfants…) ne sont pas pris en compte."
+  },
+  "smic": {"net_mensuel": 1501.94, "brut_mensuel": 1897.35, "date": "2026-12-01", "source": "sp_smic"},
+  "allocations_familiales": {
+   "date": "2026-04-01",
+   "deux_enfants": 152.25,
+   "par_enfant_sup": 195.07,
+   "majoration_14": 76.13,
+   "plafond_taux_plein_2": 79980,
+   "plafond_taux_median_2": 106604,
+   "plafond_par_enfant_sup": 6664,
+   "age_max": 19,
+   "source": "caf_af",
+   "note": "Montants à taux plein ; divisés par 2 puis par 4 au-dessus des plafonds. Les ressources sont celles de l'avant-dernière année : le revenu saisi sert d'approximation. Le complément dégressif et le forfait de 20 ans ne sont pas calculés."
+  },
+  "ars": {
+   "montants": {"6-10": 426.87, "11-14": 450.41, "15-18": 466.02},
+   "plafond_1": 28956,
+   "plafond_par_enfant_sup": 6682,
+   "source": "sp_ars"
+  },
+  "depenses_publiques": {
+   "annee": 2024,
+   "total_md": 1672,
+   "source": "insee_cofog",
+   "postes": [
+    {"id": "social", "emoji": "🤝", "label": "Protection sociale", "detail": "Retraites, famille (67 Md€), chômage (49 Md€), handicap, dépendance, lutte contre l'exclusion", "md": 693},
+    {"id": "sante", "emoji": "🏥", "label": "Santé", "detail": "Hôpital (109 Md€), soins de ville, médicaments", "md": 261},
+    {"id": "general", "emoji": "🏛️", "label": "Services généraux", "detail": "Fonctionnement des administrations, dotations aux collectivités et intérêts de la dette (60 Md€)", "md": 181},
+    {"id": "eco", "emoji": "🚆", "label": "Affaires économiques", "detail": "Transports, aides aux entreprises, agriculture, énergie, recherche appliquée", "md": 166},
+    {"id": "ecole", "emoji": "🎒", "label": "Enseignement", "detail": "De la maternelle à l'université", "md": 149},
+    {"id": "defense", "emoji": "🛡️", "label": "Défense", "detail": "Armées", "md": 54},
+    {"id": "securite", "emoji": "🚓", "label": "Ordre et sécurité", "detail": "Police, gendarmerie, justice, prisons, pompiers", "md": 52},
+    {"id": "culture", "emoji": "🎭", "label": "Culture, sport et loisirs", "detail": "Musées, audiovisuel public, équipements sportifs", "md": 43},
+    {"id": "logement", "emoji": "🏠", "label": "Logement et urbanisme", "detail": "Logement, aménagement, éclairage public, eau", "md": 42},
+    {"id": "environnement", "emoji": "🌿", "label": "Environnement", "detail": "Déchets, eaux usées, biodiversité, pollution", "md": 30}
+   ],
+   "interets_dette_md": 60
+  },
+  "jeu": [
+   {"id": "sante", "q": "Sur 100 € de dépense publique, combien pour la santé ?", "reponse": 15.6, "unite": "€", "explication": "261 Md€ sur 1 672 Md€ en 2024 : hôpital, soins de ville, médicaments."},
+   {"id": "ecole", "q": "Et pour l'école, de la maternelle à l'université ?", "reponse": 8.9, "unite": "€", "explication": "149 Md€ en 2024. Un élève de collège représente 10 580 € de dépense par an."},
+   {"id": "dette", "q": "Et pour payer les intérêts de la dette ?", "reponse": 3.6, "unite": "€", "explication": "60 Md€ en 2024, en hausse de 13,8 % sur un an : plus que la défense (54 Md€)."},
+   {"id": "social", "q": "Et pour la protection sociale (retraites, famille, chômage…) ?", "reponse": 41.4, "unite": "€", "explication": "693 Md€ en 2024 : c'est de loin le premier poste, porté surtout par les retraites."}
+  ],
+  "services_recus": {
+   "eleve": {"premier_degre": 9440, "college": 10580, "lycee": 13200, "annee": 2025, "source": "depp_eleve"},
+   "sante_par_habitant": 3723,
+   "sante_part_publique": 0.794,
+   "sante_annee": 2024,
+   "sante_sources": ["drees_csbm", "drees_panorama"]
+  },
+  "redistribution": {
+   "part_beneficiaires_nets": 56,
+   "source": "insee_redistribution",
+   "texte": "Selon l'Insee, en comptant tous les prélèvements (TVA, CSG, cotisations…) et tous les services publics, 56 % de la population reçoit davantage qu'elle ne verse."
+  },
+  "ir_total_md": 92.6
+ },
+ "mesures": [
+  {"id": "lepen-part-2e-enfant", "candidate_id": "marine-le-pen", "type": "ir_part_pleine_2e_enfant", "theme": "Impôt", "titre": "Une part fiscale entière dès le 2e enfant", "texte": "Aujourd'hui, les deux premiers enfants comptent chacun pour une demi-part. Le 2e enfant compterait pour une part entière.", "source": "lepen_budget"},
+  {"id": "lepen-moins-30", "candidate_id": "marine-le-pen", "type": "ir_exo_moins_30", "params": {"age_max": 29, "plafond_smic": 4}, "theme": "Impôt", "titre": "Pas d'impôt sur le revenu avant 30 ans (jusqu'à 4 SMIC)", "texte": "Les moins de 30 ans seraient exonérés d'impôt sur le revenu jusqu'à quatre fois le SMIC. Pour un couple, seule la part de revenus du ou de la moins de 30 ans est retirée (approximation).", "source": "lepen_jeunes"},
+  {"id": "retailleau-500", "candidate_id": "bruno-retailleau", "type": "prime_par_salarie", "params": {"montant_an": 500}, "theme": "Salaire", "titre": "500 € par an rendus à chaque salarié", "texte": "Par une baisse des cotisations salariales, selon le projet du candidat.", "source": "retailleau_travail"},
+  {"id": "retailleau-revenu-familial", "candidate_id": "bruno-retailleau", "type": "revenu_familial", "params": {"par_enfant_mois": 240, "rang_double": 3, "age_max": 17}, "theme": "Famille", "titre": "Revenu familial de 240 € par mois et par enfant mineur", "texte": "Dès le 1er enfant, doublé à partir du 3e (hypothèse appliquée aux enfants suivants). Il remplacerait douze aides, dont les allocations familiales : le gain affiché retire les allocations familiales estimées, mais la liste complète des aides remplacées n'est pas publiée, d'où un « jusqu'à ».", "source": "retailleau_famille", "source2": "publicsenat_famille"},
+  {"id": "philippe-zero-impot-naissance", "candidate_id": "edouard-philippe", "type": "ir_zero_naissance", "params": {"age_max": 2, "reduction_aises": 3000}, "theme": "Impôt", "titre": "Zéro impôt sur le revenu les 3 premières années de l'enfant", "texte": "Pour les classes moyennes (4e au 6e décile et début du 7e) ; réduction de 3 000 € par an pour les familles plus aisées qui travaillent. Le seuil exact en euros n'est pas publié : l'estimation donne une fourchette.", "source": "philippe_famille"},
+  {"id": "philippe-af-unique", "candidate_id": "edouard-philippe", "type": "qualitatif_famille", "theme": "Famille", "titre": "Allocation familiale unique jusqu'à 350 € par mois dès le 1er enfant", "texte": "Dégressive avec le revenu, elle fusionnerait des aides non détaillées. Montant par foyer ou par enfant non précisé : non chiffré ici.", "source": "philippe_famille"},
+  {"id": "attal-csg", "candidate_id": "gabriel-attal", "type": "csg_salaires", "params": {"plafond_mois": 270, "taux_csg": 0.092, "assiette": 0.9825, "net_sur_brut": 0.78}, "theme": "Salaire", "titre": "Suppression de la CSG sur les salaires (jusqu'à 270 € nets par mois)", "texte": "Le périmètre exact (tous les salaires ou seulement les hausses) n'est pas encore précisé : le gain va de 0 à ce plafond.", "source": "attal_csg"},
+  {"id": "melenchon-smic", "candidate_id": "jean-luc-melenchon", "type": "smic_cible", "params": {"net": 1700}, "theme": "Salaire", "titre": "SMIC à 1 700 € nets par mois", "texte": "Concerne les salaires sous ce montant ; l'effet d'entraînement sur les salaires un peu au-dessus n'est pas compté.", "source": "melenchon_smic"},
+  {"id": "roussel-smic", "candidate_id": "fabien-roussel", "type": "smic_cible", "params": {"net": 1700}, "theme": "Salaire", "titre": "SMIC à 1 700 € nets par mois", "texte": "Concerne les salaires sous ce montant ; l'effet d'entraînement n'est pas compté.", "source": "roussel_smic"},
+  {"id": "arthaud-smic", "candidate_id": "nathalie-arthaud", "type": "smic_cible", "params": {"net": 2200}, "theme": "Salaire", "titre": "SMIC à 2 200 € nets par mois", "texte": "Concerne les salaires sous ce montant ; l'effet d'entraînement n'est pas compté.", "source": "arthaud_smic"},
+  {"id": "kazib-smic", "candidate_id": "anasse-kazib", "type": "smic_cible", "params": {"net": 2000}, "theme": "Salaire", "titre": "SMIC à 2 000 € nets par mois", "texte": "Concerne les salaires sous ce montant ; l'effet d'entraînement n'est pas compté.", "source": "kazib_smic"},
+  {"id": "tondelier-smic", "candidate_id": "marine-tondelier", "type": "smic_cible", "params": {"brut": 2000}, "theme": "Salaire", "titre": "SMIC à 2 000 € bruts par mois", "texte": "Converti en net avec le rapport net/brut du SMIC actuel (environ 1 583 € nets). L'effet d'entraînement n'est pas compté.", "source": "tondelier_smic"},
+  {"id": "nda-smic", "candidate_id": "nicolas-dupont-aignan", "type": "smic_cible", "params": {"net": 1600}, "theme": "Salaire", "titre": "SMIC à 1 600 € nets par mois", "texte": "Obtenu par une baisse des cotisations salariales ; les modalités restent à préciser.", "source": "nda_smic"}
+ ]
+}

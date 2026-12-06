@@ -64,3 +64,15 @@ Ajouter des positions sourcées dans `positions[]` suffit à faire apparaître o
 - **Rubrique « Voter »** : compte à rebours, dates clés sourcées et check-list « Suis-je prêt·e à voter ? », alimentées par `data/calendrier.json`. Mettre à jour ce fichier (dates, sources, débats) suffit à actualiser la rubrique.
 
 L'état (dernière visite, objectif, question du jour, check-list) est conservé dans le stockage local de l'appareil.
+
+## Mon profil
+
+`js/profil.js` ajoute l'onglet « Mon profil » (raccourci aussi depuis « Mon espace ») : la personne décrit son foyer (seul·e ou en couple, âges, enfants, activité, salaire net, logement), toutes les cases étant facultatives.
+
+- **Confidentialité** : tout est calculé dans le navigateur ; rien n'est envoyé. Rien n'est conservé non plus, sauf si la case « Garder ces informations sur cet appareil » est cochée (stockage local, « Tout effacer » le supprime). Aucun avis d'impôt n'est téléversé : il suffit d'en recopier un montant (revenu fiscal de référence, impôt net).
+- **Estimations** : impôt sur le revenu (barème 2026, quotient familial plafonné, décote), allocations familiales et allocation de rentrée scolaire, à partir des barèmes officiels de `data/foyer.json`.
+- **Ce que changent les programmes** : pour chaque personnalité, par ordre alphabétique et sans classement, les mesures assez précises pour être chiffrées (`mesures[]` de `data/foyer.json`, chacune sourcée) puis ses positions sourcées du référentiel sur les sujets qui concernent le foyer. Le financement des mesures et leurs effets indirects ne sont pas comptés ; les fourchettes signalent les mesures dont le périmètre n'est pas encore publié.
+- **Où vont mes impôts** : ticket de caisse de l'argent public (dépenses publiques par fonction, Insee) et petit jeu « À ton avis ? ».
+- **Ce que je reçois** : aides estimées et valeur moyenne des services publics (soins, école), avec les sources DREES et DEPP.
+
+Mettre à jour les barèmes ou ajouter une mesure se fait dans `data/foyer.json`. Vérification : `node scripts/check-foyer.mjs`.
