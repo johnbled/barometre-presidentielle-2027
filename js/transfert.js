@@ -79,7 +79,7 @@
     const items = [];
     const ans = json(d.a, null);
     const n = ans && ans.answers ? Object.values(ans.answers).filter(x => x && x.stance).length : 0;
-    if (n) items.push(["🧭", n + " réponse" + (n > 1 ? "s" : "") + " au questionnaire, avec vos résultats"]);
+    if (n) items.push(["📝", n + " réponse" + (n > 1 ? "s" : "") + " au questionnaire, avec vos résultats"]);
     if (d.f) items.push(["👪", "Votre profil « Mon foyer »"]);
     const col = json(d.c, null);
     const fav = col && Array.isArray(col.favorites) ? col.favorites.length : 0;
@@ -125,7 +125,7 @@
       try { const q = qrcode(0, "L"); q.addData(currentLink); q.make(); qr = q.createSvgTag({ cellSize: 4, margin: 2, scalable: true, alt: "QR code de transfert" }); } catch (e) { qr = ""; }
     }
     const canShare = typeof navigator.share === "function";
-    const mail = "mailto:?subject=" + encodeURIComponent("Mes données du baromètre") + "&body=" + encodeURIComponent("Ouvrez ce lien sur l'autre appareil pour y retrouver vos données :\n\n" + currentLink + "\n\nSupprimez ce message une fois le transfert fait.");
+    const mail = "mailto:?subject=" + encodeURIComponent("Mes données CIVIK") + "&body=" + encodeURIComponent("Ouvrez ce lien sur l'autre appareil pour y retrouver vos données :\n\n" + currentLink + "\n\nSupprimez ce message une fois le transfert fait.");
     const sendButtons = `<div class="tr-actions">
             ${canShare ? `<button type="button" class="primary" data-tr="share">Partager le lien…</button>` : ""}
             <a class="tr-btn ${canShare ? "secondary" : "primary"}" href="${h(mail)}">M'envoyer par e-mail</a>
@@ -134,7 +134,7 @@
     const qrBlock = `<div class="tr-qr">${qr ? qr : `<p class="tr-note">Trop de données pour un QR code : envoyez-vous plutôt le lien.</p>`}</div>`;
     const viaLink = `<div class="tr-way">
           <h3 class="tr-h3">${mobile ? "💻 Vers votre ordinateur" : "Ou envoyez-vous le lien"}</h3>
-          <p>Envoyez-vous ce lien${canShare ? " (e-mail, SMS, WhatsApp…)" : " par e-mail"}, puis <b>sur l'autre appareil, cliquez sur le lien</b> reçu. Le baromètre s'ouvre et vous demande de confirmer.</p>
+          <p>Envoyez-vous ce lien${canShare ? " (e-mail, SMS, WhatsApp…)" : " par e-mail"}, puis <b>sur l'autre appareil, cliquez sur le lien</b> reçu. CIVIK s'ouvre et vous demande de confirmer.</p>
           ${sendButtons}
           <p class="tr-status" role="status" aria-live="polite"></p>
           <p class="tr-small">Le lien passe alors par votre messagerie : envoyez-le seulement à vous-même, puis supprimez le message.</p>
@@ -142,14 +142,14 @@
     const viaQr = `<div class="tr-send">${qrBlock}
         <div class="tr-steps">
           ${mobile ? `<h3 class="tr-h3">📱 Vers un autre téléphone ou une tablette</h3>` : ""}
-          <p><b>Sur l'autre appareil</b>, ouvrez l'appareil photo et visez ce QR code, puis touchez le lien qui apparaît. Le baromètre s'ouvre et vous demande de confirmer.</p>
+          <p><b>Sur l'autre appareil</b>, ouvrez l'appareil photo et visez ce QR code, puis touchez le lien qui apparaît. CIVIK s'ouvre et vous demande de confirmer.</p>
         </div>
       </div>`;
     open(`<span class="tr-eyebrow">ÉTAPE 1 SUR 2 · SUR CET APPAREIL</span>
       <h2 id="trTitle">Envoyer vers un autre appareil</h2>
       ${mobile ? viaLink + viaQr : viaQr + viaLink}
       <h3 class="tr-h3">Ce qui sera copié</h3>${listHtml(items)}${profileNote}
-      <p class="tr-privacy"><span aria-hidden="true">🔒</span> Aucun serveur du baromètre : les données sont dans le QR code ou le lien lui-même. Ce lien donne accès à vos réponses, ne l'envoyez qu'à vous-même. C'est une copie à un instant donné : après de nouveaux changements, refaites un transfert.</p>`);
+      <p class="tr-privacy"><span aria-hidden="true">🔒</span> Aucun serveur CIVIK : les données sont dans le QR code ou le lien lui-même. Ce lien donne accès à vos réponses, ne l'envoyez qu'à vous-même. C'est une copie à un instant donné : après de nouveaux changements, refaites un transfert.</p>`);
   }
 
   function isIosBrowser() { return /iP(hone|ad|od)/.test(navigator.userAgent) && !(window.navigator.standalone || matchMedia("(display-mode: standalone)").matches); }
@@ -253,7 +253,7 @@
     if (a === "close") { pending = null; close(); clearHash(); }
     else if (a === "copy") copy(currentLink);
     else if (a === "copy-incoming" && pending) copy(baseUrl() + HASH + pending.code);
-    else if (a === "share") navigator.share({ title: "Mes données du baromètre", url: currentLink }).catch(() => {});
+    else if (a === "share") navigator.share({ title: "Mes données CIVIK", url: currentLink }).catch(() => {});
     else if (a === "import") applyImport();
   }
   document.addEventListener("submit", e => {

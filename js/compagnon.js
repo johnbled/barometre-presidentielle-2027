@@ -14,7 +14,7 @@
   };
   const GOALS = {
     comprendre: { icon: "💡", label: "Comprendre les enjeux", text: "Des explications simples, sujet par sujet." },
-    situer: { icon: "🧭", label: "Savoir où je me situe", text: "Mes idées face aux positions publiques." },
+    situer: { icon: "📍", label: "Savoir où je me situe", text: "Mes idées face aux positions publiques." },
     suivre: { icon: "📰", label: "Suivre la campagne", text: "Ce qui bouge, chaque jour, avec les sources." },
     voter: { icon: "🗳️", label: "Préparer mon vote", text: "Dates clés, inscription, procuration." }
   };
@@ -85,7 +85,7 @@
       if (goal === "suivre") return { icon: "📰", title: "Découvre ce qui a bougé dans la campagne", text: "Les dernières annonces, résumées et sourcées. Tu pourras ensuite filtrer sur tes sujets.", cta: "Ouvrir le fil", action: "tab:news" };
       if (goal === "voter") return { icon: "🗳️", title: "Prépare ton vote en 6 étapes", text: "Inscription, procuration, dates clés : coche ce qui est fait, on garde la liste sur ton appareil.", cta: "Je suis prêt·e ?", action: "tab:civic" };
       if (goal === "comprendre") return { icon: "💡", title: "Commence par la question du jour", text: "Un sujet, 30 secondes, puis une fiche claire sur ce que chaque choix implique.", cta: "Voir la question", action: "daily" };
-      return { icon: "🧭", title: "Construis tes repères en 3 minutes", text: "Commence par un thème de 5 questions. Pas de bonne ou de mauvaise réponse : seulement ton avis.", cta: "Commencer", action: "quiz:0" };
+      return { icon: "📍", title: "Construis tes repères en 3 minutes", text: "Commence par un thème de 5 questions. Pas de bonne ou de mauvaise réponse : seulement ton avis.", cta: "Commencer", action: "quiz:0" };
     }
     const doms = typeof domains !== "undefined" ? domains : [];
     const open = doms.map((d, i) => ({ d, i, left: qs().filter(q => q.domain_id === d.id && !a[q.id]?.stance).length, started: qs().some(q => q.domain_id === d.id && a[q.id]?.stance) }));
@@ -155,7 +155,7 @@
         <div class="cp-daily-answer"><span>Ta réponse</span><b>${h(label)}</b></div>
         <div data-implication="${h(q.id)}"></div>
         <div class="cp-daily-actions">${n ? `<button type="button" class="cp-link" data-cp-action="tab:compare">${n} personnalité${n > 1 ? "s ont" : " a"} une position sourcée sur ce sujet →</button>` : ""}<button type="button" class="cp-link" data-cp-action="topic:${h(q.id)}">Nuancer ou changer ma réponse</button></div>
-        <p class="cp-daily-next">Prochaine question demain. Ta réponse rejoint ta boussole, sur cet appareil uniquement.</p></div>`;
+        <p class="cp-daily-next">Prochaine question demain. Ta réponse rejoint tes repères, sur cet appareil uniquement.</p></div>`;
     }
     const intro = s.revisit ? `<p class="cp-daily-revisit">Tu as répondu aux 40 sujets. Toujours du même avis qu'avant ? Réponds à nouveau ou garde ton choix.</p>` : "";
     return `<div class="cp-daily" id="cpDaily">${head}${intro}
@@ -205,8 +205,8 @@
     const t1n = t1 ? daysUntil(t1.date) : null;
     const goal = GOALS[read(K.onboarding, {}).goal];
     const keepOpen = [...root.querySelectorAll("details.impl[open]")].map(d => d.getAttribute("data-impl"));
-    root.innerHTML = `<div class="cp-hello"><div><span class="eyebrow">TON POINT DU JOUR · ${h(new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }).toUpperCase())}</span>
-        <h2>${greeting()} 👋</h2><p>${goal ? "Ton objectif : " + goal.icon + " " + h(goal.label.toLowerCase()) + ". " : ""}Voici ce que je te propose aujourd'hui.</p></div>
+    root.innerHTML = `<div class="cp-hello"><div class="cp-hello-main"><img class="cp-prisme" src="./assets/marque/prisme-192.png" alt="" width="72" height="68"><div><span class="eyebrow">TON POINT DU JOUR · ${h(new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }).toUpperCase())}</span>
+        <h2>${greeting()} 👋</h2><p>${goal ? "Ton objectif : " + goal.icon + " " + h(goal.label.toLowerCase()) + ". " : ""}Voici ce que je te propose aujourd'hui.</p></div></div>
         ${t1n !== null && t1n >= 0 ? `<button type="button" class="cp-countdown" data-cp-action="tab:civic" aria-label="${t1n} jours avant le premier tour, voir le calendrier"><b>J-${t1n}</b><span>avant le 1er tour</span></button>` : ""}</div>
       <div class="cp-grid">
         <div class="cp-step"><span class="cp-step-icon" aria-hidden="true">${h(step.icon)}</span><span class="eyebrow">TA PROCHAINE ÉTAPE</span><h3>${h(step.title)}</h3><p>${h(step.text)}</p><button type="button" class="cp-primary" data-cp-action="${h(step.action)}">${h(step.cta)} <span aria-hidden="true">→</span></button>
@@ -238,7 +238,7 @@
         <div class="panel cv-check"><div class="cp-section-head"><div><span class="eyebrow">MA CHECK-LIST</span><h3>Suis-je prêt·e à voter ?</h3><p>Coche au fur et à mesure. La liste reste sur cet appareil.</p></div><span class="cv-score">${doneCount} / ${total}</span></div>
           <div class="mini-progress cv-progress"><i style="width:${Math.round(doneCount / total * 100)}%"></i></div>
           <ul>${calendar.checklist.map(c => `<li class="${done[c.id] ? "is-done" : ""}"><label><input type="checkbox" data-cv-check="${h(c.id)}" ${done[c.id] ? "checked" : ""}><span><b>${h(c.title)}</b><small>${h(c.text)} ${sourceLink(c.source, "En savoir plus")}</small></span></label></li>`).join("")}</ul>
-          ${doneCount === total ? '<p class="cv-ready">🎉 Tout est prêt. Il ne reste plus qu\'à te faire ton propre avis : ta boussole est là pour ça.</p>' : ""}
+          ${doneCount === total ? '<p class="cv-ready">🎉 Tout est prêt. Il ne reste plus qu\'à te faire ton propre avis : Civik est là pour ça.</p>' : ""}
         </div>
         <div class="panel cv-timeline"><div class="cp-section-head"><div><span class="eyebrow">CALENDRIER</span><h3>Les dates clés</h3><p>${h(calendar.notice)}</p></div></div>
           <ol>${events.map(e => { const n = daysUntil(e.date); const state = n < 0 ? "is-past" : next && e.id === next.id ? "is-next" : ""; return `<li class="cv-ev cv-${h(e.kind)} ${state}"><span class="cv-dot" aria-hidden="true">${h(e.emoji)}</span><div><small class="cv-when">${e.precision ? h(e.precision) + " · " : ""}${h(longDate(e.date))} · <b>${h(countdownLabel(n))}</b></small><b>${h(e.title)}</b><p>${h(e.text)}</p><span class="cv-links">${e.action ? sourceLink(e.action.source, e.action.label) : ""}${sourceLink(e.source)}</span></div></li>`; }).join("")}</ol>
@@ -253,7 +253,7 @@
   let lastFocus = null;
   function onboardingHtml(step, goal) {
     const dots = `<div class="ob-dots" aria-hidden="true">${[0, 1, 2].map(i => `<i class="${i === step ? "is-on" : ""}"></i>`).join("")}</div>`;
-    if (step === 0) return `${dots}<div class="ob-art" aria-hidden="true">🧭</div><h2 id="obTitle">Salut ! Je suis ta boussole citoyenne.</h2>
+    if (step === 0) return `${dots}<div class="ob-art" aria-hidden="true"><img src="./assets/marque/prisme-192.png" alt="" width="96" height="91"></div><h2 id="obTitle">Salut ! Je suis Civik, ton compagnon citoyen.</h2>
       <p>Je t'aide à comprendre les programmes, à voir où tu te situes et à suivre la campagne de 2027, à ton rythme. Ici, il n'y a pas de bonne ou de mauvaise réponse.</p>
       <div class="ob-actions"><button type="button" class="cp-primary" data-ob="1">C'est parti <span aria-hidden="true">→</span></button><button type="button" class="cp-link" data-ob="skip">Passer</button></div>`;
     if (step === 1) return `${dots}<h2 id="obTitle">Qu'est-ce qui t'amène ?</h2><p>Choisis ce qui te parle le plus. Tu pourras tout explorer ensuite.</p>
