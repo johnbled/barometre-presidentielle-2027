@@ -71,6 +71,21 @@ check("mesures : toutes calculables sans erreur sur un foyer type", () => {
   }
 });
 
+check("comparaison distributive : les mesures sont calculables sur les quatre foyers repères", () => {
+  const p = { couple: true, adultes: [{ age: 38 }, { age: 35 }], enfants: [7, 3] };
+  const refs = C.foyersDeComparaison(P, p);
+  assert.deepEqual(refs.map(x => x.id), ["modeste", "moitie", "median", "aise"]);
+  for (const m of data.mesures) {
+    for (const f of refs) {
+      const r = C.mesure(P, m, f.profil, f.ctx);
+      if (r && r.chiffre !== false) {
+        assert.ok(Number.isFinite(r.min), m.id + " / " + f.id + " min");
+        assert.ok(Number.isFinite(r.max), m.id + " / " + f.id + " max");
+      }
+    }
+  }
+});
+
 check("unités de consommation : couple + 2 enfants de moins de 14 ans = 2,1 ; un ado compte 0,5", () => {
   assert.equal(Math.round(C.unitesConso(P, couple2(0)) * 10), 21);
   assert.equal(Math.round(C.unitesConso(P, couple2(0, [15, 5])) * 10), 23);
