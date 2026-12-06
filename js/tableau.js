@@ -104,6 +104,7 @@
       localStorage.setItem(ACTIVITY_KEY, JSON.stringify([{ at: Date.now(), title: ACTIVITY_TITLES.enabled }]));
       renderActivity();
     } catch (e) {
+      try { localStorage.removeItem(ACTIVITY_CONSENT_KEY); localStorage.removeItem(ACTIVITY_KEY); } catch (ignore) {}
       alert("Le stockage local n’est pas disponible dans ce navigateur. Le journal n’a pas été activé.");
     }
   }
@@ -133,7 +134,7 @@
     const link = document.createElement("a");
     link.href = url; link.download = "civik-journal-activite.json";
     document.body.appendChild(link); link.click(); link.remove();
-    URL.revokeObjectURL(url);
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
     recordActivity("export");
   }
   function bindActivityTracking() {
