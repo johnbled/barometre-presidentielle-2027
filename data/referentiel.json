@@ -1,7 +1,7 @@
 {
   "schema_version": "1.3",
-  "updated_at": "2026-12-05",
-  "methodology": "Mise à jour du 5 décembre 2026. Répertoire de profils suivis par plusieurs observatoires indépendants, non assimilable à la liste officielle des candidats. Statut de candidature, investiture et validation institutionnelle sont distincts. Les 500 présentations et le contrôle du Conseil constitutionnel interviendront selon le calendrier légal de 2027. Les divergences entre observatoires sont signalées dans les fiches ; une annonce de candidature rapportée par une base tierce ne vaut pas validation officielle. Les positions restent vides lorsqu'aucune pièce individuelle suffisamment précise n'est associée au thème. Les propositions anciennes, de parti ou thématiques ne sont pas transformées en engagements personnels 2027. Depuis le 5 décembre 2026, dix-sept profils disposent de positions placées sur l'échelle −2 à +2 du questionnaire (champ answer_value), à partir de mesures recensées par PresiTracker2027 et de leurs sources primaires, ou de sources consultées directement (programme, presse) lorsque le champ evidence_status l'indique. Ce placement est une interprétation de la mesure citée ; il peut être contesté et corrigé.",
+  "updated_at": "2026-12-06",
+  "methodology": "Mise à jour du 5 décembre 2026. Répertoire de profils suivis par plusieurs observatoires indépendants, non assimilable à la liste officielle des candidats. Statut de candidature, investiture et validation institutionnelle sont distincts. Les 500 présentations et le contrôle du Conseil constitutionnel interviendront selon le calendrier légal de 2027. Les divergences entre observatoires sont signalées dans les fiches ; une annonce de candidature rapportée par une base tierce ne vaut pas validation officielle. Les positions restent vides lorsqu'aucune pièce individuelle suffisamment précise n'est associée au thème. Les propositions anciennes, de parti ou thématiques ne sont pas transformées en engagements personnels 2027. Depuis le 5 décembre 2026, dix-sept profils disposent de positions placées sur l'échelle −2 à +2 du questionnaire (champ answer_value), à partir de mesures recensées par PresiTracker2027 et de leurs sources primaires, ou de sources consultées directement (programme, presse) lorsque le champ evidence_status l'indique. Ce placement est une interprétation de la mesure citée ; il peut être contesté et corrigé. Contrôle effectué le 2026-12-06 : la notice officielle Ifop-Fiducial n°10405 du 1er décembre a été relue hypothèse par hypothèse. Les autres notices 10406, 10407 et 10408 présentes en décembre dans l'espace de la Commission ne sont pas des intentions de vote et sont exclues. Les propositions d'IA de Gabriel Attal sont reprises de son site de campagne, donc attribuées comme source auto-publiée ; aucun score de proximité n'est déduit lorsque la correspondance avec l'échelle de réponse est incertaine.",
   "sources": [
     {
       "title": "PresiTracker2027 — profils et statuts des 74 personnalités suivies, pointage du 5 décembre 2026",
@@ -440,6 +440,27 @@
       "publisher": "Source Civique",
       "date": "2026-10-29",
       "checked_at": "2026-12-05"
+    },
+    {
+      "title": "Commission des sondages — notice Ifop-Fiducial n°10405, intentions de vote présidentielle",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "date": "2026-12-01",
+      "publisher": "Commission des sondages / Ifop-Fiducial",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "title": "Gabriel Attal — Prenons un temps d’avance, vision pour la France et 74 engagements",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-sa-vision-pour-la-france-prenons-un-temps-davance",
+      "date": "2026-12-02",
+      "publisher": "Site officiel de campagne de Gabriel Attal",
+      "checked_at": "2026-12-06"
+    },
+    {
+      "title": "Gabriel Attal — propositions présentées après le sommet Adopt AI",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-grand-gagnant-debat-ia",
+      "date": "2026-12-04",
+      "publisher": "Site officiel de campagne de Gabriel Attal",
+      "checked_at": "2026-12-06"
     }
   ],
   "candidates": [
@@ -747,7 +768,38 @@
         "url": "https://www.gabrielattal.fr",
         "summary": "Livret d’engagements de 70 pages présenté le 2 décembre 2026 ; le suivi précise que le projet de programme est encore en cours d’écriture et que les mesures en ligne sont évolutives."
       },
-      "key_ideas": [],
+      "key_ideas": [
+        {
+          "title": "IA souveraine et productivité",
+          "summary": "Faire de l’IA un levier de productivité, de salaires et de souveraineté technologique ; former 20 millions d’actifs en trois ans.",
+          "topic_id": "numerique",
+          "scope": "National et européen",
+          "source_title": "Gabriel Attal — débat sur l’IA, sommet Adopt AI",
+          "source_url": "https://attalpresident.fr/actualites/gabriel-attal-grand-gagnant-debat-ia",
+          "source_date": "2026-12-04",
+          "evidence_status": "Proposition de campagne publiée par le site officiel du candidat ; synthèse partielle."
+        },
+        {
+          "title": "Assistants IA dans les services publics",
+          "summary": "Proposer un assistant médical européen souverain et un assistant éducatif fondé sur l’IA pour chaque élève.",
+          "topic_id": "sante",
+          "scope": "National et européen",
+          "source_title": "Gabriel Attal — débat sur l’IA, sommet Adopt AI",
+          "source_url": "https://attalpresident.fr/actualites/gabriel-attal-grand-gagnant-debat-ia",
+          "source_date": "2026-12-04",
+          "evidence_status": "Proposition de campagne publiée par le site officiel du candidat ; synthèse partielle."
+        },
+        {
+          "title": "Intégration économique européenne",
+          "summary": "Construire des « États-Unis d’Europe », notamment par l’union des marchés de capitaux et la réduction des barrières réglementaires.",
+          "topic_id": "ue",
+          "scope": "National et européen",
+          "source_title": "Gabriel Attal — débat sur l’IA, sommet Adopt AI",
+          "source_url": "https://attalpresident.fr/actualites/gabriel-attal-grand-gagnant-debat-ia",
+          "source_date": "2026-12-04",
+          "evidence_status": "Proposition de campagne publiée par le site officiel du candidat ; synthèse partielle."
+        }
+      ],
       "positions": [
         {
           "topic_id": "dette",
@@ -978,6 +1030,72 @@
           "source_date": "2026-11-17",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
           "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "numerique",
+          "stance": "Présente l’intelligence artificielle comme un axe central du projet 2027 ; ambition affichée de faire de la France la première puissance européenne de l’IA, avec des solutions françaises et européennes. La campagne propose aussi un assistant médical souverain et un assistant éducatif pour chaque élève.",
+          "stance_score": null,
+          "answer_value": null,
+          "evidence_status": "Déclaration et propositions de campagne 2027",
+          "source_title": "Gabriel Attal — débat sur l’IA, sommet Adopt AI",
+          "source_url": "https://attalpresident.fr/actualites/gabriel-attal-grand-gagnant-debat-ia",
+          "source_date": "2026-12-04",
+          "precision": "Proposition rapportée par le site officiel de campagne. Le lien avec l’axe exact de la question du questionnaire ne permet pas d'attribuer un score sans interprétation supplémentaire."
+        },
+        {
+          "topic_id": "formation",
+          "stance": "Propose de former 20 millions d’actifs à l’intelligence artificielle en trois ans, selon le compte rendu publié par son site de campagne après le sommet Adopt AI.",
+          "stance_score": null,
+          "answer_value": null,
+          "evidence_status": "Déclaration et propositions de campagne 2027",
+          "source_title": "Gabriel Attal — débat sur l’IA, sommet Adopt AI",
+          "source_url": "https://attalpresident.fr/actualites/gabriel-attal-grand-gagnant-debat-ia",
+          "source_date": "2026-12-04",
+          "precision": "Proposition rapportée par le site officiel de campagne. Le lien avec l’axe exact de la question du questionnaire ne permet pas d'attribuer un score sans interprétation supplémentaire."
+        },
+        {
+          "topic_id": "salaires",
+          "stance": "Associe les gains de productivité permis par l’IA à une hausse des salaires ; la page de campagne rapporte un objectif de salaire médian de 3 300 euros nets, présenté comme un scénario comparatif et non comme une mesure salariale garantie.",
+          "stance_score": null,
+          "answer_value": null,
+          "evidence_status": "Déclaration de campagne 2027",
+          "source_title": "Gabriel Attal — débat sur l’IA, sommet Adopt AI",
+          "source_url": "https://attalpresident.fr/actualites/gabriel-attal-grand-gagnant-debat-ia",
+          "source_date": "2026-12-04",
+          "precision": "Proposition rapportée par le site officiel de campagne. Le lien avec l’axe exact de la question du questionnaire ne permet pas d'attribuer un score sans interprétation supplémentaire."
+        },
+        {
+          "topic_id": "ue",
+          "stance": "Défend la construction d’« États-Unis d’Europe » pour mutualiser les capacités économiques, lever des barrières réglementaires et développer l’union des marchés de capitaux.",
+          "stance_score": null,
+          "answer_value": null,
+          "evidence_status": "Déclaration et propositions de campagne 2027",
+          "source_title": "Gabriel Attal — débat sur l’IA, sommet Adopt AI",
+          "source_url": "https://attalpresident.fr/actualites/gabriel-attal-grand-gagnant-debat-ia",
+          "source_date": "2026-12-04",
+          "precision": "Proposition rapportée par le site officiel de campagne. Le lien avec l’axe exact de la question du questionnaire ne permet pas d'attribuer un score sans interprétation supplémentaire."
+        },
+        {
+          "topic_id": "sante",
+          "stance": "Propose un assistant médical européen et souverain, avec protection des données personnelles ; proposition présentée lors du débat Adopt AI.",
+          "stance_score": null,
+          "answer_value": null,
+          "evidence_status": "Proposition de campagne 2027",
+          "source_title": "Gabriel Attal — débat sur l’IA, sommet Adopt AI",
+          "source_url": "https://attalpresident.fr/actualites/gabriel-attal-grand-gagnant-debat-ia",
+          "source_date": "2026-12-04",
+          "precision": "Proposition rapportée par le site officiel de campagne. Le lien avec l’axe exact de la question du questionnaire ne permet pas d'attribuer un score sans interprétation supplémentaire."
+        },
+        {
+          "topic_id": "ecole",
+          "stance": "Propose un assistant éducatif fondé sur l’intelligence artificielle pour chaque élève ; proposition présentée lors du débat Adopt AI.",
+          "stance_score": null,
+          "answer_value": null,
+          "evidence_status": "Proposition de campagne 2027",
+          "source_title": "Gabriel Attal — débat sur l’IA, sommet Adopt AI",
+          "source_url": "https://attalpresident.fr/actualites/gabriel-attal-grand-gagnant-debat-ia",
+          "source_date": "2026-12-04",
+          "precision": "Proposition rapportée par le site officiel de campagne. Le lien avec l’axe exact de la question du questionnaire ne permet pas d'attribuer un score sans interprétation supplémentaire."
         }
       ],
       "presentation": {
@@ -1089,6 +1207,20 @@
             "Point de situation de l’index public vérifié au 3 décembre 2026 ; ce statut décrit le document recensé, pas une validation institutionnelle de candidature."
           ],
           "status": "Premières propositions publiées — programme complet non établi"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "Propositions présentées au sommet Adopt AI",
+          "document_type": "Propositions thématiques partielles — IA, formation, souveraineté et Europe",
+          "status": "Propositions partielles repérées",
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-grand-gagnant-debat-ia",
+          "source_title": "Gabriel Attal — site officiel de campagne",
+          "source_url": "https://attalpresident.fr/actualites/gabriel-attal-grand-gagnant-debat-ia",
+          "source_date": "2026-12-04",
+          "summary": "Après le débat Adopt AI, le site de campagne présente des propositions sur l’IA : formation de 20 millions d’actifs en trois ans, assistants médical et éducatif, développement de solutions françaises et européennes et intégration des marchés de capitaux. Cette publication ne constitue pas un programme présidentiel complet.",
+          "changes": [
+            "Ajout de propositions thématiques datées du 4 décembre 2026 ; pas de comparaison de version intégrale disponible."
+          ]
         }
       ]
     },
@@ -10021,6 +10153,16 @@
     },
     {
       "date": "2026-12-04",
+      "title": "Gabriel Attal présente ses propositions sur l’intelligence artificielle après le sommet Adopt AI",
+      "summary": "Publication par son site officiel de campagne d’une synthèse du débat du sommet Adopt AI. Il y défend notamment la formation de 20 millions d’actifs à l’IA en trois ans, des assistants médical et éducatif, ainsi que des solutions technologiques françaises et européennes. Source auto-publiée par la campagne ; le qualificatif « grand gagnant » dans le titre est une appréciation de la campagne, non un fait indépendant.",
+      "source_title": "Gabriel Attal — site officiel de campagne",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-grand-gagnant-debat-ia",
+      "candidate_ids": [
+        "gabriel-attal"
+      ]
+    },
+    {
+      "date": "2026-12-04",
       "title": "Les positions de Marine Le Pen et Jean-Luc Mélenchon sur l'OTAN précisées",
       "summary": "Marine Le Pen dit souhaiter quitter le commandement militaire intégré de l'OTAN après la fin de la guerre en Ukraine, tout en restant dans l'Alliance. Jean-Luc Mélenchon maintient un objectif de retrait par étapes, avec une sortie immédiate du commandement intégré. Ce sont deux propositions distinctes, rapportées à partir de déclarations récentes.",
       "source_title": "Le Monde",
@@ -10232,167 +10374,27 @@
   },
   "notice": "Mise à jour du 5 décembre 2026. Les statuts sont ceux rapportés par les sources à la date indiquée, non une validation du Conseil constitutionnel. Les fiches qui n'ont pas de positions détaillées affichent explicitement l'absence de données plutôt qu'une inférence. Les cartes politiques ne doivent pas être interprétées comme des évaluations.",
   "changes_since_previous": [
-    "2026-12-05 : ajout de 126 positions sourcées. Les sept sujets jusqu'ici vides (euro, numérique, recherche, culture, outre-mer, égalité, transparence) sont renseignés pour plusieurs personnalités ; les profils de Zemmour, Villepin, Glucksmann et Roussel sont étoffés (notamment sécurité et immigration) ; sept nouveaux profils reçoivent des positions : Nathalie Arthaud, Nicolas Dupont-Aignan, Florian Philippot, François Asselineau, Anasse Kazib, Natacha Polony et Marine Tondelier.",
-    "2026-12-05 : ajout de 171 positions sourcées et placées sur l'échelle du questionnaire pour Marine Le Pen, Jean-Luc Mélenchon, Raphaël Glucksmann, Édouard Philippe, David Lisnard, Bruno Retailleau, Éric Zemmour, Gabriel Attal, Dominique de Villepin et Fabien Roussel, afin d'alimenter le classement par accord.",
-    "2026-12-05 : ajout des actualités des 1er au 5 décembre et mise à jour des fiches concernées.",
-    "2026-12-05 : Marine Tondelier reste suivie comme personnalité pressentie / retrait envisagé, décision conditionnée au vote des adhérents écologistes du 10 au 13 décembre.",
-    "2026-12-05 : Bruno Le Maire est signalé comme non-candidat depuis le 1er décembre ; ses 50 propositions ne sont pas un programme de candidature.",
-    "2026-12-05 : Karim Bouamrane maintenu dans l'historique comme candidature retirée le 3 décembre et soutien à Raphaël Glucksmann.",
-    "2026-12-05 : ajout du livret de 74 engagements de Gabriel Attal présenté le 2 décembre.",
-    "2026-12-05 : ajout des déclarations distinctes sur l'OTAN de Marine Le Pen et Jean-Luc Mélenchon.",
     {
-      "date": "2026-12-05",
-      "category": "enrichissement_fiches",
-      "summary": "Ajout d'un champ de présentation biographique sourcé pour les personnalités disposant d'une biographie institutionnelle ou parlementaire consultée ; ajout d'une première entrée programme_history pour plusieurs documents de campagne recensés. Les autres fiches restent explicitement à documenter.",
-      "profiles_enriched": 23,
-      "programme_histories_added": 16,
-      "sources": [
-        "https://hemicycle-france.fr/presidentielle-2027/candidats-declares",
-        "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
-        "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president"
-      ]
+      "date": "2026-12-06",
+      "type": "sondages",
+      "summary": "Contrôle de la Commission des sondages : aucune nouvelle notice IV postérieure à la notice Ifop-Fiducial n°10405 du 1er décembre n'a été identifiée. Les notices 10406 à 10408 sont d'autres types d'enquêtes et ne sont pas ajoutées au graphique d'intentions de vote."
     },
     {
-      "date": "2026-12-05",
-      "category": "enrichissement_fiches",
-      "summary": "Ajout de deux fiches biographiques supplémentaires : Delphine Batho (Assemblée nationale) et François Asselineau (site officiel de l'UPR, source partisane explicitement attribuée).",
-      "profiles_enriched": 2,
-      "sources": [
-        "https://questions.assemblee-nationale.fr/dyn/deputes/PA335999",
-        "https://upr.fr/francois-asselineau"
-      ]
+      "date": "2026-12-06",
+      "type": "sondages",
+      "summary": "Détail des hypothèses de premier tour supplémentaires de la notice 10405 et séparation des six duels de second tour dans second_round_polls. Les résultats restent bruts, sans moyenne ni classement ; intervalles individuels non publiés lorsqu'ils ne sont pas lisibles séparément dans la notice."
     },
     {
-      "date": "2026-12-05",
-      "category": "programmes",
-      "summary": "Actualisation de l’état des programmes selon les données Swipe Your President mises à jour le 3 décembre 2026 : 6 programmes publiés, 9 premières propositions et 12 profils sans programme dans leur périmètre de 27 profils ; 1 771 mesures analysées dans 9 programmes. Les documents partiels sont distingués des programmes complets.",
-      "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president"
+      "date": "2026-12-06",
+      "type": "programme",
+      "candidate_id": "gabriel-attal",
+      "summary": "Ajout de propositions publiées par le site officiel de campagne le 4 décembre après le sommet Adopt AI : formation à l'IA, assistants médical et éducatif, souveraineté technologique et intégration européenne. Scores de proximité laissés à null, faute de correspondance univoque avec l'échelle exacte des questions."
     },
     {
-      "date": "2026-12-05",
-      "category": "programmes",
-      "summary": "Déduplication des versions de suivi qui renvoyaient au même document ; conservation d'une entrée par document et de son historique de modifications."
-    },
-    {
-      "date": "2026-12-05",
-      "category": "enrichissement_fiches",
-      "summary": "Ajout de 13 nouvelles fiches de présentation à partir de sources parlementaires, institutionnelles, partisanes ou de biographies publiées par les intéressés ; les sources secondaires et auto-publiées sont attribuées et les lacunes précisées.",
-      "profiles_enriched": 15,
-      "sources": [
-        "https://www.assemblee-nationale.fr/dyn/deputes/PA795076",
-        "https://lesecologistes.fr/trombinoscope",
-        "https://www.tf1info.fr/actualite/eric-zemmour-11186/",
-        "https://www.teddyriner.com/l-athlete/",
-        "https://www.npolony.fr/natacha-polony",
-        "https://www.gillesplatret.fr/%C3%A0-propos",
-        "https://www.politrust.fr/elus/francis-lalanne",
-        "https://www.udb.bzh/qui-sommes-nous/nos-referents/",
-        "https://trajectoire2027.fr/equipe",
-        "https://parti-asdecoeur.fr/melody-delmur-candidate/",
-        "https://www.benoitmathieu2027.fr/",
-        "https://www.komunemedia.fr/comparateur/candidats/sylvain-durif/",
-        "https://www.assemblee-nationale.fr/dyn/deputes/PA642935",
-        "https://parti-animaliste.fr/news/communique-de-presse/mira-markovic-representera-le-parti-animaliste-a-la-presidentielle",
-        "https://www.anousmaintenant.fr/"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "category": "methodologie_candidatures",
-      "summary": "Ajout d'un instantané comparatif des observatoires de candidature. Les volumes diffèrent selon les périmètres et les dates : Swipe Your President recense 34 profils au 3 décembre (26 déclarés, 1 pressenti, 7 retirés), Hémicycle 36 candidatures déclarées, 8 noms sans déclaration ferme et 1 retrait au 30 novembre, tandis que le baromètre conserve son répertoire élargi de 74 profils.",
-      "sources": [
-        "https://www.data.gouv.fr/datasets/candidats-a-lelection-presidentielle-2027-liste-statut-date-de-chaque-candidature-parti-et-famille-politique",
-        "https://hemicycle-france.fr/presidentielle-2027/candidats-declares"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "category": "enrichissement_fiches",
-      "summary": "Ajout de 10 fiches de présentation supplémentaires à partir de biographies personnelles, sources de campagne, presse et bases parlementaires.",
-      "profiles_enriched": 10,
-      "sources": [
-        "https://www.tf1info.fr/actualite/nathalie-arthaud-10686/",
-        "https://www.lutte-ouvriere.org/portail/nathalie-arthaud.html",
-        "https://parti-equinoxe.fr/qui-est-antoine-mikolajczak/",
-        "https://juan-branco.fr/",
-        "https://www.politrust.fr/elus/clara-egger",
-        "https://www.politrust.fr/elus/anasse-kazib",
-        "https://www.lemonde.fr/politique/article/2026/06/21/presidentielle-2027-le-militant-trotskiste-anasse-kazib-tente-une-nouvelle-fois-l-aventure_6706090_823448.html",
-        "https://npa-revolutionnaires.org/europeennes2024/nos-candidats/1-selma-labib",
-        "https://www.tf1info.fr/actualite/florian-philippot-11201/",
-        "https://www.philippeherlin.com/",
-        "https://questions.assemblee-nationale.fr/dyn/deputes/PA1567",
-        "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=19595"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "category": "enrichissement_fiches",
-      "summary": "Ajout de 8 biographies supplémentaires depuis les institutions européennes, la BCE, le Gouvernement et l’Assemblée nationale, ainsi que de la biographie publiée par Emmanuel Maurel.",
-      "profiles_enriched": 8,
-      "sources": [
-        "https://www.europarl.europa.eu/meps/fr/256924/name/cv",
-        "https://commissioners.ec.europa.eu/thierry-breton_fr",
-        "https://www.ecb.europa.eu/ecb/decisions/html/cvlagarde.fr.html",
-        "https://www.info.gouv.fr/personnalite/bruno-le-maire?mission=ministre-de-leconomie-des-finances-et-de-la-souverainete-industrielle-et-numerique",
-        "https://www.europarl.europa.eu/meps/fr/131580/JORDAN_BARDELLA/home",
-        "https://emmanuelmaurel.eu/biographie/",
-        "https://www.assemblee-nationale.fr/dyn/deputes/PA795636",
-        "https://www.assemblee-nationale.fr/dyn/deputes/PA719930"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "category": "enrichissement_fiches",
-      "summary": "Ajout de neuf fiches biographiques à partir de sources institutionnelles, associatives, journalistiques ou de sites officiels de campagne ; Karim Bouamrane est décrit comme maire et ancien candidat ayant retiré sa candidature le 3 décembre.",
-      "profiles_enriched": 9,
-      "sources": [
-        "https://www.saint-ouen.fr/municipalite/le-maire-et-les-elus/le-maire-et-ses-adjoints/",
-        "https://www.oecd.org/content/dam/oecd/en/about/programmes/cfe/oecd-champion-mayors-for-inclusive-growth/mayor-profiles/Saint-Ouen-sur-Seine-Bouamrane-Karim.pdf",
-        "https://revodemo.fr/",
-        "https://les-ecologistes-mei.org/erwan-rohou-candidat-du-mei-aux-elections-presidentielles/",
-        "https://www.ccifrancebelgique.be/agenda/nos-intervenants/s/speaker/xavier-bertrand-0.html",
-        "https://www.jean-jaures.org/expert/laurent-berger/",
-        "https://www.senat.fr/senateur/jadot_yannick21093m.html",
-        "https://www2.assemblee-nationale.fr/sycomore/fiche/6174",
-        "https://www.larousse.fr/encyclopedie/personnage/Marie-S%C3%A9gol%C3%A8ne_dite_S%C3%A9gol%C3%A8ne_Royal/149655",
-        "https://www2.assemblee-nationale.fr/sycomore/fiche?num_dept=13402",
-        "https://dubuisson2027.fr/"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "category": "enrichissement_fiches",
-      "summary": "Ajout de sept fiches biographiques à partir de sources de première main, institutionnelles et de presse. Les profils Sébastien Bonnal, David Saforcada, Matthieu Pigasse, Lucie Castets, Pierre Couchon, Waleed Mouhali et Philippe Poutou sont désormais documentés avec réserves de couverture.",
-      "profiles_enriched": 7,
-      "sources": [
-        "https://www.librinova.com/librairie/sebastien-bonnal/un-chemin-2",
-        "https://sourcecivique.fr/candidats/sebastien-bonnal/",
-        "https://quiz-presidentielle.fr/candidats/david-saforcada",
-        "https://www.lapetiteboussole.com/candidats/david-saforcada",
-        "https://www.centerviewpartners.com/team/matthieu-pigasse",
-        "https://www.teract.com/wp-content/uploads/2023/10/TERACT_URD_22-23_VF-1.pdf",
-        "https://www.paris.fr/pages/lucie-castets-34359",
-        "https://legrandcontinent.eu/fr/p/lucie-castets/",
-        "https://www.couchonpierre.fr/biographie/",
-        "https://www.couchonpierre.fr/candidature/",
-        "https://www.leparisien.fr/politique/rendre-visible-les-minorites-qui-est-waleed-mouhali-le-chercheur-en-physique-candidat-surprise-a-la-primaire-ecologiste-27-10-2025-OE77REKR2NHK7L3UOPK3RQXEUI.php",
-        "https://www.tf1info.fr/actualite/philippe-poutou-10737/"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "category": "methodologie_candidatures",
-      "summary": "Ajout d'un instantané de PresiTracker au 5 décembre 2026 (37 déclarés, 12 pressentis, 25 retirés) et de Source Civique au 29 octobre (67 profils : 36 déclarés, 8 à confirmer, 23 cités sans déclaration). Le référentiel interne conserve pour le moment une répartition différente (37/13/24), à réconcilier profil par profil.",
-      "sources": [
-        "https://presitracker2027.fr/candidats",
-        "https://sourcecivique.fr/candidats/"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "category": "verification_biographique",
-      "summary": "Précisions de couverture sur Matthieu Pigasse (naissance non conservée faute de source probante), Xavier Bertrand (divergence de statut déclaré/pressenti), Pierre Couchon (site de candidature vs retrait recensé), Waleed Mouhali (retrait de primaire interne) et ajout d'une source de presse à la fiche de Philippe Poutou."
+      "date": "2026-12-06",
+      "type": "actualite",
+      "candidate_id": "gabriel-attal",
+      "summary": "Ajout de l'article de campagne du 4 décembre sur le débat Adopt AI, en précisant que le qualificatif « grand gagnant » est une appréciation auto-publiée."
     }
   ],
   "unknown_topics": [
@@ -11071,18 +11073,600 @@
           "ci_high": 5.8
         }
       ]
+    },
+    {
+      "id": "ifop-2026-12-01-h2",
+      "publication_date": "2026-12-01",
+      "fieldwork_start": "2026-11-27",
+      "fieldwork_end": "2026-11-30",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "LCI, Le Figaro et Sud Radio",
+      "notice_number": "10405",
+      "round": "Premier tour",
+      "hypothesis_id": "ifop-dec01-h2",
+      "hypothesis_label": "Hypothèse 2 — quatre candidats de la droite et du centre",
+      "sample_size": 1694,
+      "registered_sample": 1694,
+      "effective_sample_size": 1096,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
+      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 0.5,
+          "score_label": "0,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 17.5,
+          "score_label": "17,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 8,
+          "score_label": "8 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 3.5,
+          "score_label": "3,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 8,
+          "score_label": "8 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "dominique-de-villepin",
+          "candidate_name": "Dominique de Villepin",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 15,
+          "score_label": "15 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 1.5,
+          "score_label": "1,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 35,
+          "score_label": "35 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ]
+    },
+    {
+      "id": "ifop-2026-12-01-h3",
+      "publication_date": "2026-12-01",
+      "fieldwork_start": "2026-11-27",
+      "fieldwork_end": "2026-11-30",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "LCI, Le Figaro et Sud Radio",
+      "notice_number": "10405",
+      "round": "Premier tour",
+      "hypothesis_id": "ifop-dec01-h3",
+      "hypothesis_label": "Hypothèse 3 — Gabriel Attal candidat unique de la droite et du centre",
+      "sample_size": 1694,
+      "registered_sample": 1694,
+      "effective_sample_size": 1013,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
+      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1.5,
+          "score_label": "1,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 20,
+          "score_label": "20 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 3.5,
+          "score_label": "3,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 16,
+          "score_label": "16 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 13,
+          "score_label": "13 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 39,
+          "score_label": "39 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ]
+    },
+    {
+      "id": "ifop-2026-12-01-h4",
+      "publication_date": "2026-12-01",
+      "fieldwork_start": "2026-11-27",
+      "fieldwork_end": "2026-11-30",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "LCI, Le Figaro et Sud Radio",
+      "notice_number": "10405",
+      "round": "Premier tour",
+      "hypothesis_id": "ifop-dec01-h4",
+      "hypothesis_label": "Hypothèse 4 — Édouard Philippe candidat unique de la droite et du centre",
+      "sample_size": 1694,
+      "registered_sample": 1694,
+      "effective_sample_size": 1036,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
+      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 20,
+          "score_label": "20 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 13,
+          "score_label": "13 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 19,
+          "score_label": "19 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 3.5,
+          "score_label": "3,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 36,
+          "score_label": "36 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 4.5,
+          "score_label": "4,5 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ]
+    },
+    {
+      "id": "ifop-2026-12-01-h5",
+      "publication_date": "2026-12-01",
+      "fieldwork_start": "2026-11-27",
+      "fieldwork_end": "2026-11-30",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "LCI, Le Figaro et Sud Radio",
+      "notice_number": "10405",
+      "round": "Premier tour",
+      "hypothesis_id": "ifop-dec01-h5",
+      "hypothesis_label": "Hypothèse 5 — Bruno Retailleau candidat unique de la droite et du centre",
+      "sample_size": 1694,
+      "registered_sample": 1694,
+      "effective_sample_size": 1010,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
+      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 21,
+          "score_label": "21 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 3.5,
+          "score_label": "3,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 17,
+          "score_label": "17 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 13,
+          "score_label": "13 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 3.5,
+          "score_label": "3,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 37,
+          "score_label": "37 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ]
+    },
+    {
+      "id": "ifop-2026-12-01-h6",
+      "publication_date": "2026-12-01",
+      "fieldwork_start": "2026-11-27",
+      "fieldwork_end": "2026-11-30",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "LCI, Le Figaro et Sud Radio",
+      "notice_number": "10405",
+      "round": "Premier tour",
+      "hypothesis_id": "ifop-dec01-h6",
+      "hypothesis_label": "Hypothèse 6 — David Lisnard candidat unique de la droite et du centre",
+      "sample_size": 1694,
+      "registered_sample": 1694,
+      "effective_sample_size": 1030,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
+      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 20,
+          "score_label": "20 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 14,
+          "score_label": "14 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 22,
+          "score_label": "22 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 2.5,
+          "score_label": "2,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 34,
+          "score_label": "34 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 3.5,
+          "score_label": "3,5 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ]
+    },
+    {
+      "id": "ifop-2026-12-01-h7",
+      "publication_date": "2026-12-01",
+      "fieldwork_start": "2026-11-27",
+      "fieldwork_end": "2026-11-30",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "LCI, Le Figaro et Sud Radio",
+      "notice_number": "10405",
+      "round": "Premier tour",
+      "hypothesis_id": "ifop-dec01-h7",
+      "hypothesis_label": "Hypothèse 7 — Édouard Philippe et David Lisnard",
+      "sample_size": 1694,
+      "registered_sample": 1694,
+      "effective_sample_size": 1086,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
+      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 0.5,
+          "score_label": "0,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 17.5,
+          "score_label": "17,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 2.5,
+          "score_label": "2,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 9.5,
+          "score_label": "9,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 10,
+          "score_label": "10 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "dominique-de-villepin",
+          "candidate_name": "Dominique de Villepin",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 16.5,
+          "score_label": "16,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 1.5,
+          "score_label": "1,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 36,
+          "score_label": "36 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ]
     }
   ],
   "polling_methodology": {
-    "description": "Mesures publiées d'intentions de vote au premier tour, recensées à partir des notices déposées à la Commission des sondages et de leur transcription sourcée. Chaque ligne conserve le scénario testé et n'est pas assimilée à une tendance comparable si la liste des candidatures varie.",
+    "description": "Les données distinguent les intentions de vote du premier tour, présentées enquête par enquête, et les hypothèses de duel du second tour, présentées séparément. Chaque résultat conserve sa date, son institut, son terrain, son échantillon lorsqu’il est disponible, son scénario et sa notice. Aucune moyenne n’est calculée entre des configurations différentes.",
     "chart_rule": "Le graphique affiche des points d'enquête et leurs intervalles de confiance lorsque disponibles ; il ne relie pas les points par une courbe et ne calcule aucune moyenne. Les configurations, dates de terrain, dates de publication, effectifs utiles et notices restent consultables.",
     "uncertainty": "Les fourchettes à 95 % affichées sont celles relevées dans les notices ou leur transcription. Les chiffres sans intervalle vérifié n'en affichent pas. Une différence de score ne doit pas être interprétée comme une évolution certaine lorsque les intervalles se chevauchent ou que les hypothèses diffèrent.",
     "news_context": "Les événements d'actualité peuvent être affichés en repères chronologiques à côté des sondages, mais aucune variation ne leur est attribuée automatiquement : une chronologie ne démontre pas un lien causal.",
-    "last_checked": "2026-12-05",
-    "official_source": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026"
+    "last_checked": "2026-12-06",
+    "official_source": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026",
+    "second_round_rule": "Les duels de second tour sont affichés comme des hypothèses distinctes. Les résultats d’un duel ne doivent pas être comparés à ceux d’un autre duel comme s’il s’agissait d’un classement. Les scores sont exprimés en pourcentage des suffrages exprimés.",
+    "last_notice_review": {
+      "date": "2026-12-06",
+      "latest_iv_notice": "10405",
+      "latest_iv_publication_date": "2026-12-01",
+      "latest_iv_institute": "Ifop-Fiducial",
+      "result": "Aucune nouvelle notice d’intentions de vote (IV) plus récente n’a été repérée dans l’espace officiel au contrôle du 6 décembre 2026. La notice 10405 du 1er décembre a été détaillée par hypothèse ; les notices 10406 (baromètre de l’élection), 10407 (baromètre politique) et 10408 (enquête sur les violences) ne sont pas des intentions de vote."
+    }
   },
   "programme_tracking": {
-    "checked_at": "2026-12-05",
+    "checked_at": "2026-12-06",
     "source_date": "2026-12-03",
     "source_title": "Swipe Your President — Programmes présidentielle 2027",
     "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
@@ -11093,7 +11677,8 @@
     "without_programme": 12,
     "measures_analysed": 1771,
     "measures_coverage_note": "1 771 mesures relevées dans 9 programmes analysés selon la notice du jeu de données au 3 décembre 2026. Le suivi porte sur 27 profils et ne couvre donc pas les 74 personnalités du répertoire.",
-    "classification_note": "Distinguer programme complet, premières propositions, document en cours d’écriture et absence de document identifié. Un programme de parti n’est pas automatiquement un programme personnel de candidature."
+    "classification_note": "Distinguer programme complet, premières propositions, document en cours d’écriture et absence de document identifié. Un programme de parti n’est pas automatiquement un programme personnel de candidature.",
+    "scope_note": "Le dataset public décrit 27 profils ; les 1 771 mesures ne sont pas extrapolées aux 74 profils du baromètre. Le relevé du 3 décembre indique 6 programmes publiés, 9 candidats avec premières propositions et 12 sans programme identifié dans ce périmètre."
   },
   "candidate_tracking": {
     "checked_at": "2026-12-05",
@@ -11151,5 +11736,251 @@
       }
     ],
     "methodology_note": "Les écarts entre répertoires proviennent de différences de périmètre, de dates et de critères d’inclusion. Les annonces, candidatures déclarées, désignations partisanes, candidatures pressenties et retraits sont conservés comme statuts distincts. Les 74 profils du baromètre constituent un répertoire éditorial élargi. Aucune base indépendante ne remplace la liste officielle du Conseil constitutionnel après clôture et contrôle des parrainages."
-  }
+  },
+  "second_round_polls": [
+    {
+      "id": "toluna-harris-2026-11-23",
+      "publication_date": "2026-11-23",
+      "fieldwork_start": "2026-11-18",
+      "fieldwork_end": "2026-11-19",
+      "institute": "Toluna – Harris Interactive",
+      "sponsor": "M6, RTL et L’Express",
+      "sample_size": 2088,
+      "registered_sample": 2088,
+      "source_title": "Notice Toluna – Harris Interactive du 23 novembre 2026",
+      "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf#page=51",
+      "notice_number": "10393",
+      "base": "Inscrits certains d’aller voter et ayant exprimé une intention de vote, en % des suffrages exprimés",
+      "methodology": "Évolution du duel Marine Le Pen – Jean-Luc Mélenchon ; terrain du 18 au 19 novembre 2026.",
+      "matchups": [
+        {
+          "id": "mlp-melenchon",
+          "candidate_a": "marine-le-pen",
+          "candidate_a_name": "Marine Le Pen",
+          "score_a": 65,
+          "candidate_b": "jean-luc-melenchon",
+          "candidate_b_name": "Jean-Luc Mélenchon",
+          "score_b": 35
+        }
+      ]
+    },
+    {
+      "id": "toluna-harris-2026-11-09",
+      "publication_date": "2026-11-09",
+      "fieldwork_start": "2026-11-03",
+      "fieldwork_end": "2026-11-05",
+      "institute": "Toluna – Harris Interactive",
+      "sponsor": "M6 et RTL",
+      "sample_size": 2101,
+      "registered_sample": 2101,
+      "source_title": "Notice Toluna – Harris Interactive du 9 novembre 2026",
+      "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf#page=53",
+      "notice_number": "10362",
+      "base": "Inscrits sur les listes électorales, en % des suffrages exprimés",
+      "methodology": "Trois hypothèses de duel publiées dans la notice ; résultats relevés dans le tableau de synthèse.",
+      "matchups": [
+        {
+          "id": "mlp-melenchon",
+          "candidate_a": "marine-le-pen",
+          "candidate_a_name": "Marine Le Pen",
+          "score_a": 68,
+          "candidate_b": "jean-luc-melenchon",
+          "candidate_b_name": "Jean-Luc Mélenchon",
+          "score_b": 32
+        },
+        {
+          "id": "mlp-glucksmann",
+          "candidate_a": "marine-le-pen",
+          "candidate_a_name": "Marine Le Pen",
+          "score_a": 60,
+          "candidate_b": "raphael-glucksmann",
+          "candidate_b_name": "Raphaël Glucksmann",
+          "score_b": 40
+        },
+        {
+          "id": "mlp-philippe",
+          "candidate_a": "marine-le-pen",
+          "candidate_a_name": "Marine Le Pen",
+          "score_a": 58,
+          "candidate_b": "edouard-philippe",
+          "candidate_b_name": "Édouard Philippe",
+          "score_b": 42
+        }
+      ]
+    },
+    {
+      "id": "ifop-2026-12-01-melenchon-vs-le-pen",
+      "publication_date": "2026-12-01",
+      "fieldwork_start": "2026-11-27",
+      "fieldwork_end": "2026-11-30",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "LCI, Le Figaro et Sud Radio",
+      "notice_number": "10405",
+      "round": "Second tour",
+      "hypothesis_id": "ifop-dec01-2t-melenchon",
+      "hypothesis_label": "Duel Jean-Luc Mélenchon contre Marine Le Pen",
+      "sample_size": 1694,
+      "registered_sample": 1694,
+      "effective_sample_size": 912,
+      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
+      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "matchups": [
+        {
+          "id": "jean-luc-melenchon-vs-marine-le-pen",
+          "candidate_a": "jean-luc-melenchon",
+          "candidate_a_name": "Jean-Luc Mélenchon",
+          "score_a": 32,
+          "candidate_b": "marine-le-pen",
+          "candidate_b_name": "Marine Le Pen",
+          "score_b": 68
+        }
+      ]
+    },
+    {
+      "id": "ifop-2026-12-01-glucksmann-vs-le-pen",
+      "publication_date": "2026-12-01",
+      "fieldwork_start": "2026-11-27",
+      "fieldwork_end": "2026-11-30",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "LCI, Le Figaro et Sud Radio",
+      "notice_number": "10405",
+      "round": "Second tour",
+      "hypothesis_id": "ifop-dec01-2t-glucksmann",
+      "hypothesis_label": "Duel Raphaël Glucksmann contre Marine Le Pen",
+      "sample_size": 1694,
+      "registered_sample": 1694,
+      "effective_sample_size": 1009,
+      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
+      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "matchups": [
+        {
+          "id": "raphael-glucksmann-vs-marine-le-pen",
+          "candidate_a": "raphael-glucksmann",
+          "candidate_a_name": "Raphaël Glucksmann",
+          "score_a": 41,
+          "candidate_b": "marine-le-pen",
+          "candidate_b_name": "Marine Le Pen",
+          "score_b": 59
+        }
+      ]
+    },
+    {
+      "id": "ifop-2026-12-01-attal-vs-le-pen",
+      "publication_date": "2026-12-01",
+      "fieldwork_start": "2026-11-27",
+      "fieldwork_end": "2026-11-30",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "LCI, Le Figaro et Sud Radio",
+      "notice_number": "10405",
+      "round": "Second tour",
+      "hypothesis_id": "ifop-dec01-2t-attal",
+      "hypothesis_label": "Duel Gabriel Attal contre Marine Le Pen",
+      "sample_size": 1694,
+      "registered_sample": 1694,
+      "effective_sample_size": 959,
+      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
+      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "matchups": [
+        {
+          "id": "gabriel-attal-vs-marine-le-pen",
+          "candidate_a": "gabriel-attal",
+          "candidate_a_name": "Gabriel Attal",
+          "score_a": 40,
+          "candidate_b": "marine-le-pen",
+          "candidate_b_name": "Marine Le Pen",
+          "score_b": 60
+        }
+      ]
+    },
+    {
+      "id": "ifop-2026-12-01-philippe-vs-le-pen",
+      "publication_date": "2026-12-01",
+      "fieldwork_start": "2026-11-27",
+      "fieldwork_end": "2026-11-30",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "LCI, Le Figaro et Sud Radio",
+      "notice_number": "10405",
+      "round": "Second tour",
+      "hypothesis_id": "ifop-dec01-2t-philippe",
+      "hypothesis_label": "Duel Édouard Philippe contre Marine Le Pen",
+      "sample_size": 1694,
+      "registered_sample": 1694,
+      "effective_sample_size": 978,
+      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
+      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "matchups": [
+        {
+          "id": "edouard-philippe-vs-marine-le-pen",
+          "candidate_a": "edouard-philippe",
+          "candidate_a_name": "Édouard Philippe",
+          "score_a": 43,
+          "candidate_b": "marine-le-pen",
+          "candidate_b_name": "Marine Le Pen",
+          "score_b": 57
+        }
+      ]
+    },
+    {
+      "id": "ifop-2026-12-01-retailleau-vs-le-pen",
+      "publication_date": "2026-12-01",
+      "fieldwork_start": "2026-11-27",
+      "fieldwork_end": "2026-11-30",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "LCI, Le Figaro et Sud Radio",
+      "notice_number": "10405",
+      "round": "Second tour",
+      "hypothesis_id": "ifop-dec01-2t-retailleau",
+      "hypothesis_label": "Duel Bruno Retailleau contre Marine Le Pen",
+      "sample_size": 1694,
+      "registered_sample": 1694,
+      "effective_sample_size": 870,
+      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
+      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "matchups": [
+        {
+          "id": "bruno-retailleau-vs-marine-le-pen",
+          "candidate_a": "bruno-retailleau",
+          "candidate_a_name": "Bruno Retailleau",
+          "score_a": 39,
+          "candidate_b": "marine-le-pen",
+          "candidate_b_name": "Marine Le Pen",
+          "score_b": 61
+        }
+      ]
+    },
+    {
+      "id": "ifop-2026-12-01-lisnard-vs-le-pen",
+      "publication_date": "2026-12-01",
+      "fieldwork_start": "2026-11-27",
+      "fieldwork_end": "2026-11-30",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "LCI, Le Figaro et Sud Radio",
+      "notice_number": "10405",
+      "round": "Second tour",
+      "hypothesis_id": "ifop-dec01-2t-lisnard",
+      "hypothesis_label": "Duel David Lisnard contre Marine Le Pen",
+      "sample_size": 1694,
+      "registered_sample": 1694,
+      "effective_sample_size": 861,
+      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
+      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "matchups": [
+        {
+          "id": "david-lisnard-vs-marine-le-pen",
+          "candidate_a": "david-lisnard",
+          "candidate_a_name": "David Lisnard",
+          "score_a": 47,
+          "candidate_b": "marine-le-pen",
+          "candidate_b_name": "Marine Le Pen",
+          "score_b": 53
+        }
+      ]
+    }
+  ]
 }
