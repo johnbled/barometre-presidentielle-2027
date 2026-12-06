@@ -5,9 +5,9 @@
 .tr-card-copy h2{margin:0 0 4px;font-size:20px;color:#172b4d}
 .tr-card-copy p{margin:0;color:#607086;font-size:14px;line-height:1.5}
 .tr-card-actions{display:flex;flex-direction:column;gap:8px;flex:0 0 auto}
-.tr-card button,.tr-box .tr-actions button{font:inherit;font-weight:800;font-size:14px;border-radius:999px;padding:11px 18px;min-height:44px;cursor:pointer}
-.tr-card .primary,.tr-box .primary{background:#172b4d;color:#fff;border:1px solid #172b4d}
-.tr-card .secondary,.tr-box .secondary{background:#fff;color:#172b4d;border:1px solid #d9e1ec}
+.tr-card button,.tr-box .tr-actions button,.tr-box .tr-btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;box-sizing:border-box;font:inherit;font-weight:800;font-size:14px;border-radius:999px;padding:11px 18px;min-height:44px;cursor:pointer}
+.tr-card .primary,.tr-box .primary,.tr-box a.primary{background:#172b4d;color:#fff;border:1px solid #172b4d}
+.tr-card .secondary,.tr-box .secondary,.tr-box a.secondary{background:#fff;color:#172b4d;border:1px solid #d9e1ec}
 .tr-card button:focus-visible,.tr-box button:focus-visible,.tr-box textarea:focus-visible,.tr-flash button:focus-visible{outline:3px solid #f2c66d;outline-offset:2px}
 
 .tr-dialog{border:0;padding:0;border-radius:24px;max-width:min(700px,calc(100vw - 24px));width:100%;max-height:calc(100dvh - 24px);box-shadow:0 30px 80px rgba(16,43,76,.35);color:#1d2939}
@@ -49,3 +49,9 @@
   .tr-qr{max-width:260px;margin:0 auto;width:100%}
 }
 @media print{.tr-card,.tr-flash,.tr-dialog{display:none!important}}
+.tr-way{background:#f6f8fb;border-radius:16px;padding:4px 16px 12px;margin:12px 0}
+.tr-way p{margin:6px 0}
+.tr-way .tr-small{margin-top:8px}
+.tr-ol{margin:6px 0 4px;padding-left:20px;display:flex;flex-direction:column;gap:6px;line-height:1.5}
+.tr-paste label.tr-h3{display:block}
+.tr-card-copy p b{color:#172b4d}
