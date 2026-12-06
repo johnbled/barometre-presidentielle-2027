@@ -1,10 +1,11 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "notice": "Dates clés de l'élection présidentielle 2027. Chaque date renvoie à sa source. Les dates marquées « prévue » ou « au plus tard » dépendent de textes encore à publier et seront mises à jour.",
   "sources": {
-    "touteleurope": {"titre": "Présidentielle 2027 : inscription, candidats, vote… le calendrier complet (Toute l'Europe)", "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/"},
-    "sp_inscription": {"titre": "Jusqu'à quand s'inscrire sur les listes électorales pour la présidentielle 2027 ? (Service-Public.fr)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34240"},
+    "sp_dates": {"titre": "Les dates de l'élection présidentielle de 2027 sont annoncées (Service-Public.fr, 2 juillet 2026)", "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15053", "date": "2026-07-02"},
+    "touteleurope": {"titre": "Présidentielle 2027 : inscription, candidats, vote… le calendrier complet (Toute l'Europe)", "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-calendrier-dates-inscription-candidats-vote/", "date": "2026-10-07"},
+    "sp_inscription": {"titre": "Jusqu'à quand s'inscrire sur les listes électorales pour la présidentielle 2027 ? (Service-Public.fr)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34240", "date": "2026-11-20"},
     "sp_inscription_en_ligne": {"titre": "Demande d'inscription en ligne sur les listes électorales (Service-Public.fr)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/R16396"},
     "sp_verifier": {"titre": "Vérifier votre inscription électorale et votre bureau de vote (Service-Public.fr)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F34852/1?idFicheParent=N47"},
     "sp_procuration": {"titre": "Vote par procuration (Service-Public.fr)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1604"},
@@ -17,8 +18,8 @@
     {"id": "liste", "date": "2027-03-16", "precision": "prévue", "emoji": "📋", "kind": "institution", "title": "Publication de la liste officielle des candidats", "text": "Le Conseil constitutionnel publie la liste au Journal officiel, au plus tard le 26 mars 2027.", "source": "touteleurope"},
     {"id": "campagne", "date": "2027-04-05", "emoji": "📣", "kind": "institution", "title": "Début de la campagne officielle", "text": "Égalité stricte du temps de parole dans les médias audiovisuels et affiches officielles devant les bureaux de vote.", "source": "touteleurope"},
     {"id": "inscription_derogatoire", "date": "2027-04-08", "emoji": "🎂", "kind": "action", "title": "Inscription possible dans certains cas", "text": "Pour les jeunes qui ont 18 ans entre le 13 mars et le 17 avril 2027, un déménagement professionnel, une naturalisation ou un droit de vote retrouvé après le 12 mars.", "source": "sp_inscription"},
-    {"id": "tour1", "date": "2027-04-18", "emoji": "🇫🇷", "kind": "vote", "title": "Premier tour", "text": "Le samedi 17 avril en Guadeloupe, Martinique, Guyane, Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et Polynésie française.", "source": "touteleurope"},
-    {"id": "tour2", "date": "2027-05-02", "emoji": "🇫🇷", "kind": "vote", "title": "Second tour", "text": "Entre les deux candidats arrivés en tête, si personne n'obtient la majorité absolue au premier tour. Le samedi 1er mai dans les mêmes territoires.", "source": "touteleurope"}
+    {"id": "tour1", "date": "2027-04-18", "emoji": "🇫🇷", "kind": "vote", "title": "Premier tour", "text": "Le samedi 17 avril en Guadeloupe, Martinique, Guyane, Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et Polynésie française.", "source": "sp_dates"},
+    {"id": "tour2", "date": "2027-05-02", "emoji": "🇫🇷", "kind": "vote", "title": "Second tour", "text": "Entre les deux candidats arrivés en tête, si personne n'obtient la majorité absolue au premier tour. Le samedi 1er mai dans les mêmes territoires.", "source": "sp_dates"}
   ],
   "checklist": [
     {"id": "verifier", "title": "Je vérifie que je suis inscrit·e et où je vote", "text": "En deux minutes avec la commune de naissance et l'état civil : le service indique aussi ton bureau de vote.", "source": "sp_verifier"},
