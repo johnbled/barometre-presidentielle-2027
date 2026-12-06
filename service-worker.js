@@ -1,4 +1,4 @@
-const CACHE_NAME = "barometre-presidentielle-2027-v19";
+const CACHE_NAME = "barometre-presidentielle-2027-v20";
 const IMAGE_CACHE = "barometre-presidentielle-2027-images-v1";
 const APP_SHELL = [
   "./index.html",
