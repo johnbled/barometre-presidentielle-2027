@@ -336,7 +336,7 @@
       </div>
       <div class="tb-back-bar"><button type="button" class="tb-back" data-tb-back>← Mon tableau de bord</button><b class="tb-back-title">${h(DETAILS[view] || "")}</b></div>
       <div class="tb-grid">${cards.join("")}</div>
-      <div id="tbActivityHost">${activityMarkup()}</div>
+      <div id="tbActivityHost" aria-live="polite">${activityMarkup()}</div>
       <p class="tb-privacy"><span>🔒 Calculé sur cet appareil, rien n'est envoyé.</span>${window.Compagnon && Compagnon.openOnboarding ? `<button type="button" class="tb-replay" data-tb-action="onboarding"><span aria-hidden="true">💡</span> Revoir la présentation</button>` : ""}</p>`;
   }
 
