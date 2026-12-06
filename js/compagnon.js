@@ -48,9 +48,11 @@
   }
   function countdownLabel(n) { return n === 0 ? "Aujourd'hui" : n === 1 ? "Demain" : n > 0 ? "J-" + n : "Passé"; }
   function hash(str) { let x = 0; for (const c of str) x = (x * 31 + c.charCodeAt(0)) >>> 0; return x; }
+  const srcDate = d => { const m = /^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?$/.exec(String(d || "")); if (!m) return ""; const mois = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]; return [m[3] ? String(Number(m[3])) : "", m[2] ? mois[Number(m[2]) - 1] : "", m[1]].filter(Boolean).join(" "); };
   function sourceLink(id, label) {
     const s = calendar && calendar.sources[id];
-    return s ? `<a href="${h(safeUrl(s.url))}" target="_blank" rel="noopener" title="${h(s.titre)}">${h(label || "Source")} ↗</a>` : "";
+    const when = s && !label ? srcDate(s.date) : "";
+    return s ? `<a href="${h(safeUrl(s.url))}" target="_blank" rel="noopener" title="${h(s.titre)}">${h(label || "Source")}${when ? ` · ${h(when)}` : ""} ↗</a>` : "";
   }
 
   /* ---------- Visites ---------- */

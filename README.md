@@ -43,6 +43,10 @@ Exemple de position exploitable dans `data/referentiel.json` :
 {"topic_id": "retraites", "stance": "Retour de l'âge légal à 62 ans", "answer_value": 2, "source_title": "Programme 2027", "source_url": "https://…", "source_date": "2026-11-20"}
 ```
 
+## Sources
+
+Chaque information affichée renvoie à une source cliquable et datée, de préférence primaire (organismes publics, notices de la Commission des sondages, documents des candidats). Règles, audit du 6 décembre 2026 et liste de ce qui reste à vérifier : [docs/SOURCES.md](docs/SOURCES.md). Vérification : `node scripts/check-sources.mjs` (`--detail` pour la liste des positions non relues).
+
 ## Neutralité
 
 Le classement reflète uniquement la proximité entre vos réponses et les positions publiques sourcées intégrées au référentiel ; ce n'est ni une recommandation ni une consigne de vote. Les positions absentes ou insuffisamment documentées restent indiquées comme inconnues et ne sont jamais traitées comme un accord ou un désaccord. Le placement d'une position sur l'échelle −2 à +2 doit pouvoir être justifié par la source citée.
