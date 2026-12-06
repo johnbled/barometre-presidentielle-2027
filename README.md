@@ -35,7 +35,7 @@ L'onglet « Comparer » classe les personnalités selon leur score d'accord avec
 - Une position publique n'entre dans le calcul que si elle porte une `source_url` et une valeur sur la même échelle : `answer_value` (entier de −2 à +2) ou `choice` (clé de réponse du questionnaire, par ex. `"more"`).
 - Accord sur un sujet = `1 − |réponse − position| / 4`. Le score est la moyenne de ces accords pondérée par l'importance déclarée (1 à 5, 3 par défaut).
 - Les sujets sans position documentée ne comptent ni pour ni contre : ils sont exclus et la couverture (sujets comparés / sujets répondus) est affichée à côté du score.
-- Une personnalité n'est classée qu'à partir de 3 sujets comparés ; les autres sont listées à part, sans rang. Un désaccord d'au moins deux crans sur une ligne rouge est signalé.
+- Une personnalité entre dans le classement principal à partir de 8 sujets comparés. Entre 3 et 7, son score est affiché à part, sans rang, comme « score indicatif » ; en dessous de 3, elle est listée sans score. Un désaccord d'au moins deux crans sur une ligne rouge est signalé.
 
 Exemple de position exploitable dans `data/referentiel.json` :
 
@@ -84,3 +84,12 @@ L'état (dernière visite, objectif, question du jour, check-list) est conservé
 - **Ce que je reçois** : aides estimées et valeur moyenne des services publics (soins, école), avec les sources DREES et DEPP.
 
 Mettre à jour les barèmes ou ajouter une mesure se fait dans `data/foyer.json`. Vérification : `node scripts/check-foyer.mjs`.
+
+## Fluidité du parcours
+
+`js/parcours.js` et `css/parcours.css` :
+
+- **Menu « Plus » sur mobile** : la barre du bas garde 6 entrées ; « Plus » ouvre Actualité, Cartes, Voter, Mes favoris, le transfert entre appareils et Données.
+- **Page « Comparer »** : sommaire (classement, mes réponses, sujet par sujet, par personnalité) ; les sujets, les thèmes de la synthèse et les personnalités sont repliés et s'ouvrent d'un toucher. Les scores calculés sur 3 à 7 sujets comparés sont présentés à part, sans rang, avec la mention « Base fragile ».
+- **Portraits** : si une photo ne charge pas (hors ligne, hébergeur indisponible), les initiales la remplacent.
+- **Personnalités** : affichage par lots (8 sur mobile, 24 sur ordinateur) tant qu'aucune recherche n'est faite.
