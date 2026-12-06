@@ -120,3 +120,13 @@ details.personal-summary-theme[open]>summary::after{transform:translateY(-50%) r
  .pf-lock small{font-size:11.5px}
 }
 @media(max-width:374px){.mobile-bottom-nav button b{font-size:8.6px!important;letter-spacing:-.03em}}
+
+/* Barre des rubriques : placée juste sous l'en-tête, dans un bandeau opaque collé en haut.
+   Elle ne recouvre plus le logo, et le contenu ne se lit plus à travers en défilant. */
+.rubriques-bar{position:sticky;top:0;z-index:100;margin:-25px -22px 16px;padding:12px 22px 12px;background:linear-gradient(#f6f7f1 86%,rgba(246,247,241,0))}
+.rubriques-bar .primary-nav,.section-view-active .rubriques-bar .primary-nav{position:static;top:auto;left:auto;transform:none;width:auto;max-width:1080px;margin:0 auto;background:#fff}
+@media(max-width:760px){
+ .rubriques-bar{margin:0 -12px 12px;padding:0;background:none}
+ body.section-view-active .rubriques-bar .primary-nav{position:static;margin:0;background:rgba(251,252,248,.98)}
+}
+@media print{.rubriques-bar{display:none}}

@@ -148,6 +148,17 @@
     window.showTab = wrapped;
   }
 
-  function start() { addCompareJumps(); hideInstallWhenStandalone(); wrapShowTab(); centerActiveTab(); }
+  /* ---------- Barre de rubriques juste sous l'en-tête, dans un bandeau collé en haut ---------- */
+  function placeNav() {
+    const nav = document.querySelector(".primary-nav");
+    const main = nav && nav.closest("main");
+    if (!nav || !main || nav.parentElement.classList.contains("rubriques-bar")) return;
+    const bar = document.createElement("div");
+    bar.className = "rubriques-bar no-print";
+    main.insertBefore(bar, main.firstElementChild);
+    bar.appendChild(nav);
+  }
+
+  function start() { placeNav(); addCompareJumps(); hideInstallWhenStandalone(); wrapShowTab(); centerActiveTab(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();
