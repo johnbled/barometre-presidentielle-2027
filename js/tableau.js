@@ -18,7 +18,7 @@
   /* ---------- Journal personnel, facultatif et local ---------- */
   const ACTIVITY_KEY = "barometre-presidentielle-2027.activity.v1";
   const ACTIVITY_CONSENT_KEY = "barometre-presidentielle-2027.activity-enabled.v1";
-  const ACTIVITY_LIMIT = 40;
+  const ACTIVITY_LIMIT = 100;
   const ACTIVITY_TITLES = {
     enabled: "Journal personnel activé",
     home: "Espace personnel consulté",
@@ -94,7 +94,7 @@
     const controls = enabled
       ? '<div class="tb-activity-actions"><button type="button" class="tb-activity-link" data-tb-activity-action="export" ' + (entries.length ? "" : "disabled") + '>Exporter le journal</button><button type="button" class="tb-activity-link" data-tb-activity-action="clear" ' + (entries.length ? "" : "disabled") + '>Effacer l’historique</button><button type="button" class="tb-activity-link is-muted" data-tb-activity-action="disable">Désactiver et effacer</button></div>'
       : '<button type="button" class="tb-activity-enable" data-tb-activity-action="enable">Activer mon journal <span aria-hidden="true">→</span></button>';
-    return '<section class="tb-activity" aria-labelledby="tbActivityTitle"><div class="tb-activity-head"><div><span class="eyebrow">MÉMOIRE DE VOTRE ESPACE</span><h3 id="tbActivityTitle">Mon activité</h3><p>Un historique privé des principales actions effectuées dans CIVIK.</p></div><span class="tb-activity-status ' + (enabled ? "is-on" : "") + '">' + status + '</span></div>' +
+    return '<section class="tb-activity" aria-labelledby="tbActivityTitle"><div class="tb-activity-head"><div><span class="eyebrow">MÉMOIRE DE VOTRE ESPACE</span><h3 id="tbActivityTitle">Mon activité</h3><p>Jusqu’aux 100 dernières actions utiles pour retrouver où tu en es.</p></div><span class="tb-activity-status ' + (enabled ? "is-on" : "") + '">' + status + '</span></div>' +
       list + controls +
       '<p class="tb-activity-privacy"><span aria-hidden="true">🔒</span> Facultatif et conservé uniquement sur cet appareil. CIVIK ne journalise pas tes réponses politiques, tes notes, tes recherches, les noms consultés ni les données de ton foyer.</p></section>';
   }
