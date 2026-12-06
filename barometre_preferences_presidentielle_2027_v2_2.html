@@ -267,6 +267,7 @@ h3{color:#254436;letter-spacing:-.02em}
 .poll-legend-item{color:#415449}
 .poll-note{font-size:11px;color:#6b7b70;background:#f4f7ef;border:1px solid #e4eadc;border-radius:13px;padding:13px;margin-top:13px}
 .poll-table-wrap{overflow-x:auto;margin-top:15px;border:1px solid #e5eae1;border-radius:14px}
+.poll-sources{margin-top:12px;font-size:13px;color:#5b6b5f}.poll-sources summary{cursor:pointer;font-weight:600;color:#435b49;padding:6px 0}.poll-sources ul{margin:6px 0 0;padding-left:18px;display:grid;gap:4px}.poll-sources a{color:inherit}
 .poll-table{border-collapse:collapse;width:100%;font-size:12px;background:#fff}
 .poll-table th,.poll-table td{padding:10px 9px;text-align:left;border-bottom:1px solid #edf0e9;vertical-align:top}
 .poll-table th{color:#435b49;background:#f4f7ef;white-space:nowrap}
@@ -940,7 +941,7 @@ h2[tabindex="-1"]:focus,h3[tabindex="-1"]:focus{outline:none}
 <div class="poll-chart-wrap"><div id="pollChart" role="img" aria-label="Graphique interactif des intentions de vote publiées"></div></div>
 <div id="pollLegend" class="poll-legend"></div>
 <div class="poll-note" id="pollNote">Un point représente un score publié dans une hypothèse donnée. Les points ne sont pas reliés : les instituts ne testent pas toujours les mêmes listes de candidats. Les intervalles à 95 % sont affichés lorsqu'ils sont disponibles. Aucune moyenne ni prévision n'est calculée. Les événements d'actualité sont repérés séparément ; leur proximité temporelle ne prouve pas qu'ils ont causé une variation des intentions de vote.</div>
-<div class="poll-table-wrap"><table class="poll-table"><thead><tr><th>Publication</th><th>Institut / commanditaire</th><th>Terrain</th><th>Hypothèse testée</th><th>Échantillon</th><th>Sources</th></tr></thead><tbody id="pollTable"></tbody></table></div>
+<details class="poll-sources"><summary>Sources des sondages</summary><p class="small">Chaque sondage renvoie à sa notice officielle déposée à la Commission des sondages (institut, dates, échantillon et hypothèses testées).</p><ul id="pollSources"></ul></details>
 <h3 style="margin-top:18px">Actualité à mettre en regard</h3>
 <p class="small">Repères chronologiques issus du fil d’actualité ; ils ne constituent pas une explication causale des résultats.</p>
 <div id="pollEvents" class="poll-event-list"></div></div><div id="pollSecondRoundView" hidden><div id="pollSecondRoundCards" class="poll-second-grid"></div><div class="poll-note poll-second-note">Les duels sont des hypothèses distinctes : ils ne constituent pas un classement général des candidats. Les résultats sont exprimés en % des suffrages exprimés. Ils ne prédisent pas le résultat de l’élection.</div></div>
@@ -1869,7 +1870,8 @@ function renderPollChart(){
  document.getElementById("pollMeta").textContent=filteredPolls.length+" sondage(s) · "+points.length+" mesure(s) affichée(s) · dernière publication : "+end.toLocaleDateString("fr-FR");
  document.getElementById("pollLegend").innerHTML=ids.map(id=>{const person=candidatesById.get(id),photo=person?.portrait_url,marker=photo?'<span class="poll-legend-photo-frame" style="border-color:'+color(id)+';background:'+color(id)+'"><img src="'+esc(photo)+'" alt="" loading="lazy" onerror="this.style.display=\'none\'"></span>':'<span class="poll-legend-swatch" style="background:'+color(id)+'"></span>';return '<span class="poll-legend-item">'+marker+esc(points.find(x=>x.result.candidate_id===id).result.candidate_name)+'</span>'}).join("");
  const sorted=filteredPolls.slice().sort((a,b)=>b.publication_date.localeCompare(a.publication_date));
- document.getElementById("pollTable").innerHTML=sorted.map(p=>'<tr><td>'+esc(p.publication_date)+'</td><td><strong>'+esc(p.institute)+'</strong><br>'+esc(p.sponsor)+'</td><td>'+esc(p.fieldwork_start)+' au '+esc(p.fieldwork_end)+'</td><td>'+esc(p.hypothesis_label)+'</td><td>'+esc(p.sample_size?.toLocaleString("fr-FR")||"—")+' personnes<br>Base utile : '+esc(p.effective_sample_size?.toLocaleString("fr-FR")||"non précisée")+'</td><td><a href="'+esc(p.notice_url||"#")+'" target="_blank" rel="noopener">Commission · n° '+esc(p.notice_number||"?")+'</a><br><a href="'+esc(p.source_url||"#")+'" target="_blank" rel="noopener">Détails</a></td></tr>').join("");
+ const notices=[...new Map(sorted.map(p=>[p.notice_number||p.id,p])).values()];
+ document.getElementById("pollSources").innerHTML=notices.map(p=>'<li><a href="'+esc(p.notice_url||p.source_url||"#")+'" target="_blank" rel="noopener">'+esc(p.institute)+(p.sponsor?' pour '+esc(p.sponsor):'')+' · '+esc(new Date(p.publication_date+"T12:00:00Z").toLocaleDateString("fr-FR",{day:"numeric",month:"short",year:"numeric"}))+' · notice n° '+esc(p.notice_number||"?")+' ↗</a></li>').join("");
  document.getElementById("pollEvents").innerHTML=news.slice(-6).reverse().map(n=>'<article class="poll-event"><div class="poll-event-date">'+esc(n.date)+'</div><div class="poll-event-title">'+esc(n.title)+'</div><a href="'+esc(n.url||"#")+'" target="_blank" rel="noopener">'+esc(n.source_title||"Source")+'</a></article>').join("")||'<p class="small">Aucun repère d’actualité dans la période sélectionnée.</p>';
 }
 const MAP_STATE={selected:null};
