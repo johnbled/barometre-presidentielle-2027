@@ -1170,7 +1170,7 @@ function showTab(t){
 }
 const DOMAIN_SHORT_NAMES={economie:"Économie",travail:"Travail",services:"Santé & école",securite:"Sécurité",ecologie:"Environnement",institutions:"Institutions",international:"Europe & monde",avenir:"Logement & numérique"};
 const IMPORTANCE_LABELS={1:"Secondaire",2:"Modérée",3:"Importante",4:"Très importante",5:"Décisive"};
-const PROGRESS_LEVELS=[[0,"Curieux·se","🌱"],[5,"Éclaireur·se","🔦"],[15,"Engagé·e","🔥"],[25,"Éclairé·e","💡"],[35,"Expert·e citoyen·ne","🎓"],[40,"Prisme complet","🏆"]];
+const PROGRESS_LEVELS=[[0,"Curieux·se","🌱"],[5,"Éclaireur·se","🔦"],[15,"Engagé·e","🔥"],[25,"Éclairé·e","💡"],[35,"Expert·e citoyen·ne","🎓"],[40,"Repères complets","🏆"]];
 const UI_PREF_KEY="barometre-presidentielle-2027.ui.v1";
 const currentQuestionByDomain={};
 let quizFocusMode=readUiPreference("focusMode",true);
@@ -1314,7 +1314,7 @@ function snapshotProgress(){return {done:answeredCount(),domains:Object.fromEntr
 function celebrateProgress(before,after){
  if(after.done<=before.done)return;
  const total=questions.length;
- if(after.done===total){showCelebration("🏆 Prisme complet ! Vos 40 réponses sont prêtes à être comparées.",true);return}
+ if(after.done===total){showCelebration("🏆 Repères complets ! Vos 40 réponses sont prêtes à être comparées.",true);return}
  const finished=domains.find(d=>{const t=domainProgress(d.id).total;return before.domains[d.id]<t&&after.domains[d.id]===t});
  if(finished){showCelebration("🎉 Thème « "+finished.name+" » complété !",true);return}
  const oldLevel=progressLevel(before.done),newLevel=progressLevel(after.done);
@@ -1352,7 +1352,7 @@ function badgeDefinitions(){
   ["✍️","Tout en nuances","Ajouter 3 nuances personnelles",notes,3],
   ["🚩","Ligne rouge","Déclarer un sujet déterminant",redlines,1],
   ["⭐","Curiosité","Enregistrer un favori",favorites,1],
-  ["🏆","Prisme complet","Renseigner les "+questions.length+" sujets",done,questions.length]
+  ["🏆","Repères complets","Renseigner les "+questions.length+" sujets",done,questions.length]
  ];
 }
 function renderBadges(){

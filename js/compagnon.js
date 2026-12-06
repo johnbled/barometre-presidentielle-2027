@@ -238,7 +238,7 @@
         <div class="panel cv-check"><div class="cp-section-head"><div><span class="eyebrow">MA CHECK-LIST</span><h3>Suis-je prêt·e à voter ?</h3><p>Coche au fur et à mesure. La liste reste sur cet appareil.</p></div><span class="cv-score">${doneCount} / ${total}</span></div>
           <div class="mini-progress cv-progress"><i style="width:${Math.round(doneCount / total * 100)}%"></i></div>
           <ul>${calendar.checklist.map(c => `<li class="${done[c.id] ? "is-done" : ""}"><label><input type="checkbox" data-cv-check="${h(c.id)}" ${done[c.id] ? "checked" : ""}><span><b>${h(c.title)}</b><small>${h(c.text)} ${sourceLink(c.source, "En savoir plus")}</small></span></label></li>`).join("")}</ul>
-          ${doneCount === total ? '<p class="cv-ready">🎉 Tout est prêt. Il ne reste plus qu\'à te faire ton propre avis : le Prisme est là pour ça.</p>' : ""}
+          ${doneCount === total ? '<p class="cv-ready">🎉 Tout est prêt. Il ne reste plus qu\'à te faire ton propre avis : Civik est là pour ça.</p>' : ""}
         </div>
         <div class="panel cv-timeline"><div class="cp-section-head"><div><span class="eyebrow">CALENDRIER</span><h3>Les dates clés</h3><p>${h(calendar.notice)}</p></div></div>
           <ol>${events.map(e => { const n = daysUntil(e.date); const state = n < 0 ? "is-past" : next && e.id === next.id ? "is-next" : ""; return `<li class="cv-ev cv-${h(e.kind)} ${state}"><span class="cv-dot" aria-hidden="true">${h(e.emoji)}</span><div><small class="cv-when">${e.precision ? h(e.precision) + " · " : ""}${h(longDate(e.date))} · <b>${h(countdownLabel(n))}</b></small><b>${h(e.title)}</b><p>${h(e.text)}</p><span class="cv-links">${e.action ? sourceLink(e.action.source, e.action.label) : ""}${sourceLink(e.source)}</span></div></li>`; }).join("")}</ol>
@@ -253,7 +253,7 @@
   let lastFocus = null;
   function onboardingHtml(step, goal) {
     const dots = `<div class="ob-dots" aria-hidden="true">${[0, 1, 2].map(i => `<i class="${i === step ? "is-on" : ""}"></i>`).join("")}</div>`;
-    if (step === 0) return `${dots}<div class="ob-art" aria-hidden="true"><img src="./assets/marque/prisme-192.png" alt="" width="96" height="91"></div><h2 id="obTitle">Salut ! Je suis le Prisme, ton compagnon CIVIK.</h2>
+    if (step === 0) return `${dots}<div class="ob-art" aria-hidden="true"><img src="./assets/marque/prisme-192.png" alt="" width="96" height="91"></div><h2 id="obTitle">Salut ! Je suis Civik, ton compagnon citoyen.</h2>
       <p>Je t'aide à comprendre les programmes, à voir où tu te situes et à suivre la campagne de 2027, à ton rythme. Ici, il n'y a pas de bonne ou de mauvaise réponse.</p>
       <div class="ob-actions"><button type="button" class="cp-primary" data-ob="1">C'est parti <span aria-hidden="true">→</span></button><button type="button" class="cp-link" data-ob="skip">Passer</button></div>`;
     if (step === 1) return `${dots}<h2 id="obTitle">Qu'est-ce qui t'amène ?</h2><p>Choisis ce qui te parle le plus. Tu pourras tout explorer ensuite.</p>
