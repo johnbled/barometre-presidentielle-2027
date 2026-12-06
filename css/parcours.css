@@ -59,3 +59,7 @@ details.personal-summary-theme>summary{list-style:none;cursor:pointer;position:r
 details.personal-summary-theme>summary::-webkit-details-marker{display:none}
 details.personal-summary-theme>summary::after{content:"▾";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:18px;color:#345a7f}
 details.personal-summary-theme[open]>summary::after{transform:translateY(-50%) rotate(180deg)}
+
+/* Scores indicatifs, présentés à part du classement principal */
+.ranking-indicative{margin-top:18px;padding-top:14px;border-top:1px dashed var(--line,#dfe6da)}
+.ranking-indicative h3{margin:0 0 4px;font-size:16px}
