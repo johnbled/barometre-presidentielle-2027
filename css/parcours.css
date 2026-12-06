@@ -1,0 +1,61 @@
+/* Fluidité du parcours (js/parcours.js et repli des résultats de « Comparer ») */
+
+/* Menu « Plus » */
+.more-sheet{position:fixed;inset:0;z-index:300;background:#0d221b66;display:flex;align-items:flex-end;justify-content:center;opacity:0;transition:opacity .18s ease}
+.more-sheet.is-open{opacity:1}
+.more-sheet[hidden]{display:none}
+.more-sheet-card{width:100%;max-width:520px;background:#fbfcf8;border-radius:22px 22px 0 0;padding:16px 14px calc(18px + env(safe-area-inset-bottom));box-shadow:0 -12px 40px #0d221b33;transform:translateY(16px);transition:transform .18s ease;max-height:85vh;overflow:auto}
+.more-sheet.is-open .more-sheet-card{transform:none}
+.more-sheet-head{display:flex;align-items:center;justify-content:space-between;margin:0 4px 8px}
+.more-sheet-head h2{font-size:17px;margin:0;color:#17352b}
+.more-sheet-close{border:0;background:#eef3ea;border-radius:50%;width:40px;height:40px;font-size:16px;color:#17352b;cursor:pointer}
+.more-sheet ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.more-sheet li button{width:100%;display:grid;grid-template-columns:40px 1fr;grid-template-rows:auto auto;column-gap:10px;align-items:center;text-align:left;border:1px solid #e1e8dc;background:#fff;border-radius:14px;padding:10px 12px;min-height:56px;cursor:pointer;color:#17352b}
+.more-sheet li button span{grid-row:1/3;font-size:20px;width:40px;height:40px;border-radius:12px;background:#edf5e6;display:flex;align-items:center;justify-content:center}
+.more-sheet li button b{font-size:14px}
+.more-sheet li button small{font-size:12px;color:#60716a}
+.more-sheet li button:focus-visible,.more-sheet-close:focus-visible{outline:3px solid #2f6b4f;outline-offset:2px}
+body.more-lock{overflow:hidden}
+@media (prefers-reduced-motion:reduce){.more-sheet,.more-sheet-card{transition:none}}
+
+/* Portrait de secours (photo indisponible) */
+.img-fallback{display:flex;align-items:center;justify-content:center;width:100%;height:100%;min-width:28px;min-height:28px;border-radius:inherit;background:#e6efdf;color:#17352b;font-weight:800;font-size:.95em;letter-spacing:.02em}
+
+/* Classement : avertissement de faible couverture */
+.ranking-thin{display:inline-block;padding:1px 7px;margin-right:4px;border-radius:99px;background:#fff1d6;color:#7a4b00;font-weight:800;font-size:11px}
+@media(max-width:700px){
+ .ranking-row>.ranking-rank,.ranking-row>.ranking-photo{grid-row:1/3}
+ .ranking-row>.ranking-score{grid-column:3;grid-row:1;margin-top:0}
+ .ranking-row>.ranking-body{grid-column:3;grid-row:2}
+ .ranking-partial .ranking-row>.ranking-photo{grid-row:1/3}
+ .ranking-partial .ranking-row>.ranking-score,.ranking-partial .ranking-row>.ranking-body{grid-column:2}
+}
+
+/* Sommaire de « Comparer » */
+.compare-jumps{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.compare-jumps a{display:inline-flex;align-items:center;gap:4px;padding:9px 13px;border-radius:99px;background:#edf5e6;color:#1b4738;font-weight:750;font-size:13px;text-decoration:none;min-height:40px}
+.compare-jumps a:hover{background:#dcebd0}
+#rankingResults,#matchResults,#compareByTopic,#compareSelectionSummary{scroll-margin-top:90px}
+@media(max-width:760px){#rankingResults,#matchResults,#compareByTopic,#compareSelectionSummary{scroll-margin-top:12px}}
+
+/* Résultats sujet par sujet et par personnalité : repliés par défaut */
+details.topic-result-card>summary,details.comparison-candidate>summary{list-style:none;cursor:pointer;position:relative;padding-right:30px}
+details.topic-result-card>summary::-webkit-details-marker,details.comparison-candidate>summary::-webkit-details-marker{display:none}
+details.topic-result-card>summary::after,details.comparison-candidate>summary::after{content:"▾";position:absolute;right:2px;top:2px;font-size:18px;color:#345a7f;transition:transform .15s}
+details.topic-result-card[open]>summary::after,details.comparison-candidate[open]>summary::after{transform:rotate(180deg)}
+details.topic-result-card:not([open])>summary{margin-bottom:0}
+details.topic-result-card[open]>summary{margin-bottom:12px}
+details.comparison-candidate:not([open])>summary{border-bottom:0;padding-bottom:0;margin-bottom:0}
+.topic-result-peek{display:block;margin-top:4px;color:#40566f;font-size:13px}
+.topic-result-npos{background:#eef4fb;color:#24547e}
+.comparison-count{display:block;margin-top:6px;color:#60716a;font-size:12px}
+
+/* Annuaire des personnalités : chargement par lots */
+.directory-more{grid-column:1/-1;text-align:center;padding:10px 0 4px}
+.directory-more button{min-height:44px}
+
+/* Synthèse personnelle : un thème à la fois */
+details.personal-summary-theme>summary{list-style:none;cursor:pointer;position:relative;padding-right:30px}
+details.personal-summary-theme>summary::-webkit-details-marker{display:none}
+details.personal-summary-theme>summary::after{content:"▾";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:18px;color:#345a7f}
+details.personal-summary-theme[open]>summary::after{transform:translateY(-50%) rotate(180deg)}

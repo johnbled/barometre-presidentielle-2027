@@ -852,7 +852,7 @@ h2[tabindex="-1"]:focus,h3[tabindex="-1"]:focus{outline:none}
 @media(max-width:700px){.classic-plot{height:360px;margin:16px 2px 52px 34px}.classic-plot .dot{width:60px}.classic-plot .dot img,.classic-plot .dot .initial{width:34px;height:34px}.classic-plot .dot span.name{font-size:9px}.map-side{grid-template-columns:1fr}.strip-track{margin:8px 18px 0}.classic-plot .axisy{left:-36px}}
 @media(prefers-reduced-motion:reduce){#maps *{transition:none!important}}
 </style>
-<link rel="stylesheet" href="./news-feed.css"><link rel="stylesheet" href="./css/implications.css"><script src="./js/implications.js" defer></script><link rel="stylesheet" href="./css/compagnon.css"><script src="./js/compagnon.js" defer></script><link rel="stylesheet" href="./css/profil.css"><script src="./js/profil.js" defer></script><link rel="stylesheet" href="./css/transfert.css"><script src="./js/vendor/qrcode.js" defer></script><script src="./js/transfert.js" defer></script></head><body><a class="skip-link" href="#main-content">Aller au contenu principal</a>
+<link rel="stylesheet" href="./news-feed.css"><link rel="stylesheet" href="./css/implications.css"><script src="./js/implications.js" defer></script><link rel="stylesheet" href="./css/compagnon.css"><script src="./js/compagnon.js" defer></script><link rel="stylesheet" href="./css/profil.css"><script src="./js/profil.js" defer></script><link rel="stylesheet" href="./css/transfert.css"><script src="./js/vendor/qrcode.js" defer></script><script src="./js/transfert.js" defer></script><link rel="stylesheet" href="./css/parcours.css"><script src="./js/parcours.js" defer></script></head><body><a class="skip-link" href="#main-content">Aller au contenu principal</a>
 <header class="site-header">
  <div class="topbar wrap">
   <a class="brand-lockup" href="./" aria-label="Ta Boussole Citoyenne, accueil">
@@ -956,7 +956,7 @@ h2[tabindex="-1"]:focus,h3[tabindex="-1"]:focus{outline:none}
 <section id="civic" class="hidden" aria-label="Comment voter"><div id="civicContent"></div></section>
 <section id="profil" class="hidden" aria-label="Mon profil"><div id="profilContent"></div></section>
 <section id="update" class="hidden"><div class="panel"><h2>Actualisation automatique des programmes</h2><p>À chaque ouverture, l’application récupère le dernier référentiel public publié dans ce dépôt. Vos réponses sont conservées par défaut dans le stockage local de votre navigateur. Elles ne sont transmises ni à nos serveurs, ni à GitHub, ni à aucun tiers. Vous pouvez désactiver cette conservation dans le questionnaire ; la copie locale est alors supprimée.</p><div id="updateStatus" class="small" aria-live="polite">Chargement du référentiel…</div><div class="actions"><button class="secondary" data-ui-action="refresh-reference">Actualiser maintenant</button></div><p class="small">Source : <a href="./data/referentiel.json" target="_blank" rel="noopener">référentiel public JSON</a>.</p></div></section>
-<footer>Baromètre citoyen — Présidentielle 2027 · Questionnaire indépendant. Les cartes dépendent des données publiques disponibles, de leur qualité et de la méthode déclarée. Un candidat sans données suffisantes n’est pas placé artificiellement.</footer><nav class="mobile-bottom-nav no-print" aria-label="Navigation principale"><button type="button" id="mobileNavHome" class="active" data-ui-tab="home"><span>⌂</span><b>Mon espace</b></button><button type="button" id="mobileNavCandidates" data-ui-tab="candidates"><span>◉</span><b>Profils</b></button><button type="button" id="mobileNavProfil" data-ui-tab="profil"><span>€</span><b>Mon foyer</b></button><button type="button" id="mobileNavQuiz" data-ui-tab="quiz"><span>☷</span><b>Questionnaire</b></button><button type="button" id="mobileNavCompare" data-ui-tab="compare"><span>⇄</span><b>Comparer</b></button><button type="button" id="mobileNavFavorites" data-ui-tab="home-favorites"><span>☆</span><b>Favoris</b></button></nav>
+<footer>Baromètre citoyen — Présidentielle 2027 · Questionnaire indépendant. Les cartes dépendent des données publiques disponibles, de leur qualité et de la méthode déclarée. Un candidat sans données suffisantes n’est pas placé artificiellement.</footer><nav class="mobile-bottom-nav no-print" aria-label="Navigation principale"><button type="button" id="mobileNavHome" class="active" data-ui-tab="home"><span>⌂</span><b>Mon espace</b></button><button type="button" id="mobileNavCandidates" data-ui-tab="candidates"><span>◉</span><b>Profils</b></button><button type="button" id="mobileNavProfil" data-ui-tab="profil"><span>€</span><b>Mon foyer</b></button><button type="button" id="mobileNavQuiz" data-ui-tab="quiz"><span>☷</span><b>Questionnaire</b></button><button type="button" id="mobileNavCompare" data-ui-tab="compare"><span>⇄</span><b>Comparer</b></button><button type="button" id="mobileNavMore" aria-haspopup="dialog" aria-expanded="false" aria-controls="moreSheet"><span>☰</span><b>Plus</b></button></nav>
 </main><div id="celebrationToast" class="celebration-toast" role="status" aria-live="polite"></div><div id="confettiLayer" class="confetti-layer" aria-hidden="true"></div>
 <script id="navigation-fallback">
 (function(){
@@ -1147,7 +1147,7 @@ function showTab(t){
  Object.entries(labels).forEach(([key,label])=>{const b=document.getElementById("tab"+label);if(b)b.classList.toggle("active",key===t)});
  const mobile={home:"mobileNavHome",candidates:"mobileNavCandidates",profil:"mobileNavProfil",quiz:"mobileNavQuiz",compare:"mobileNavCompare"};
  Object.entries(mobile).forEach(([key,id])=>{const b=document.getElementById(id);if(b)b.classList.toggle("active",key===t&&!scrollTarget)});
- const favButton=document.getElementById("mobileNavFavorites");if(favButton)favButton.classList.toggle("active",Boolean(scrollTarget));
+ const moreButton=document.getElementById("mobileNavMore");if(moreButton)moreButton.classList.toggle("active",Boolean(scrollTarget)||["news","civic","maps","update"].includes(t));
  if(t==="home")renderDashboard();
  if(t==="candidates")renderCandidates();
  if(t==="news"&&window.NewsFeed)NewsFeed.render();
@@ -1155,7 +1155,7 @@ function showTab(t){
  if(t==="maps")renderMaps();
  if(t==="update")loadRemoteReference();
  document.body.classList.add("section-view-active");
- const target=document.getElementById(scrollTarget||t);
+ const target=document.getElementById(scrollTarget||(t==="quiz"&&window.matchMedia("(max-width:760px)").matches?"quizJourney":t));
  if(target)requestAnimationFrame(()=>target.scrollIntoView({behavior:prefersReducedMotion()?"auto":"smooth",block:"start"}));
 }function domainArtwork(id){
  const art={
@@ -1257,7 +1257,7 @@ function renderQuestions(){
  const current=currentQuestionIndex();
  const isLastDomain=activeDomain===domains.length-1;
  list.classList.toggle("focus-mode",quizFocusMode);document.body.classList.toggle("quiz-focus",quizFocusMode);
- list.innerHTML=`<div class="quiz-section-head"><span class="quiz-section-art theme-${d.id}" aria-hidden="true">${domainArtwork(d.id)}</span><div><span class="eyebrow">Votre parcours · thème ${activeDomain+1} sur ${domains.length}</span><h2>${esc(d.name)}</h2><p class="small">${completed===items.length?"Thème complété : bravo !":completed+" sujet(s) sur "+items.length+" renseigné(s) dans ce thème"}</p></div><div class="section-progress" role="progressbar" aria-label="Progression du thème" aria-valuemin="0" aria-valuemax="${items.length}" aria-valuenow="${completed}"><span style="width:${items.length?completed/items.length*100:0}%"></span></div></div>`+
+ list.innerHTML=`<div class="quiz-section-head"><span class="quiz-section-art theme-${d.id}" aria-hidden="true">${domainArtwork(d.id)}</span><div><span class="eyebrow">Votre parcours · thème ${activeDomain+1} sur ${domains.length}</span><h2>${esc(d.name)}</h2><p class="small">${completed===items.length?"Thème complété : bravo !":completed+" sur "+items.length+" sujet"+(items.length>1?"s":"")+" renseigné"+(completed>1?"s":"")+" dans ce thème"}</p></div><div class="section-progress" role="progressbar" aria-label="Progression du thème" aria-valuemin="0" aria-valuemax="${items.length}" aria-valuenow="${completed}"><span style="width:${items.length?completed/items.length*100:0}%"></span></div></div>`+
  (quizFocusMode?`<nav class="question-stepper" aria-label="Sujets du thème">${items.map((q,i)=>`<button type="button" class="stepper-dot${i===current?" is-current":""}${answers[q.id]?.stance?" is-done":""}" data-step="${i}" ${i===current?'aria-current="step"':""} aria-label="Sujet ${i+1} : ${esc(q.title)}${answers[q.id]?.stance?" (répondu)":""}"><span aria-hidden="true">${answers[q.id]?.stance?"✓":i+1}</span><small>${esc(q.title)}</small></button>`).join("")}</nav>`:"");
  list.querySelectorAll("[data-step]").forEach(btn=>btn.addEventListener("click",()=>goToQuestion(Number(btn.dataset.step))));
  items.forEach((q,index)=>{
@@ -1388,11 +1388,11 @@ function renderPersonalAnswerSummary(answered){
    const answer=answers[question.id],importance=Number(answer.importance)||3;
    return '<article class="personal-answer-item"><div class="personal-answer-title"><h4>'+esc(question.title)+'</h4><span>Importance '+importance+'/5</span></div><p class="personal-answer-question">'+esc(question.question)+'</p><p class="personal-answer-choice"><strong>Votre réponse :</strong> '+esc(answerLabel(question.id,answer.stance))+'</p>'+(answer.note?'<p class="personal-answer-note"><strong>Votre nuance :</strong> '+esc(answer.note)+'</p>':"")+(answer.redline?'<span class="personal-answer-redline">Ligne rouge déclarée</span>':"")+'</article>';
   }).join("");
-  return '<section class="personal-summary-theme"><div class="personal-summary-theme-head"><div><h3>'+esc(domain.name)+'</h3><span>'+themeAnswered.length+' / '+themeQuestions.length+' sujets renseignés</span></div><div class="personal-summary-theme-counts">'+(themePriorities?'<span>'+themePriorities+' priorité(s)</span>':"")+(themeRedlines?'<span class="is-redline">'+themeRedlines+' ligne(s) rouge(s)</span>':"")+'</div></div>'+(entries?'<div class="personal-answer-list">'+entries+'</div>':'<p class="personal-summary-empty">Aucune réponse renseignée dans ce thème pour le moment.</p>')+'</section>';
+  return '<details class="personal-summary-theme"><summary class="personal-summary-theme-head"><div><h3>'+esc(domain.name)+'</h3><span>'+themeAnswered.length+' / '+themeQuestions.length+' sujets renseignés</span></div><div class="personal-summary-theme-counts">'+(themePriorities?'<span>'+themePriorities+' priorité(s)</span>':"")+(themeRedlines?'<span class="is-redline">'+themeRedlines+' ligne(s) rouge(s)</span>':"")+'</div></summary>'+(entries?'<div class="personal-answer-list">'+entries+'</div>':'<p class="personal-summary-empty">Aucune réponse renseignée dans ce thème pour le moment.</p>')+'</details>';
  }).join("");
  return '<section class="personal-answer-summary"><div class="personal-summary-top"><div><span class="eyebrow">SYNTHÈSE PERSONNELLE</span><h2>Ce que vous avez exprimé</h2><p>Cette synthèse reprend vos choix tels que vous les avez formulés. Elle ne leur attribue aucune étiquette politique et ne déduit pas d’intention de vote.</p></div><div class="personal-summary-stats"><div><strong>'+answered.length+'<small> / '+questions.length+'</small></strong><span>réponses renseignées</span></div><div><strong>'+priorities.length+'</strong><span>sujets importance 4 ou 5</span></div><div><strong>'+redlines.length+'</strong><span>lignes rouges déclarées</span></div></div></div><div class="personal-summary-priorities"><h3>Les sujets que vous avez vous-même jugés les plus importants</h3>'+priorityHtml+'</div><div class="personal-summary-themes"><div class="personal-summary-section-title"><h3>Vos réponses par thème</h3><span>'+domains.length+' thèmes · '+questions.length+' sujets</span></div>'+themeHtml+'</div><p class="personal-summary-privacy">Vos réponses sont lues directement dans cet appareil pour construire cette synthèse. Elles ne sont pas envoyées au serveur.</p></section>';
 }
-const RANKING_MIN_COMPARED=3;
+const RANKING_MIN_COMPARED=3,RANKING_SOLID_COMPARED=8;
 function answerValue(questionId,stance){const c=(tailoredChoices[questionId]||choices).find(x=>x[0]===stance);return c&&Number.isInteger(c[2])?c[2]:null}
 function positionValue(questionId,position){
  if(!position||!position.source_url)return null;
@@ -1434,7 +1434,7 @@ function renderRanking(){
   const worst=r.details.slice().sort((a,b)=>a.agreement-b.agreement||b.importance-a.importance).slice(0,3).filter(d=>d.agreement<=.5);
   const list=(arr)=>arr.map(d=>esc(d.question.title)+' ('+Math.round(d.agreement*100)+' %)').join(", ");
   const detailRows=r.details.map(d=>'<li><strong>'+esc(d.question.title)+'</strong> · accord '+Math.round(d.agreement*100)+' % · importance '+d.importance+'/5'+(d.redline?' · ligne rouge':'')+'<br><small>'+esc(d.position.stance||"")+' · <a href="'+esc(d.position.source_url)+'" target="_blank" rel="noopener">source</a></small></li>').join("");
-  return '<li class="ranking-row'+(r.redlineConflicts.length?' has-redline':'')+'">'+(i!==null?'<span class="ranking-rank">'+(i+1)+'</span>':'')+'<span class="ranking-photo">'+photo+'</span><div class="ranking-body"><div class="ranking-name"><strong>'+esc(c.name)+'</strong><small>'+[c.party,c.status_label||c.status].filter(Boolean).map(esc).join(" · ")+'</small></div><div class="ranking-bar" aria-hidden="true"><span style="width:'+r.score+'%"></span></div><div class="ranking-meta">'+r.compared+' sujet(s) comparé(s) sur '+comparable.length+' · couverture '+coverage+' %'+(r.redlineConflicts.length?' · <b>désaccord sur '+r.redlineConflicts.length+' ligne(s) rouge(s) : '+r.redlineConflicts.map(d=>esc(d.question.title)).join(", ")+'</b>':'')+'</div>'+(best.length?'<div class="ranking-meta">Points d’accord : '+list(best)+'</div>':'')+(worst.length?'<div class="ranking-meta">Points de désaccord : '+list(worst)+'</div>':'')+'<details><summary>Détail par sujet</summary><ul>'+detailRows+'</ul></details></div><span class="ranking-score"><strong>'+r.score+' %</strong><small>d’accord</small></span></li>';
+  return '<li class="ranking-row'+(r.redlineConflicts.length?' has-redline':'')+'">'+(i!==null?'<span class="ranking-rank">'+(i+1)+'</span>':'')+'<span class="ranking-photo">'+photo+'</span><div class="ranking-body"><div class="ranking-name"><strong>'+esc(c.name)+'</strong><small>'+[c.party,c.status_label||c.status].filter(Boolean).map(esc).join(" · ")+'</small></div><div class="ranking-bar" aria-hidden="true"><span style="width:'+r.score+'%"></span></div><div class="ranking-meta">'+(r.compared<RANKING_SOLID_COMPARED?'<span class="ranking-thin" title="Score calculé sur peu de sujets : il peut beaucoup changer quand de nouvelles positions sourcées seront ajoutées.">Base fragile</span> ':'')+r.compared+' sujet'+(r.compared>1?'s':'')+' comparé'+(r.compared>1?'s':'')+' sur '+comparable.length+' · couverture '+coverage+' %'+(r.redlineConflicts.length?' · <b>désaccord sur '+r.redlineConflicts.length+' ligne(s) rouge(s) : '+r.redlineConflicts.map(d=>esc(d.question.title)).join(", ")+'</b>':'')+'</div>'+(best.length?'<div class="ranking-meta">Points d’accord : '+list(best)+'</div>':'')+(worst.length?'<div class="ranking-meta">Points de désaccord : '+list(worst)+'</div>':'')+'<details><summary>Détail par sujet</summary><ul>'+detailRows+'</ul></details></div><span class="ranking-score"><strong>'+r.score+' %</strong><small>d’accord</small></span></li>';
  };
  let body='';
  if(ranked.length)body+='<ol class="ranking-list">'+ranked.map(row).join("")+'</ol>';
@@ -1472,9 +1472,9 @@ function renderTopicComparison(){
    const meta=[candidate.party,candidate.status_label||candidate.status].filter(Boolean).map(esc).join(" · ");
    return '<div class="topic-result-position"><div><strong>'+esc(candidate.name)+'</strong><small>'+meta+'</small></div><p>'+esc(position.stance)+'</p><small>'+esc(position.source_title||"Source")+(position.source_date?" · "+esc(position.source_date):"")+' · <a href="'+esc(position.source_url)+'" target="_blank" rel="noopener">Voir la source</a></small></div>';
   }).join("")+'</div>':'<p class="topic-result-missing">Aucune position suffisamment documentée et sourcée n’est encore intégrée pour ce sujet. Cela ne signifie pas que les personnalités n’ont pas de position : l’information n’est simplement pas disponible dans le référentiel consulté.</p>';
-  return '<article class="topic-result-card"><div class="topic-result-heading"><div><span class="topic-result-domain">'+esc(question.domain)+'</span><h3>'+esc(question.title)+'</h3></div><div class="topic-result-tags"><span>Importance '+importance+'/5</span>'+redline+'</div></div><div class="topic-result-yours"><strong>Votre réponse</strong><p>'+esc(answerLabel(question.id,answer.stance))+'</p>'+(answer.note?'<small>Votre nuance : '+esc(answer.note)+'</small>':"")+'</div><div class="implication-slot" data-implication="'+esc(question.id)+'"></div><div class="topic-result-public"><strong>Positions publiques documentées</strong><span class="topic-result-count">'+positions.length+' profil(s) avec source</span>'+positionHtml+'</div></article>';
+  return '<details class="topic-result-card"><summary class="topic-result-heading"><div><span class="topic-result-domain">'+esc(question.domain)+'</span><h3>'+esc(question.title)+'</h3><small class="topic-result-peek">Votre réponse : '+esc(answerLabel(question.id,answer.stance))+'</small></div><div class="topic-result-tags"><span>Importance '+importance+'/5</span>'+redline+'<span class="topic-result-npos">'+positions.length+' position'+(positions.length>1?'s':'')+' sourcée'+(positions.length>1?'s':'')+'</span></div></summary><div class="topic-result-yours"><strong>Votre réponse</strong><p>'+esc(answerLabel(question.id,answer.stance))+'</p>'+(answer.note?'<small>Votre nuance : '+esc(answer.note)+'</small>':"")+'</div><div class="implication-slot" data-implication="'+esc(question.id)+'"></div><div class="topic-result-public"><strong>Positions publiques documentées</strong><span class="topic-result-count">'+positions.length+' profil(s) avec source</span>'+positionHtml+'</div></details>';
  }).join("");
- root.innerHTML=personalSummary+header+'<div class="topic-result-intro">La suite confronte chaque réponse aux positions publiques disponibles, thème par thème. Les informations manquantes sont explicitement signalées. Le classement d’accord figure en haut de cette page.</div><div class="topic-result-list">'+cards+'</div>';
+ root.innerHTML=personalSummary+header+'<div class="topic-result-intro" id="compareByTopic">La suite confronte chaque réponse aux positions publiques disponibles, thème par thème. Touchez un sujet pour voir les positions et leurs sources. Les informations manquantes sont explicitement signalées.</div><div class="topic-result-list">'+cards+'</div>';
 }
 function renderComparison(){
  const root=document.getElementById("comparisonResults");if(!root)return;
@@ -1505,7 +1505,8 @@ function renderComparison(){
  comparisonList.forEach(candidate=>{
   const initials=esc((candidate.name||"?").split(" ").map(part=>part[0]).slice(0,2).join("").toUpperCase());
   const photo=candidate.portrait_url?'<div class="comparison-avatar"><img loading="lazy" src="'+esc(candidate.portrait_url)+'" alt="Portrait de '+esc(candidate.name)+'"></div>':'<div class="comparison-avatar comparison-avatar-placeholder">'+initials+'</div>';
-  out+='<article class="candidate comparison-candidate"><div class="comparison-candidate-head">'+photo+'<div><h3>'+esc(candidate.name)+'</h3><span class="badge">'+esc(candidate.status||"statut non précisé")+'</span> '+(candidate.party?'<span class="badge">'+esc(candidate.party)+'</span>':"")+'</div></div>';
+  const documentedCount=questions.filter(question=>answers[question.id]?.stance&&(candidate.positions||[]).some(position=>position.topic_id===question.id&&position.stance&&position.source_url)).length;
+  out+='<details class="candidate comparison-candidate"><summary class="comparison-candidate-head">'+photo+'<div><h3>'+esc(candidate.name)+'</h3><span class="badge">'+esc(candidate.status||"statut non précisé")+'</span> '+(candidate.party?'<span class="badge">'+esc(candidate.party)+'</span>':"")+'<small class="comparison-count">'+documentedCount+' de vos sujets avec une position sourcée</small></div></summary>';
   const positionMap=new Map((candidate.positions||[]).map(position=>[position.topic_id,position]));
   questions.filter(question=>answers[question.id]?.stance).forEach(question=>{
    const position=positionMap.get(question.id),answer=answers[question.id];
@@ -1518,7 +1519,7 @@ function renderComparison(){
    if(answer.note)out+='<p class="small">Votre nuance : '+esc(answer.note)+'</p>';
    out+='</div>';
   });
-  out+='</article>';
+  out+='</details>';
  });
  root.innerHTML=out||'<div class="panel">Aucune réponse renseignée.</div>';
 }
@@ -1711,6 +1712,7 @@ function candidateSearchScore(c,q){
  if(tokens.every(t=>hit(words,t)))return 2;
  return 0;
 }
+let candidateVisibleCount=0;
 function renderCandidates(){
  const grid=document.getElementById("candidatesGrid");if(!grid)return;
  const all=reference?.candidates||[],news=reference?.news||[];
@@ -1755,7 +1757,11 @@ function renderCandidates(){
   }).join("");
   return rows?"<details class='person-details programme-history'><summary>Évolution des programmes et publications ("+rows.length+")</summary><div class='person-detail-content'><ol>"+rows+"</ol></div></details>":"";
  };
- grid.innerHTML=filtered.map(c=>{
+ const pageSize=window.matchMedia("(max-width:760px)").matches?8:24;
+ const searching=Boolean(q)||wanted!=="all";
+ if(!searching&&!(candidateVisibleCount>0))candidateVisibleCount=pageSize;
+ const shown=searching?filtered:filtered.slice(0,candidateVisibleCount);
+ grid.innerHTML=shown.map(c=>{
   const prog=c.programme||{},ideas=c.key_ideas||prog.key_ideas||[],positions=c.positions||[];
   const candNews=news.filter(n=>(n.candidate_ids||[]).includes(c.id)).slice(0,4);
   const initials=esc(c.name.split(" ").map(x=>x[0]).slice(0,2).join("").toUpperCase());
@@ -1770,6 +1776,8 @@ function renderCandidates(){
   const credit=c.portrait_source_url?'<p class="small">Photo : <a href="'+esc(c.portrait_source_url)+'" target="_blank" rel="noopener">provenance</a></p>':"";
   return '<article class="person-card"><div class="person-card-actions">'+collectionButton("favorite","candidate",c.id)+collectionButton("compare","candidate",c.id)+'</div><div class="person-head">'+photo+'<div><div class="person-name">'+esc(c.name)+'</div><div class="person-party">'+esc(c.party||"Affiliation non renseignée")+'</div><div>'+tags+'</div></div></div><p class="person-short">'+esc(c.status_detail||c.campaign_summary||"Statut suivi dans le référentiel public.")+'</p>'+bioHtml(c.presentation)+program+programmeHistoryHtml(c.programme_history)+'<details class="person-details"><summary>Idées, positions sourcées et actualité</summary><div class="person-detail-content"><strong>Idées et propositions identifiées</strong>'+ideasHtml(ideas)+'<strong>Positions documentées</strong>'+(positions.length?'<ul>'+positions.slice(0,8).map(posHtml).join("")+'</ul>':'<p class="small">Aucune position détaillée n’est encore renseignée dans le comparateur.</p>')+'<strong>Actualité récente</strong>'+nhtml+src+credit+(c.profile_url?'<p><a href="'+esc(c.profile_url)+'" target="_blank" rel="noopener">Consulter la fiche de suivi</a></p>':"")+'</div></details></article>';
  }).join("")||'<div class="panel">Aucun profil ne correspond à cette recherche.</div>';
+ if(shown.length<filtered.length)grid.insertAdjacentHTML("beforeend",'<div class="directory-more"><p class="small">'+shown.length+' profils affichés sur '+filtered.length+'. Les autres restent accessibles avec la recherche.</p><button type="button" class="secondary" id="candidateMoreBtn">Afficher '+Math.min(pageSize,filtered.length-shown.length)+' profils de plus</button></div>');
+ const moreBtn=document.getElementById("candidateMoreBtn");if(moreBtn)moreBtn.addEventListener("click",()=>{const before=shown.length;candidateVisibleCount+=pageSize;renderCandidates();const next=grid.querySelectorAll(".person-card")[before];if(next){const name=next.querySelector(".person-name");next.scrollIntoView({behavior:prefersReducedMotion()?"auto":"smooth",block:"start"});if(name){name.setAttribute("tabindex","-1");name.focus({preventScroll:true})}}});
  if(window.NewsFeed)NewsFeed.renderPreview("recentNews",3);
 }
 function renderFirstRoundSnapshot(){
