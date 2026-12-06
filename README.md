@@ -6,7 +6,7 @@ Application web statique indépendante pour explorer les enjeux de la président
 
 ## Marque
 
-Les éléments de marque sont dans `assets/marque/` : logo texte vectoriel en minuscules arrondies, points des « i » en prismes, dessiné à partir de la police libre Nunito (`civik.svg`, `civik-blanc.svg` pour les fonds foncés), mascotte Civik détourée (`prisme.png`, `prisme-192.png`) et icônes d'application (`icon-192/512.png`, versions `maskable` pour Android, `apple-touch-icon.png` pour iPhone, `favicon-32.png`). Ils sont tirés de la planche de marque CIVIK. Après un changement d'icône, augmenter le `?v=` des liens dans le HTML et le manifeste et la version du cache dans `service-worker.js`.
+Les éléments de marque sont dans `assets/marque/` : logo texte « Civik » vectoriel, points des « i » vert CIVIK, dessiné à partir de la police libre Plus Jakarta Sans (`civik.svg`, `civik-blanc.svg` pour les fonds foncés), mascotte Civik détourée (`prisme.png`, `prisme-192.png`) et icônes d'application (`icon-192/512.png`, versions `maskable` pour Android, `apple-touch-icon.png` pour iPhone, `favicon-32.png`). Ils sont tirés de la planche de marque CIVIK. Après un changement d'icône, augmenter le `?v=` des liens dans le HTML et le manifeste et la version du cache dans `service-worker.js`.
 
 ## Publication
 
