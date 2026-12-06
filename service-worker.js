@@ -1,4 +1,4 @@
-const CACHE_NAME = "barometre-presidentielle-2027-v15";
+const CACHE_NAME = "barometre-presidentielle-2027-v16";
 const IMAGE_CACHE = "barometre-presidentielle-2027-images-v1";
 const APP_SHELL = [
   "./index.html",
@@ -14,7 +14,10 @@ const APP_SHELL = [
   "./data/calendrier.json",
   "./js/profil.js",
   "./css/profil.css",
-  "./data/foyer.json"
+  "./data/foyer.json",
+  "./js/transfert.js",
+  "./css/transfert.css",
+  "./js/vendor/qrcode.js"
 ];
 
 self.addEventListener("install", (event) => {

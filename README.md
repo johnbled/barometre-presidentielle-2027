@@ -15,6 +15,10 @@ L'application charge automatiquement `data/referentiel.json` à son ouverture. L
 
 Les réponses du questionnaire sont conservées par défaut dans le stockage local du navigateur (désactivable dans le questionnaire, ce qui efface la copie locale). Elles ne sont jamais transmises à un serveur ni publiées dans le référentiel.
 
+## Transfert entre appareils (PC et mobile)
+
+Dans « Mon espace », la carte « Mes données sur un autre appareil » copie les données locales (réponses, profil foyer s'il est gardé, favoris, parcours du compagnon) d'un appareil à l'autre, sans compte ni serveur. Les données sont compressées puis placées après le `#` d'un lien (`…html#transfert=…`), partie de l'adresse que le navigateur n'envoie jamais au serveur ; ce lien est affiché en QR code (`js/vendor/qrcode.js`, qrcode-generator, licence MIT). L'appareil qui reçoit affiche un résumé, demande confirmation, remplace ses données et garde une copie de l'état précédent pour pouvoir annuler. C'est une copie ponctuelle : il n'y a pas de synchronisation automatique. Code : `js/transfert.js`, `css/transfert.css`.
+
 ## Actualisation
 
 Publier un nouveau `data/referentiel.json` met automatiquement à jour les comparaisons à l'ouverture du site. Une veille quotidienne peut préparer le référentiel ; sa publication doit être assurée par un processus authentifié disposant des droits d'écriture sur ce dépôt. Aucun jeton GitHub ni donnée privée n'est stocké dans le site.

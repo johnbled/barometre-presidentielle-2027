@@ -1,0 +1,51 @@
+/* Transfert entre appareils (QR code, sans serveur) */
+.tr-card{display:flex;align-items:center;gap:18px;margin:14px 0;border-radius:22px;background:linear-gradient(120deg,#eef3fa,#fff 60%);border:1px solid #d9e1ec}
+.tr-card-ico{flex:0 0 auto;width:56px;height:56px;border-radius:18px;background:#172b4d;display:grid;place-items:center;font-size:28px}
+.tr-card-copy{flex:1;min-width:0}
+.tr-card-copy h2{margin:0 0 4px;font-size:20px;color:#172b4d}
+.tr-card-copy p{margin:0;color:#607086;font-size:14px;line-height:1.5}
+.tr-card-actions{display:flex;flex-direction:column;gap:8px;flex:0 0 auto}
+.tr-card button,.tr-box .tr-actions button{font:inherit;font-weight:800;font-size:14px;border-radius:999px;padding:11px 18px;min-height:44px;cursor:pointer}
+.tr-card .primary,.tr-box .primary{background:#172b4d;color:#fff;border:1px solid #172b4d}
+.tr-card .secondary,.tr-box .secondary{background:#fff;color:#172b4d;border:1px solid #d9e1ec}
+.tr-card button:focus-visible,.tr-box button:focus-visible,.tr-box textarea:focus-visible,.tr-flash button:focus-visible{outline:3px solid #f2c66d;outline-offset:2px}
+
+.tr-dialog{border:0;padding:0;border-radius:24px;max-width:min(700px,calc(100vw - 24px));width:100%;max-height:calc(100dvh - 24px);box-shadow:0 30px 80px rgba(16,43,76,.35);color:#1d2939}
+.tr-dialog::backdrop{background:rgba(16,30,55,.55)}
+.tr-box{position:relative;padding:26px 26px 22px}
+.tr-box h2{margin:2px 0 12px;font-size:23px;color:#172b4d;letter-spacing:-.01em;padding-right:36px}
+.tr-box p{line-height:1.5}
+.tr-eyebrow{display:block;color:#2456a6;font-size:10.5px;font-weight:900;letter-spacing:.14em}
+.tr-box .tr-close{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;border:0;background:#eef3fa;color:#172b4d;font-size:16px;cursor:pointer}
+.tr-send{display:grid;grid-template-columns:300px 1fr;gap:20px;align-items:center}
+.tr-qr{background:#fff;border:1px solid #d9e1ec;border-radius:18px;padding:10px;aspect-ratio:1;display:grid;place-items:center}
+.tr-qr svg{width:100%;height:auto;display:block}
+.tr-steps p{margin:0 0 10px}
+.tr-small{font-size:13px;color:#607086}
+.tr-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.tr-status{min-height:1.4em;margin:8px 0 0!important;font-size:13px;font-weight:700;color:#16745b}
+.tr-h3{margin:18px 0 6px;font-size:15px;color:#172b4d}
+.tr-list{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-direction:column;gap:6px}
+.tr-list li{display:flex;gap:10px;align-items:center;background:#f6f8fb;border-radius:12px;padding:9px 12px;font-size:14px}
+.tr-empty{color:#607086}
+.tr-note{font-size:13px;color:#4a5568;background:#fff8e6;border-radius:12px;padding:10px 12px;margin:8px 0}
+.tr-warn{font-size:14px;background:#fff1ec;border-radius:12px;padding:10px 12px}
+.tr-privacy{font-size:12.5px;color:#607086;border-top:1px solid #e3e8ef;padding-top:12px;margin:14px 0 0}
+.tr-paste textarea{width:100%;box-sizing:border-box;margin:4px 0 8px;font:14px/1.4 ui-monospace,Menlo,monospace;border:1px solid #d9e1ec;border-radius:12px;padding:10px;resize:vertical}
+
+.tr-flash{position:fixed;left:50%;bottom:calc(88px + env(safe-area-inset-bottom));transform:translate(-50%,20px);opacity:0;transition:.25s;z-index:1000;display:flex;align-items:center;gap:10px;background:#172b4d;color:#fff;border-radius:16px;padding:10px 12px 10px 16px;box-shadow:0 14px 40px rgba(16,43,76,.35);width:max-content;max-width:min(520px,calc(100vw - 24px));font-size:14px}
+.tr-flash span{flex:1;min-width:0}
+.tr-flash.is-on{transform:translate(-50%,0);opacity:1}
+.tr-flash button{border:0;border-radius:999px;background:#fff;color:#172b4d;font:inherit;font-weight:800;padding:7px 12px;cursor:pointer;min-height:36px}
+.tr-flash button[data-tr-dismiss]{background:transparent;color:#fff}
+
+@media(max-width:700px){
+  .tr-card{flex-direction:column;align-items:stretch;text-align:left}
+  .tr-card-ico{display:none}
+  .tr-card-actions{flex-direction:row}
+  .tr-card-actions button{flex:1}
+  .tr-box{padding:22px 18px 18px}
+  .tr-send{grid-template-columns:1fr}
+  .tr-qr{max-width:260px;margin:0 auto;width:100%}
+}
+@media print{.tr-card,.tr-flash,.tr-dialog{display:none!important}}
