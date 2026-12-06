@@ -250,22 +250,47 @@
         <p class="small">Mis à jour le ${h(longDate(calendar.updated_at))}. Une erreur ? <a href="https://github.com/johnbled/barometre-presidentielle-2027/issues" target="_blank" rel="noopener">Signale-la</a>.</p></div>`;
   }
 
-  /* ---------- Accueil guidé ---------- */
+  /* ---------- Accueil guidé : 4 cartes à faire glisser ---------- */
   let lastFocus = null;
-  function onboardingHtml(step, goal) {
-    const dots = `<div class="ob-dots" aria-hidden="true">${[0, 1, 2].map(i => `<i class="${i === step ? "is-on" : ""}"></i>`).join("")}</div>`;
-    if (step === 0) return `${dots}<div class="ob-art" aria-hidden="true"><img src="./assets/marque/prisme-192.png" alt="" width="96" height="91"></div><h2 id="obTitle">Salut ! Je suis Civik, ton compagnon citoyen.</h2>
-      <p>Je t'aide à comprendre les programmes, à voir où tu te situes et à suivre la campagne de 2027, à ton rythme. Ici, il n'y a pas de bonne ou de mauvaise réponse.</p>
-      <div class="ob-actions"><button type="button" class="cp-primary" data-ob="1">C'est parti <span aria-hidden="true">→</span></button><button type="button" class="cp-link" data-ob="skip">Passer</button></div>`;
-    if (step === 1) return `${dots}<h2 id="obTitle">Qu'est-ce qui t'amène ?</h2><p>Choisis ce qui te parle le plus. Tu pourras tout explorer ensuite.</p>
-      <div class="ob-goals">${Object.entries(GOALS).map(([k, g]) => `<button type="button" class="ob-goal${goal === k ? " is-on" : ""}" data-ob-goal="${k}"><span aria-hidden="true">${g.icon}</span><b>${h(g.label)}</b><small>${h(g.text)}</small></button>`).join("")}</div>
-      <div class="ob-actions"><button type="button" class="cp-link" data-ob="0">← Retour</button><button type="button" class="cp-link" data-ob="skip">Passer</button></div>`;
-    const g = GOALS[goal] || GOALS.situer;
-    return `${dots}<h2 id="obTitle">Trois promesses avant de commencer</h2>
-      <ul class="ob-promises"><li><span aria-hidden="true">⚖️</span><div><b>Neutre</b><small>Aucune consigne de vote. Je montre des proximités, jamais un choix à faire.</small></div></li>
-      <li><span aria-hidden="true">🔒</span><div><b>Privé</b><small>Pas de compte. Tes réponses restent sur cet appareil et ne sont envoyées nulle part.</small></div></li>
-      <li><span aria-hidden="true">📚</span><div><b>Sourcé</b><small>Chaque position, chiffre ou date renvoie à sa source.</small></div></li></ul>
-      <div class="ob-actions"><button type="button" class="cp-primary" data-ob="go">${g.icon} ${h(g.label)} <span aria-hidden="true">→</span></button><button type="button" class="cp-link" data-ob="2b">← Changer d'objectif</button></div>`;
+  let obIndex = 0;
+  const OB_COUNT = 4;
+  const obPlace = (icon, name, text, tab) => `<li><button type="button" class="ob-place" data-ob-tab="${tab}"><span class="ob-ico" aria-hidden="true">${icon}</span><span><b>${name}</b><small>${text}</small></span></button></li>`;
+  function onboardingSlides(goal) {
+    return [
+      `<div class="ob-art" aria-hidden="true"><img src="./assets/marque/prisme-192.png" alt="" width="96" height="91"></div>
+        <span class="ob-kicker">1 · Bienvenue</span>
+        <h2 id="obTitle0">Salut ! Je suis Civik, ton compagnon pour la présidentielle 2027.</h2>
+        <p>Ici, tu compares <b>tes idées</b> aux positions publiques des personnalités, sujet par sujet, à ton rythme. Pas de bonne ou de mauvaise réponse.</p>
+        <ul class="ob-chips"><li><span aria-hidden="true">⚖️</span><b>Neutre</b><small>aucune consigne de vote</small></li><li><span aria-hidden="true">🔒</span><b>Privé</b><small>pas de compte, rien n'est envoyé</small></li><li><span aria-hidden="true">📚</span><b>Sourcé</b><small>chaque info a sa source</small></li></ul>`,
+      `<span class="ob-kicker">2 · Toi d'abord</span>
+        <h2 id="obTitle1">Deux choses à remplir, quand tu veux</h2>
+        <ol class="ob-fill">
+          <li><span class="ob-ico" aria-hidden="true">☷</span><div><b>Le questionnaire</b><small>Ton avis sur 40 sujets concrets, en 8 thèmes. Tu peux t'arrêter à tout moment.</small><em>→ Tes proximités et ta place sur la carte.</em></div></li>
+          <li><span class="ob-ico" aria-hidden="true">€</span><div><b>Mon profil</b><small>Ton foyer en 2 minutes : situation, enfants, revenus.</small><em>→ Ce que chaque programme changerait pour toi.</em></div></li>
+        </ol>
+        <p class="ob-note">🔒 Tout reste sur ton appareil. Tu retrouves l'ensemble dans <b>Mon espace</b>, ton tableau de bord.</p>`,
+      `<span class="ob-kicker">3 · Où trouver quoi</span>
+        <h2 id="obTitle2">Ce que tu trouveras, et où</h2>
+        <ul class="ob-places">
+          ${obPlace("⌂", "Mon espace", "Ton tableau de bord : tout ce que tu as rempli.", "home")}
+          ${obPlace("◉", "Personnalités", "Les fiches et positions sourcées de chacun.", "candidates")}
+          ${obPlace("⇄", "Comparer et Cartes", "Qui est proche de tes réponses, et où tu te situes.", "compare")}
+          ${obPlace("✦", "Actualité", "Ce qui bouge dans la campagne, résumé et sourcé.", "news")}
+          ${obPlace("🗳️", "Voter", "Dates clés, inscription, procuration.", "civic")}
+        </ul>
+        <p class="ob-note ob-mobile-only">📱 Sur téléphone : la barre en bas, et <b>☰ Plus</b> pour Actualité, Voter et Cartes.</p>`,
+      `<span class="ob-kicker">4 · C'est parti</span>
+        <h2 id="obTitle3">Par où veux-tu commencer ?</h2>
+        <p>Choisis une porte d'entrée. Tu pourras tout explorer ensuite.</p>
+        <div class="ob-goals">${Object.entries(GOALS).map(([k, g]) => `<button type="button" class="ob-goal${goal === k ? " is-on" : ""}" data-ob-goal="${k}"><span aria-hidden="true">${g.icon}</span><b>${h(g.label)}</b><small>${h(g.text)}</small></button>`).join("")}</div>
+        <p class="ob-note">Tu pourras revoir cette présentation depuis <b>Mon espace</b>.</p>`
+    ];
+  }
+  function onboardingHtml(goal) {
+    const slides = onboardingSlides(goal);
+    return `<div class="ob-top"><div class="ob-dots" role="tablist" aria-label="Cartes de présentation">${slides.map((_, i) => `<button type="button" role="tab" data-ob-dot="${i}" aria-label="Carte ${i + 1} sur ${OB_COUNT}"><i></i></button>`).join("")}</div><button type="button" class="cp-link ob-skip" data-ob="skip">Passer</button></div>
+      <div class="ob-track" tabindex="-1">${slides.map((s, i) => `<section class="ob-slide" role="group" aria-roledescription="carte" aria-label="${i + 1} sur ${OB_COUNT}" data-ob-slide="${i}">${s}</section>`).join("")}</div>
+      <div class="ob-actions"><button type="button" class="cp-link ob-prev" data-ob="prev">← Retour</button><span class="ob-swipe" aria-hidden="true">Fais glisser →</span><button type="button" class="cp-primary ob-next" data-ob="next">Suivant <span aria-hidden="true">→</span></button></div>`;
   }
   function openOnboarding() {
     let dlg = document.getElementById("companionOnboarding");
@@ -273,13 +298,14 @@
       dlg = document.createElement("div");
       dlg.id = "companionOnboarding";
       dlg.className = "ob-backdrop";
-      dlg.innerHTML = '<div class="ob-card" role="dialog" aria-modal="true" aria-labelledby="obTitle"></div>';
+      dlg.innerHTML = '<div class="ob-card" role="dialog" aria-modal="true" aria-labelledby="obTitle0"></div>';
       document.body.appendChild(dlg);
       dlg.addEventListener("click", onOnboardingClick);
       dlg.addEventListener("keydown", e => {
-        if (e.key === "Escape") closeOnboarding();
+        if (e.key === "Escape") { closeOnboarding(); return; }
+        if ((e.key === "ArrowRight" || e.key === "ArrowLeft") && !e.target.closest(".ob-goals")) { e.preventDefault(); goTo(obIndex + (e.key === "ArrowRight" ? 1 : -1)); return; }
         if (e.key === "Tab") {
-          const f = [...dlg.querySelectorAll("button")];
+          const f = [...dlg.querySelectorAll("button")].filter(b => !b.closest("[inert]") && b.offsetParent !== null);
           if (!f.length) return;
           if (e.shiftKey && document.activeElement === f[0]) { e.preventDefault(); f[f.length - 1].focus(); }
           else if (!e.shiftKey && document.activeElement === f[f.length - 1]) { e.preventDefault(); f[0].focus(); }
@@ -287,17 +313,44 @@
       });
     }
     lastFocus = document.activeElement;
-    showStep(0);
+    const card = dlg.querySelector(".ob-card");
+    card.innerHTML = onboardingHtml(read(K.onboarding, {}).goal);
+    const track = card.querySelector(".ob-track");
+    let t = null;
+    track.addEventListener("scroll", () => {
+      clearTimeout(t);
+      t = setTimeout(() => { const i = Math.round(track.scrollLeft / Math.max(1, track.clientWidth)); if (i !== obIndex) setIndex(i, false); }, 90);
+    }, { passive: true });
     dlg.classList.add("is-open");
     document.body.classList.add("ob-lock");
+    obIndex = 0;
+    track.scrollLeft = 0;
+    setIndex(0, true);
   }
-  function showStep(step) {
-    const dlg = document.getElementById("companionOnboarding");
-    const card = dlg.querySelector(".ob-card");
-    card.innerHTML = onboardingHtml(step, read(K.onboarding, {}).goal);
-    card.dataset.step = step;
-    const first = card.querySelector(".cp-primary, .ob-goal");
-    if (first) first.focus();
+  function setIndex(i, focus) {
+    const card = document.querySelector("#companionOnboarding .ob-card");
+    if (!card) return;
+    obIndex = Math.max(0, Math.min(OB_COUNT - 1, i));
+    card.dataset.step = obIndex;
+    card.setAttribute("aria-labelledby", "obTitle" + obIndex);
+    card.querySelectorAll("[data-ob-slide]").forEach((s, k) => { const on = k === obIndex; s.toggleAttribute("inert", !on); s.setAttribute("aria-hidden", on ? "false" : "true"); s.scrollTop = 0; });
+    card.querySelectorAll("[data-ob-dot]").forEach((d, k) => { d.classList.toggle("is-on", k === obIndex); d.setAttribute("aria-selected", k === obIndex ? "true" : "false"); });
+    const prev = card.querySelector(".ob-prev"), next = card.querySelector(".ob-next");
+    prev.style.visibility = obIndex === 0 ? "hidden" : "visible";
+    next.style.display = obIndex === OB_COUNT - 1 ? "none" : "";
+    card.querySelector(".ob-swipe").style.visibility = obIndex === 0 ? "visible" : "hidden";
+    const a = document.activeElement;
+    if (!focus && (!a || !card.contains(a) || a.hidden || a.closest("[inert]"))) focus = true;
+    if (focus) { const f = obIndex === OB_COUNT - 1 ? card.querySelector(".ob-goal.is-on, .ob-goal") : next; if (f) f.focus({ preventScroll: true }); }
+  }
+  function goTo(i) {
+    const card = document.querySelector("#companionOnboarding .ob-card");
+    if (!card) return;
+    const target = Math.max(0, Math.min(OB_COUNT - 1, i));
+    const track = card.querySelector(".ob-track");
+    const smooth = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    track.scrollTo({ left: target * track.clientWidth, behavior: smooth ? "smooth" : "auto" });
+    setIndex(target, true);
   }
   function closeOnboarding(action) {
     const s = read(K.onboarding, {});
@@ -312,14 +365,17 @@
   function onOnboardingClick(e) {
     if (e.target.id === "companionOnboarding") { closeOnboarding(); return; }
     const g = e.target.closest("[data-ob-goal]");
-    if (g) { const s = read(K.onboarding, {}); s.goal = g.dataset.obGoal; write(K.onboarding, s); showStep(2); return; }
+    if (g) { const s = read(K.onboarding, {}); s.goal = g.dataset.obGoal; write(K.onboarding, s); closeOnboarding(nextStep().action); return; }
+    const p = e.target.closest("[data-ob-tab]");
+    if (p) { closeOnboarding("tab:" + p.dataset.obTab); return; }
+    const d = e.target.closest("[data-ob-dot]");
+    if (d) { goTo(Number(d.dataset.obDot)); return; }
     const b = e.target.closest("[data-ob]");
     if (!b) return;
     const v = b.dataset.ob;
     if (v === "skip") closeOnboarding();
-    else if (v === "go") closeOnboarding(nextStep().action);
-    else if (v === "2b") showStep(1);
-    else showStep(Number(v));
+    else if (v === "next") goTo(obIndex + 1);
+    else if (v === "prev") goTo(obIndex - 1);
   }
 
   /* ---------- Actions ---------- */
