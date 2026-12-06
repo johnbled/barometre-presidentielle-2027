@@ -42,6 +42,10 @@
     daily: "Question du jour traitée",
     export: "Données personnelles exportées",
     import: "Données personnelles importées",
+    answersCleared: "Réponses du questionnaire effacées",
+    favoritesCleared: "Favoris effacés",
+    comparisonCleared: "Sélection de comparaison effacée",
+    profileReset: "Simulation personnelle réinitialisée",
     print: "Espace personnel imprimé ou enregistré"
   };
   const ACTIVITY_ALLOWED_TITLES = new Set(Object.values(ACTIVITY_TITLES));
@@ -151,12 +155,22 @@
         if (collection.dataset.collectionAction === "compare") recordActivity("comparison");
         return;
       }
+      const localAction = target.closest("[data-local-action]");
+      if (localAction) {
+        if (localAction.dataset.localAction === "clear-favorites") recordActivity("favoritesCleared");
+        if (localAction.dataset.localAction === "clear-compare") recordActivity("comparisonCleared");
+        return;
+      }
       if (target.closest("[data-importance]")) { recordActivity("priority"); return; }
       if (target.closest("[data-ui-action='export-answers']")) { recordActivity("export"); return; }
       if (target.closest("[data-ui-action='import']")) { recordActivity("import"); return; }
+      if (target.closest("[data-ui-action='clear-answers']")) { recordActivity("answersCleared"); return; }
       if (target.closest("[data-ui-action='print']")) { recordActivity("print"); return; }
       if (target.closest("[data-cp-answer]")) { recordActivity("daily"); return; }
       if (target.closest("[data-pf-view]")) { recordActivity("profil"); return; }
+      if (target.closest("[data-pf-couple],[data-pf-kids],[data-pf-logement],[data-pf-reset],[data-pf-ticket],[data-pf-reveal]")) {
+        recordActivity(target.closest("[data-pf-reset]") ? "profileReset" : "household"); return;
+      }
       if (target.closest("a.nf-source,a.nf-spotlight-link")) { recordActivity("source"); return; }
     });
     document.addEventListener("change", event => {
