@@ -17,7 +17,9 @@
     r: P + "fiches-lues.v1",
     o: P + "compagnon.accueil.v1",
     q: P + "compagnon.question-du-jour.v1",
-    v: P + "compagnon.pret-a-voter.v1"
+    v: P + "compagnon.pret-a-voter.v1",
+    h: P + "activity.v1",
+    j: P + "activity-enabled.v1"
   };
   const BACKUP_KEY = P + "transfert-avant-import.v1";
   const FLASH_KEY = P + "transfert-flash";
