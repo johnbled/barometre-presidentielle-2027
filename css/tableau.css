@@ -42,7 +42,10 @@
 .tb-badges{display:flex;flex-wrap:wrap;gap:2px;font-size:16px}
 .tb-badges span{filter:grayscale(1);opacity:.35}
 .tb-badges span.is-on{filter:none;opacity:1}
-.tb-privacy{margin:10px 0 0;font-size:12px;color:#6d7d72}
+.tb-privacy{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 12px;margin:10px 0 0;font-size:12px;color:#6d7d72}
+.tb-replay{display:inline-flex;align-items:center;gap:5px;min-height:32px;padding:4px 12px;border:1px solid #cfdcc8;border-radius:999px;background:#f4f9ee;color:#1b4738;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.tb-replay:hover{background:#e6f1dc}
+.tb-replay:focus-visible{outline:3px solid #2f6b4f;outline-offset:2px}
 .tb-back-bar{display:none}
 
 /* Les cartes résument déjà ces blocs : on retire les doublons */
