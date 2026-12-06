@@ -39,6 +39,12 @@
 .tb-fig{display:flex;align-items:baseline;gap:4px}
 .tb-fig b{font-size:20px}
 .tb-fig small{font-size:11px;color:#6d7d72}
+.tb-polls{list-style:none;margin:4px 0 2px;padding:0;display:grid;gap:6px;width:100%}
+.tb-polls li{display:grid;grid-template-columns:minmax(90px,150px) 1fr 52px;gap:9px;align-items:center;font-size:13.5px}
+.tb-polls .tb-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:650}
+.tb-polls b{text-align:right;font-size:14px;color:#1d4a38}
+.tb-pbar{height:9px;border-radius:99px;background:#eef2ea;overflow:hidden}
+.tb-pbar i{display:block;height:100%;border-radius:99px;background:#1d4a38}
 .tb-badges{display:flex;flex-wrap:wrap;gap:2px;font-size:16px}
 .tb-badges span{filter:grayscale(1);opacity:.35}
 .tb-badges span.is-on{filter:none;opacity:1}

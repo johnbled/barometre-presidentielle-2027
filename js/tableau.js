@@ -49,6 +49,16 @@
       return { placed: true, x: m.user.x, y: m.user.y, near, others: m.placed };
     } catch (e) { return null; }
   }
+  function polls() {
+    if (!has("pollAverage") || typeof reference === "undefined" || !reference) return null;
+    try {
+      const A = pollAverage();
+      if (!A || !A.rows.length) return { rows: [] };
+      const d = x => x.toLocaleDateString("fr-FR", { day: "numeric", month: "short" });
+      const first = new Date(A.kept[A.kept.length - 1].publication_date + "T12:00:00Z");
+      return { rows: A.rows.slice(0, 5), top: Math.max(...A.rows.map(r => r.avg), 1), institutes: A.kept.length, from: d(first), to: d(A.last) };
+    } catch (e) { return null; }
+  }
   function favorites() {
     const all = typeof readLocalCollections === "function" ? readLocalCollections().favorites || [] : [];
     const people = all.filter(f => f.type === "candidate");
@@ -97,6 +107,15 @@
         ? `<ol class="tb-rank">${rk.top.map(r => `<li><span class="tb-av">${h(initials(r.candidate.name))}</span><span class="tb-name">${h(r.candidate.name)}</span><b>${r.score} %</b></li>`).join("")}</ol><span class="tb-note">Proximité avec tes réponses, d'après les positions sourcées. Pas une consigne de vote.</span>`
         : `<span class="tb-sub">${rk.comparable ? `Pas encore assez de sujets comparables (il en faut ${rk.solidMin}).` : "Réponds au questionnaire pour voir de qui tu es le plus proche."}</span>`;
       cards.push(card({ cls: "tb-wide", tab: "compare", icon: "⇄", kicker: "Mes proximités", body, cta: "Voir le classement complet" }));
+    }
+
+    const pl = polls();
+    if (pl) {
+      const fmt = v => String(v).replace(".", ",") + " %";
+      const body = pl.rows.length
+        ? `<span class="tb-sub">Moyenne de ${plural(pl.institutes, "institut", "instituts")} · du ${h(pl.from)} au ${h(pl.to)}</span><ol class="tb-polls">${pl.rows.map(r => `<li><span class="tb-name">${h(r.name)}</span><span class="tb-pbar" aria-hidden="true"><i style="width:${(r.avg / pl.top * 100).toFixed(1)}%"></i></span><b>${fmt(r.avg)}</b></li>`).join("")}</ol><span class="tb-note">Intentions de vote au 1er tour. Un sondage mesure un rapport de force à un moment donné, pas un résultat.</span>`
+        : `<span class="tb-sub">Aucune enquête de premier tour disponible pour le moment.</span>`;
+      cards.push(card({ cls: "tb-wide tb-pollcard", action: "polls", icon: "📊", kicker: "Sondages", body, cta: "Tous les sondages et leurs sources" }));
     }
 
     if (mp) {
@@ -195,8 +214,23 @@
     if (d) { e.preventDefault(); openDetail(d.dataset.tbDetail); return; }
     if (e.target.closest("[data-tb-back]")) { e.preventDefault(); closeDetail(false); return; }
     const a = e.target.closest("[data-tb-action]");
-    if (a) { e.preventDefault(); if (window.Compagnon && Compagnon.run) Compagnon.run(a.dataset.tbAction); }
+    if (a) { e.preventDefault(); if (a.dataset.tbAction === "polls") { openPolls(); return; } if (window.Compagnon && Compagnon.run) Compagnon.run(a.dataset.tbAction); }
   });
+
+  /* Ouvre la rubrique des sondages (dans Personnalités), positionnée sur la moyenne. */
+  function openPolls() {
+    if (has("showTab")) showTab("candidates");
+    const first = document.getElementById("pollFirstTab");
+    if (first && first.getAttribute("aria-selected") === "false") first.click();
+    setTimeout(() => {
+      const t = document.getElementById("pollFirstSnapshot");
+      const block = t && (t.closest(".panel") || t);
+      if (!block) return;
+      block.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+      const title = block.querySelector("h2");
+      if (title) { title.setAttribute("tabindex", "-1"); title.focus({ preventScroll: true }); }
+    }, 120);
+  }
 
   /* ---------- Démarrage ---------- */
   function start() {
