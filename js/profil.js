@@ -455,7 +455,7 @@
         <div class="pf-cand-body">
           ${any ? compareHtml({ t, dispo: me.dispo, nv: me.nv, pos: filled() ? positionDecile(P, me.nv) : null }, rows) : ""}
           ${quiPaieHtml(autres, eco)}
-          ${ms.length ? `<h4>Pour ton foyer</h4><ul class="pf-measures">${ms.map(({ m, r }) => `<li><div><span class="pf-tag">${h(m.theme)}</span><b>${h(m.titre)}</b><p>${h(m.texte)}</p>${r.detail ? `<p class="pf-detail">${h(r.detail)}</p>` : ""}<span class="pf-src">${src(m.source)}${m.source2 ? " · " + src(m.source2, "Autre source") : ""}${m.verification ? ` <small class="pf-detail">⚠️ ${h(m.verification)}</small>` : ""}</span></div>${rangeHtml(r)}${distributionMeasureHtml(m, r, refs, P, me)}</li>`).join("")}</ul>` : ""}
+          ${ms.length ? `<h4>Pour ton foyer</h4><ul class="pf-measures">${ms.map(({ m, r }) => `<li><div><span class="pf-tag">${h(m.theme)}</span><b>${h(m.titre)}</b><p>${h(m.texte)}</p>${r.detail ? `<p class="pf-detail">${h(r.detail)}</p>` : ""}<span class="pf-src">${src(m.source)}${m.source2 ? " · " + src(m.source2, "Autre source") : ""}${m.verification ? ` <small class="pf-detail">⚠️ ${h(m.verification)}</small>` : ""}</span>${distributionMeasureHtml(m, r, refs, P, me)}</div>${rangeHtml(r)}</li>`).join("")}</ul>` : ""}
           ${shownPos.length ? `<h4>Ses engagements sur ce qui te concerne</h4><ul class="pf-stances">${shownPos.map(x => `<li><span class="pf-tag">${h(RELEVANT[x.topic_id])}</span><span>${h(x.stance)} <a href="${h(safeUrl(x.source_url))}" target="_blank" rel="noopener">${h(x.source_title || "Source")}${x.source_date ? ` · ${h(srcDate(x.source_date))}` : ""} ↗</a></span></li>`).join("")}</ul>` : ""}
         </div></details>`;
     }).join("");
