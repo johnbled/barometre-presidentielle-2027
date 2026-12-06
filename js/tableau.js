@@ -41,6 +41,7 @@
     household: "Simulation personnelle modifiée",
     daily: "Question du jour traitée",
     export: "Données personnelles exportées",
+    import: "Données personnelles importées",
     print: "Espace personnel imprimé ou enregistré"
   };
   const ACTIVITY_ALLOWED_TITLES = new Set(Object.values(ACTIVITY_TITLES));
@@ -148,7 +149,8 @@
         return;
       }
       if (target.closest("[data-importance]")) { recordActivity("priority"); return; }
-      if (target.closest("[data-ui-action='export-answers'],[data-ui-action='import']")) { recordActivity("export"); return; }
+      if (target.closest("[data-ui-action='export-answers']")) { recordActivity("export"); return; }
+      if (target.closest("[data-ui-action='import']")) { recordActivity("import"); return; }
       if (target.closest("[data-ui-action='print']")) { recordActivity("print"); return; }
       if (target.closest("[data-cp-answer]")) { recordActivity("daily"); return; }
       if (target.closest("[data-pf-view]")) { recordActivity("profil"); return; }
