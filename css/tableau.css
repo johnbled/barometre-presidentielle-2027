@@ -70,7 +70,7 @@
  .tb-step .tb-title{font-size:17px}
  /* Vue d'ensemble : seul le tableau de bord reste, chaque carte ouvre son détail */
  #home.tb-on>*:not(#tableauBord):not(.tb-shown){display:none!important}
- #home.tb-on.tb-detail #tableauBord .tb-head,#home.tb-on.tb-detail #tableauBord .tb-grid,#home.tb-on.tb-detail #tableauBord .tb-privacy{display:none}
+ #home.tb-on.tb-detail #tableauBord .tb-head,#home.tb-on.tb-detail #tableauBord .tb-grid,#home.tb-on.tb-detail #tableauBord .tb-privacy,#home.tb-on.tb-detail #tableauBord .tb-activity{display:none}
  #home.tb-on.tb-detail #tableauBord{padding:8px 10px;background:#fff}
  #home.tb-on.tb-detail .tb-back-bar{display:flex;align-items:center;gap:10px}
  .tb-back{border:0;background:#edf5e6;color:#17352b;font-weight:800;border-radius:999px;padding:10px 14px;min-height:44px;cursor:pointer}
