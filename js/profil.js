@@ -416,11 +416,13 @@
         isNA = true;
       } else {
         value = rangeHtml(x.result);
-        const mid = (Number(x.result.min || 0) + Number(x.result.max || 0)) / 2;
         if (x.dispo > 0) {
-          const pct = mid / x.dispo * 100;
-          const approx = x.result.upTo || Number(x.result.min) !== Number(x.result.max) ? "≈ " : "";
-          share = approx + (pct > 0 ? "+" : "") + pct.toFixed(1).replace(".", ",") + " % du revenu disponible";
+          const formatPct = n => (n > 0 ? "+" : n < 0 ? "−" : "") + Math.abs(n).toFixed(1).replace(".", ",") + " %";
+          const low = Number(x.result.min || 0) / x.dispo * 100;
+          const high = Number(x.result.max || 0) / x.dispo * 100;
+          if (x.result.upTo) share = "Jusqu’à " + formatPct(high) + " du revenu disponible";
+          else if (Number(x.result.min) !== Number(x.result.max)) share = "De " + formatPct(low) + " à " + formatPct(high) + " du revenu disponible";
+          else share = formatPct(high) + " du revenu disponible";
         }
       }
       return '<li class="' + (x.id === "toi" ? "is-me" : "") + '"><span class="pf-dist-label"><b>' + h(x.label) + '</b><small>' + h(x.def) + '</small></span><span class="pf-dist-value' + (isNA ? " is-na" : "") + '">' + value + (share ? '<small>' + h(share) + '</small>' : "") + '</span></li>';
