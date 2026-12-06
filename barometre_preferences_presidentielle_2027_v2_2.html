@@ -1604,7 +1604,7 @@ function handleCollectionAction(event){
  }
  if(action==="open-candidate"){
   const candidate=(reference?.candidates||[]).find(item=>item.id===key);
-  if(candidate){showTab("candidates");document.getElementById("candidateSearch").value=candidate.name;renderCandidates();}
+  if(candidate){showTab("candidates");document.getElementById("candidateSearch").value=candidate.name;const f=document.getElementById("candidateStatusFilter");if(f)f.value="all";renderCandidates();}
   return;
  }
  if(action==="favorite"){
@@ -1695,14 +1695,31 @@ function renderProgrammeTrackerSummary(){
  const link=document.createElement("a");link.className="programme-tracker-link";link.href=p.detail_url||"https://swipeyourpresident.com/programmes";link.target="_blank";link.rel="noopener";link.textContent="Consulter le détail des programmes et des mesures ↗";
  section.append(heading,stats,foot,link);host.append(section);
 }
+// Recherche tolérante : sans accents, apostrophes ni tirets, mots dans n’importe quel ordre, début de mot.
+function foldSearchText(value){
+ return String(value||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLocaleLowerCase("fr").replace(/[^a-z0-9]+/g," ").trim();
+}
+function candidateSearchScore(c,q){
+ if(!q)return 1;
+ const tokens=q.split(" "),compactQ=q.replace(/ /g,"");
+ const name=foldSearchText(c.name),nameWords=name.split(" ");
+ const words=foldSearchText([c.name,c.party,c.family,c.status,c.status_detail].join(" ")).split(" ");
+ const hit=(list,t)=>list.some(w=>w.startsWith(t));
+ // « lepen » ou « dupontaignan » : nom tapé sans espace ni tiret, à partir du début d’un mot.
+ const compactHit=nameWords.some((_,i)=>nameWords.slice(i).join("").startsWith(compactQ));
+ if(tokens.every(t=>hit(nameWords,t))||compactHit)return 3;
+ if(tokens.every(t=>hit(words,t)))return 2;
+ return 0;
+}
 function renderCandidates(){
  const grid=document.getElementById("candidatesGrid");if(!grid)return;
  const all=reference?.candidates||[],news=reference?.news||[];
- const q=(document.getElementById("candidateSearch")?.value||"").trim().toLocaleLowerCase("fr");
+ const q=foldSearchText(document.getElementById("candidateSearch")?.value);
  const wanted=document.getElementById("candidateStatusFilter")?.value||"all";
  const norm=s=>String(s||"").toLocaleLowerCase("fr");
  const key=c=>{const s=norm(c.status||"");if(s.includes("retir"))return "retiré";if(s.includes("press")||s.includes("sous réserve"))return "pressenti";if(s.includes("confirm")||s.includes("incertain"))return "à confirmer";if(s.includes("non déclaré")||s.includes("non candidat"))return "non déclaré";return "déclaré"};
- const filtered=all.filter(c=>{const hay=norm([c.name,c.party,c.family,c.status,c.status_detail].join(" "));return (!q||hay.includes(q))&&(wanted==="all"||key(c)===wanted)}).sort((a,b)=>a.name.localeCompare(b.name,"fr"));
+ const scored=all.map(c=>({c,score:candidateSearchScore(c,q)})).filter(x=>x.score>0&&(wanted==="all"||key(x.c)===wanted));
+ const filtered=scored.sort((a,b)=>b.score-a.score||a.c.name.localeCompare(b.c.name,"fr")).map(x=>x.c);
  const count=k=>all.filter(c=>key(c)===k).length;
  const bioCount=all.filter(c=>c.presentation?.summary).length,programCount=all.filter(c=>(c.programme_history||[]).length>0).length;document.getElementById("candidateReferenceUpdated").textContent="Référentiel vérifié le "+(reference?.updated_at||"date non précisée")+" · "+all.length+" profils suivis · "+bioCount+" fiches biographiques documentées · "+programCount+" historiques de programme.";renderProgrammeTrackerSummary();
  document.getElementById("candidateCounts").textContent=filtered.length+" profil(s) affiché(s) sur "+all.length+" · "+count("déclaré")+" déclarés · "+count("pressenti")+" pressentis · "+count("à confirmer")+" à confirmer · "+count("retiré")+" retirés.";
@@ -1916,7 +1933,7 @@ function renderMaps(){const root=document.getElementById("mapsOutput");if(!root)
 }
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("[data-map-candidate]");if(!b)return;const id=b.dataset.mapCandidate;const inClassic=computeClassicMap().placed.some(p=>p.candidate.id===id);
  if(inClassic){MAP_STATE.selected=MAP_STATE.selected===id&&b.classList.contains("dot")?null:id;renderMaps();const d=document.querySelector("#mapsOutput .map-detail");if(d&&!b.classList.contains("dot"))d.scrollIntoView({behavior:prefersReducedMotion()?"auto":"smooth",block:"nearest"})}
- else{const c=(reference?.candidates||[]).find(x=>x.id===id);if(c){showTab("candidates");const s=document.getElementById("candidateSearch");if(s){s.value=c.name;renderCandidates()}}}
+ else{const c=(reference?.candidates||[]).find(x=>x.id===id);if(c){showTab("candidates");const s=document.getElementById("candidateSearch");if(s){s.value=c.name;const f=document.getElementById("candidateStatusFilter");if(f)f.value="all";renderCandidates()}}}
 });
 bindUiButtons(document);
 document.getElementById("classicX")?.addEventListener("input",renderMaps);document.getElementById("classicY")?.addEventListener("input",renderMaps);
