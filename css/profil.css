@@ -241,3 +241,15 @@
   .pf-cmp-label{grid-area:l}.pf-cmp-val{grid-area:v}.pf-cmp-bar{grid-area:b}
   .pf-lean{margin-top:6px}
 }
+/* Qui paie, qui gagne (mesures non chiffrées) */
+.pf-quipaie{margin-top:10px}
+.pf-quipaie h4 small{font-weight:700;text-transform:none;letter-spacing:0;color:#8a90a2;font-size:11px;margin-left:4px}
+.pf-quipaie ul{list-style:none;margin:0 0 6px;padding:0;display:flex;flex-direction:column;gap:6px}
+.pf-quipaie li{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;line-height:1.4;color:#33405a}
+.pf-quipaie li>span:last-child{display:flex;flex-direction:column;gap:2px;min-width:0}
+.pf-quipaie li small{font-size:12px;color:#6a7286}
+.pf-sens{flex:0 0 auto;font-size:10.5px;font-weight:900;text-transform:uppercase;letter-spacing:.04em;border-radius:999px;padding:3px 8px;white-space:nowrap;margin-top:1px}
+.pf-sens.is-up{background:#fdeee4;color:#8a4a1f}
+.pf-sens.is-down{background:#e3f3ea;color:#16604b}
+.pf-sens.is-flat,.pf-sens.is-eco{background:#eef0f5;color:#4a5570}
+@media(max-width:620px){.pf-quipaie li{flex-direction:column;gap:4px}}

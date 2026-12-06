@@ -90,5 +90,22 @@ check("lecture : une hausse du SMIC profite surtout aux foyers modestes", () => 
   assert.equal(C.lecture(rows[1], rows[3]), "modestes");
 });
 
+check("autres mesures fiscales : source, candidat, sens et cible connus", () => {
+  const ids = new Set(ref.candidates.map(c => c.id));
+  const A = data.autres_mesures_fiscales;
+  for (const x of A.liste) {
+    assert.ok(data.sources[x.source], x.titre + " source");
+    assert.ok(ids.has(x.candidate_id), x.titre + " candidat");
+    assert.ok(["hausse", "baisse", "stable"].includes(x.sens), x.titre + " sens");
+    assert.ok(A.cibles[x.cible], x.titre + " cible");
+  }
+});
+check("barème à 14 tranches : baisse sous ~4 000 € nets (personne seule), hausse au-dessus", () => {
+  const m = data.mesures.find(x => x.id === "melenchon-ir-14-tranches");
+  const gain = net => { const p = { couple: false, adultes: [{ statut: "salarie", net }], enfants: [] }; const c = C.contexte(P, p); return C.mesure(P, m, p, c.ctx).min; };
+  assert.ok(gain(2000) > 0 && gain(3800) > 0, "baisse attendue");
+  assert.ok(gain(4500) < 0 && gain(10000) < 0, "hausse attendue");
+});
+
 if (errors) { console.error(`\n${errors} vérification(s) en échec`); process.exit(1); }
 console.log("\nToutes les vérifications du profil foyer passent.");

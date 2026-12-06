@@ -21,11 +21,11 @@
     if (isParentIsole(p)) x += 0.5;
     return x;
   }
-  function impotBareme(P, revenu, nbParts) {
+  function impotBareme(P, revenu, nbParts, tranches) {
     if (revenu <= 0) return 0;
     const q = revenu / nbParts;
     let prev = 0, t = 0;
-    for (const [plafond, taux] of P.ir.tranches) {
+    for (const [plafond, taux] of tranches || P.ir.tranches) {
       const haut = plafond == null ? Infinity : plafond;
       if (q > prev) t += (Math.min(q, haut) - prev) * taux;
       prev = haut;
@@ -56,7 +56,7 @@
   function impot(P, p, opts = {}) {
     const R = opts.revenu != null ? opts.revenu : revenuImposable(P, p).total;
     const full = parts(p, opts), base = baseParts(p);
-    const tFull = impotBareme(P, R, full), tBase = impotBareme(P, R, base);
+    const tFull = impotBareme(P, R, full, opts.tranches), tBase = impotBareme(P, R, base, opts.tranches);
     const halves = Math.round((full - base) * 2);
     let plafond;
     if (isParentIsole(p)) plafond = P.ir.plafond_parent_isole + Math.max(0, halves - 2) * P.ir.plafond_demi_part;
@@ -117,6 +117,12 @@
         const g = ctx.irEstime * share;
         return { min: g, max: g, detail: share < 1 ? `Part des revenus du foyer concernée : ${Math.round(share * 100)} %` : "Tout le foyer a moins de 30 ans." };
       }
+      case "ir_bareme": {
+        if (!(ctx.R > 0)) return null;
+        const apres = impot(P, p, { tranches: prm.tranches, revenu: ctx.R });
+        const g = ctx.irEstime - apres;
+        return { min: g, max: g, detail: `Impôt estimé : ${eur(ctx.irEstime)} → ${eur(apres)}${g < 0 ? " (hausse)" : g > 0 ? " (baisse)" : ""}` };
+      }
       case "prime_par_salarie": {
         if (!salaries.length) return null;
         const g = salaries.length * prm.montant_an;
@@ -146,7 +152,7 @@
       case "csg_salaires": {
         if (!salaries.length) return null;
         const g = salaries.reduce((s, a) => { const brut = (Number(a.net) || 0) / prm.net_sur_brut; return s + Math.min(prm.plafond_mois, brut * prm.assiette * prm.taux_csg) * 12; }, 0);
-        return { min: 0, max: g, detail: "Avant effet sur l'impôt sur le revenu (une partie de la CSG est aujourd'hui déductible)." };
+        return { min: prm.complet ? g : 0, max: g, detail: "Avant effet sur l'impôt sur le revenu (une partie de la CSG est aujourd'hui déductible)." };
       }
       case "smic_cible": {
         if (!salaries.length) return null;
@@ -378,7 +384,16 @@
     return `<div class="pf-compare"><h4>Pour toi et pour les autres</h4>
       <ul>${all.map(x => `<li class="${x.id === "toi" ? "is-me" : ""}"><span class="pf-cmp-label"><b>${h(x.label)}</b><small>${h(x.def)}</small></span><span class="pf-cmp-bar"><i class="${x.t.mid < 0 ? "is-neg" : ""}" style="width:${(Math.abs(x.t.mid) / max * 100).toFixed(1)}%"></i></span><span class="pf-cmp-val">${fmt(x.t)}<small>${x.dispo > 0 ? (x.t.mid / x.dispo * 100).toFixed(1).replace(".", ",") + " % du revenu" : ""}</small></span></li>`).join("")}</ul>
       ${verdict ? `<p class="pf-detail">${verdict}</p>` : ""}
-      <p class="pf-hint">Gain par an et en part du revenu disponible, d'après les seules mesures chiffrées, pour des foyers de même composition que le tien. <b>Les hausses d'impôts et les économies qui financent les programmes ne sont pas encore simulées</b> : un programme peut coûter aux uns ce qu'il rapporte aux autres.</p></div>`;
+      <p class="pf-hint">Gain par an et en part du revenu disponible, d'après les seules mesures chiffrées, pour des foyers de même composition que le tien. Les hausses d'impôts sont comptées quand elles sont chiffrables (barème de l'impôt sur le revenu) ; les autres, et les économies, sont listées juste en dessous, sans montant.</p></div>`;
+  }
+  const SENS = { hausse: ["is-up", "Hausse d'impôt"], baisse: ["is-down", "Baisse d'impôt"], stable: ["is-flat", "Pas de hausse"] };
+  function quiPaieHtml(autres, eco) {
+    if (!autres.length && !eco.length) return "";
+    const AF = data.autres_mesures_fiscales;
+    return `<div class="pf-quipaie"><h4>Qui paie, qui gagne ? <small>non chiffré</small></h4>
+      ${autres.length ? `<ul>${autres.map(x => `<li><span class="pf-sens ${SENS[x.sens][0]}">${SENS[x.sens][1]}</span><span><b>${h(x.titre)}</b><small>Vise ${h(AF.cibles[x.cible] || x.cible)} · ${src(x.source)}</small></span></li>`).join("")}</ul>` : ""}
+      ${eco.length ? `<ul>${eco.map(x => `<li><span class="pf-sens is-eco">Finances publiques</span><span><b>${h(x.stance)}</b><small>Effet par tranche non détaillé · <a href="${h(safeUrl(x.source_url))}" target="_blank" rel="noopener">${h(x.source_title || "Source")} ↗</a></small></span></li>`).join("")}</ul>` : ""}
+    </div>`;
   }
   function programmesHtml() {
     const R = ref();
@@ -393,9 +408,12 @@
       const t = totalCandidat(P, mesuresC, profile, ctx);
       const rows = refs.map(f => ({ id: f.id, label: f.label, def: f.def, dispo: f.dispo, nvRef: f.nv, t: totalCandidat(P, mesuresC, f.profil, f.ctx) }));
       const pos = (c.positions || []).filter(x => topics.has(x.topic_id) && x.source_url && /^https:/.test(x.source_url) && x.stance);
-      return { c, ms: t.res, t, rows, pos, any: rows.some(r => r.t.n) || t.n };
-    }).filter(x => x.ms.length || x.pos.length || x.any).sort((a, b2) => lastNameKey(a.c.name).localeCompare(lastNameKey(b2.c.name), "fr"));
-    const cards = cands.map(({ c, ms, t, rows, pos, any }) => {
+      const AF = data.autres_mesures_fiscales || { liste: [], cibles: {} };
+      const autres = AF.liste.filter(x => x.candidate_id === c.id);
+      const eco = (c.positions || []).filter(x => x.topic_id === "dette" && x.source_url && /^https:/.test(x.source_url) && x.stance);
+      return { c, ms: t.res, t, rows, pos, autres, eco, any: rows.some(r => r.t.n) || t.n };
+    }).filter(x => x.ms.length || x.pos.length || x.any || x.autres.length).sort((a, b2) => lastNameKey(a.c.name).localeCompare(lastNameKey(b2.c.name), "fr"));
+    const cards = cands.map(({ c, ms, t, rows, pos, autres, eco, any }) => {
       const num = ms.filter(x => x.r.chiffre !== false);
       const total = num.length ? rangeHtml({ min: t.lo, max: t.hi, upTo: t.upTo }) : '<span class="pf-val is-na">Rien de chiffrable pour ton foyer</span>';
       const lean = any ? LEANS[lecture(rows[1], rows[3])] : null;
@@ -407,6 +425,7 @@
           <span class="pf-cand-total">${num.length ? "<small>Simulation indicative</small>" : ""}${total}</span></summary>
         <div class="pf-cand-body">
           ${any ? compareHtml({ t, dispo: me.dispo, nv: me.nv, pos: filled() ? positionDecile(P, me.nv) : null }, rows) : ""}
+          ${quiPaieHtml(autres, eco)}
           ${ms.length ? `<h4>Pour ton foyer</h4><ul class="pf-measures">${ms.map(({ m, r }) => `<li><div><span class="pf-tag">${h(m.theme)}</span><b>${h(m.titre)}</b><p>${h(m.texte)}</p>${r.detail ? `<p class="pf-detail">${h(r.detail)}</p>` : ""}<span class="pf-src">${src(m.source)}${m.source2 ? " · " + src(m.source2, "Autre source") : ""}${m.verification ? ` <small class="pf-detail">⚠️ ${h(m.verification)}</small>` : ""}</span></div>${rangeHtml(r)}</li>`).join("")}</ul>` : ""}
           ${shownPos.length ? `<h4>Ses engagements sur ce qui te concerne</h4><ul class="pf-stances">${shownPos.map(x => `<li><span class="pf-tag">${h(RELEVANT[x.topic_id])}</span><span>${h(x.stance)} <a href="${h(safeUrl(x.source_url))}" target="_blank" rel="noopener">${h(x.source_title || "Source")}${x.source_date ? ` · ${h(srcDate(x.source_date))}` : ""} ↗</a></span></li>`).join("")}</ul>` : ""}
         </div></details>`;
