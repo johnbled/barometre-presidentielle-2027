@@ -304,14 +304,14 @@
       return `<details class="pf-cand" data-pf-cand="${h(c.id)}"${openCards.has(c.id) ? " open" : ""}><summary>
           <span class="pf-avatar" aria-hidden="true">${c.portrait_url && /^https:/.test(c.portrait_url) ? `<img src="${h(c.portrait_url)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}<i>${h(initials)}</i></span>
           <span class="pf-cand-name"><b>${h(c.name)}</b><small>${h(c.party || "")}</small></span>
-          <span class="pf-cand-total"><small>Effet chiffrable direct</small>${total}</span></summary>
+          <span class="pf-cand-total">${num.length ? "<small>Estimation non contractuelle</small>" : ""}${total}</span></summary>
         <div class="pf-cand-body">
           ${ms.length ? `<h4>Pour ton foyer</h4><ul class="pf-measures">${ms.map(({ m, r }) => `<li><div><span class="pf-tag">${h(m.theme)}</span><b>${h(m.titre)}</b><p>${h(m.texte)}</p>${r.detail ? `<p class="pf-detail">${h(r.detail)}</p>` : ""}<span class="pf-src">${src(m.source)}${m.source2 ? " · " + src(m.source2, "Autre source") : ""}</span></div>${rangeHtml(r)}</li>`).join("")}</ul>` : ""}
           ${shownPos.length ? `<h4>Ses engagements sur ce qui te concerne</h4><ul class="pf-stances">${shownPos.map(x => `<li><span class="pf-tag">${h(RELEVANT[x.topic_id])}</span><span>${h(x.stance)} <a href="${h(safeUrl(x.source_url))}" target="_blank" rel="noopener">${h(x.source_title || "Source")} ↗</a></span></li>`).join("")}</ul>` : ""}
         </div></details>`;
     }).join("");
     return `<div class="pf-prog-intro"><p><b>Ce que chaque programme changerait directement pour ton foyer</b>, quand une mesure est assez précise pour être chiffrée, puis ses engagements sur les sujets qui te concernent. Ordre alphabétique, sans classement.</p>
-        <p class="pf-warn">⚖️ Estimations indicatives : le financement des mesures (économies, autres impôts), les effets sur les prix et l'emploi, et les mesures encore floues ne sont pas comptés. Un candidat qui chiffre peu n'en propose pas moins.</p></div>
+        <p class="pf-warn">⚖️ <b>Montants indicatifs et non contractuels</b>, calculés d'après les annonces des candidats : ce ne sont ni des engagements ni des garanties. Le financement des mesures (économies, autres impôts), les effets sur les prix et l'emploi, et les mesures encore floues ne sont pas comptés. Un candidat qui chiffre peu n'en propose pas moins.</p></div>
       ${filled() ? "" : '<p class="pf-empty">Renseigne au moins ton salaire ou tes enfants dans « Mon foyer » pour voir des montants.</p>'}
       <div class="pf-cands">${cards || '<p class="small">Aucune position documentée pour l\'instant.</p>'}</div>
       <p class="small">Positions issues du référentiel public du site ; mesures chiffrées et barèmes : <a href="./data/foyer.json" target="_blank" rel="noopener">data/foyer.json</a>. Une erreur ? <a href="https://github.com/johnbled/barometre-presidentielle-2027/issues" target="_blank" rel="noopener">Signale-la</a>.</p>`;
@@ -395,7 +395,7 @@
     const rootEl = document.getElementById("profilContent");
     if (!rootEl) return;
     if (!data) { rootEl.innerHTML = '<div class="panel"><p class="small">Chargement…</p></div>'; return; }
-    rootEl.innerHTML = `<div class="panel pf-hero"><div><span class="eyebrow">MON PROFIL · ESTIMATIONS INDICATIVES</span><h2>Et pour mon foyer, ça change quoi ?</h2>
+    rootEl.innerHTML = `<div class="panel pf-hero"><div><span class="eyebrow">MON PROFIL · ESTIMATIONS INDICATIVES, NON CONTRACTUELLES</span><h2>Et pour mon foyer, ça change quoi ?</h2>
         <p>Décris ta situation en quelques cases, facultatives. On estime ton impôt et tes aides avec les barèmes officiels, puis ce que chaque programme changerait pour toi.</p></div>
         <div class="pf-lock" aria-hidden="true">🔒<small>Rien n'est envoyé</small></div></div>
       <div class="pf-tabs" role="tablist" aria-label="Rubriques de Mon profil">${VIEWS.map(([k, ic, lb]) => `<button type="button" role="tab" id="pfTab-${k}" aria-controls="pfView" aria-selected="${view === k}" class="${view === k ? "is-on" : ""}" data-pf-view="${k}"><span aria-hidden="true">${ic}</span>${lb}</button>`).join("")}</div>

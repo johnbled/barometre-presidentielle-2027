@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "updated_at": "2026-12-06",
- "notice": "Estimations indicatives calculées dans ton navigateur à partir des barèmes officiels et des mesures publiées par les candidats. Rien n'est envoyé ni enregistré sur un serveur. Seules les mesures assez précises pour être chiffrées sont calculées ; leur financement (économies, hausses d'autres impôts) et leurs effets indirects ne sont pas comptés. Ce n'est ni un simulateur officiel ni une consigne de vote.",
+ "notice": "Estimations indicatives et non contractuelles, calculées dans ton navigateur à partir des barèmes officiels et des mesures publiées par les candidats. Rien n'est envoyé ni enregistré sur un serveur. Seules les mesures assez précises pour être chiffrées sont calculées ; leur financement (économies, hausses d'autres impôts) et leurs effets indirects ne sont pas comptés. Ce n'est ni un simulateur officiel ni une consigne de vote.",
  "sources": {
   "ir_bareme": {"titre": "Service-Public.fr – Barème 2026 de l'impôt sur le revenu (revenus 2025), loi n° 2026-103 du 19 février 2026", "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18045", "date": "2026-02-23"},
   "ir_aide_memoire": {"titre": "impots.gouv.fr – Brochure IR 2026, aide-mémoire (abattements, quotient familial, décote)", "url": "https://www.impots.gouv.fr/www2/fichiers/documentation/brochure/ir_2026/pdf_som/aide_memoire.pdf", "date": "2026"},

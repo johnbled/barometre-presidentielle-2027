@@ -89,7 +89,7 @@
 .pf-cand-name b{color:#1f2740}
 .pf-cand-name small{color:#6a7286;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .pf-cand-total{display:flex;flex-direction:column;align-items:flex-end;text-align:right;gap:1px}
-.pf-cand-total>small{font-size:10.5px;color:#8a90a2;font-weight:700}
+.pf-cand-total>small{font-size:10.5px;color:#8a90a2;font-weight:700;white-space:nowrap}
 .pf-val{font-weight:900;font-size:16px;white-space:nowrap}
 .pf-val small{font-weight:700;font-size:11px;margin-left:2px;opacity:.75}
 .pf-val.is-plus{color:#16745b}
@@ -193,7 +193,7 @@
   .pf-stat b{font-size:17px}
   .pf-stat small{font-size:10.5px;line-height:1.25}
   .pf-cand>summary{padding:12px;gap:10px;flex-wrap:wrap}
-  .pf-cand-total{flex-basis:100%;flex-direction:row;justify-content:space-between;align-items:baseline;padding-left:56px}
+  .pf-cand-total{flex-basis:100%;flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:baseline;column-gap:8px;padding-left:56px}
   .pf-measures li{flex-direction:column}
   .pf-block{padding:14px}
 }
