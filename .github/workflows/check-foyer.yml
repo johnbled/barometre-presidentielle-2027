@@ -1,0 +1,17 @@
+name: Check household profile
+on:
+  pull_request:
+    paths:
+      - "data/foyer.json"
+      - "data/referentiel.json"
+      - "js/profil.js"
+      - "scripts/check-foyer.mjs"
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate data/foyer.json and tax calculations
+        run: node scripts/check-foyer.mjs

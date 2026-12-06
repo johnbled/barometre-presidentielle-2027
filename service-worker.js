@@ -1,4 +1,4 @@
-const CACHE_NAME = "barometre-presidentielle-2027-v13";
+const CACHE_NAME = "barometre-presidentielle-2027-v14";
 const IMAGE_CACHE = "barometre-presidentielle-2027-images-v1";
 const APP_SHELL = [
   "./index.html",
@@ -11,7 +11,10 @@ const APP_SHELL = [
   "./news-feed.css",
   "./js/compagnon.js",
   "./css/compagnon.css",
-  "./data/calendrier.json"
+  "./data/calendrier.json",
+  "./js/profil.js",
+  "./css/profil.css",
+  "./data/foyer.json"
 ];
 
 self.addEventListener("install", (event) => {
@@ -68,7 +71,7 @@ self.addEventListener("fetch", (event) => {
 
   if (url.origin !== self.location.origin) return;
 
-  const isReference = ["/data/referentiel.json", "/data/actualites.json", "/news-feed.js", "/news-feed.css", "/data/implications.json", "/js/implications.js", "/css/implications.css", "/data/calendrier.json", "/js/compagnon.js", "/css/compagnon.css"].some((path) => url.pathname.endsWith(path));
+  const isReference = ["/data/referentiel.json", "/data/actualites.json", "/news-feed.js", "/news-feed.css", "/data/implications.json", "/js/implications.js", "/css/implications.css", "/data/calendrier.json", "/js/compagnon.js", "/css/compagnon.css", "/data/foyer.json", "/js/profil.js", "/css/profil.css"].some((path) => url.pathname.endsWith(path));
   const isNavigation = request.mode === "navigate";
 
   if (isReference || isNavigation) {
