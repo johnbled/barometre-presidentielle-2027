@@ -27,9 +27,17 @@
   "arthaud_smic": {"titre": "Lutte ouvrière – Discours de Nathalie Arthaud, meeting du 26 septembre 2026 (« Nous défendrons le SMIC à 2 200 € nets »)", "url": "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html", "date": "2026-09-26"},
   "kazib_smic": {"titre": "Révolution permanente – Anasse Kazib veut faire entendre la voix de la nouvelle classe ouvrière (« l'augmentation du SMIC à 2000 € »)", "url": "https://www.revolutionpermanente.fr/Presidentielle-2027-Anasse-Kazib-veut-faire-entendre-la-voix-de-la-nouvelle-classe-ouvriere", "date": "2026-06-01"},
   "tondelier_smic": {"titre": "AFP / L'Info Durable – Tondelier présente ses mesures pour « travailler mieux » (« augmenter le Smic à 2.000 euros brut dès 2027 »)", "url": "https://www.linfodurable.fr/presidentielle-tondelier-presente-ses-mesures-pour-travailler-mieux-59648", "date": "2026-11-04"},
+  "insee_deciles": {"titre": "Insee – Distribution des niveaux de vie, seuils des déciles en 2024 (euros par an et par unité de consommation)", "url": "https://www.insee.fr/fr/statistiques/2416808", "date": "2026"},
   "nda_smic": {"titre": "Economie Matin – Smic à 1 600 euros nets : le projet de Nicolas Dupont-Aignan (entretien sur franceinfo, 22 novembre 2026)", "url": "https://www.economiematin.fr/?p=243809", "date": "2026-11-22"}
  },
  "parametres": {
+  "niveaux_de_vie": {
+   "annee": 2024,
+   "deciles": [13970, 17700, 20980, 23880, 26740, 29880, 33680, 38780, 48580],
+   "uc": {"premier_adulte": 1, "autre_14_ans_et_plus": 0.5, "enfant_moins_14": 0.3},
+   "source": "insee_deciles",
+   "note": "Niveau de vie = revenu disponible du foyer (revenus nets, prestations, moins l'impôt sur le revenu) divisé par le nombre d'unités de consommation (1 pour le premier adulte, 0,5 par personne de 14 ans ou plus, 0,3 par enfant de moins de 14 ans). Les foyers de comparaison ont la même composition que le tien ; leurs revenus sont fixés au seuil des 10 % les plus modestes, au quart de la distribution (foyer typique des 50 % les moins aisés), au niveau médian et au seuil des 10 % les plus aisés, tout en salaires."
+  },
   "ir": {
    "annee": "Impôt 2026 sur les revenus 2025",
    "tranches": [[11600, 0], [29579, 0.11], [84577, 0.30], [181917, 0.41], [null, 0.45]],

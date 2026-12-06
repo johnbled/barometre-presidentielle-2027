@@ -135,6 +135,12 @@
         if (!adults.some(a => a.statut === "salarie" || a.statut === "independant")) return { chiffre: false, detail: "La mesure vise les familles qui travaillent." };
         if (ctx.irEstime <= 0) return { min: 0, max: 0, detail: "Ton impôt estimé est déjà nul." };
         const lo = Math.min(prm.reduction_aises, ctx.irEstime);
+        const D = P.niveaux_de_vie && P.niveaux_de_vie.deciles;
+        if (D && ctx.nv > 0) {
+          /* Classes moyennes : du 4e au 6e dixième et début du 7e (lu ici jusqu'au milieu du 7e dixième). */
+          if (ctx.nv > D[2] && ctx.nv <= (D[5] + D[6]) / 2) return { min: ctx.irEstime, max: ctx.irEstime, detail: "Chaque année jusqu'aux 3 ans de l'enfant. Ton niveau de vie estimé te place parmi les classes moyennes visées : impôt supprimé." };
+          if (ctx.nv > (D[5] + D[6]) / 2) return { min: lo, max: lo, detail: "Chaque année jusqu'aux 3 ans de l'enfant. Au-dessus des classes moyennes visées : réduction de 3 000 € (lecture du seuil « début du 7e décile »)." };
+        }
         return { min: lo, max: ctx.irEstime, detail: "Chaque année jusqu'aux 3 ans de l'enfant. Fourchette : réduction de 3 000 € ou impôt entièrement supprimé, selon ta place dans les déciles de revenus." };
       }
       case "csg_salaires": {
@@ -149,6 +155,7 @@
         salaries.forEach(a => {
           const net = Number(a.net) || 0;
           if (!net || net >= cible) return;
+          if (a.smicHoraire && net < P.smic.net_mensuel) { g += net * (cible / P.smic.net_mensuel - 1) * 12; concerne++; return; }
           if (a.partiel) { partiel = true; return; }
           g += (cible - net) * 12; concerne++;
         });
@@ -171,13 +178,73 @@
     return { R: ri.total, per: ri.per, rniConnu: ri.connu, parts: parts(p), ir: irR.montant, irConnu: irR.connu, irEstime: irR.estime, af, ars: rentree };
   }
 
+  /* ---------- Comparaison avec d'autres foyers ---------- */
+  function unitesConso(P, p) {
+    const U = (P.niveaux_de_vie || {}).uc || { premier_adulte: 1, autre_14_ans_et_plus: 0.5, enfant_moins_14: 0.3 };
+    const adults = p.couple ? 2 : 1;
+    return U.premier_adulte + (adults - 1) * U.autre_14_ans_et_plus + kidsSorted(p).reduce((s, a) => s + (a !== null && a >= 14 ? U.autre_14_ans_et_plus : U.enfant_moins_14), 0);
+  }
+  /* Revenu disponible annuel : revenus nets + prestations estimées − impôt sur le revenu. */
+  function revenuDisponible(P, p, b) {
+    let gains = activeAdults(p).reduce((s, a) => s + (["salarie", "independant", "retraite"].includes(a.statut) ? (Number(a.net) || 0) * 12 : 0), 0);
+    if (!gains && b.rniConnu) gains = b.R / (P.ir.net_imposable_sur_net_paye * (1 - P.ir.abattement_salaires.taux));
+    return Math.max(0, gains + b.af + b.ars + (Number(p.autresAides) || 0) * 12 - b.ir);
+  }
+  /* Place dans la distribution : part approximative de la population au niveau de vie inférieur (interpolation entre déciles). */
+  function positionDecile(P, nv) {
+    const D = P.niveaux_de_vie.deciles;
+    if (!(nv > 0)) return null;
+    if (nv < D[0]) return { pct: Math.max(1, Math.round(10 * nv / D[0])), dixieme: 1 };
+    for (let i = 0; i < D.length - 1; i++) if (nv < D[i + 1]) return { pct: Math.round(10 * (i + 1) + 10 * (nv - D[i]) / (D[i + 1] - D[i])), dixieme: i + 2 };
+    return { pct: Math.min(99, Math.round(90 + 10 * (nv - D[8]) / D[8])), dixieme: 10 };
+  }
+  function contexte(P, p) {
+    const b = bilan(P, p);
+    const dispo = revenuDisponible(P, p, b);
+    const nv = dispo / unitesConso(P, p);
+    return { b, dispo, nv, ctx: { R: b.R, per: b.per, irEstime: b.irConnu ? b.ir : b.irEstime, af: b.af, nv } };
+  }
+  /* Total d'un candidat : les baisses d'impôt sur le revenu ne peuvent pas dépasser l'impôt lui-même. */
+  function totalCandidat(P, mesures, p, ctx) {
+    const res = mesures.map(m => ({ m, r: mesure(P, m, p, ctx) })).filter(x => x.r);
+    const num = res.filter(x => x.r.chiffre !== false);
+    const isIr = x => x.m.theme === "Impôt";
+    const irLo = num.filter(isIr).reduce((s, x) => s + x.r.min, 0), irHi = num.filter(isIr).reduce((s, x) => s + x.r.max, 0);
+    const oLo = num.filter(x => !isIr(x)).reduce((s, x) => s + (x.r.upTo ? x.r.max : x.r.min), 0), oHi = num.filter(x => !isIr(x)).reduce((s, x) => s + x.r.max, 0);
+    const lo = Math.min(irLo, ctx.irEstime) + oLo, hi = Math.min(irHi, ctx.irEstime) + oHi;
+    return { res, n: num.length, lo, hi, mid: (lo + hi) / 2, upTo: num.some(x => x.r.upTo) && lo === hi };
+  }
+  /* Foyer de même composition, tout en salaires, dont le niveau de vie vaut `cible`. */
+  function foyerType(P, p, cible) {
+    const n = p.couple ? 2 : 1;
+    const ages = activeAdults(p).map(a => Number(a.age) || 40);
+    const make = total => ({ couple: p.couple, enfants: (p.enfants || []).slice(), rniConnu: "", irConnu: "", autresAides: "",
+      adultes: Array.from({ length: n }, (_, i) => ({ age: ages[i] || 40, statut: "salarie", net: total / n, partiel: total / n < P.smic.net_mensuel, smicHoraire: true })) });
+    let lo = 0, hi = 60000;
+    for (let i = 0; i < 40; i++) { const mid = (lo + hi) / 2; if (contexte(P, make(mid)).nv < cible) lo = mid; else hi = mid; }
+    return make(Math.round((lo + hi) / 2));
+  }
+  function foyersDeComparaison(P, p) {
+    const D = P.niveaux_de_vie.deciles;
+    return [["modeste", "10 % les plus modestes", "à leur seuil", D[0]], ["moitie", "50 % les moins aisés", "foyer typique, au quart de la distribution", (D[1] + D[2]) / 2], ["median", "Classes moyennes", "au niveau de vie médian", D[4]], ["aise", "10 % les plus aisés", "à leur seuil", D[8]]]
+      .map(([id, label, def, nv]) => { const fp = foyerType(P, p, nv); return { id, label, def, profil: fp, ...contexte(P, fp) }; });
+  }
+  /* Lecture neutre : à qui la mesure profite-t-elle le plus, en part du revenu disponible ? */
+  function lecture(modeste, aise) {
+    const rm = modeste.t.mid / Math.max(1, modeste.dispo), ra = aise.t.mid / Math.max(1, aise.dispo);
+    if (Math.abs(modeste.t.mid) < 50 && Math.abs(aise.t.mid) < 50) return "neutre";
+    if (rm > ra * 1.5 + 0.002) return aise.t.mid > modeste.t.mid * 1.2 + 50 ? "mixte" : "modestes";
+    if (ra > rm * 1.5 + 0.002) return "aises";
+    return "egal";
+  }
+
   const eur = (n, sign) => {
     const v = Math.round(Number(n) || 0);
     const s = Math.abs(v).toLocaleString("fr-FR") + " €";
     return sign ? (v > 0 ? "+" : v < 0 ? "−" : "") + s : (v < 0 ? "−" : "") + s;
   };
 
-  const Calc = { parts, impotBareme, impot, revenuImposable, allocationsFamiliales, ars, mesure, bilan, eur };
+  const Calc = { parts, impotBareme, impot, revenuImposable, allocationsFamiliales, ars, mesure, bilan, eur, unitesConso, revenuDisponible, positionDecile, contexte, totalCandidat, foyerType, foyersDeComparaison, lecture };
   if (typeof module !== "undefined" && module.exports) module.exports = Calc;
   if (typeof window === "undefined" || typeof document === "undefined") return;
 
@@ -281,40 +348,73 @@
     if (lo !== hi) return `<span class="pf-val ${cls}">${lo === 0 ? "de 0 à " + eur(hi, true) : eur(lo, true) + " à " + eur(hi, true)}<small>/an</small></span>`;
     return `<span class="pf-val ${cls}">${eur(hi, true)}<small>/an</small></span>`;
   }
-  function programmesHtml(b) {
+  const LEANS = {
+    modestes: ["is-modest", "Profite surtout aux foyers modestes"],
+    aises: ["is-rich", "Profite surtout aux foyers aisés"],
+    egal: ["is-even", "Effet comparable selon le revenu"],
+    mixte: ["is-even", "Plus d'euros aux aisés, plus en part du revenu aux modestes"]
+  };
+  function placeHtml(me) {
+    if (!filled() || !(me.nv > 0)) return `<div class="pf-place"><span class="eyebrow">TA PLACE PARMI LES FOYERS</span><p>Indique tes revenus dans « Mon foyer » pour situer ton foyer parmi les Français et comparer avec des foyers modestes, médians et aisés.</p></div>`;
+    const P = data.parametres, pos = positionDecile(P, me.nv), D = P.niveaux_de_vie.deciles;
+    const where = pos.dixieme === 1 ? "parmi les 10 % les plus modestes" : pos.dixieme === 10 ? "parmi les 10 % les plus aisés" : `dans le ${pos.dixieme}<sup>e</sup> dixième`;
+    return `<div class="pf-place"><span class="eyebrow">TA PLACE PARMI LES FOYERS</span>
+      <p>Niveau de vie estimé de ton foyer : <b>${eur(me.nv / 12)} par mois</b> et par unité de consommation. Tu te situes ${where} : environ <b>${pos.pct} %</b> des personnes vivent avec moins.</p>
+      <div class="pf-scale" role="img" aria-label="Échelle des niveaux de vie en dix tranches, ton foyer est à environ ${pos.pct} %">${D.concat([null]).map((_, i) => `<i class="${i + 1 === pos.dixieme ? "is-me" : ""}"></i>`).join("")}<b style="left:${Math.min(98, Math.max(2, pos.pct))}%">Toi</b></div>
+      <div class="pf-scale-legend"><span>10 % les plus modestes<br>&lt; ${eur(D[0] / 12)}/mois</span><span>Médiane<br>${eur(D[4] / 12)}/mois</span><span>10 % les plus aisés<br>&gt; ${eur(D[8] / 12)}/mois</span></div>
+      <p class="pf-question">🤔 <b>Voter seulement pour soi ?</b> Chaque carte montre l'effet des mêmes mesures sur ton foyer et sur des foyers comme le tien dans les autres tranches : les 10 % les plus modestes, les 50 % les moins aisés, les classes moyennes et les 10 % les plus aisés, en euros et en part du revenu. À toi de peser ce qui compte.</p>
+      <p class="small">${h(P.niveaux_de_vie.note)} ${src(P.niveaux_de_vie.source, "Insee, déciles " + P.niveaux_de_vie.annee)}</p></div>`;
+  }
+  function compareHtml(me, rows) {
+    const toi = { id: "toi", label: "Ton foyer", def: me.pos ? (me.pos.dixieme === 10 ? "parmi les 10 % les plus aisés" : me.pos.dixieme === 1 ? "parmi les 10 % les plus modestes" : `vers ${me.pos.pct} % de la distribution`) : "", t: me.t, dispo: me.dispo };
+    const all = rows.slice();
+    const at = me.pos ? all.findIndex(r => r.nvRef > me.nv) : -1;
+    all.splice(at < 0 ? all.length : at, 0, toi);
+    const max = Math.max(1, ...all.map(x => Math.abs(x.t.mid)));
+    const fmt = t => (t.lo !== t.hi ? "≈ " : t.upTo ? "≤ " : "") + eur(t.mid, true);
+    const others = rows.map(r => r.t.mid);
+    const u = me.t.mid;
+    const verdict = !filled() ? "" : u > Math.max(...others) + 50 ? "Ton foyer fait partie de ceux qui y gagnent le plus." : u < Math.min(...others) - 50 ? "Ton foyer y gagne moins que les autres tranches comparées." : "";
+    return `<div class="pf-compare"><h4>Pour toi et pour les autres</h4>
+      <ul>${all.map(x => `<li class="${x.id === "toi" ? "is-me" : ""}"><span class="pf-cmp-label"><b>${h(x.label)}</b><small>${h(x.def)}</small></span><span class="pf-cmp-bar"><i class="${x.t.mid < 0 ? "is-neg" : ""}" style="width:${(Math.abs(x.t.mid) / max * 100).toFixed(1)}%"></i></span><span class="pf-cmp-val">${fmt(x.t)}<small>${x.dispo > 0 ? (x.t.mid / x.dispo * 100).toFixed(1).replace(".", ",") + " % du revenu" : ""}</small></span></li>`).join("")}</ul>
+      ${verdict ? `<p class="pf-detail">${verdict}</p>` : ""}
+      <p class="pf-hint">Gain par an et en part du revenu disponible, d'après les seules mesures chiffrées, pour des foyers de même composition que le tien. <b>Les hausses d'impôts et les économies qui financent les programmes ne sont pas encore simulées</b> : un programme peut coûter aux uns ce qu'il rapporte aux autres.</p></div>`;
+  }
+  function programmesHtml() {
     const R = ref();
     if (!R || !R.candidates) return '<p class="small">Chargement des positions des candidats…</p>';
+    const P = data.parametres;
     const topics = relevantTopics();
-    const ctx = { R: b.R, per: b.per, irEstime: b.irConnu ? b.ir : b.irEstime, af: b.af };
+    const me = contexte(P, profile);
+    const ctx = me.ctx;
+    const refs = foyersDeComparaison(P, profile);
     const cands = R.candidates.filter(c => c.status !== "retiré").map(c => {
-      const ms = data.mesures.filter(m => m.candidate_id === c.id).map(m => ({ m, r: mesure(data.parametres, m, profile, ctx) })).filter(x => x.r);
+      const mesuresC = data.mesures.filter(m => m.candidate_id === c.id);
+      const t = totalCandidat(P, mesuresC, profile, ctx);
+      const rows = refs.map(f => ({ id: f.id, label: f.label, def: f.def, dispo: f.dispo, nvRef: f.nv, t: totalCandidat(P, mesuresC, f.profil, f.ctx) }));
       const pos = (c.positions || []).filter(x => topics.has(x.topic_id) && x.source_url && /^https:/.test(x.source_url) && x.stance);
-      return { c, ms, pos };
-    }).filter(x => x.ms.length || x.pos.length).sort((a, b2) => lastNameKey(a.c.name).localeCompare(lastNameKey(b2.c.name), "fr"));
-    const cards = cands.map(({ c, ms, pos }) => {
+      return { c, ms: t.res, t, rows, pos, any: rows.some(r => r.t.n) || t.n };
+    }).filter(x => x.ms.length || x.pos.length || x.any).sort((a, b2) => lastNameKey(a.c.name).localeCompare(lastNameKey(b2.c.name), "fr"));
+    const cards = cands.map(({ c, ms, t, rows, pos, any }) => {
       const num = ms.filter(x => x.r.chiffre !== false);
-      /* Les baisses d'impôt sur le revenu d'un même candidat ne peuvent pas dépasser l'impôt lui-même. */
-      const isIr = x => x.m.theme === "Impôt";
-      const cap = (v, list) => Math.min(v, ctx.irEstime) + list;
-      const irLo = num.filter(isIr).reduce((s, x) => s + x.r.min, 0), irHi = num.filter(isIr).reduce((s, x) => s + x.r.max, 0);
-      const oLo = num.filter(x => !isIr(x)).reduce((s, x) => s + (x.r.upTo ? x.r.max : x.r.min), 0), oHi = num.filter(x => !isIr(x)).reduce((s, x) => s + x.r.max, 0);
-      const lo = cap(irLo, oLo), hi = cap(irHi, oHi);
-      const anyUpTo = num.some(x => x.r.upTo);
-      const total = num.length ? rangeHtml({ min: lo, max: hi, upTo: anyUpTo && lo === hi }) : '<span class="pf-val is-na">Rien de chiffrable pour ton foyer</span>';
+      const total = num.length ? rangeHtml({ min: t.lo, max: t.hi, upTo: t.upTo }) : '<span class="pf-val is-na">Rien de chiffrable pour ton foyer</span>';
+      const lean = any ? LEANS[lecture(rows[1], rows[3])] : null;
       const shownPos = pos.slice().sort((a, b2) => Object.keys(RELEVANT).indexOf(a.topic_id) - Object.keys(RELEVANT).indexOf(b2.topic_id));
       const words = c.name.split(" ").filter(w => /^[A-ZÀ-Ý]/.test(w)); const initials = (words[0] || "")[0] + ((words[words.length - 1] || "")[0] || "");
       return `<details class="pf-cand" data-pf-cand="${h(c.id)}"${openCards.has(c.id) ? " open" : ""}><summary>
           <span class="pf-avatar" aria-hidden="true">${c.portrait_url && /^https:/.test(c.portrait_url) ? `<img src="${h(c.portrait_url)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}<i>${h(initials)}</i></span>
-          <span class="pf-cand-name"><b>${h(c.name)}</b><small>${h(c.party || "")}</small></span>
+          <span class="pf-cand-name"><b>${h(c.name)}</b><small>${h(c.party || "")}</small>${lean ? `<span class="pf-lean ${lean[0]}">${h(lean[1])}</span>` : ""}</span>
           <span class="pf-cand-total">${num.length ? "<small>Simulation indicative</small>" : ""}${total}</span></summary>
         <div class="pf-cand-body">
+          ${any ? compareHtml({ t, dispo: me.dispo, nv: me.nv, pos: filled() ? positionDecile(P, me.nv) : null }, rows) : ""}
           ${ms.length ? `<h4>Pour ton foyer</h4><ul class="pf-measures">${ms.map(({ m, r }) => `<li><div><span class="pf-tag">${h(m.theme)}</span><b>${h(m.titre)}</b><p>${h(m.texte)}</p>${r.detail ? `<p class="pf-detail">${h(r.detail)}</p>` : ""}<span class="pf-src">${src(m.source)}${m.source2 ? " · " + src(m.source2, "Autre source") : ""}${m.verification ? ` <small class="pf-detail">⚠️ ${h(m.verification)}</small>` : ""}</span></div>${rangeHtml(r)}</li>`).join("")}</ul>` : ""}
           ${shownPos.length ? `<h4>Ses engagements sur ce qui te concerne</h4><ul class="pf-stances">${shownPos.map(x => `<li><span class="pf-tag">${h(RELEVANT[x.topic_id])}</span><span>${h(x.stance)} <a href="${h(safeUrl(x.source_url))}" target="_blank" rel="noopener">${h(x.source_title || "Source")}${x.source_date ? ` · ${h(srcDate(x.source_date))}` : ""} ↗</a></span></li>`).join("")}</ul>` : ""}
         </div></details>`;
     }).join("");
-    return `<div class="pf-prog-intro"><p><b>Ce que chaque programme changerait directement pour ton foyer</b>, quand une mesure est assez précise pour être chiffrée, puis ses engagements sur les sujets qui te concernent. Ordre alphabétique, sans classement.</p>
+    return `<div class="pf-prog-intro"><p><b>Ce que chaque programme changerait directement pour ton foyer, et pour les autres</b>, quand une mesure est assez précise pour être chiffrée, puis ses engagements sur les sujets qui te concernent. Ordre alphabétique, sans classement.</p>
         <p class="pf-warn">⚖️ <b>Simulations indicatives</b>, calculées d'après les annonces des candidats : un ordre de grandeur pour se repérer, pas une promesse. Le financement des mesures (économies, autres impôts), les effets sur les prix et l'emploi, et les mesures encore floues ne sont pas comptés. Un candidat qui chiffre peu n'en propose pas moins.</p></div>
       ${filled() ? "" : '<p class="pf-empty">Renseigne au moins ton salaire ou tes enfants dans « Mon foyer » pour voir des montants.</p>'}
+      ${placeHtml(me)}
       <div class="pf-cands">${cards || '<p class="small">Aucune position documentée pour l\'instant.</p>'}</div>
       <p class="small">Positions issues du référentiel public du site ; mesures chiffrées et barèmes : <a href="./data/foyer.json" target="_blank" rel="noopener">data/foyer.json</a>. Une erreur ? <a href="https://github.com/johnbled/barometre-presidentielle-2027/issues" target="_blank" rel="noopener">Signale-la</a>.</p>`;
   }
@@ -419,7 +519,7 @@
     const v = document.getElementById("pfView");
     if (!v || view === "foyer") { const s = document.getElementById("pfSummary"); if (s) s.innerHTML = summaryHtml(b || bilan(data.parametres, profile)); return; }
     b = b || bilan(data.parametres, profile);
-    v.innerHTML = view === "programmes" ? programmesHtml(b) : view === "impots" ? impotsHtml(b) : recuHtml(b);
+    v.innerHTML = view === "programmes" ? programmesHtml() : view === "impots" ? impotsHtml(b) : recuHtml(b);
   }
   function setPath(path, value) {
     const keys = path.split(".");
