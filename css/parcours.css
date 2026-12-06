@@ -63,3 +63,60 @@ details.personal-summary-theme[open]>summary::after{transform:translateY(-50%) r
 /* Scores indicatifs, présentés à part du classement principal */
 .ranking-indicative{margin-top:18px;padding-top:14px;border-top:1px dashed var(--line,#dfe6da)}
 .ranking-indicative h3{margin:0 0 4px;font-size:16px}
+
+/* ---------- Mobile aligné sur la version PC ----------
+   Même barre de rubriques que sur ordinateur (mêmes libellés, même ordre),
+   bandeaux compacts, les 8 thèmes visibles d'un coup, onglets et filtres
+   visibles sans défilement horizontal. */
+@media(max-width:760px){
+ body.section-view-active .primary-nav{display:flex!important;position:sticky;top:0;z-index:90;margin:0 -12px 12px;padding:8px 12px;border-radius:0;border:0;border-bottom:1px solid #e1e8dc;background:rgba(251,252,248,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 6px 16px #18372e10;scroll-padding-inline:12px}
+ .primary-nav .tab{min-height:40px;padding:9px 14px;font-size:12.5px}
+ main>section[id]{scroll-margin-top:70px}
+ #rankingResults,#matchResults,#compareByTopic,#compareSelectionSummary{scroll-margin-top:70px}
+
+ /* Bandeaux du haut : une ligne chacun, comme sur ordinateur */
+ .privacy-notice summary{padding:9px 12px;font-size:13px;gap:8px}
+ .toolbar{padding:9px 12px;gap:6px 8px;margin:8px 0}
+ .toolbar #progressText{font-size:12px}
+ .toolbar>button.secondary{padding:7px 11px;font-size:12px;min-height:40px}
+ .install-panel{grid-template-columns:1fr auto;padding:10px 12px;margin:8px 0 12px;gap:4px 10px}
+ .install-panel .install-copy p{display:none}
+ .install-panel .install-copy strong{font-size:13.5px}
+ .install-panel>button{width:auto}
+ .install-panel .install-help{grid-column:1/-1}
+
+ /* Questionnaire : les 8 thèmes en grille, comme la grille 4 × 2 de l'ordinateur */
+ #domainNav.domain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;scroll-snap-type:none;gap:8px;margin:12px 0 14px;padding:0}
+ #domainNav .domain-tile{flex:none;grid-template-columns:34px 1fr;gap:7px;padding:8px;min-height:64px}
+ #domainNav .domain-tile .domain-art{width:34px;height:34px;border-radius:10px}
+ #domainNav .domain-tile-copy small{display:none}
+ #domainNav .domain-tile-copy strong{font-size:11.5px}
+
+ /* Mon profil : les 4 onglets visibles d'un coup */
+ .pf-tabs{display:grid;grid-template-columns:1fr 1fr;overflow:visible}
+ .pf-tabs button{justify-content:center;text-align:center;white-space:normal;line-height:1.2;padding:8px 10px;font-size:12.5px}
+
+ /* Actualité : tous les filtres visibles, comme sur ordinateur */
+ .nf-chips{flex-wrap:wrap;overflow:visible}
+
+ /* Sondages : deux colonnes au lieu d'une */
+ .poll-snapshot-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+ .poll-snapshot-item{padding:8px}
+
+ /* Carte : place pour les noms, marqueur « Vous » lisible */
+ .classic-plot{height:420px}
+ .classic-plot .dot.you .initial{width:40px;height:40px;font-size:9.5px;letter-spacing:-.02em}
+ .classic-plot .dot span.name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:62px}
+}
+
+/* Marqueur « Vous » de la carte : le mot tient dans le rond */
+.classic-plot .dot.you .initial{font-size:11px;letter-spacing:-.01em}
+
+/* Éléments que l'ordinateur affiche et que le mobile masquait */
+@media(max-width:760px){
+ .privacy-more{display:inline!important;margin-left:auto;font-size:12px;white-space:nowrap}
+ .pf-hero{flex-direction:column;gap:12px}
+ .pf-lock{display:inline-flex!important;flex-direction:row;align-items:center;gap:6px;font-size:15px;padding:6px 12px;border-radius:999px;order:2}
+ .pf-lock small{font-size:11.5px}
+}
+@media(max-width:374px){.mobile-bottom-nav button b{font-size:8.6px!important;letter-spacing:-.03em}}

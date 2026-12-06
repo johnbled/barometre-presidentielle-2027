@@ -99,3 +99,7 @@ Mettre à jour les barèmes ou ajouter une mesure se fait dans `data/foyer.json`
 - **Page « Comparer »** : sommaire (classement, mes réponses, sujet par sujet, par personnalité) ; les sujets, les thèmes de la synthèse et les personnalités sont repliés et s'ouvrent d'un toucher. Les scores calculés sur 3 à 7 sujets comparés sont présentés à part, sans rang, avec la mention « Base fragile ».
 - **Portraits** : si une photo ne charge pas (hors ligne, hébergeur indisponible), les initiales la remplacent.
 - **Personnalités** : affichage par lots (8 sur mobile, 24 sur ordinateur) tant qu'aucune recherche n'est faite.
+
+### Mobile aligné sur l'ordinateur
+
+Sur téléphone, la barre des rubriques de l'ordinateur (mêmes libellés, même ordre) reste en haut de l'écran pendant la navigation ; la barre du bas reprend les mêmes noms (Personnalités, Mon profil). Les 8 thèmes du questionnaire, les 4 onglets de « Mon profil » et les filtres de l'Actualité sont visibles d'un coup, sans défilement horizontal. Sur la carte, les noms sont raccourcis et écartés pour ne plus se chevaucher.

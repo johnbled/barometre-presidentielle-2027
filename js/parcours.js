@@ -8,11 +8,11 @@
      Favoris et Données étaient inaccessibles sur téléphone hors de « Mon espace ». */
   const MORE_ITEMS = [
     { tab: "news", icon: "✦", label: "Actualité", text: "Le fil de la campagne, filtrable et sourcé" },
-    { tab: "maps", icon: "⌖", label: "Cartes", text: "Où je me situe parmi les personnalités" },
     { tab: "civic", icon: "🗳️", label: "Voter", text: "Dates clés, inscription, procuration" },
+    { tab: "maps", icon: "⌖", label: "Cartes", text: "Où je me situe parmi les personnalités" },
     { tab: "home-favorites", icon: "☆", label: "Mes favoris", text: "Profils et actualités gardés ici" },
     { action: "transfer", icon: "📲", label: "Mes données sur un autre appareil", text: "Passer du téléphone à l'ordinateur" },
-    { tab: "update", icon: "⟳", label: "Données et sources", text: "Mise à jour du référentiel public" }
+    { tab: "update", icon: "⟳", label: "Données", text: "Sources et mise à jour du référentiel public" }
   ];
   let lastFocus = null;
 
@@ -133,6 +133,21 @@
     if (standalone && panel) panel.hidden = true;
   }
 
-  function start() { addCompareJumps(); hideInstallWhenStandalone(); }
+  /* ---------- Barre de rubriques : l'onglet actif reste visible (mobile) ---------- */
+  function centerActiveTab() {
+    const nav = document.querySelector(".primary-nav");
+    const tab = nav && nav.querySelector(".tab.active");
+    if (!nav || !tab || nav.scrollWidth <= nav.clientWidth) return;
+    nav.scrollTo({ left: Math.max(0, tab.offsetLeft - (nav.clientWidth - tab.offsetWidth) / 2), behavior: "smooth" });
+  }
+  function wrapShowTab() {
+    const original = window.showTab;
+    if (typeof original !== "function" || original.wrappedForNav) return;
+    const wrapped = function () { const result = original.apply(this, arguments); requestAnimationFrame(centerActiveTab); return result; };
+    wrapped.wrappedForNav = true;
+    window.showTab = wrapped;
+  }
+
+  function start() { addCompareJumps(); hideInstallWhenStandalone(); wrapShowTab(); centerActiveTab(); }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();
