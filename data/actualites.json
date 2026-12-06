@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -43,6 +43,25 @@
         "watch": "Les suites données à ces rassemblements, les éventuelles propositions détaillées, les soutiens annoncés et les possibilités de rapprochement ou de concurrence durable.",
         "caveat": "Une proposition rapportée dans un article n’équivaut pas à un programme officiel complet."
       }
+    },
+    {
+      "id": "2026-12-05-au-havre-jean-luc-melenchon-appelle-a-elargir-la-base-de-lfi",
+      "date": "2026-12-05",
+      "category": "campagne",
+      "title": "Au Havre, Jean-Luc Mélenchon appelle à élargir la base électorale de LFI",
+      "summary": "Selon L'Express, Jean-Luc Mélenchon a affirmé lors de son meeting du Havre, le 5 décembre, que La France insoumise devait élargir sa base électorale pour accéder au second tour. Il a rappelé sa proposition de retour à la retraite à 60 ans avec 40 annuités, ainsi que son projet de VIe République rédigée par une assemblée constituante, avec référendum d'initiative citoyenne et référendum révocatoire. Il a aussi interpellé la droite opposée à une alliance avec le RN et visé David Lisnard. Sur l'Ukraine, il a nié proposer des concessions territoriales à la Russie.",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "david-lisnard"
+      ],
+      "topic_ids": [
+        "retraites",
+        "constitution",
+        "referendum"
+      ],
+      "source_title": "L'Express (6Médias, via Orange Actualités)",
+      "url": "https://actu.orange.fr/politique/presidentielle-2027-au-havre-jean-luc-melenchon-a-fait-passer-un-message-a-une-partie-de-la-droite-l-express-via-6medias-CNT000002udrJV.html",
+      "checked_at": "2026-12-06"
     },
     {
       "id": "2026-12-04-les-positions-de-marine-le-pen-et-jean-luc-mlencho",
@@ -403,5 +422,6 @@
       "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
       "checked_at": "2026-12-05"
     }
-  ]
+  ],
+  "checked_at": "2026-12-06"
 }
