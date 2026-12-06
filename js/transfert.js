@@ -60,7 +60,7 @@
     const d = {};
     for (const [code, value] of Object.entries(payload.d)) {
       if (!KEYS[code] || typeof value !== "string" || value.length > MAX_VALUE) continue;
-      if (code !== "p") { if (json(value, undefined) === undefined) continue; }
+      if (code !== "p" && code !== "j") { if (json(value, undefined) === undefined) continue; }
       else if (value !== "on" && value !== "off") continue;
       d[code] = value;
     }
