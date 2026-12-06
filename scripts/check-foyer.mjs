@@ -71,5 +71,24 @@ check("mesures : toutes calculables sans erreur sur un foyer type", () => {
   }
 });
 
+check("unités de consommation : couple + 2 enfants de moins de 14 ans = 2,1 ; un ado compte 0,5", () => {
+  assert.equal(Math.round(C.unitesConso(P, couple2(0)) * 10), 21);
+  assert.equal(Math.round(C.unitesConso(P, couple2(0, [15, 5])) * 10), 23);
+});
+check("place dans la distribution : la médiane Insee tombe à 50 %", () => {
+  assert.equal(C.positionDecile(P, P.niveaux_de_vie.deciles[4]).pct, 50);
+  assert.equal(C.positionDecile(P, P.niveaux_de_vie.deciles[8] * 2).dixieme, 10);
+});
+check("foyers de comparaison : niveau de vie atteint à 50 € près", () => {
+  const p = { couple: true, adultes: [{ age: 36 }, { age: 34 }], enfants: [7, 2] };
+  for (const f of C.foyersDeComparaison(P, p)) assert.ok(Math.abs(f.nv - [13970, 19340, 26740, 48580][["modeste", "moitie", "median", "aise"].indexOf(f.id)]) < 50, f.id + " " + f.nv);
+});
+check("lecture : une hausse du SMIC profite surtout aux foyers modestes", () => {
+  const p = { couple: true, adultes: [{ age: 40 }, { age: 40 }], enfants: [] };
+  const ms = data.mesures.filter(m => m.id === "melenchon-smic");
+  const rows = C.foyersDeComparaison(P, p).map(f => ({ t: C.totalCandidat(P, ms, f.profil, f.ctx), dispo: f.dispo }));
+  assert.equal(C.lecture(rows[1], rows[3]), "modestes");
+});
+
 if (errors) { console.error(`\n${errors} vérification(s) en échec`); process.exit(1); }
 console.log("\nToutes les vérifications du profil foyer passent.");

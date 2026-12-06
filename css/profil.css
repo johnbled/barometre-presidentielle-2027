@@ -202,3 +202,42 @@
 .mobile-bottom-nav{column-gap:2px;padding-left:4px!important;padding-right:4px!important}
 .mobile-bottom-nav button b{font-size:9px!important;letter-spacing:-.02em;overflow:hidden;text-overflow:ellipsis;max-width:100%}
 @media(max-width:350px){.mobile-bottom-nav button b{font-size:8px!important}}
+
+/* Ta place parmi les foyers et comparaison « pour toi et pour les autres » */
+.pf-place{background:#fff;border:1px solid #e4def7;border-radius:20px;padding:16px 18px;margin:12px 0 4px}
+.pf-place p{margin:0 0 10px;line-height:1.5;color:#33405a}
+.pf-place .eyebrow{color:#7a6cc1}
+.pf-scale{position:relative;display:grid;grid-template-columns:repeat(10,1fr);gap:3px;height:14px;margin:26px 0 6px}
+.pf-scale i{border-radius:4px;background:linear-gradient(90deg,#e8e4fb,#cfc6f5)}
+.pf-scale i:nth-child(n+4){background:#cfc6f5}.pf-scale i:nth-child(n+7){background:#a99bea}
+.pf-scale i.is-me{background:#2a2357}
+.pf-scale b{position:absolute;top:-24px;transform:translateX(-50%);font-size:11px;background:#2a2357;color:#fff;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.pf-scale b::after{content:"";position:absolute;left:50%;bottom:-4px;transform:translateX(-50%);border:4px solid transparent;border-top-color:#2a2357;border-bottom:0}
+.pf-scale-legend{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:#6a7286;line-height:1.3;margin-bottom:10px}
+.pf-scale-legend span:nth-child(2){text-align:center}.pf-scale-legend span:last-child{text-align:right}
+.pf-question{background:#f4f2ff;border-radius:12px;padding:10px 12px}
+.pf-lean{display:inline-block;margin-top:4px;font-size:11px;font-weight:800;border-radius:999px;padding:2px 9px;width:fit-content;max-width:100%;white-space:normal;line-height:1.35}
+.pf-lean.is-modest{background:#e3f3ea;color:#16604b}
+.pf-lean.is-rich{background:#fdeee4;color:#8a4a1f}
+.pf-lean.is-even{background:#eef0f5;color:#4a5570}
+.pf-compare{background:#fafbfd;border:1px solid #eceef3;border-radius:14px;padding:10px 12px;margin-top:8px}
+.pf-compare h4{margin:2px 0 8px!important}
+.pf-compare ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
+.pf-compare li{display:grid;grid-template-columns:minmax(110px,1.1fr) 2fr minmax(110px,auto);gap:10px;align-items:center;padding:4px 6px;border-radius:10px}
+.pf-compare li.is-me{background:#f1edff}
+.pf-cmp-label{display:flex;flex-direction:column;line-height:1.2}
+.pf-cmp-label b{font-size:13px;color:#1f2740}
+.pf-cmp-label small{font-size:11px;color:#8a90a2}
+.pf-cmp-bar{height:10px;background:#eceef3;border-radius:999px;overflow:hidden}
+.pf-cmp-bar i{display:block;height:100%;background:#16745b;border-radius:999px}
+.pf-cmp-bar i.is-neg{background:#b54a33}
+.is-me .pf-cmp-bar i{background:#2a2357}
+.pf-cmp-val{text-align:right;font-weight:900;font-size:13.5px;color:#1f2740;white-space:nowrap;display:flex;flex-direction:column}
+.pf-cmp-val small{font-weight:600;font-size:11px;color:#8a90a2}
+.pf-compare .pf-detail{margin:8px 0 0;font-size:13px;color:#2a2357;font-weight:700}
+.pf-compare .pf-hint{margin-top:6px}
+@media(max-width:620px){
+  .pf-compare li{grid-template-columns:1fr auto;grid-template-areas:"l v" "b b";row-gap:4px}
+  .pf-cmp-label{grid-area:l}.pf-cmp-val{grid-area:v}.pf-cmp-bar{grid-area:b}
+  .pf-lean{margin-top:6px}
+}
