@@ -218,6 +218,7 @@
       <p class="cp-foot"><button type="button" class="cp-link" data-cp-action="onboarding">Revoir la présentation</button><span>🔒 Ton parcours reste sur cet appareil. Aucun compte, aucune consigne de vote.</span></p>`;
     keepOpen.forEach(id => { const d = root.querySelector(`details.impl[data-impl="${CSS.escape(id)}"]`); if (d) d.open = true; });
     if (window.Implications) Implications.refresh();
+    document.dispatchEvent(new CustomEvent("compagnon:rendu"));
   }
 
   /* ---------- Rubrique « Voter » ---------- */
@@ -378,6 +379,20 @@
     const params = new URLSearchParams(location.search);
     if (!ob.done && !params.has("sans-accueil") && (typeof answeredCount !== "function" || answeredCount() === 0)) setTimeout(openOnboarding, 400);
   }
-  window.Compagnon = { render: renderToday, renderCivic, openOnboarding };
+  /* Synthèse pour le tableau de bord de « Mon espace ». */
+  function status() {
+    const t1 = firstRound(), ev = nextEvent(), d = dailyState();
+    const q = qs().find(x => x.id === d.topic);
+    const done = read(K.checklist, {});
+    const list = calendar ? calendar.checklist : [];
+    return {
+      step: nextStep(), event: ev ? { title: ev.title, emoji: ev.emoji, days: daysUntil(ev.date), label: countdownLabel(daysUntil(ev.date)) } : null,
+      daysToFirstRound: t1 ? daysUntil(t1.date) : null,
+      daily: q ? { title: q.title, answered: Boolean(ans()[q.id]?.stance) && (!d.revisit || Boolean(d.reviewed)), revisit: Boolean(d.revisit) } : null,
+      streak: streakInfo(), checklist: { done: list.filter(c => done[c.id]).length, total: list.length },
+      goal: GOALS[read(K.onboarding, {}).goal] || null
+    };
+  }
+  window.Compagnon = { render: renderToday, renderCivic, openOnboarding, status, run };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();

@@ -103,3 +103,7 @@ Mettre à jour les barèmes ou ajouter une mesure se fait dans `data/foyer.json`
 ### Mobile aligné sur l'ordinateur
 
 Sur téléphone, la barre des rubriques de l'ordinateur (mêmes libellés, même ordre) reste en haut de l'écran pendant la navigation ; la barre du bas reprend les mêmes noms (Personnalités, Mon profil). Les 8 thèmes du questionnaire, les 4 onglets de « Mon profil » et les filtres de l'Actualité sont visibles d'un coup, sans défilement horizontal. Sur la carte, les noms sont raccourcis et écartés pour ne plus se chevaucher.
+
+## Tableau de bord de « Mon espace »
+
+`js/tableau.js` et `css/tableau.css` : en tête de « Mon espace », des cartes de synthèse résument ce que la personne a rempli (prochaine étape, questionnaire, sujets clés, proximités, carte, foyer, check-list « Prêt·e à voter », question du jour, favoris, badges, données). Chaque carte ouvre la rubrique ou le détail correspondant. Sur mobile, seul le tableau de bord est affiché ; le détail d'une carte s'ouvre à sa place avec un bouton (et le geste) retour. Tout est lu dans le stockage local, rien n'est envoyé. `Compagnon.status()` et `Profil.summary()` fournissent les synthèses.

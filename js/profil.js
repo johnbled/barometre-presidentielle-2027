@@ -513,6 +513,11 @@
       .then(json => { data = json; render(); })
       .catch(() => { const el = document.getElementById("profilContent"); if (el) el.innerHTML = '<div class="panel"><p class="small">Données du profil indisponibles pour le moment.</p></div>'; });
   }
-  root.Profil = { render, calc: Calc };
+  /* Synthèse pour le tableau de bord de « Mon espace » (rien n'est envoyé). */
+  function summary() {
+    const b = data ? bilan(data.parametres, profile) : null;
+    return { filled: filled(), kept: Boolean(profile.garder), couple: profile.couple, enfants: profile.enfants.length, logement: LOGEMENTS[profile.logement] || "", ir: b ? b.ir : null, irConnu: b ? b.irConnu : false, af: b ? b.af / 12 : null, ars: b ? b.ars : null, eur };
+  }
+  root.Profil = { render, calc: Calc, summary };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })(typeof window !== "undefined" ? window : globalThis);
