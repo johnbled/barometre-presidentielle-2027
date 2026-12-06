@@ -1,4 +1,4 @@
-const CACHE_NAME = "barometre-presidentielle-2027-v22";
+const CACHE_NAME = "barometre-presidentielle-2027-v23";
 const IMAGE_CACHE = "barometre-presidentielle-2027-images-v1";
 const APP_SHELL = [
   "./index.html",
@@ -27,7 +27,9 @@ const APP_SHELL = [
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then((cache) => cache.addAll(APP_SHELL))
+      // « reload » contourne le cache HTTP du navigateur (GitHub Pages sert les fichiers avec max-age=600) :
+      // sinon une mise à jour pouvait réinstaller l'ancienne version pendant dix minutes.
+      .then((cache) => cache.addAll(APP_SHELL.map((path) => new Request(path, { cache: "reload" }))))
       .then(() => self.skipWaiting())
   );
 });
@@ -83,7 +85,8 @@ self.addEventListener("fetch", (event) => {
 
   if (isReference || isNavigation) {
     event.respondWith(
-      fetch(request)
+      // « no-cache » : toujours revalider auprès du serveur, pour ne pas servir une page périmée du cache HTTP.
+      fetch(request, { cache: "no-cache" })
         .then((response) => {
           if (response && response.ok) {
             const copy = response.clone();
