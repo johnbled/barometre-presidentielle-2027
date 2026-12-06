@@ -198,3 +198,7 @@
   .pf-block{padding:14px}
 }
 @media print{.pf-tabs,.pf-privacy,.pf-ticket-switch,.pf-next{display:none!important}}
+/* Barre du bas mobile : six entrées avec « Mon foyer » */
+.mobile-bottom-nav{column-gap:2px;padding-left:4px!important;padding-right:4px!important}
+.mobile-bottom-nav button b{font-size:9px!important;letter-spacing:-.02em;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+@media(max-width:350px){.mobile-bottom-nav button b{font-size:8px!important}}
