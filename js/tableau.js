@@ -78,10 +78,12 @@
   function activityMarkup() {
     const enabled = activityEnabled(), entries = readActivity().slice().reverse();
     const status = enabled ? "Activé sur cet appareil" : "Désactivé";
+    const rows = items => items.map(item =>
+      '<li><span class="tb-activity-dot" aria-hidden="true"></span><span class="tb-activity-copy"><b>' + h(item.title) + '</b><small>' + h(activityDate(item.at)) + '</small></span></li>'
+    ).join("");
     const list = entries.length
-      ? '<ol class="tb-activity-list">' + entries.slice(0, 6).map(item =>
-          '<li><span class="tb-activity-dot" aria-hidden="true"></span><span class="tb-activity-copy"><b>' + h(item.title) + '</b><small>' + h(activityDate(item.at)) + '</small></span></li>'
-        ).join("") + '</ol>'
+      ? '<ol class="tb-activity-list">' + rows(entries.slice(0, 6)) + '</ol>' +
+        (entries.length > 6 ? '<details class="tb-activity-more"><summary>Voir les ' + (entries.length - 6) + ' autres actions</summary><ol class="tb-activity-list">' + rows(entries.slice(6)) + '</ol></details>' : '')
       : '<p class="tb-activity-empty">' + (enabled
           ? "Ton journal commencera à se remplir au fil de tes prochaines actions."
           : "Active le journal pour retrouver ici les principales rubriques consultées et les actions effectuées.") + '</p>';
