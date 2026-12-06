@@ -405,7 +405,10 @@
       let value = "";
       let share = "";
       let isNA = false;
-      if (!x.result) {
+      if (x.id === "toi" && !filled()) {
+        value = "Renseigne ton foyer pour voir ton effet";
+        isNA = true;
+      } else if (!x.result) {
         value = "Non concerné selon les critères modélisés";
         isNA = true;
       } else if (x.result.chiffre === false) {
@@ -416,7 +419,8 @@
         const mid = (Number(x.result.min || 0) + Number(x.result.max || 0)) / 2;
         if (x.dispo > 0) {
           const pct = mid / x.dispo * 100;
-          share = (pct > 0 ? "+" : "") + pct.toFixed(1).replace(".", ",") + " % du revenu disponible";
+          const approx = x.result.upTo || Number(x.result.min) !== Number(x.result.max) ? "≈ " : "";
+          share = approx + (pct > 0 ? "+" : "") + pct.toFixed(1).replace(".", ",") + " % du revenu disponible";
         }
       }
       return '<li class="' + (x.id === "toi" ? "is-me" : "") + '"><span class="pf-dist-label"><b>' + h(x.label) + '</b><small>' + h(x.def) + '</small></span><span class="pf-dist-value' + (isNA ? " is-na" : "") + '">' + value + (share ? '<small>' + h(share) + '</small>' : "") + '</span></li>';
