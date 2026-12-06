@@ -202,9 +202,11 @@
     try { if (profile.garder) localStorage.setItem(KEY, JSON.stringify(profile)); else localStorage.removeItem(KEY); } catch (e) { /* stockage indisponible */ }
   }
   function filled() { return activeAdults(profile).some(a => Number(a.net) > 0) || Number(profile.rniConnu) > 0 || Number(profile.irConnu) > 0 || profile.enfants.length > 0; }
+  const srcDate = d => { const m = /^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?$/.exec(String(d || "")); if (!m) return ""; const mois = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]; return [m[3] ? String(Number(m[3])) : "", m[2] ? mois[Number(m[2]) - 1] : "", m[1]].filter(Boolean).join(" "); };
   function src(id, label) {
     const s = data && data.sources[id];
-    return s ? `<a href="${h(safeUrl(s.url))}" target="_blank" rel="noopener" title="${h(s.titre)}">${h(label || "Source")} ↗</a>` : "";
+    const when = s ? srcDate(s.date) : "";
+    return s ? `<a href="${h(safeUrl(s.url))}" target="_blank" rel="noopener" title="${h(s.titre)}">${h(label || "Source")}${when ? ` · ${h(when)}` : ""} ↗</a>` : "";
   }
   const ref = () => (typeof reference !== "undefined" && reference ? reference : null);
 
@@ -306,8 +308,8 @@
           <span class="pf-cand-name"><b>${h(c.name)}</b><small>${h(c.party || "")}</small></span>
           <span class="pf-cand-total">${num.length ? "<small>Simulation indicative</small>" : ""}${total}</span></summary>
         <div class="pf-cand-body">
-          ${ms.length ? `<h4>Pour ton foyer</h4><ul class="pf-measures">${ms.map(({ m, r }) => `<li><div><span class="pf-tag">${h(m.theme)}</span><b>${h(m.titre)}</b><p>${h(m.texte)}</p>${r.detail ? `<p class="pf-detail">${h(r.detail)}</p>` : ""}<span class="pf-src">${src(m.source)}${m.source2 ? " · " + src(m.source2, "Autre source") : ""}</span></div>${rangeHtml(r)}</li>`).join("")}</ul>` : ""}
-          ${shownPos.length ? `<h4>Ses engagements sur ce qui te concerne</h4><ul class="pf-stances">${shownPos.map(x => `<li><span class="pf-tag">${h(RELEVANT[x.topic_id])}</span><span>${h(x.stance)} <a href="${h(safeUrl(x.source_url))}" target="_blank" rel="noopener">${h(x.source_title || "Source")} ↗</a></span></li>`).join("")}</ul>` : ""}
+          ${ms.length ? `<h4>Pour ton foyer</h4><ul class="pf-measures">${ms.map(({ m, r }) => `<li><div><span class="pf-tag">${h(m.theme)}</span><b>${h(m.titre)}</b><p>${h(m.texte)}</p>${r.detail ? `<p class="pf-detail">${h(r.detail)}</p>` : ""}<span class="pf-src">${src(m.source)}${m.source2 ? " · " + src(m.source2, "Autre source") : ""}${m.verification ? ` <small class="pf-detail">⚠️ ${h(m.verification)}</small>` : ""}</span></div>${rangeHtml(r)}</li>`).join("")}</ul>` : ""}
+          ${shownPos.length ? `<h4>Ses engagements sur ce qui te concerne</h4><ul class="pf-stances">${shownPos.map(x => `<li><span class="pf-tag">${h(RELEVANT[x.topic_id])}</span><span>${h(x.stance)} <a href="${h(safeUrl(x.source_url))}" target="_blank" rel="noopener">${h(x.source_title || "Source")}${x.source_date ? ` · ${h(srcDate(x.source_date))}` : ""} ↗</a></span></li>`).join("")}</ul>` : ""}
         </div></details>`;
     }).join("");
     return `<div class="pf-prog-intro"><p><b>Ce que chaque programme changerait directement pour ton foyer</b>, quand une mesure est assez précise pour être chiffrée, puis ses engagements sur les sujets qui te concernent. Ordre alphabétique, sans classement.</p>

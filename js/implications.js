@@ -14,10 +14,12 @@
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const safeUrl = u => /^https:\/\//.test(String(u || "")) ? u : "#";
 
+  const srcDate = d => { const m = /^(\d{4})(?:-(\d{2}))?(?:-(\d{2}))?$/.exec(String(d || "")); if (!m) return ""; const mois = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."]; return [m[3] ? String(Number(m[3])) : "", m[2] ? mois[Number(m[2]) - 1] : "", m[1]].filter(Boolean).join(" "); };
   function srcLink(id, label) {
     const s = data && data.sources[id];
     if (!s) return "";
-    return `<a class="impl-src" href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener" title="${esc(s.titre)}">${esc(label || "Source")}</a>`;
+    const when = srcDate(s.date);
+    return `<a class="impl-src" href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener" title="${esc(s.titre)}">${esc(label || "Source")}${when ? ` · ${esc(when)}` : ""}</a>`;
   }
 
   function list(items, cls, icon) {

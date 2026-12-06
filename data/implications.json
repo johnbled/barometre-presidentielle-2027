@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated_at": "2026-12-05",
+ "updated_at": "2026-12-06",
  "notice": "Fiches pédagogiques neutres. Les arguments présentés sont ceux avancés dans le débat public par les partisans de chaque orientation ; ils ne constituent ni un avis ni une recommandation. Les chiffres sont repris de sources publiques citées ; quand aucun chiffrage indépendant n'existe, la fiche le signale.",
  "methodology": "Pour chaque sujet du questionnaire : une explication en mots simples, des chiffres clés datés et sourcés, un ordre de grandeur du coût quand il existe, puis, pour chacune des deux orientations opposées du questionnaire, les publics qui y gagneraient ou y perdraient plutôt, ainsi que les principaux atouts et risques avancés. Sources privilégiées : INSEE, Cour des comptes, COR, DREES, DARES, SSMSI, rapports parlementaires, organismes publics ; à défaut, articles de presse citant ces sources.",
  "sources": {
@@ -20,14 +20,14 @@
    "date": "2026-10"
   },
   "ir_2025": {
-   "titre": "Impôt sur le revenu 2025 : 47,7 % des foyers imposés, 92,6 Md€ collectés (Upside, d'après la DGFiP)",
-   "url": "https://www.upside24.com/articles/impot-sur-le-revenu-2025-92-6-milliards-d-euros-collectes-47-7-de-foyers-imposes-403472",
-   "date": "2026-11"
+   "titre": "DGFiP Statistiques n° 53 – L'impôt sur le revenu 2025 : une progression de 1,0 % (92,6 Md€ ; 20,1 millions de foyers imposés sur 42,1 millions)",
+   "url": "https://www.impots.gouv.fr/node/28753",
+   "date": "2026-11-10"
   },
   "eurostat_po": {
-   "titre": "La France de nouveau le pays le plus taxé d'Europe en 2025 selon Eurostat (iFRAP)",
-   "url": "https://www.ifrap.org/budget-et-fiscalite/la-france-de-nouveau-le-pays-le-plus-taxe-deurope-en-2025-selon-eurostat",
-   "date": "2026"
+   "titre": "Eurostat – EU and euro area tax-to-GDP ratio up in 2025 (France 46,0 % du PIB, 1re de l'UE ; chiffres relevés via l'iFRAP, le site d'Eurostat n'ayant pas pu être ouvert)",
+   "url": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261029-3",
+   "date": "2026-10-29"
   },
   "senat_aides": {
    "titre": "Sénat – Rapport de la commission d'enquête sur les aides publiques aux entreprises (n°808)",
@@ -50,9 +50,9 @@
    "date": ""
   },
   "commerce_2025": {
-   "titre": "Le déficit commercial de la France repasse sous les 70 milliards (ABC Bourse, d'après les Douanes)",
-   "url": "https://www.abcbourse.com/marches/le-deficit-commercial%E2%80%AFde-la-france-repasse-sous-les-70-milliards-malgre-la-guerr_688144",
-   "date": "2026-02"
+   "titre": "Douane – Résultats du commerce extérieur de la France pour le mois de décembre et pour l'année 2025 (déficit de 69,2 Md€)",
+   "url": "https://www.douane.gouv.fr/actualites/resultats-du-commerce-exterieur-de-la-france-pour-le-mois-de-decembre-et-pour-lannee",
+   "date": "2026-02-09"
   },
   "smic_2026": {
    "titre": "Gouvernement – Le SMIC revalorisé au 1er janvier 2026",
@@ -95,19 +95,19 @@
    "date": "2026-06"
   },
   "ccomptes_apprentissage": {
-   "titre": "La Cour des comptes épingle fraudes et abus dans l'essor de l'apprentissage (Boursorama/AFP)",
-   "url": "https://www.boursorama.com/actualite-economique/actualites/la-cour-des-comptes-epingle-fraudes-et-abus-dans-l-essor-non-controle-de-l-apprentissage-a1287c50c0c808164f93770f731e752a",
+   "titre": "Cour des comptes – Les abus et les fraudes aux aides à l'apprentissage : des risques majeurs, une politique de lutte à construire (rapport public thématique)",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-11/20261125-Abus-et-fraudes-aux-aides-a-l-apprentissage.pdf",
    "date": "2026-11-25"
   },
   "ccomptes_medecin": {
-   "titre": "Plus de 6 millions de Français sans médecin traitant, selon la Cour des comptes (Rupture)",
-   "url": "https://rupture-mag.fr/a-la-une/plus-de-6-millions-de-francais-sans-medecin-traitant-la-cour-des-comptes-veut-imposer-aux-generalistes-un-seuil-minimal-de-patients/",
-   "date": "2026"
+   "titre": "Cour des comptes – Le dispositif du médecin traitant, communication à la commission des affaires sociales de l'Assemblée nationale (6,3 millions d'assurés sans médecin traitant au 30 juin 2025)",
+   "url": "https://www.ccomptes.fr/sites/default/files/2026-09/20260930-Dispositif-du-medecin-traitant.pdf",
+   "date": "2026-09-30"
   },
   "drees_2025": {
-   "titre": "DREES – Les dépenses de santé en 2025, comptes de la santé (Hospitalia)",
-   "url": "https://www.hospitalia.fr/DREES-les-depenses-de-sante-en-2025-Resultats-des-comptes-de-la-sante-Edition-2026_a5269.html",
-   "date": "2026-09"
+   "titre": "DREES – Combien coûte la santé en France ? Qui paie ? (comptes de la santé 2025, édition 2026)",
+   "url": "https://drees.solidarites-sante.gouv.fr/actualites-evenements/combien-coute-la-sante-en-france-qui-paie",
+   "date": "2026-10-14"
   },
   "pisa_2025": {
    "titre": "OCDE – Résultats du PISA 2025, note pays France",
@@ -140,9 +140,9 @@
    "date": "2026-07"
   },
   "prisons_oct26": {
-   "titre": "Surpopulation carcérale : 90 937 détenus au 1er octobre 2026 (ICI, d'après le ministère de la Justice)",
-   "url": "https://www.ici.fr/infos/faits-divers-justice/surpopulation-carcerale-90-937-detenus-en-france-au-1er-octobre-un-nouveau-record-1201068",
-   "date": "2026-10"
+   "titre": "Ministère de la Justice – Mesure de l'incarcération, indicateurs clés au 1er octobre 2026 (90 937 détenus, 63 452 places, densité 143,3 %)",
+   "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01102026.pdf",
+   "date": "2026-11"
   },
   "prisons_fev26": {
    "titre": "Franceinfo – 86 645 détenus et prisons remplies à 137 % en moyenne au 1er février 2026",
@@ -152,17 +152,17 @@
   "dgef_2025": {
    "titre": "Ministère de l'Intérieur (DGEF) – Les titres de séjour en 2025",
    "url": "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/titres-de-sejour-en-2025-protections-subsidiaires-ont-plus-que-double.html",
-   "date": "2026"
+   "date": "2026-01-27"
   },
   "cnews_titres": {
-   "titre": "384 230 premiers titres de séjour délivrés en 2025 (CNews, d'après le ministère de l'Intérieur)",
-   "url": "https://www.cnews.fr/france/2026-01-27/immigration-384230-premiers-titres-de-sejour-delivres-en-2025-les-eloignements",
+   "titre": "Public Sénat (AFP) – Titres de séjour en nette hausse et régularisations en baisse en 2025, d'après la DGEF (384 230 premiers titres, +11,2 %)",
+   "url": "https://www.publicsenat.fr/actualites/societe/immigration-titres-de-sejour-en-nette-hausse-et-regularisations-en-baisse-sur-lannee-2025",
    "date": "2026-01-27"
   },
   "loi1905": {
    "titre": "Légifrance – Loi du 9 décembre 1905 concernant la séparation des Églises et de l'État",
    "url": "https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006070169",
-   "date": ""
+   "date": "1905-12-09"
   },
   "ofdt_cout": {
    "titre": "OFDT – Le coût social des drogues : estimation en France en 2019",
@@ -190,9 +190,9 @@
    "date": "2026-02"
   },
   "epr2_cout": {
-   "titre": "EPR2 : 72,8 milliards d'euros, décision finale attendue fin 2026 (Le Quotidien de l'énergie)",
-   "url": "https://www.quotidiendelenergie.fr/entreprises-innovation/epr2-cout-72-milliards-decision-finale-fin-2026/",
-   "date": "2026"
+   "titre": "EDF – Devis prévisionnel du programme EPR2 à hauteur de 72,8 Md€ (euros 2020), décision finale d'investissement visée fin 2026",
+   "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-presente-son-devis-previsionnel-du-programme-epr2-a-hauteur-de-728-mdeu",
+   "date": "2025-12-18"
   },
   "sdes_transports": {
    "titre": "SDES – Chiffres clés des transports, édition 2026",
@@ -205,9 +205,9 @@
    "date": "2025"
   },
   "commerce_agri": {
-   "titre": "Le déficit commercial se réduit en 2025, l'agriculture continue de souffrir (TIME France)",
-   "url": "https://www.timefrance.fr/business/le-deficit-commercial-de-la-france-se-reduit-en-2025-lagriculture-continue-de-souffrir/",
-   "date": "2026"
+   "titre": "Douane – Commerce extérieur 2025 : l'excédent agricole et agroalimentaire tombe à 0,2 Md€ (−5 Md€)",
+   "url": "https://www.douane.gouv.fr/actualites/resultats-du-commerce-exterieur-de-la-france-pour-le-mois-de-decembre-et-pour-lannee",
+   "date": "2026-02-09"
   },
   "zan": {
    "titre": "Ministère de la Transition écologique – Zéro artificialisation nette, fascicule 1",
@@ -222,7 +222,7 @@
   "constitution": {
    "titre": "Conseil constitutionnel – Texte intégral de la Constitution du 4 octobre 1958",
    "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur",
-   "date": ""
+   "date": "1958-10-04"
   },
   "ccomptes_local": {
    "titre": "Cour des comptes – Les finances publiques locales : résultats 2025 et perspectives 2026",
@@ -328,6 +328,11 @@
    "titre": "Vie publique – Les référendums de la Ve République et leurs résultats",
    "url": "https://www.vie-publique.fr/fiches/23970-les-referendums-de-la-ve-republique-et-leurs-resultats",
    "date": ""
+  },
+  "cedh_jmb": {
+   "titre": "Cour européenne des droits de l'homme – Arrêt J.M.B. et autres c. France du 30 janvier 2020 (requête n° 9671/15 et 31 autres), fiche de l'Agence des droits fondamentaux de l'UE",
+   "url": "https://fra.europa.eu/en/databases/criminal-detention/node/7070",
+   "date": "2020-01-30"
   }
  },
  "fiches": [
@@ -364,7 +369,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Emprunter pour investir",
      "gagnants": "Les secteurs qui reçoivent les investissements (transition, santé, éducation) et leurs usagers.",
      "perdants": "Les contribuables futurs, si les investissements ne rapportent pas assez.",
@@ -426,7 +431,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Taxer plus les hauts revenus",
      "gagnants": "Les ménages modestes et moyens, via davantage de services et de redistribution.",
      "perdants": "Les foyers aux revenus ou patrimoines élevés.",
@@ -477,7 +482,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Faire contribuer et conditionner",
      "gagnants": "Les finances publiques ; les PME si l'effort cible les grands groupes.",
      "perdants": "Les grandes entreprises et leurs actionnaires.",
@@ -527,7 +532,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Planifier et protéger",
      "gagnants": "Salariés et territoires industriels, filières stratégiques.",
      "perdants": "Contribuables ; consommateurs si les prix augmentent.",
@@ -555,8 +560,8 @@
    "en_bref": "La France achète plus à l'étranger qu'elle ne vend. Ouvrir les frontières fait baisser les prix mais met certains secteurs en concurrence avec des pays aux normes plus faibles. Le débat : plus de libre-échange, ou plus de protections (droits de douane, clauses miroirs) ?",
    "chiffres": [
     {
-     "valeur": "< 70 Md€",
-     "libelle": "Déficit commercial de la France en 2025 (biens), en réduction par rapport à 2024",
+     "valeur": "69,2 Md€",
+     "libelle": "Déficit commercial de la France en 2025 (biens), en baisse de 10 Md€ par rapport à 2024",
      "source": "commerce_2025"
     }
    ],
@@ -577,7 +582,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Protéger davantage",
      "gagnants": "Agriculteurs et industries concurrencées ; normes sociales et environnementales.",
      "perdants": "Consommateurs (prix) et exportateurs exposés aux représailles.",
@@ -628,7 +633,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Hausse du SMIC et partage",
      "gagnants": "Salariés modestes, consommation.",
      "perdants": "Entreprises à faibles marges (commerce, restauration, PME).",
@@ -680,7 +685,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Travailler moins",
      "gagnants": "Salariés (temps libre, santé), potentiellement chômeurs si le travail est partagé.",
      "perdants": "Entreprises (coût horaire), production nationale.",
@@ -736,7 +741,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Partir plus tôt",
      "gagnants": "Actifs proches de la retraite, métiers pénibles.",
      "perdants": "Finances publiques ; actifs, si les cotisations augmentent.",
@@ -788,7 +793,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Mieux protéger",
      "gagnants": "Demandeurs d'emploi, travailleurs précaires.",
      "perdants": "Employeurs (cotisations) ou finances publiques.",
@@ -817,8 +822,8 @@
    "en_bref": "La formation professionnelle et l'apprentissage permettent d'apprendre un métier ou d'en changer. L'État a beaucoup aidé l'apprentissage depuis 2018 : la question est de savoir combien y consacrer et comment éviter les abus.",
    "chiffres": [
     {
-     "valeur": "3 Md€",
-     "libelle": "Aides à l'apprentissage qui pourraient être détournées chaque année, selon la Cour des comptes (nov. 2026)",
+     "valeur": "1,5 à 3 Md€",
+     "libelle": "Part des aides à l'apprentissage exposée chaque année à des fraudes (1,5 Md€) ou à des abus (jusqu'à 3 Md€), soit 10 à 20 % de 16 Md€ de dépenses, selon la Cour des comptes (nov. 2026). C'est un risque à contrôler, pas une fraude constatée.",
      "source": "ccomptes_apprentissage"
     }
    ],
@@ -839,7 +844,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Investir davantage",
      "gagnants": "Jeunes, salariés en reconversion, entreprises qui manquent de main-d'œuvre.",
      "perdants": "Contribuables.",
@@ -867,13 +872,13 @@
    "en_bref": "Hôpitaux saturés, déserts médicaux, urgences fermées la nuit… L'accès aux soins se dégrade dans certains territoires. Faut-il plus de moyens publics, plus de régulation des médecins, ou plus de place au privé ?",
    "chiffres": [
     {
-     "valeur": "6 millions",
-     "libelle": "Personnes sans médecin traitant, selon la Cour des comptes",
+     "valeur": "6,3 millions",
+     "libelle": "Assurés sans médecin traitant au 30 juin 2025, selon la Cour des comptes (sept. 2026)",
      "source": "ccomptes_medecin"
     },
     {
-     "valeur": "≈ 495 €",
-     "libelle": "Reste à charge moyen par habitant en 2025 après Sécurité sociale et mutuelles",
+     "valeur": "495 €",
+     "libelle": "Reste à charge moyen par habitant en 2025, après Sécurité sociale et complémentaires (champ large de la dépense courante de santé)",
      "source": "drees_2025"
     }
    ],
@@ -894,7 +899,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Plus de moyens et de régulation",
      "gagnants": "Patients des déserts médicaux, hôpital public.",
      "perdants": "Contribuables ; médecins libéraux si leur installation est encadrée.",
@@ -945,7 +950,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Plus de moyens et d'autonomie",
      "gagnants": "Enseignants, élèves des quartiers et zones rurales défavorisés.",
      "perdants": "Contribuables ; égalité entre établissements si l'autonomie creuse les écarts.",
@@ -996,7 +1001,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Plus de moyens publics",
      "gagnants": "Étudiants, chercheurs, universités.",
      "perdants": "Contribuables.",
@@ -1051,7 +1056,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Politique familiale ambitieuse",
      "gagnants": "Parents, jeunes enfants, femmes actives (modes de garde).",
      "perdants": "Contribuables.",
@@ -1101,7 +1106,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Outils plus contraignants",
      "gagnants": "Femmes, personnes discriminées.",
      "perdants": "Entreprises (obligations, sanctions).",
@@ -1151,7 +1156,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Présence et fermeté",
      "gagnants": "Habitants des zones touchées, victimes.",
      "perdants": "Contribuables ; libertés publiques si les contrôles se multiplient.",
@@ -1184,9 +1189,9 @@
      "source": "prisons_oct26"
     },
     {
-     "valeur": "137 %",
-     "libelle": "Taux d'occupation moyen des prisons au 1er février 2026",
-     "source": "prisons_fev26"
+     "valeur": "143 %",
+     "libelle": "Taux d'occupation moyen des prisons au 1er octobre 2026 (90 937 détenus pour 63 452 places)",
+     "source": "prisons_oct26"
     }
    ],
    "cout": "Une place de prison coûte cher à construire et à faire fonctionner ; les peines alternatives (bracelet, travail d'intérêt général) sont moins chères. Les programmes de construction annoncés prennent plusieurs années.",
@@ -1206,7 +1211,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Plus de prisons et de fermeté",
      "gagnants": "Victimes, sentiment de sécurité.",
      "perdants": "Contribuables ; détenus si les conditions restent indignes.",
@@ -1222,11 +1227,12 @@
    ],
    "le_saviez_vous": {
     "texte": "La France a été condamnée par la Cour européenne des droits de l'homme pour ses conditions de détention.",
-    "source": "prisons_fev26"
+    "source": "cedh_jmb"
    },
    "sources": [
     "prisons_oct26",
-    "prisons_fev26"
+    "prisons_fev26",
+    "cedh_jmb"
    ]
   },
   {
@@ -1236,8 +1242,8 @@
    "chiffres": [
     {
      "valeur": "384 230",
-     "libelle": "Premiers titres de séjour délivrés en 2025 (+11 %), dont beaucoup d'étudiants",
-     "source": "cnews_titres"
+     "libelle": "Premiers titres de séjour délivrés en 2025 (+11,2 %) ; les titres étudiants restent les plus nombreux (118 000)",
+     "source": "dgef_2025"
     }
    ],
    "cout": "Les effets budgétaires de l'immigration dépendent de l'âge et de l'emploi des personnes ; les études économiques concluent en général à un impact modeste, positif ou négatif selon les hypothèses. Aucun chiffre unique ne fait consensus.",
@@ -1257,7 +1263,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Ouvrir davantage",
      "gagnants": "Entreprises en pénurie, personnes migrantes.",
      "perdants": "Territoires où les services sont déjà saturés.",
@@ -1308,7 +1314,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Application souple",
      "gagnants": "Croyants qui souhaitent exprimer leur foi.",
      "perdants": "Ceux qui veulent un espace public plus neutre.",
@@ -1368,7 +1374,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Santé publique / légalisation",
      "gagnants": "Consommateurs (moins de pénalisation), finances publiques (taxes).",
      "perdants": "Réseaux de trafic.",
@@ -1424,7 +1430,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Accélérer",
      "gagnants": "Générations futures, filières vertes.",
      "perdants": "Ménages modestes dépendants de la voiture ou d'un chauffage fioul/gaz si non accompagnés.",
@@ -1465,7 +1471,7 @@
     },
     {
      "valeur": "72,8 Md€",
-     "libelle": "Coût estimé des 6 nouveaux réacteurs EPR2, décision finale attendue fin 2026",
+     "libelle": "Coût estimé par EDF des 6 nouveaux réacteurs EPR2 (en euros 2020), décision finale d'investissement visée fin 2026",
      "source": "epr2_cout"
     }
    ],
@@ -1486,7 +1492,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Plutôt nucléaire",
      "gagnants": "Filière nucléaire, industrie (électricité stable).",
      "perdants": "Contribuables si les coûts dérapent.",
@@ -1537,7 +1543,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Priorité transports collectifs",
      "gagnants": "Usagers des trains et bus, villes moyennes, climat.",
      "perdants": "Contribuables ; automobilistes si la voiture est taxée.",
@@ -1587,7 +1593,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Transition et protection",
      "gagnants": "Environnement, consommateurs, agriculture bio.",
      "perdants": "Exploitants si la transition n'est pas financée.",
@@ -1638,7 +1644,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Protéger davantage",
      "gagnants": "Biodiversité, ressources en eau, générations futures.",
      "perdants": "Agriculteurs, promoteurs, communes en croissance.",
@@ -1689,7 +1695,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Rééquilibrer vers le Parlement",
      "gagnants": "Députés, sénateurs, oppositions.",
      "perdants": "Rapidité de décision de l'exécutif.",
@@ -1739,7 +1745,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Plus de proportionnelle",
      "gagnants": "Petits et moyens partis, électeurs de ces partis.",
      "perdants": "Partis dominants.",
@@ -1789,7 +1795,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Plus de participation directe",
      "gagnants": "Citoyens, mouvements sociaux.",
      "perdants": "Élus et partis.",
@@ -1840,7 +1846,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Décentraliser davantage",
      "gagnants": "Collectivités, élus locaux.",
      "perdants": "Territoires pauvres si la solidarité recule.",
@@ -1891,7 +1897,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Contrôles renforcés",
      "gagnants": "Citoyens, intégrité publique.",
      "perdants": "Élus, lobbies.",
@@ -1941,7 +1947,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Plus d'Europe",
      "gagnants": "Défense et industrie européennes, grands projets communs.",
      "perdants": "Pouvoir des parlements nationaux.",
@@ -1991,7 +1997,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Plus d'intégration européenne",
      "gagnants": "Pays de la zone euro en difficulté, projets communs financés ensemble.",
      "perdants": "Souveraineté budgétaire des parlements nationaux.",
@@ -2041,7 +2047,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Effort renforcé",
      "gagnants": "Armées, industrie de défense et ses emplois.",
      "perdants": "Autres dépenses publiques, contribuables.",
@@ -2092,7 +2098,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Renforcer l'alliance",
      "gagnants": "Sécurité collective, alliés exposés.",
      "perdants": "Autonomie de décision de la France.",
@@ -2142,7 +2148,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Renforcer",
      "gagnants": "Pays bénéficiaires, influence française.",
      "perdants": "Contribuables.",
@@ -2193,7 +2199,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Encadrer et construire public",
      "gagnants": "Locataires, demandeurs de logement social.",
      "perdants": "Propriétaires bailleurs, contribuables.",
@@ -2243,7 +2249,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Régulation forte",
      "gagnants": "Utilisateurs, enfants, démocratie.",
      "perdants": "Entreprises tech, en particulier les petites.",
@@ -2293,7 +2299,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Investir massivement",
      "gagnants": "Chercheurs, entreprises innovantes.",
      "perdants": "Contribuables.",
@@ -2348,7 +2354,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Soutenir davantage",
      "gagnants": "Artistes, publics, territoires.",
      "perdants": "Contribuables.",
@@ -2399,7 +2405,7 @@
      ]
     },
     {
-     "cote": "moins",
+     "cote": "plus",
      "titre": "Rattrapage volontariste",
      "gagnants": "Habitants des outre-mer.",
      "perdants": "Contribuables, distributeurs en situation dominante.",

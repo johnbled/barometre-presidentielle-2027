@@ -525,7 +525,8 @@
           "source_url": "https://www.lutte-ouvriere.org/portail/brochures/meeting-26-septembre-2026-discours-nathalie-arthaud-197446.html",
           "source_date": "2026-09-26",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "verified_at": "2026-12-06"
         },
         {
           "topic_id": "immigration",
@@ -636,7 +637,8 @@
           "source_url": "https://www.upr.fr/nos-fondamentaux",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "euro",
@@ -646,7 +648,8 @@
           "source_url": "https://www.upr.fr/nos-fondamentaux",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "otan",
@@ -656,7 +659,9 @@
           "source_url": "https://www.upr.fr/nos-fondamentaux",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "verified_at": "2026-12-06",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "referendum",
@@ -666,7 +671,8 @@
           "source_url": "https://www.upr.fr/nos-fondamentaux",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         }
       ],
       "presentation": {
@@ -819,7 +825,8 @@
           "source_url": "https://attalpresident.fr/programme/travail-salaires",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "commerce",
@@ -829,7 +836,8 @@
           "source_url": "https://attalpresident.fr/programme/frontieres",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "salaires",
@@ -839,7 +847,8 @@
           "source_url": "https://attalpresident.fr/programme/travail-salaires",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "temps_travail",
@@ -849,7 +858,8 @@
           "source_url": "https://attalpresident.fr/programme/travail-salaires",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "chomage",
@@ -869,7 +879,8 @@
           "source_url": "https://attalpresident.fr/programme/travail-salaires",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "justice",
@@ -889,7 +900,8 @@
           "source_url": "https://attalpresident.fr/programme/frontieres",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "laicite",
@@ -909,7 +921,8 @@
           "source_url": "https://attalpresident.fr/programme/dette-ecologique",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "nucleaire",
@@ -949,7 +962,8 @@
           "source_url": "https://acteurspublics.fr/articles/gabriel-attal-propose-100-000-fonctionnaires-en-moins-et-limpunite-zero-pour-les-ministres-depensiers/",
           "source_date": "2026-07-03",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "verified_at": "2026-12-06"
         },
         {
           "topic_id": "ue",
@@ -969,7 +983,8 @@
           "source_url": "https://attalpresident.fr/programme/frontieres",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "egalite",
@@ -1914,7 +1929,8 @@
           "source_url": "https://www.debout-la-france.fr/projet/economie-travail/",
           "source_date": "2026-10-10",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "verified_at": "2026-12-06"
         },
         {
           "topic_id": "euro",
@@ -2356,13 +2372,14 @@
         },
         {
           "topic_id": "nucleaire",
-          "stance": "Sortie du nucléaire non retenue ; production renouvelable plus que doublée d'ici 2035",
+          "stance": "Juge la sortie du nucléaire « irréaliste » et veut développer les renouvelables",
           "answer_value": 0,
           "source_title": "Public Sénat",
           "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-pas-candidat-pour-le-moment-raphael-glucksmann-trace-son-chemin-et-defend-sa-vision-pour-le-pays",
           "source_date": "2025-06-23",
-          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "evidence_status": "Propos rapportés par Public Sénat (23 juin 2025), relus le 6 décembre 2026 ; l'objectif chiffré de renouvelables précédemment affiché ne figure pas dans cette source et a été retiré",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "verified_at": "2026-12-06"
         },
         {
           "topic_id": "transports",
@@ -2636,7 +2653,8 @@
           "source_url": "https://anasse2027.fr/programme",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "retraites",
@@ -2660,13 +2678,14 @@
         },
         {
           "topic_id": "securite",
-          "stance": "Dissolution des corps spéciaux de police et abrogation des lois sécuritaires",
+          "stance": "Dissolution des corps spéciaux de police et abrogation des lois qualifiées d'« autoritaires » et de « racistes »",
           "answer_value": -2,
           "source_title": "Révolution permanente — Anasse Kazib veut faire entendre la voix de la nouvelle classe ouvrière",
           "source_url": "https://www.revolutionpermanente.fr/Presidentielle-2027-Anasse-Kazib-veut-faire-entendre-la-voix-de-la-nouvelle-classe-ouvriere",
           "source_date": "2026-06-01",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "verified_at": "2026-12-06"
         },
         {
           "topic_id": "logement",
@@ -2676,7 +2695,8 @@
           "source_url": "https://anasse2027.fr/programme",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "defense",
@@ -2686,7 +2706,8 @@
           "source_url": "https://anasse2027.fr/programme",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "constitution",
@@ -2963,7 +2984,8 @@
           "source_url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "retraites",
@@ -3013,17 +3035,19 @@
           "source_url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "biodiversite",
-          "stance": "Favorable à l'abandon du « zéro artificialisation nette » (position recensée)",
+          "stance": "Suppression du dispositif « zéro artificialisation nette » (ZAN)",
           "answer_value": -2,
-          "source_title": "PresiTracker2027 — Logement et territoires",
-          "source_url": "https://presitracker2027.fr/themes/log",
-          "source_date": "2026-12-05",
-          "evidence_status": "Position recensée par PresiTracker2027",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "source_title": "Sud Radio — Programme et communication : que vaut la rentrée de Marine Le Pen ?",
+          "source_url": "https://www.sudradio.fr/politique/programme-presidentiel-et-communication-que-vaut-la-rentree-politique-de-marine-le-pen",
+          "source_date": "2026-09-14",
+          "evidence_status": "Proposition rapportée par la presse ; article relu le 6 décembre 2026",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "verified_at": "2026-12-06"
         },
         {
           "topic_id": "commerce",
@@ -3031,9 +3055,10 @@
           "answer_value": 2,
           "source_title": "RN — livret « La France entreprend »",
           "source_url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
-          "source_date": "non datée",
-          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "source_date": "2022",
+          "evidence_status": "Livret thématique du programme présidentiel, document marqué « version 2022 » (relu le 6 décembre 2026) : à confirmer pour 2027",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "verified_at": "2026-12-06"
         },
         {
           "topic_id": "proportionnelle",
@@ -3073,7 +3098,8 @@
           "source_url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "otan",
@@ -3268,7 +3294,8 @@
           "source_url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "impots_entreprises",
@@ -3278,7 +3305,8 @@
           "source_url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "commerce",
@@ -3288,7 +3316,8 @@
           "source_url": "https://www.unenouvelleenergie.fr/notre-programme/agriculture/",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "salaires",
@@ -3318,7 +3347,8 @@
           "source_url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "sante",
@@ -3338,7 +3368,8 @@
           "source_url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "justice",
@@ -3348,7 +3379,8 @@
           "source_url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "immigration",
@@ -3358,7 +3390,8 @@
           "source_url": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "laicite",
@@ -3368,7 +3401,8 @@
           "source_url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "drogues",
@@ -3378,7 +3412,8 @@
           "source_url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "climat",
@@ -3388,7 +3423,9 @@
           "source_url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "verified_at": "2026-12-06",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "nucleaire",
@@ -3398,7 +3435,8 @@
           "source_url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "transports",
@@ -3418,7 +3456,8 @@
           "source_url": "https://www.unenouvelleenergie.fr/notre-programme/agriculture/",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "biodiversite",
@@ -3488,7 +3527,8 @@
           "source_url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "numerique",
@@ -3794,7 +3834,8 @@
           "source_url": "https://melenchon2027.fr/wp-content/uploads/2026/10/Comment-nous-allons-remettre-de-l-ordre-dans-les-comptes-publics.pdf",
           "source_date": "2026-10-14",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "verified_at": "2026-12-06"
         },
         {
           "topic_id": "temps_travail",
@@ -3898,13 +3939,14 @@
         },
         {
           "topic_id": "drogues",
-          "stance": "Favorable à la légalisation encadrée du cannabis (position recensée)",
+          "stance": "Légaliser le cannabis à usage récréatif sous monopole d'État, recettes affectées à la prévention",
           "answer_value": 2,
-          "source_title": "PresiTracker2027 — Sécurité et justice",
-          "source_url": "https://presitracker2027.fr/themes/sec",
-          "source_date": "2026-12-05",
-          "evidence_status": "Position recensée par PresiTracker2027",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "source_title": "L'Avenir en commun, édition 2025 — Addictions et drogues : il faut changer de stratégie (page archivée)",
+          "source_url": "https://web.archive.org/web/20260606164304/https://melenchon2027.fr/programme2025/livre/chapitre15/s3/",
+          "source_date": "2026-01-22",
+          "evidence_status": "Source primaire indiquée par PresiTracker2027 ; non relue le 6 décembre 2026 (archive inaccessible au contrôle automatique). Le dossier de presse du programme 2026 (7 novembre 2026) ne mentionne pas le cannabis",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "verified_at": null
         },
         {
           "topic_id": "climat",
@@ -4400,7 +4442,8 @@
           "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "impots_menages",
@@ -4420,7 +4463,8 @@
           "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "commerce",
@@ -4430,17 +4474,19 @@
           "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "salaires",
-          "stance": "Opposition à une hausse du SMIC",
+          "stance": "Juge qu'« augmenter le Smic » est « une solution illusoire » (TF1, 1er novembre 2026)",
           "answer_value": -2,
           "source_title": "Orange Actualités (L'Express)",
           "source_url": "https://actu.orange.fr/france/presidentielle-2027-une-primaire-de-la-division-edouard-philippe-ecarte-la-proposition-de-gabriel-attal-l-express-via-6medias-CNT000002tuZdH.html",
           "source_date": "2026-11-01",
-          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "evidence_status": "Déclaration rapportée par L'Express ; article relu le 6 décembre 2026",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "verified_at": "2026-12-06"
         },
         {
           "topic_id": "temps_travail",
@@ -4450,7 +4496,8 @@
           "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "retraites",
@@ -4470,7 +4517,8 @@
           "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "formation",
@@ -4480,7 +4528,8 @@
           "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-conquerante",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "ecole",
@@ -4490,7 +4539,8 @@
           "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-attentive-a-ses-enfants",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "enseignement_superieur",
@@ -4510,7 +4560,8 @@
           "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-attentive-a-ses-enfants",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "securite",
@@ -4524,13 +4575,14 @@
         },
         {
           "topic_id": "justice",
-          "stance": "Peines planchers, courtes peines dès la première infraction, 30 000 places de prison",
+          "stance": "Retour des peines planchers et construction de nouvelles places de prison (« On enferme trop tard et trop longtemps »)",
           "answer_value": 2,
           "source_title": "Public Sénat",
           "source_url": "https://publicsenat.fr/actualites/politique/presidentielle-2027-sante-justice-education-cultureque-retenir-du-grand-oral-des-candidats-sur-les-services-publics",
           "source_date": "2026-11-12",
-          "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "evidence_status": "Propos rapportés par Public Sénat (12 novembre 2026), relus le 6 décembre 2026 ; les chiffres de 30 000 places et de courtes peines dès la première infraction ne figurent pas dans cette source et ont été retirés",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "verified_at": "2026-12-06"
         },
         {
           "topic_id": "immigration",
@@ -4540,7 +4592,8 @@
           "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "drogues",
@@ -4550,7 +4603,8 @@
           "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "nucleaire",
@@ -4560,17 +4614,19 @@
           "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-conquerante",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "biodiversite",
-          "stance": "Favorable à l'abandon du « zéro artificialisation nette » (position recensée)",
+          "stance": "Suppression de l'objectif « zéro artificialisation nette » (projet présenté le 18 novembre 2026)",
           "answer_value": -2,
-          "source_title": "PresiTracker2027 — Logement et territoires",
-          "source_url": "https://presitracker2027.fr/themes/log",
-          "source_date": "2026-12-05",
-          "evidence_status": "Position recensée par PresiTracker2027",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "source_title": "Public Sénat — Édouard Philippe présente son projet « massif et sérieux »",
+          "source_url": "https://www.publicsenat.fr/actualites/politique/capitalisation-suppression-de-250-000-postes-de-fonctionnaires-autonomie-des-ecoles-fin-des-35-heures-aides-pour-les-familles-edouard-philippe-presente-son-projet-massif-et",
+          "source_date": "2026-11-18",
+          "evidence_status": "Projet présenté par le candidat, rapporté par la presse ; article relu le 6 décembre 2026",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "verified_at": "2026-12-06"
         },
         {
           "topic_id": "agriculture",
@@ -4580,7 +4636,8 @@
           "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "ue",
@@ -4590,7 +4647,8 @@
           "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "defense",
@@ -4600,7 +4658,8 @@
           "source_url": "https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "logement",
@@ -4857,7 +4916,8 @@
           "source_url": "https://les-patriotes.fr/wp-content/uploads/2026/09/projet-pour-la-france-2026.pdf",
           "source_date": "2026-09-15",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "verified_at": "2026-12-06"
         },
         {
           "topic_id": "nucleaire",
@@ -5102,7 +5162,8 @@
           "source_url": "https://www.pleinchamp.com/actualite/natacha-polony-candidate-a-l-elysee-avec-l-agriculture-comme-champ-de-bataille",
           "source_date": "2026-10-14",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "verified_at": "2026-12-06"
         },
         {
           "topic_id": "agriculture",
@@ -5233,7 +5294,8 @@
           "source_url": "https://www.avecretailleau.fr/projet/theme/travail",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "temps_travail",
@@ -5243,7 +5305,8 @@
           "source_url": "https://www.avecretailleau.fr/projet/theme/travail",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "retraites",
@@ -5253,7 +5316,8 @@
           "source_url": "https://www.avecretailleau.fr/projet/theme/retraites",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "chomage",
@@ -5263,7 +5327,8 @@
           "source_url": "https://www.avecretailleau.fr/projet/theme/industrie-entreprises",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "famille",
@@ -5273,7 +5338,8 @@
           "source_url": "https://www.avecretailleau.fr/projet/theme/famille",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "justice",
@@ -5303,7 +5369,8 @@
           "source_url": "https://www.avecretailleau.fr/projet/theme/electricite",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "agriculture",
@@ -5313,7 +5380,8 @@
           "source_url": "https://www.avecretailleau.fr/projet/theme/agriculture",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "biodiversite",
@@ -5323,7 +5391,8 @@
           "source_url": "https://www.avecretailleau.fr/projet/theme/institutions",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "referendum",
@@ -5333,7 +5402,8 @@
           "source_url": "https://www.avecretailleau.fr/projet/theme/institutions",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "ue",
@@ -5343,7 +5413,8 @@
           "source_url": "https://www.avecretailleau.fr/projet",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "diplomatie",
@@ -5363,7 +5434,8 @@
           "source_url": "https://www.avecretailleau.fr/projet/theme/logement",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "numerique",
@@ -5815,13 +5887,14 @@
         },
         {
           "topic_id": "famille",
-          "stance": "Service public de la petite enfance",
+          "stance": "Créer un service public de la petite enfance pour développer les modes de garde",
           "answer_value": 2,
-          "source_title": "PresiTracker2027 — Retraites et protection sociale",
-          "source_url": "https://presitracker2027.fr/themes/ret",
-          "source_date": "2026-12-05",
-          "evidence_status": "Position recensée par PresiTracker2027",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "source_title": "PCF — Les cahiers thématiques des Jours heureux : Sécurité sociale",
+          "source_url": "https://assets.nationbuilder.com/pcf/pages/36196/attachments/original/1766073347/document_-_cahier_se%CC%81cu_v2.pdf",
+          "source_date": "2025-12",
+          "evidence_status": "Document programmatique du parti ; relu le 6 décembre 2026 (date de publication non indiquée dans le document)",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "verified_at": "2026-12-06"
         },
         {
           "topic_id": "securite",
@@ -5881,7 +5954,8 @@
           "source_url": "https://assets.nationbuilder.com/pcf/pages/41211/attachments/original/1779954906/document_cahier_paix_ppp_stc.pdf",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "logement",
@@ -6126,7 +6200,8 @@
           "source_url": "https://lafrancehumaniste.fr/programme/economie.html",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "commerce",
@@ -6166,7 +6241,8 @@
           "source_url": "https://lafrancehumaniste.fr/programme/economie.html",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "agriculture",
@@ -6196,7 +6272,8 @@
           "source_url": "https://lafrancehumaniste.fr/programme/economie.html",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "ue",
@@ -6210,13 +6287,14 @@
         },
         {
           "topic_id": "otan",
-          "stance": "Opposé à une sortie de l'OTAN ; coexistence pacifique et nouveau traité d'Helsinki (position recensée)",
+          "stance": "Pas de sortie de l'OTAN : bâtir « un projet de sécurité dans l'OTAN, mais viable sans l'OTAN » et renforcer le pilier européen",
           "answer_value": -1,
-          "source_title": "PresiTracker2027 — Défense",
-          "source_url": "https://presitracker2027.fr/themes/def",
-          "source_date": "2026-12-05",
-          "evidence_status": "Position recensée par PresiTracker2027",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "source_title": "La France humaniste — Le moment européen : manifeste pour une Europe souveraine",
+          "source_url": "https://lafrancehumaniste.fr/articles/moment-europeen-europe-souveraine.html",
+          "source_date": "2026-03-06",
+          "evidence_status": "Manifeste du candidat ; relu le 6 décembre 2026. Placement (−1) déduit du texte, qui ne se prononce pas explicitement sur une sortie",
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "verified_at": "2026-12-06"
         },
         {
           "topic_id": "logement",
@@ -6226,7 +6304,9 @@
           "source_url": "https://lafrancehumaniste.fr/programme/economie.html",
           "source_date": "non datée",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "verified_at": "2026-12-06",
+          "consulted_at": "2026-12-05"
         },
         {
           "topic_id": "securite",
@@ -6513,7 +6593,8 @@
           "source_url": "https://www.agra.fr/articles/presidentielle-zemmour-veut-remettre-la-production-au-coeur-du-systeme",
           "source_date": "2026-10-07",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
-          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+          "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée",
+          "verified_at": "2026-12-06"
         },
         {
           "topic_id": "ecole",
@@ -10377,6 +10458,11 @@
     {
       "date": "2026-12-06",
       "type": "sondages",
+      "summary": "Audit des sondages contre les notices de la Commission des sondages : tous les scores déjà publiés sont conformes. Corrections : liens directs vers chaque notice officielle (au lieu d'un agrégateur), effectifs d'inscrits (OpinionWay 912, Elabe 1 391, Harris 2 088 sur 2 378), score de Karim Bouamrane chez OpinionWay (0 %), numérotation des hypothèses Ifop alignée sur la notice. Ajouts pour un traitement égal des instituts : toutes les hypothèses publiées par Cluster17, Harris et Elabe, les notices Ifop du 18 novembre (n° 10384), YouGov du 19 novembre (n° 10382) et Ifop pour Sud Radio (n° 10392), et les duels de second tour d'OpinionWay, YouGov et Elabe."
+    },
+    {
+      "date": "2026-12-06",
+      "type": "sondages",
       "summary": "Contrôle de la Commission des sondages : aucune nouvelle notice IV postérieure à la notice Ifop-Fiducial n°10405 du 1er décembre n'a été identifiée. Les notices 10406 à 10408 sont d'autres types d'enquêtes et ne sont pas ajoutées au graphique d'intentions de vote."
     },
     {
@@ -10412,13 +10498,13 @@
       "round": "Premier tour",
       "hypothesis_id": "ifop-dec01-h1",
       "hypothesis_label": "Hypothèse 1 — offre élargie",
-      "sample_size": 1694,
+      "sample_size": 1820,
       "registered_sample": 1694,
       "effective_sample_size": 1089,
-      "mode": "Questionnaire auto-administré en ligne",
-      "source_title": "La Petite Boussole — notice Ifop du 1er décembre 2026",
-      "source_url": "https://www.lapetiteboussole.com/sondages",
-      "notice_url": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026",
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "source_title": "Ifop-Fiducial — notice n° 10405 déposée à la Commission des sondages, p. 9",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
       "results": [
         {
           "candidate_id": "nathalie-arthaud",
@@ -10540,7 +10626,9 @@
           "ci_low": 0.8,
           "ci_high": 2.2
         }
-      ]
+      ],
+      "notice_page": 9,
+      "checked_at": "2026-12-06"
     },
     {
       "id": "cluster17-2026-11-30",
@@ -10557,9 +10645,9 @@
       "registered_sample": 1534,
       "effective_sample_size": 1092,
       "mode": "Questionnaire auto-administré en ligne",
-      "source_title": "La Petite Boussole — notice Cluster17 du 30 novembre 2026",
-      "source_url": "https://www.lapetiteboussole.com/sondages/cluster17-politico-2026-11-30",
-      "notice_url": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026",
+      "source_title": "Cluster17 — notice n° 10404 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2430",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2430",
       "results": [
         {
           "candidate_id": "nathalie-arthaud",
@@ -10689,7 +10777,10 @@
           "ci_low": 1.2,
           "ci_high": 2.8
         }
-      ]
+      ],
+      "secondary_source_title": "La Petite Boussole — notice Cluster17 du 30 novembre 2026",
+      "secondary_source_url": "https://www.lapetiteboussole.com/sondages/cluster17-politico-2026-11-30",
+      "checked_at": "2026-12-06"
     },
     {
       "id": "opinionway-2026-11-26",
@@ -10701,14 +10792,14 @@
       "notice_number": "10400",
       "round": "Premier tour",
       "hypothesis_id": "opinionway-cnews-nov26-h1",
-      "hypothesis_label": "Hypothèse publiée — configuration CNews",
+      "hypothesis_label": "Hypothèse unique publiée (vague 5)",
       "sample_size": 1020,
-      "registered_sample": 1020,
+      "registered_sample": 912,
       "effective_sample_size": 632,
       "mode": "Questionnaire auto-administré en ligne",
-      "source_title": "La Petite Boussole — sondage OpinionWay pour CNews du 26 novembre 2026",
-      "source_url": "https://www.lapetiteboussole.com/sondages",
-      "notice_url": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026",
+      "source_title": "OpinionWay — notice n° 10400 (vague 5) déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2424",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2424",
       "results": [
         {
           "candidate_id": "nathalie-arthaud",
@@ -10753,8 +10844,8 @@
         {
           "candidate_id": "karim-bouamrane",
           "candidate_name": "Karim Bouamrane",
-          "score": null,
-          "score_label": "<1 %",
+          "score": 0,
+          "score_label": "0 %",
           "ci_low": null,
           "ci_high": null
         },
@@ -10830,7 +10921,10 @@
           "ci_low": 29.3,
           "ci_high": 36.7
         }
-      ]
+      ],
+      "secondary_source_title": "La Petite Boussole — sondage OpinionWay pour CNews du 26 novembre 2026",
+      "secondary_source_url": "https://www.lapetiteboussole.com/sondages",
+      "checked_at": "2026-12-06"
     },
     {
       "id": "harris-2026-11-23",
@@ -10842,14 +10936,14 @@
       "notice_number": "10393",
       "round": "Premier tour",
       "hypothesis_id": "harris-nov23-attal-philippe",
-      "hypothesis_label": "Hypothèse avec Gabriel Attal et Édouard Philippe",
-      "sample_size": 2088,
-      "registered_sample": null,
+      "hypothesis_label": "Hypothèse 1 — Gabriel Attal et Édouard Philippe",
+      "sample_size": 2378,
+      "registered_sample": 2088,
       "effective_sample_size": 1460,
       "mode": "Enquête en ligne",
-      "source_title": "La Petite Boussole — sondage Toluna Harris Interactive du 23 novembre 2026",
-      "source_url": "https://www.lapetiteboussole.com/sondages",
-      "notice_url": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026",
+      "source_title": "Toluna Harris Interactive — notice n° 10393 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2417",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2417",
       "results": [
         {
           "candidate_id": "nathalie-arthaud",
@@ -10963,7 +11057,10 @@
           "ci_low": 3,
           "ci_high": 5
         }
-      ]
+      ],
+      "secondary_source_title": "La Petite Boussole — sondage Toluna Harris Interactive du 23 novembre 2026",
+      "secondary_source_url": "https://www.lapetiteboussole.com/sondages",
+      "checked_at": "2026-12-06"
     },
     {
       "id": "elabe-2026-11-14",
@@ -10975,14 +11072,14 @@
       "notice_number": "10375",
       "round": "Premier tour",
       "hypothesis_id": "elabe-nov14-philippe-villepin-retailleau",
-      "hypothesis_label": "Configuration 1 — Philippe, de Villepin et Retailleau",
+      "hypothesis_label": "Configuration 1 (Q3) — Philippe, de Villepin et Retailleau",
       "sample_size": 1500,
-      "registered_sample": null,
+      "registered_sample": 1391,
       "effective_sample_size": 1050,
       "mode": "Enquête en ligne",
-      "source_title": "La Petite Boussole — sondage Elabe du 14 novembre 2026",
-      "source_url": "https://www.lapetiteboussole.com/sondages",
-      "notice_url": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026",
+      "source_title": "Elabe — notice n° 10375 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2402",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2402",
       "results": [
         {
           "candidate_id": "nathalie-arthaud",
@@ -11072,7 +11169,10 @@
           "ci_low": 3.2,
           "ci_high": 5.8
         }
-      ]
+      ],
+      "secondary_source_title": "La Petite Boussole — sondage Elabe du 14 novembre 2026",
+      "secondary_source_url": "https://www.lapetiteboussole.com/sondages",
+      "checked_at": "2026-12-06"
     },
     {
       "id": "ifop-2026-12-01-h2",
@@ -11085,13 +11185,13 @@
       "round": "Premier tour",
       "hypothesis_id": "ifop-dec01-h2",
       "hypothesis_label": "Hypothèse 2 — quatre candidats de la droite et du centre",
-      "sample_size": 1694,
+      "sample_size": 1820,
       "registered_sample": 1694,
       "effective_sample_size": 1096,
       "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
-      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
-      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "source_title": "Ifop-Fiducial — notice n° 10405 déposée à la Commission des sondages, p. 10",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
       "results": [
         {
           "candidate_id": "nathalie-arthaud",
@@ -11197,7 +11297,9 @@
           "ci_low": null,
           "ci_high": null
         }
-      ]
+      ],
+      "notice_page": 10,
+      "checked_at": "2026-12-06"
     },
     {
       "id": "ifop-2026-12-01-h3",
@@ -11209,14 +11311,14 @@
       "notice_number": "10405",
       "round": "Premier tour",
       "hypothesis_id": "ifop-dec01-h3",
-      "hypothesis_label": "Hypothèse 3 — Gabriel Attal candidat unique de la droite et du centre",
-      "sample_size": 1694,
+      "hypothesis_label": "Hypothèse 4 — Gabriel Attal candidat unique de la droite et du centre",
+      "sample_size": 1820,
       "registered_sample": 1694,
       "effective_sample_size": 1013,
       "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
-      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
-      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "source_title": "Ifop-Fiducial — notice n° 10405 déposée à la Commission des sondages, p. 13",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
       "results": [
         {
           "candidate_id": "nathalie-arthaud",
@@ -11282,7 +11384,9 @@
           "ci_low": null,
           "ci_high": null
         }
-      ]
+      ],
+      "notice_page": 13,
+      "checked_at": "2026-12-06"
     },
     {
       "id": "ifop-2026-12-01-h4",
@@ -11294,14 +11398,14 @@
       "notice_number": "10405",
       "round": "Premier tour",
       "hypothesis_id": "ifop-dec01-h4",
-      "hypothesis_label": "Hypothèse 4 — Édouard Philippe candidat unique de la droite et du centre",
-      "sample_size": 1694,
+      "hypothesis_label": "Hypothèse 5 — Édouard Philippe candidat unique de la droite et du centre",
+      "sample_size": 1820,
       "registered_sample": 1694,
       "effective_sample_size": 1036,
       "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
-      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
-      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "source_title": "Ifop-Fiducial — notice n° 10405 déposée à la Commission des sondages, p. 14",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
       "results": [
         {
           "candidate_id": "nathalie-arthaud",
@@ -11367,7 +11471,9 @@
           "ci_low": null,
           "ci_high": null
         }
-      ]
+      ],
+      "notice_page": 14,
+      "checked_at": "2026-12-06"
     },
     {
       "id": "ifop-2026-12-01-h5",
@@ -11379,14 +11485,14 @@
       "notice_number": "10405",
       "round": "Premier tour",
       "hypothesis_id": "ifop-dec01-h5",
-      "hypothesis_label": "Hypothèse 5 — Bruno Retailleau candidat unique de la droite et du centre",
-      "sample_size": 1694,
+      "hypothesis_label": "Hypothèse 6 — Bruno Retailleau candidat unique de la droite et du centre",
+      "sample_size": 1820,
       "registered_sample": 1694,
       "effective_sample_size": 1010,
       "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
-      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
-      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "source_title": "Ifop-Fiducial — notice n° 10405 déposée à la Commission des sondages, p. 15",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
       "results": [
         {
           "candidate_id": "nathalie-arthaud",
@@ -11452,7 +11558,9 @@
           "ci_low": null,
           "ci_high": null
         }
-      ]
+      ],
+      "notice_page": 15,
+      "checked_at": "2026-12-06"
     },
     {
       "id": "ifop-2026-12-01-h6",
@@ -11464,14 +11572,14 @@
       "notice_number": "10405",
       "round": "Premier tour",
       "hypothesis_id": "ifop-dec01-h6",
-      "hypothesis_label": "Hypothèse 6 — David Lisnard candidat unique de la droite et du centre",
-      "sample_size": 1694,
+      "hypothesis_label": "Hypothèse 7 — David Lisnard candidat unique de la droite et du centre",
+      "sample_size": 1820,
       "registered_sample": 1694,
       "effective_sample_size": 1030,
       "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
-      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
-      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "source_title": "Ifop-Fiducial — notice n° 10405 déposée à la Commission des sondages, p. 16",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
       "results": [
         {
           "candidate_id": "nathalie-arthaud",
@@ -11537,7 +11645,9 @@
           "ci_low": null,
           "ci_high": null
         }
-      ]
+      ],
+      "notice_page": 16,
+      "checked_at": "2026-12-06"
     },
     {
       "id": "ifop-2026-12-01-h7",
@@ -11549,14 +11659,14 @@
       "notice_number": "10405",
       "round": "Premier tour",
       "hypothesis_id": "ifop-dec01-h7",
-      "hypothesis_label": "Hypothèse 7 — Édouard Philippe et David Lisnard",
-      "sample_size": 1694,
+      "hypothesis_label": "Hypothèse 3 — Édouard Philippe et David Lisnard",
+      "sample_size": 1820,
       "registered_sample": 1694,
       "effective_sample_size": 1086,
       "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
-      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
-      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "source_title": "Ifop-Fiducial — notice n° 10405 déposée à la Commission des sondages, p. 12",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
       "results": [
         {
           "candidate_id": "nathalie-arthaud",
@@ -11646,7 +11756,2787 @@
           "ci_low": null,
           "ci_high": null
         }
+      ],
+      "notice_page": 12,
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "cluster17-2026-11-30-h2",
+      "publication_date": "2026-11-30",
+      "fieldwork_start": "2026-11-24",
+      "fieldwork_end": "2026-11-26",
+      "institute": "Cluster17",
+      "sponsor": "Politico",
+      "notice_number": "10404",
+      "round": "Premier tour",
+      "hypothesis_id": "cluster17-nov30-h1-h2",
+      "hypothesis_label": "Hypothèse 2 — 13 candidatures testées",
+      "sample_size": 1640,
+      "registered_sample": 1534,
+      "effective_sample_size": 1065,
+      "mode": "Questionnaire auto-administré en ligne",
+      "source_title": "Cluster17 — notice n° 10404 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2430",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2430",
+      "secondary_source_title": "La Petite Boussole — notice Cluster17 du 30 novembre 2026",
+      "secondary_source_url": "https://www.lapetiteboussole.com/sondages/cluster17-politico-2026-11-30",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 0.5,
+          "score_label": "0,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 21,
+          "score_label": "21 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 10,
+          "score_label": "10 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "dominique-de-villepin",
+          "candidate_name": "Dominique de Villepin",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 8.5,
+          "score_label": "8,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 2.5,
+          "score_label": "2,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 11,
+          "score_label": "11 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 5.5,
+          "score_label": "5,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 2.5,
+          "score_label": "2,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 29,
+          "score_label": "29 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 2.5,
+          "score_label": "2,5 %",
+          "ci_low": null,
+          "ci_high": null
+        }
       ]
+    },
+    {
+      "id": "cluster17-2026-11-30-h3",
+      "publication_date": "2026-11-30",
+      "fieldwork_start": "2026-11-24",
+      "fieldwork_end": "2026-11-26",
+      "institute": "Cluster17",
+      "sponsor": "Politico",
+      "notice_number": "10404",
+      "round": "Premier tour",
+      "hypothesis_id": "cluster17-nov30-h1-h3",
+      "hypothesis_label": "Hypothèse 3 — 10 candidatures testées",
+      "sample_size": 1640,
+      "registered_sample": 1534,
+      "effective_sample_size": 1031,
+      "mode": "Questionnaire auto-administré en ligne",
+      "source_title": "Cluster17 — notice n° 10404 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2430",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2430",
+      "secondary_source_title": "La Petite Boussole — notice Cluster17 du 30 novembre 2026",
+      "secondary_source_url": "https://www.lapetiteboussole.com/sondages/cluster17-politico-2026-11-30",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 0.5,
+          "score_label": "0,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 21,
+          "score_label": "21 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 2.5,
+          "score_label": "2,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 11,
+          "score_label": "11 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 12,
+          "score_label": "12 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 14,
+          "score_label": "14 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 31,
+          "score_label": "31 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ]
+    },
+    {
+      "id": "cluster17-2026-11-30-h4",
+      "publication_date": "2026-11-30",
+      "fieldwork_start": "2026-11-24",
+      "fieldwork_end": "2026-11-26",
+      "institute": "Cluster17",
+      "sponsor": "Politico",
+      "notice_number": "10404",
+      "round": "Premier tour",
+      "hypothesis_id": "cluster17-nov30-h1-h4",
+      "hypothesis_label": "Hypothèse 4 — Édouard Philippe seul à droite et au centre",
+      "sample_size": 1640,
+      "registered_sample": 1534,
+      "effective_sample_size": 995,
+      "mode": "Questionnaire auto-administré en ligne",
+      "source_title": "Cluster17 — notice n° 10404 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2430",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2430",
+      "secondary_source_title": "La Petite Boussole — notice Cluster17 du 30 novembre 2026",
+      "secondary_source_url": "https://www.lapetiteboussole.com/sondages/cluster17-politico-2026-11-30",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 0.5,
+          "score_label": "0,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 22,
+          "score_label": "22 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2.5,
+          "score_label": "2,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 2.5,
+          "score_label": "2,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 13,
+          "score_label": "13 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 15.5,
+          "score_label": "15,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 3.5,
+          "score_label": "3,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 35,
+          "score_label": "35 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 5.5,
+          "score_label": "5,5 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ]
+    },
+    {
+      "id": "cluster17-2026-11-30-h5",
+      "publication_date": "2026-11-30",
+      "fieldwork_start": "2026-11-24",
+      "fieldwork_end": "2026-11-26",
+      "institute": "Cluster17",
+      "sponsor": "Politico",
+      "notice_number": "10404",
+      "round": "Premier tour",
+      "hypothesis_id": "cluster17-nov30-h1-h5",
+      "hypothesis_label": "Hypothèse 5 — David Lisnard seul à droite et au centre",
+      "sample_size": 1640,
+      "registered_sample": 1534,
+      "effective_sample_size": 1014,
+      "mode": "Questionnaire auto-administré en ligne",
+      "source_title": "Cluster17 — notice n° 10404 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2430",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2430",
+      "secondary_source_title": "La Petite Boussole — notice Cluster17 du 30 novembre 2026",
+      "secondary_source_url": "https://www.lapetiteboussole.com/sondages/cluster17-politico-2026-11-30",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 22,
+          "score_label": "22 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2.5,
+          "score_label": "2,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 2.5,
+          "score_label": "2,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 15,
+          "score_label": "15 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 18,
+          "score_label": "18 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 33,
+          "score_label": "33 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ]
+    },
+    {
+      "id": "harris-2026-11-23-h2",
+      "publication_date": "2026-11-23",
+      "fieldwork_start": "2026-11-18",
+      "fieldwork_end": "2026-11-19",
+      "institute": "Toluna Harris Interactive",
+      "sponsor": "M6, RTL et L’Express",
+      "notice_number": "10393",
+      "round": "Premier tour",
+      "hypothesis_id": "harris-nov23-attal-philippe-h2",
+      "hypothesis_label": "Hypothèse 2 — Édouard Philippe sans Gabriel Attal",
+      "sample_size": 2378,
+      "registered_sample": 2088,
+      "effective_sample_size": 1451,
+      "mode": "Enquête en ligne",
+      "source_title": "Toluna Harris Interactive — notice n° 10393 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2417",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2417",
+      "secondary_source_title": "La Petite Boussole — sondage Toluna Harris Interactive du 23 novembre 2026",
+      "secondary_source_url": "https://www.lapetiteboussole.com/sondages",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 19,
+          "score_label": "19 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 11,
+          "score_label": "11 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 10,
+          "score_label": "10 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "dominique-de-villepin",
+          "candidate_name": "Dominique de Villepin",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 11,
+          "score_label": "11 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 31,
+          "score_label": "31 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "teddy-riner",
+          "candidate_name": "Teddy Riner",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ]
+    },
+    {
+      "id": "harris-2026-11-23-h3",
+      "publication_date": "2026-11-23",
+      "fieldwork_start": "2026-11-18",
+      "fieldwork_end": "2026-11-19",
+      "institute": "Toluna Harris Interactive",
+      "sponsor": "M6, RTL et L’Express",
+      "notice_number": "10393",
+      "round": "Premier tour",
+      "hypothesis_id": "harris-nov23-attal-philippe-h3",
+      "hypothesis_label": "Hypothèse 3 — Gabriel Attal sans Édouard Philippe",
+      "sample_size": 2378,
+      "registered_sample": 2088,
+      "effective_sample_size": 1453,
+      "mode": "Enquête en ligne",
+      "source_title": "Toluna Harris Interactive — notice n° 10393 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2417",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2417",
+      "secondary_source_title": "La Petite Boussole — sondage Toluna Harris Interactive du 23 novembre 2026",
+      "secondary_source_url": "https://www.lapetiteboussole.com/sondages",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 19,
+          "score_label": "19 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 11,
+          "score_label": "11 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 7,
+          "score_label": "7 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "dominique-de-villepin",
+          "candidate_name": "Dominique de Villepin",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 12,
+          "score_label": "12 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 5,
+          "score_label": "5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 30,
+          "score_label": "30 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "teddy-riner",
+          "candidate_name": "Teddy Riner",
+          "score": 5,
+          "score_label": "5 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ]
+    },
+    {
+      "id": "elabe-2026-11-14-q4",
+      "publication_date": "2026-11-14",
+      "fieldwork_start": "2026-11-12",
+      "fieldwork_end": "2026-11-13",
+      "institute": "Elabe",
+      "sponsor": "BFMTV et La Tribune Dimanche",
+      "notice_number": "10375",
+      "round": "Premier tour",
+      "hypothesis_id": "elabe-nov14-philippe-villepin-retailleau-q4",
+      "hypothesis_label": "Configuration 2 (Q4) — Attal, de Villepin et Retailleau",
+      "sample_size": 1500,
+      "registered_sample": 1391,
+      "effective_sample_size": 1028,
+      "mode": "Enquête en ligne",
+      "source_title": "Elabe — notice n° 10375 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2402",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2402",
+      "secondary_source_title": "La Petite Boussole — sondage Elabe du 14 novembre 2026",
+      "secondary_source_url": "https://www.lapetiteboussole.com/sondages",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2.5,
+          "score_label": "2,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 17.5,
+          "score_label": "17,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 14,
+          "score_label": "14 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 10,
+          "score_label": "10 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "dominique-de-villepin",
+          "candidate_name": "Dominique de Villepin",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 9,
+          "score_label": "9 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 2.5,
+          "score_label": "2,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 33,
+          "score_label": "33 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 4.5,
+          "score_label": "4,5 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ]
+    },
+    {
+      "id": "elabe-2026-11-14-q5",
+      "publication_date": "2026-11-14",
+      "fieldwork_start": "2026-11-12",
+      "fieldwork_end": "2026-11-13",
+      "institute": "Elabe",
+      "sponsor": "BFMTV et La Tribune Dimanche",
+      "notice_number": "10375",
+      "round": "Premier tour",
+      "hypothesis_id": "elabe-nov14-philippe-villepin-retailleau-q5",
+      "hypothesis_label": "Configuration 3 (Q5) — Philippe, Attal et Retailleau",
+      "sample_size": 1500,
+      "registered_sample": 1391,
+      "effective_sample_size": 1046,
+      "mode": "Enquête en ligne",
+      "source_title": "Elabe — notice n° 10375 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2402",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2402",
+      "secondary_source_title": "La Petite Boussole — sondage Elabe du 14 novembre 2026",
+      "secondary_source_url": "https://www.lapetiteboussole.com/sondages",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 0.5,
+          "score_label": "0,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 17.5,
+          "score_label": "17,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 3.5,
+          "score_label": "3,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 13,
+          "score_label": "13 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 12,
+          "score_label": "12 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 5.5,
+          "score_label": "5,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 6,
+          "score_label": "6 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 33,
+          "score_label": "33 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ]
+    },
+    {
+      "id": "elabe-2026-11-14-q6",
+      "publication_date": "2026-11-14",
+      "fieldwork_start": "2026-11-12",
+      "fieldwork_end": "2026-11-13",
+      "institute": "Elabe",
+      "sponsor": "BFMTV et La Tribune Dimanche",
+      "notice_number": "10375",
+      "round": "Premier tour",
+      "hypothesis_id": "elabe-nov14-philippe-villepin-retailleau-q6",
+      "hypothesis_label": "Configuration 4 (Q6) — avec François Ruffin, Attal, Retailleau et Lisnard",
+      "sample_size": 1500,
+      "registered_sample": 1391,
+      "effective_sample_size": 1046,
+      "mode": "Enquête en ligne",
+      "source_title": "Elabe — notice n° 10375 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2402",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2402",
+      "secondary_source_title": "La Petite Boussole — sondage Elabe du 14 novembre 2026",
+      "secondary_source_url": "https://www.lapetiteboussole.com/sondages",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 0.5,
+          "score_label": "0,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 1.5,
+          "score_label": "1,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 17.5,
+          "score_label": "17,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 14,
+          "score_label": "14 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 8.5,
+          "score_label": "8,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 6,
+          "score_label": "6 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 10.5,
+          "score_label": "10,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "francois-ruffin",
+          "candidate_name": "François Ruffin",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 2.5,
+          "score_label": "2,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 32,
+          "score_label": "32 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ]
+    },
+    {
+      "id": "elabe-2026-11-14-q7",
+      "publication_date": "2026-11-14",
+      "fieldwork_start": "2026-11-12",
+      "fieldwork_end": "2026-11-13",
+      "institute": "Elabe",
+      "sponsor": "BFMTV et La Tribune Dimanche",
+      "notice_number": "10375",
+      "round": "Premier tour",
+      "hypothesis_id": "elabe-nov14-philippe-villepin-retailleau-q7",
+      "hypothesis_label": "Configuration 5 (Q7) — Philippe, Retailleau et Lisnard, sans Marine Tondelier",
+      "sample_size": 1500,
+      "registered_sample": 1391,
+      "effective_sample_size": 1048,
+      "mode": "Enquête en ligne",
+      "source_title": "Elabe — notice n° 10375 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2402",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2402",
+      "secondary_source_title": "La Petite Boussole — sondage Elabe du 14 novembre 2026",
+      "secondary_source_url": "https://www.lapetiteboussole.com/sondages",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 0.5,
+          "score_label": "0,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2.5,
+          "score_label": "2,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 18.5,
+          "score_label": "18,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 13.5,
+          "score_label": "13,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 13,
+          "score_label": "13 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 9,
+          "score_label": "9 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 32.5,
+          "score_label": "32,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 3.5,
+          "score_label": "3,5 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ]
+    },
+    {
+      "id": "elabe-2026-11-14-q8",
+      "publication_date": "2026-11-14",
+      "fieldwork_start": "2026-11-12",
+      "fieldwork_end": "2026-11-13",
+      "institute": "Elabe",
+      "sponsor": "BFMTV et La Tribune Dimanche",
+      "notice_number": "10375",
+      "round": "Premier tour",
+      "hypothesis_id": "elabe-nov14-philippe-villepin-retailleau-q8",
+      "hypothesis_label": "Configuration 6 (Q8) — offre élargie avec Polony et Riner",
+      "sample_size": 1500,
+      "registered_sample": 1391,
+      "effective_sample_size": 1076,
+      "mode": "Enquête en ligne",
+      "source_title": "Elabe — notice n° 10375 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2402",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2402",
+      "secondary_source_title": "La Petite Boussole — sondage Elabe du 14 novembre 2026",
+      "secondary_source_url": "https://www.lapetiteboussole.com/sondages",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 0.5,
+          "score_label": "0,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 1.5,
+          "score_label": "1,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 17,
+          "score_label": "17 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 10.5,
+          "score_label": "10,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 9.5,
+          "score_label": "9,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 8,
+          "score_label": "8 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 31,
+          "score_label": "31 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "natacha-polony",
+          "candidate_name": "Natacha Polony",
+          "score": 1.5,
+          "score_label": "1,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "teddy-riner",
+          "candidate_name": "Teddy Riner",
+          "score": 4.5,
+          "score_label": "4,5 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ]
+    },
+    {
+      "id": "ifop-2026-11-18",
+      "publication_date": "2026-11-18",
+      "fieldwork_start": "2026-11-13",
+      "fieldwork_end": "2026-11-16",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "TF1-LCI, Le Figaro et Sud Radio",
+      "notice_number": "10384",
+      "round": "Premier tour",
+      "hypothesis_id": "ifop-2026-11-18-h1",
+      "hypothesis_label": "Hypothèse 1 — avec Teddy Riner",
+      "sample_size": 1823,
+      "registered_sample": 1690,
+      "effective_sample_size": 1078,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "source_title": "Ifop-Fiducial — notice n° 10384 déposée à la Commission des sondages, p. 9",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2406",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2406",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 17,
+          "score_label": "17 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 1.5,
+          "score_label": "1,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "francois-ruffin",
+          "candidate_name": "François Ruffin",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 8,
+          "score_label": "8 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 4.5,
+          "score_label": "4,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 10,
+          "score_label": "10 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "dominique-de-villepin",
+          "candidate_name": "Dominique de Villepin",
+          "score": 1.5,
+          "score_label": "1,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 8,
+          "score_label": "8 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 1.5,
+          "score_label": "1,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 32,
+          "score_label": "32 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "natacha-polony",
+          "candidate_name": "Natacha Polony",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "teddy-riner",
+          "candidate_name": "Teddy Riner",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "notice_page": 9
+    },
+    {
+      "id": "ifop-2026-11-18-h2",
+      "publication_date": "2026-11-18",
+      "fieldwork_start": "2026-11-13",
+      "fieldwork_end": "2026-11-16",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "TF1-LCI, Le Figaro et Sud Radio",
+      "notice_number": "10384",
+      "round": "Premier tour",
+      "hypothesis_id": "ifop-2026-11-18-h2",
+      "hypothesis_label": "Hypothèse 2 — quatre candidats de la droite et du centre",
+      "sample_size": 1823,
+      "registered_sample": 1690,
+      "effective_sample_size": 1055,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "source_title": "Ifop-Fiducial — notice n° 10384 déposée à la Commission des sondages, p. 10",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2406",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2406",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 0.5,
+          "score_label": "0,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 19,
+          "score_label": "19 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 1.5,
+          "score_label": "1,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 2.5,
+          "score_label": "2,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 10,
+          "score_label": "10 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 11,
+          "score_label": "11 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 9,
+          "score_label": "9 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 1.5,
+          "score_label": "1,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 34,
+          "score_label": "34 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "notice_page": 10
+    },
+    {
+      "id": "ifop-2026-11-18-h3",
+      "publication_date": "2026-11-18",
+      "fieldwork_start": "2026-11-13",
+      "fieldwork_end": "2026-11-16",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "TF1-LCI, Le Figaro et Sud Radio",
+      "notice_number": "10384",
+      "round": "Premier tour",
+      "hypothesis_id": "ifop-2026-11-18-h3",
+      "hypothesis_label": "Hypothèse 3 — Philippe, Retailleau et Lisnard",
+      "sample_size": 1823,
+      "registered_sample": 1690,
+      "effective_sample_size": 1049,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "source_title": "Ifop-Fiducial — notice n° 10384 déposée à la Commission des sondages, p. 12",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2406",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2406",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 19.5,
+          "score_label": "19,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2.5,
+          "score_label": "2,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 2.5,
+          "score_label": "2,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 10,
+          "score_label": "10 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 12,
+          "score_label": "12 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 10,
+          "score_label": "10 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 1.5,
+          "score_label": "1,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 35,
+          "score_label": "35 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "notice_page": 12
+    },
+    {
+      "id": "ifop-2026-11-18-h4",
+      "publication_date": "2026-11-18",
+      "fieldwork_start": "2026-11-13",
+      "fieldwork_end": "2026-11-16",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "TF1-LCI, Le Figaro et Sud Radio",
+      "notice_number": "10384",
+      "round": "Premier tour",
+      "hypothesis_id": "ifop-2026-11-18-h4",
+      "hypothesis_label": "Hypothèse 4 — Attal, Retailleau et Lisnard",
+      "sample_size": 1823,
+      "registered_sample": 1690,
+      "effective_sample_size": 1057,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "source_title": "Ifop-Fiducial — notice n° 10384 déposée à la Commission des sondages, p. 13",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2406",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2406",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 0.5,
+          "score_label": "0,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 19,
+          "score_label": "19 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 2.5,
+          "score_label": "2,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 11,
+          "score_label": "11 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 9,
+          "score_label": "9 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 5,
+          "score_label": "5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 11,
+          "score_label": "11 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 35,
+          "score_label": "35 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "notice_page": 13
+    },
+    {
+      "id": "ifop-2026-11-18-h5",
+      "publication_date": "2026-11-18",
+      "fieldwork_start": "2026-11-13",
+      "fieldwork_end": "2026-11-16",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "TF1-LCI, Le Figaro et Sud Radio",
+      "notice_number": "10384",
+      "round": "Premier tour",
+      "hypothesis_id": "ifop-2026-11-18-h5",
+      "hypothesis_label": "Hypothèse 5 — Philippe et Lisnard",
+      "sample_size": 1823,
+      "registered_sample": 1690,
+      "effective_sample_size": 1051,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "source_title": "Ifop-Fiducial — notice n° 10384 déposée à la Commission des sondages, p. 14",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2406",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2406",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 0.5,
+          "score_label": "0,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 19.5,
+          "score_label": "19,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 2.5,
+          "score_label": "2,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 11,
+          "score_label": "11 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 14,
+          "score_label": "14 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 12,
+          "score_label": "12 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 1.5,
+          "score_label": "1,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 34,
+          "score_label": "34 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "notice_page": 14
+    },
+    {
+      "id": "yougov-2026-11-19",
+      "publication_date": "2026-11-19",
+      "fieldwork_start": "2026-11-12",
+      "fieldwork_end": "2026-11-17",
+      "institute": "YouGov",
+      "sponsor": "Le HuffPost",
+      "notice_number": "10382",
+      "round": "Premier tour",
+      "hypothesis_id": "yougov-2026-11-19-h1",
+      "hypothesis_label": "Hypothèse 1 — Philippe et Attal",
+      "sample_size": 1030,
+      "registered_sample": 952,
+      "effective_sample_size": 656,
+      "mode": "Enquête en ligne sur le panel YouGov",
+      "source_title": "YouGov — notice n° 10382 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2410",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2410",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 6,
+          "score_label": "6 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 8,
+          "score_label": "8 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 5,
+          "score_label": "5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 19,
+          "score_label": "19 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 32,
+          "score_label": "32 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 9,
+          "score_label": "9 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 9,
+          "score_label": "9 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Scores pondérés arrondis à l'entier par l'institut : la somme d'une hypothèse peut faire 100 à 102 %. Base utile = effectif pondéré."
+    },
+    {
+      "id": "yougov-2026-11-19-h2",
+      "publication_date": "2026-11-19",
+      "fieldwork_start": "2026-11-12",
+      "fieldwork_end": "2026-11-17",
+      "institute": "YouGov",
+      "sponsor": "Le HuffPost",
+      "notice_number": "10382",
+      "round": "Premier tour",
+      "hypothesis_id": "yougov-2026-11-19-h2",
+      "hypothesis_label": "Hypothèse 2 — Gabriel Attal sans Édouard Philippe",
+      "sample_size": 1030,
+      "registered_sample": 952,
+      "effective_sample_size": 653,
+      "mode": "Enquête en ligne sur le panel YouGov",
+      "source_title": "YouGov — notice n° 10382 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2410",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2410",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 8,
+          "score_label": "8 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 7,
+          "score_label": "7 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 19,
+          "score_label": "19 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 34,
+          "score_label": "34 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 6,
+          "score_label": "6 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 10,
+          "score_label": "10 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 10,
+          "score_label": "10 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Scores pondérés arrondis à l'entier par l'institut : la somme d'une hypothèse peut faire 100 à 102 %. Base utile = effectif pondéré."
+    },
+    {
+      "id": "yougov-2026-11-19-h3",
+      "publication_date": "2026-11-19",
+      "fieldwork_start": "2026-11-12",
+      "fieldwork_end": "2026-11-17",
+      "institute": "YouGov",
+      "sponsor": "Le HuffPost",
+      "notice_number": "10382",
+      "round": "Premier tour",
+      "hypothesis_id": "yougov-2026-11-19-h3",
+      "hypothesis_label": "Hypothèse 3 — Édouard Philippe sans Gabriel Attal",
+      "sample_size": 1030,
+      "registered_sample": 952,
+      "effective_sample_size": 652,
+      "mode": "Enquête en ligne sur le panel YouGov",
+      "source_title": "YouGov — notice n° 10382 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2410",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2410",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 7,
+          "score_label": "7 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 9,
+          "score_label": "9 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 19,
+          "score_label": "19 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 33,
+          "score_label": "33 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 10,
+          "score_label": "10 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 10,
+          "score_label": "10 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Scores pondérés arrondis à l'entier par l'institut : la somme d'une hypothèse peut faire 100 à 102 %. Base utile = effectif pondéré."
+    },
+    {
+      "id": "yougov-2026-11-19-h4",
+      "publication_date": "2026-11-19",
+      "fieldwork_start": "2026-11-12",
+      "fieldwork_end": "2026-11-17",
+      "institute": "YouGov",
+      "sponsor": "Le HuffPost",
+      "notice_number": "10382",
+      "round": "Premier tour",
+      "hypothesis_id": "yougov-2026-11-19-h4",
+      "hypothesis_label": "Hypothèse 4 — Édouard Philippe seul à droite et au centre",
+      "sample_size": 1030,
+      "registered_sample": 952,
+      "effective_sample_size": 608,
+      "mode": "Enquête en ligne sur le panel YouGov",
+      "source_title": "YouGov — notice n° 10382 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2410",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2410",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 16,
+          "score_label": "16 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 22,
+          "score_label": "22 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 40,
+          "score_label": "40 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 12,
+          "score_label": "12 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Scores pondérés arrondis à l'entier par l'institut : la somme d'une hypothèse peut faire 100 à 102 %. Base utile = effectif pondéré."
+    },
+    {
+      "id": "yougov-2026-11-19-h5",
+      "publication_date": "2026-11-19",
+      "fieldwork_start": "2026-11-12",
+      "fieldwork_end": "2026-11-17",
+      "institute": "YouGov",
+      "sponsor": "Le HuffPost",
+      "notice_number": "10382",
+      "round": "Premier tour",
+      "hypothesis_id": "yougov-2026-11-19-h5",
+      "hypothesis_label": "Hypothèse 5 — avec Dominique de Villepin et Teddy Riner",
+      "sample_size": 1030,
+      "registered_sample": 952,
+      "effective_sample_size": 661,
+      "mode": "Enquête en ligne sur le panel YouGov",
+      "source_title": "YouGov — notice n° 10382 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2410",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2410",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 6,
+          "score_label": "6 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 7,
+          "score_label": "7 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 17,
+          "score_label": "17 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 32,
+          "score_label": "32 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 5,
+          "score_label": "5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 9,
+          "score_label": "9 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 9,
+          "score_label": "9 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "dominique-de-villepin",
+          "candidate_name": "Dominique de Villepin",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "teddy-riner",
+          "candidate_name": "Teddy Riner",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Scores pondérés arrondis à l'entier par l'institut : la somme d'une hypothèse peut faire 100 à 102 %. Base utile = effectif pondéré."
+    },
+    {
+      "id": "ifop-sudradio-2026-11-20",
+      "publication_date": "2026-11-20",
+      "fieldwork_start": "2026-11-02",
+      "fieldwork_end": "2026-11-04",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "Sud Radio",
+      "notice_number": "10392",
+      "round": "Premier tour",
+      "hypothesis_id": "ifop-sudradio-2026-11-20-philippe",
+      "hypothesis_label": "Hypothèse — Édouard Philippe seul à droite et au centre",
+      "sample_size": 1978,
+      "registered_sample": 1834,
+      "effective_sample_size": 1115,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "source_title": "Ifop-Fiducial — notice n° 10392 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2416",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2416",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 0.5,
+          "score_label": "0,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 18,
+          "score_label": "18 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 13,
+          "score_label": "13 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 19,
+          "score_label": "19 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 1.5,
+          "score_label": "1,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 37,
+          "score_label": "37 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 5,
+          "score_label": "5 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Terrain du 2 au 4 novembre 2026, notice enregistrée le 20 novembre 2026 : les résultats datent du début novembre. Hypothèse Attal : total publié de 99 % (arrondis)."
+    },
+    {
+      "id": "ifop-sudradio-2026-11-20-retailleau",
+      "publication_date": "2026-11-20",
+      "fieldwork_start": "2026-11-02",
+      "fieldwork_end": "2026-11-04",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "Sud Radio",
+      "notice_number": "10392",
+      "round": "Premier tour",
+      "hypothesis_id": "ifop-sudradio-2026-11-20-retailleau",
+      "hypothesis_label": "Hypothèse — Bruno Retailleau seul à droite et au centre",
+      "sample_size": 1978,
+      "registered_sample": 1834,
+      "effective_sample_size": 1083,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "source_title": "Ifop-Fiducial — notice n° 10392 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2416",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2416",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 0.5,
+          "score_label": "0,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 18,
+          "score_label": "18 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 3.5,
+          "score_label": "3,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 17,
+          "score_label": "17 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 14,
+          "score_label": "14 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 38,
+          "score_label": "38 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Terrain du 2 au 4 novembre 2026, notice enregistrée le 20 novembre 2026 : les résultats datent du début novembre. Hypothèse Attal : total publié de 99 % (arrondis)."
+    },
+    {
+      "id": "ifop-sudradio-2026-11-20-lisnard",
+      "publication_date": "2026-11-20",
+      "fieldwork_start": "2026-11-02",
+      "fieldwork_end": "2026-11-04",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "Sud Radio",
+      "notice_number": "10392",
+      "round": "Premier tour",
+      "hypothesis_id": "ifop-sudradio-2026-11-20-lisnard",
+      "hypothesis_label": "Hypothèse — David Lisnard seul à droite et au centre",
+      "sample_size": 1978,
+      "registered_sample": 1834,
+      "effective_sample_size": 1103,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "source_title": "Ifop-Fiducial — notice n° 10392 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2416",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2416",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 17,
+          "score_label": "17 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 3.5,
+          "score_label": "3,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 3.5,
+          "score_label": "3,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 18,
+          "score_label": "18 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 14,
+          "score_label": "14 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 37,
+          "score_label": "37 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Terrain du 2 au 4 novembre 2026, notice enregistrée le 20 novembre 2026 : les résultats datent du début novembre. Hypothèse Attal : total publié de 99 % (arrondis)."
+    },
+    {
+      "id": "ifop-sudradio-2026-11-20-attal",
+      "publication_date": "2026-11-20",
+      "fieldwork_start": "2026-11-02",
+      "fieldwork_end": "2026-11-04",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "Sud Radio",
+      "notice_number": "10392",
+      "round": "Premier tour",
+      "hypothesis_id": "ifop-sudradio-2026-11-20-attal",
+      "hypothesis_label": "Hypothèse — Gabriel Attal seul à droite et au centre",
+      "sample_size": 1978,
+      "registered_sample": 1834,
+      "effective_sample_size": 1080,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "source_title": "Ifop-Fiducial — notice n° 10392 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2416",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2416",
+      "checked_at": "2026-12-06",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 18,
+          "score_label": "18 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 16,
+          "score_label": "16 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 13,
+          "score_label": "13 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 38,
+          "score_label": "38 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 5,
+          "score_label": "5 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Terrain du 2 au 4 novembre 2026, notice enregistrée le 20 novembre 2026 : les résultats datent du début novembre. Hypothèse Attal : total publié de 99 % (arrondis)."
     }
   ],
   "polling_methodology": {
@@ -11743,12 +14633,12 @@
       "publication_date": "2026-11-23",
       "fieldwork_start": "2026-11-18",
       "fieldwork_end": "2026-11-19",
-      "institute": "Toluna – Harris Interactive",
+      "institute": "Toluna Harris Interactive",
       "sponsor": "M6, RTL et L’Express",
-      "sample_size": 2088,
+      "sample_size": 2378,
       "registered_sample": 2088,
-      "source_title": "Notice Toluna – Harris Interactive du 23 novembre 2026",
-      "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf#page=51",
+      "source_title": "Toluna Harris Interactive — notice n° 10393 déposée à la Commission des sondages, p. 51",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2417",
       "notice_number": "10393",
       "base": "Inscrits certains d’aller voter et ayant exprimé une intention de vote, en % des suffrages exprimés",
       "methodology": "Évolution du duel Marine Le Pen – Jean-Luc Mélenchon ; terrain du 18 au 19 novembre 2026.",
@@ -11762,19 +14652,22 @@
           "candidate_b_name": "Jean-Luc Mélenchon",
           "score_b": 35
         }
-      ]
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2417",
+      "notice_page": 51,
+      "checked_at": "2026-12-06"
     },
     {
       "id": "toluna-harris-2026-11-09",
       "publication_date": "2026-11-09",
       "fieldwork_start": "2026-11-03",
       "fieldwork_end": "2026-11-05",
-      "institute": "Toluna – Harris Interactive",
+      "institute": "Toluna Harris Interactive",
       "sponsor": "M6 et RTL",
-      "sample_size": 2101,
+      "sample_size": 2436,
       "registered_sample": 2101,
-      "source_title": "Notice Toluna – Harris Interactive du 9 novembre 2026",
-      "source_url": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf#page=53",
+      "source_title": "Toluna Harris Interactive — notice n° 10362 déposée à la Commission des sondages, p. 53",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2381",
       "notice_number": "10362",
       "base": "Inscrits sur les listes électorales, en % des suffrages exprimés",
       "methodology": "Trois hypothèses de duel publiées dans la notice ; résultats relevés dans le tableau de synthèse.",
@@ -11806,7 +14699,10 @@
           "candidate_b_name": "Édouard Philippe",
           "score_b": 42
         }
-      ]
+      ],
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2381",
+      "notice_page": 53,
+      "checked_at": "2026-12-06"
     },
     {
       "id": "ifop-2026-12-01-melenchon-vs-le-pen",
@@ -11819,12 +14715,12 @@
       "round": "Second tour",
       "hypothesis_id": "ifop-dec01-2t-melenchon",
       "hypothesis_label": "Duel Jean-Luc Mélenchon contre Marine Le Pen",
-      "sample_size": 1694,
+      "sample_size": 1820,
       "registered_sample": 1694,
       "effective_sample_size": 912,
-      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
-      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "source_title": "Ifop-Fiducial — notice n° 10405 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
       "matchups": [
         {
           "id": "jean-luc-melenchon-vs-marine-le-pen",
@@ -11835,7 +14731,8 @@
           "candidate_b_name": "Marine Le Pen",
           "score_b": 68
         }
-      ]
+      ],
+      "checked_at": "2026-12-06"
     },
     {
       "id": "ifop-2026-12-01-glucksmann-vs-le-pen",
@@ -11848,12 +14745,12 @@
       "round": "Second tour",
       "hypothesis_id": "ifop-dec01-2t-glucksmann",
       "hypothesis_label": "Duel Raphaël Glucksmann contre Marine Le Pen",
-      "sample_size": 1694,
+      "sample_size": 1820,
       "registered_sample": 1694,
       "effective_sample_size": 1009,
-      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
-      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "source_title": "Ifop-Fiducial — notice n° 10405 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
       "matchups": [
         {
           "id": "raphael-glucksmann-vs-marine-le-pen",
@@ -11864,7 +14761,8 @@
           "candidate_b_name": "Marine Le Pen",
           "score_b": 59
         }
-      ]
+      ],
+      "checked_at": "2026-12-06"
     },
     {
       "id": "ifop-2026-12-01-attal-vs-le-pen",
@@ -11877,12 +14775,12 @@
       "round": "Second tour",
       "hypothesis_id": "ifop-dec01-2t-attal",
       "hypothesis_label": "Duel Gabriel Attal contre Marine Le Pen",
-      "sample_size": 1694,
+      "sample_size": 1820,
       "registered_sample": 1694,
       "effective_sample_size": 959,
-      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
-      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "source_title": "Ifop-Fiducial — notice n° 10405 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
       "matchups": [
         {
           "id": "gabriel-attal-vs-marine-le-pen",
@@ -11893,7 +14791,8 @@
           "candidate_b_name": "Marine Le Pen",
           "score_b": 60
         }
-      ]
+      ],
+      "checked_at": "2026-12-06"
     },
     {
       "id": "ifop-2026-12-01-philippe-vs-le-pen",
@@ -11906,12 +14805,12 @@
       "round": "Second tour",
       "hypothesis_id": "ifop-dec01-2t-philippe",
       "hypothesis_label": "Duel Édouard Philippe contre Marine Le Pen",
-      "sample_size": 1694,
+      "sample_size": 1820,
       "registered_sample": 1694,
       "effective_sample_size": 978,
-      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
-      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "source_title": "Ifop-Fiducial — notice n° 10405 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
       "matchups": [
         {
           "id": "edouard-philippe-vs-marine-le-pen",
@@ -11922,7 +14821,8 @@
           "candidate_b_name": "Marine Le Pen",
           "score_b": 57
         }
-      ]
+      ],
+      "checked_at": "2026-12-06"
     },
     {
       "id": "ifop-2026-12-01-retailleau-vs-le-pen",
@@ -11935,12 +14835,12 @@
       "round": "Second tour",
       "hypothesis_id": "ifop-dec01-2t-retailleau",
       "hypothesis_label": "Duel Bruno Retailleau contre Marine Le Pen",
-      "sample_size": 1694,
+      "sample_size": 1820,
       "registered_sample": 1694,
       "effective_sample_size": 870,
-      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
-      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "source_title": "Ifop-Fiducial — notice n° 10405 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
       "matchups": [
         {
           "id": "bruno-retailleau-vs-marine-le-pen",
@@ -11951,7 +14851,8 @@
           "candidate_b_name": "Marine Le Pen",
           "score_b": 61
         }
-      ]
+      ],
+      "checked_at": "2026-12-06"
     },
     {
       "id": "ifop-2026-12-01-lisnard-vs-le-pen",
@@ -11964,12 +14865,12 @@
       "round": "Second tour",
       "hypothesis_id": "ifop-dec01-2t-lisnard",
       "hypothesis_label": "Duel David Lisnard contre Marine Le Pen",
-      "sample_size": 1694,
+      "sample_size": 1820,
       "registered_sample": 1694,
       "effective_sample_size": 861,
-      "source_title": "Ifop-Fiducial — Les intentions de vote à l’élection présidentielle, notice n°10405",
-      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
-      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+      "source_title": "Ifop-Fiducial — notice n° 10405 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2431",
       "matchups": [
         {
           "id": "david-lisnard-vs-marine-le-pen",
@@ -11979,6 +14880,172 @@
           "candidate_b": "marine-le-pen",
           "candidate_b_name": "Marine Le Pen",
           "score_b": 53
+        }
+      ],
+      "checked_at": "2026-12-06"
+    },
+    {
+      "id": "opinionway-2026-11-26-2t",
+      "publication_date": "2026-11-26",
+      "fieldwork_start": "2026-11-25",
+      "fieldwork_end": "2026-11-26",
+      "institute": "OpinionWay",
+      "sponsor": "CNews",
+      "notice_number": "10400",
+      "sample_size": 1020,
+      "registered_sample": 912,
+      "source_title": "OpinionWay — notice n° 10400 (vague 5) déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2424",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2424",
+      "checked_at": "2026-12-06",
+      "base": "Personnes certaines d'aller voter et exprimant une intention, en % des suffrages exprimés",
+      "methodology": "Quatre hypothèses de duel publiées dans la notice, toutes face à Marine Le Pen.",
+      "matchups": [
+        {
+          "id": "edouard-philippe-vs-marine-le-pen",
+          "candidate_a": "edouard-philippe",
+          "candidate_a_name": "Édouard Philippe",
+          "score_a": 41,
+          "candidate_b": "marine-le-pen",
+          "candidate_b_name": "Marine Le Pen",
+          "score_b": 59
+        },
+        {
+          "id": "jean-luc-melenchon-vs-marine-le-pen",
+          "candidate_a": "jean-luc-melenchon",
+          "candidate_a_name": "Jean-Luc Mélenchon",
+          "score_a": 31,
+          "candidate_b": "marine-le-pen",
+          "candidate_b_name": "Marine Le Pen",
+          "score_b": 69
+        },
+        {
+          "id": "raphael-glucksmann-vs-marine-le-pen",
+          "candidate_a": "raphael-glucksmann",
+          "candidate_a_name": "Raphaël Glucksmann",
+          "score_a": 42,
+          "candidate_b": "marine-le-pen",
+          "candidate_b_name": "Marine Le Pen",
+          "score_b": 58
+        },
+        {
+          "id": "david-lisnard-vs-marine-le-pen",
+          "candidate_a": "david-lisnard",
+          "candidate_a_name": "David Lisnard",
+          "score_a": 45,
+          "candidate_b": "marine-le-pen",
+          "candidate_b_name": "Marine Le Pen",
+          "score_b": 55
+        }
+      ]
+    },
+    {
+      "id": "yougov-2026-11-19-2t",
+      "publication_date": "2026-11-19",
+      "fieldwork_start": "2026-11-12",
+      "fieldwork_end": "2026-11-17",
+      "institute": "YouGov",
+      "sponsor": "Le HuffPost",
+      "notice_number": "10382",
+      "sample_size": 1030,
+      "registered_sample": 952,
+      "source_title": "YouGov — notice n° 10382 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2410",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2410",
+      "checked_at": "2026-12-06",
+      "base": "Inscrits exprimant une intention de vote, scores pondérés en % des suffrages exprimés",
+      "methodology": "Cinq hypothèses de duel publiées dans la notice.",
+      "matchups": [
+        {
+          "id": "edouard-philippe-vs-marine-le-pen",
+          "candidate_a": "edouard-philippe",
+          "candidate_a_name": "Édouard Philippe",
+          "score_a": 46,
+          "candidate_b": "marine-le-pen",
+          "candidate_b_name": "Marine Le Pen",
+          "score_b": 54
+        },
+        {
+          "id": "raphael-glucksmann-vs-marine-le-pen",
+          "candidate_a": "raphael-glucksmann",
+          "candidate_a_name": "Raphaël Glucksmann",
+          "score_a": 42,
+          "candidate_b": "marine-le-pen",
+          "candidate_b_name": "Marine Le Pen",
+          "score_b": 58
+        },
+        {
+          "id": "jean-luc-melenchon-vs-marine-le-pen",
+          "candidate_a": "jean-luc-melenchon",
+          "candidate_a_name": "Jean-Luc Mélenchon",
+          "score_a": 37,
+          "candidate_b": "marine-le-pen",
+          "candidate_b_name": "Marine Le Pen",
+          "score_b": 63
+        },
+        {
+          "id": "gabriel-attal-vs-marine-le-pen",
+          "candidate_a": "gabriel-attal",
+          "candidate_a_name": "Gabriel Attal",
+          "score_a": 45,
+          "candidate_b": "marine-le-pen",
+          "candidate_b_name": "Marine Le Pen",
+          "score_b": 55
+        },
+        {
+          "id": "edouard-philippe-vs-jean-luc-melenchon",
+          "candidate_a": "edouard-philippe",
+          "candidate_a_name": "Édouard Philippe",
+          "score_a": 61,
+          "candidate_b": "jean-luc-melenchon",
+          "candidate_b_name": "Jean-Luc Mélenchon",
+          "score_b": 39
+        }
+      ]
+    },
+    {
+      "id": "elabe-2026-11-14-2t",
+      "publication_date": "2026-11-14",
+      "fieldwork_start": "2026-11-12",
+      "fieldwork_end": "2026-11-13",
+      "institute": "Elabe",
+      "sponsor": "BFMTV et La Tribune Dimanche",
+      "notice_number": "10375",
+      "sample_size": 1500,
+      "registered_sample": 1391,
+      "source_title": "Elabe — notice n° 10375 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2402",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2402",
+      "checked_at": "2026-12-06",
+      "base": "Inscrits exprimant une intention de vote, en % des suffrages exprimés",
+      "methodology": "Trois hypothèses de duel publiées dans la notice (questions Q9 à Q11).",
+      "matchups": [
+        {
+          "id": "jean-luc-melenchon-vs-marine-le-pen",
+          "candidate_a": "jean-luc-melenchon",
+          "candidate_a_name": "Jean-Luc Mélenchon",
+          "score_a": 31.5,
+          "candidate_b": "marine-le-pen",
+          "candidate_b_name": "Marine Le Pen",
+          "score_b": 68.5
+        },
+        {
+          "id": "raphael-glucksmann-vs-marine-le-pen",
+          "candidate_a": "raphael-glucksmann",
+          "candidate_a_name": "Raphaël Glucksmann",
+          "score_a": 45,
+          "candidate_b": "marine-le-pen",
+          "candidate_b_name": "Marine Le Pen",
+          "score_b": 55
+        },
+        {
+          "id": "edouard-philippe-vs-marine-le-pen",
+          "candidate_a": "edouard-philippe",
+          "candidate_a_name": "Édouard Philippe",
+          "score_a": 45,
+          "candidate_b": "marine-le-pen",
+          "candidate_b_name": "Marine Le Pen",
+          "score_b": 55
         }
       ]
     }
