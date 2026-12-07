@@ -165,3 +165,22 @@ body.ob-lock{overflow:hidden}
  .cv-grid{grid-template-columns:1fr}
 }
 @media print{.companion-today,.ob-backdrop{display:none!important}}
+
+
+/* Raccourci permanent vers la présentation CIVIK */
+.cp-presentation-shortcut{
+ position:fixed;right:22px;bottom:22px;z-index:120;
+ display:inline-flex;align-items:center;justify-content:center;gap:9px;
+ min-height:48px;padding:0 19px;border:1px solid #b9d1b6;border-radius:999px;
+ background:#fff;color:#194b38;box-shadow:0 7px 24px rgba(24,58,43,.18);
+ font:800 14px/1.2 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+ cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.cp-presentation-shortcut>span:first-child{font-size:19px}
+.cp-presentation-shortcut:hover{transform:translateY(-2px);background:#f2f8eb;box-shadow:0 10px 28px rgba(24,58,43,.23)}
+.cp-presentation-shortcut:focus-visible{outline:3px solid #8bbd5a;outline-offset:3px}
+@media(max-width:700px){
+ .cp-presentation-shortcut{right:12px;bottom:calc(82px + env(safe-area-inset-bottom));min-height:44px;padding:0 15px;font-size:12px;box-shadow:0 5px 18px rgba(24,58,43,.2)}
+}
+@media(prefers-reduced-motion:reduce){.cp-presentation-shortcut{transition:none}}
+@media print{.cp-presentation-shortcut{display:none!important}}
