@@ -6,7 +6,7 @@
 (function(){
  "use strict";
  const NEWS_URL="./data/actualites.json";
- const PAGE=10;
+ const PAGE=(window.matchMedia&&window.matchMedia("(max-width:760px)").matches)?6:10;
  const state={data:null,loading:null,limit:PAGE,limitKey:"",filters:{q:"",candidate:"all",domain:"all",category:"all",period:"all",priorities:false}};
  const DEFAULT_CATEGORIES={candidatures:"Candidatures",programmes:"Programmes",propositions:"Propositions",alliances:"Alliances et primaires",campagne:"Vie de campagne"};
  const CATEGORY_ICONS={candidatures:"✋",programmes:"📘",propositions:"💡",alliances:"🤝",campagne:"📣"};

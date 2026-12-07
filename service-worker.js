@@ -24,7 +24,8 @@ const APP_SHELL = [
   "./css/parcours.css",
   "./js/tableau.js",
   "./css/tableau.css",
-  "./js/dates.js"
+  "./js/dates.js",
+  "./js/mobile-tabs.js"
 ];
 
 self.addEventListener("install", (event) => {

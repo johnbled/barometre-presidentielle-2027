@@ -114,7 +114,7 @@
     nav.id = "compareJumps";
     nav.className = "compare-jumps no-print";
     nav.setAttribute("aria-label", "Aller à");
-    nav.innerHTML = '<a href="#rankingResults">🏅 Classement</a><a href="#matchResults">📝 Mes réponses</a><a href="#compareByTopic">🔎 Sujet par sujet</a><a href="#compareSelectionSummary">👥 Par personnalité</a>';
+    nav.innerHTML = '<a href="#rankingResults">🏅 Classement</a><a href="#matchResults">📝 Mes réponses</a><a href="#compareSelectionSummary">👥 Par personnalité</a>';
     intro.appendChild(nav);
     nav.addEventListener("click", e => {
       const a = e.target.closest("a");

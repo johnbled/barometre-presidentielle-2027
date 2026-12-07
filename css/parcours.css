@@ -177,3 +177,17 @@ details.personal-summary-theme[open]>summary::after{transform:translateY(-50%) r
 }
 /* Mobile : la barre des rubriques du haut fait doublon avec la barre de navigation du bas, retirée (7 déc. 2026). */
 @media(max-width:760px){.rubriques-bar{display:none!important}}
+/* Mobile, moins de défilement (7 déc. 2026) : pas de grand bandeau d'accueil, introductions courtes,
+   un seul bloc à la fois dans Comparer, Cartes et Voter (onglets créés par js/mobile-tabs.js). */
+.mtabs{display:flex;gap:6px;overflow-x:auto;margin:0 0 14px;padding:4px;border-radius:16px;background:#fff;border:1px solid #e1e8dc;position:sticky;top:0;z-index:60;scrollbar-width:none}
+.mtabs::-webkit-scrollbar{display:none}
+.mtabs[hidden]{display:none}
+.mtabs button{flex:1 0 auto;min-height:42px;padding:0 14px;border:0;border-radius:12px;background:transparent;color:#4d6457;font-weight:800;font-size:13px;white-space:nowrap;cursor:pointer}
+.mtabs button.is-active{background:#1b4738;color:#fff}
+@media(max-width:760px){
+ .mtab-off{display:none!important}
+ .site-header .hero-wrap{display:none!important}
+ #compareJumps{display:none}
+ #compare>.panel:first-child>p:not(:has(#loadedInfo)),#maps .maps-intro>p{display:none}
+}
+@media(max-width:760px){#maps .map-you-note .text-action{max-width:100%;white-space:normal}#maps .map-you-note{flex-wrap:wrap}}
