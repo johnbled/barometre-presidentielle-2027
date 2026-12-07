@@ -102,9 +102,7 @@ body.ob-lock{overflow:hidden}
 .ob-fill em{font-style:normal;font-weight:700;color:#1b4738;font-size:13.5px}
 .ob-ico{flex:0 0 auto;display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:#eef6e3;color:#1b4738;font-size:17px;font-weight:800}
 .ob-places{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-direction:column;gap:6px}
-.ob-place{display:flex;gap:11px;align-items:center;width:100%;padding:8px 10px;border:1px solid #e4e8df;border-radius:14px;background:#fff;text-align:left;color:inherit;font:inherit;cursor:pointer}
-.ob-place:hover{border-color:#1b4738;background:#f4f9ee}
-.ob-place:focus-visible{outline:3px solid #2f6b4f;outline-offset:2px}
+.ob-place{display:flex;gap:11px;align-items:center;width:100%;padding:8px 10px;border:1px solid #e4e8df;border-radius:14px;background:#fff;text-align:left;color:inherit;font:inherit}
 .ob-place span:last-child{display:flex;flex-direction:column;gap:1px}
 .ob-place small{color:#5b6d62;line-height:1.35}
 .ob-note{font-size:13.5px;padding:9px 12px;border-radius:12px;background:#eef3ea}
