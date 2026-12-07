@@ -175,3 +175,5 @@ details.personal-summary-theme[open]>summary::after{transform:translateY(-50%) r
  #candidates .person-head{grid-template-columns:76px 1fr;gap:12px;align-items:start}
  #candidates .person-photo{width:76px;height:88px;border-radius:12px;font-size:22px}
 }
+/* Mobile : la barre des rubriques du haut fait doublon avec la barre de navigation du bas, retirée (7 déc. 2026). */
+@media(max-width:760px){.rubriques-bar{display:none!important}}
