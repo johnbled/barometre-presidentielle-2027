@@ -167,32 +167,6 @@
       ${s.revisit && a.stance ? `<button type="button" class="cp-link" data-cp-action="keep">Garder ma réponse</button>` : ""}</div>`;
   }
 
-  /* ---------- Depuis ta dernière visite ---------- */
-  function sinceHtml() {
-    const items = newsItems();
-    if (!items.length) return "";
-    const prio = priorityTopics();
-    const since = visit.last;
-    let list = since ? items.filter(n => String(n.date || "") > since) : [];
-    const firstTime = !since;
-    if (!list.length) list = items.slice(0, 3);
-    const mine = n => (n.topic_ids || []).some(t => prio.has(t));
-    list = list.slice().sort((x, y) => Number(mine(y)) - Number(mine(x)) || String(y.date).localeCompare(String(x.date)));
-    const shown = list.slice(0, 4);
-    const fresh = since ? items.filter(n => String(n.date || "") > since) : [];
-    const mineCount = fresh.filter(mine).length;
-    const newPositions = since ? (ref()?.candidates || []).reduce((sum, c) => sum + (c.positions || []).filter(p => String(p.source_date || "") > since && p.source_date !== "non datée" && (!prio.size || prio.has(p.topic_id))).length, 0) : 0;
-    let title, lead;
-    if (firstTime) { title = "Les dernières nouvelles"; lead = "Reviens demain : ici, tu verras ce qui a changé depuis ta visite, en commençant par tes sujets prioritaires."; }
-    else if (fresh.length) {
-      title = "Depuis ta dernière visite";
-      lead = (fresh.length + " actualité" + (fresh.length > 1 ? "s" : "") + " depuis le " + shortDate(since) + (prio.size ? ", dont " + mineCount + " sur tes sujets prioritaires" : "")).replace(/\.?$/, ".") + (newPositions ? " " + newPositions + " position" + (newPositions > 1 ? "s" : "") + " sourcée" + (newPositions > 1 ? "s" : "") + " ajoutée" + (newPositions > 1 ? "s" : "") + (prio.size ? " sur tes sujets" : "") + "." : "");
-    } else { title = "Depuis ta dernière visite"; lead = ("Rien de nouveau depuis le " + shortDate(since)).replace(/\.?$/, ".") + " Voici les dernières actualités."; }
-    const qById = id => qs().find(q => q.id === id);
-    return `<div class="cp-since"><div class="cp-section-head"><div><span class="eyebrow">LE FIL POUR TOI</span><h3>${h(title)}</h3><p>${h(lead)}</p></div><button type="button" class="cp-link" data-cp-action="tab:news">Tout le fil →</button></div>
-      <ul class="cp-news">${shown.map(n => `<li class="${mine(n) ? "is-mine" : ""}">${mine(n) ? '<span class="cp-mine">★ Ton sujet</span>' : ""}<a href="${h(safeUrl(n.url))}" target="_blank" rel="noopener"><b>${h(n.title)}</b></a><small>${h(n.source_title || "Source")} · ${h(n.date ? shortDate(n.date) : "")}${(n.topic_ids || []).slice(0, 2).map(t => qById(t) ? " · " + h(qById(t).title) : "").join("")}</small></li>`).join("")}</ul></div>`;
-  }
-
   /* ---------- Bloc accueil ---------- */
   function greeting() {
     const hr = new Date().getHours();
@@ -218,7 +192,6 @@
         </div>
         ${dailyHtml()}
       </div>
-      ${sinceHtml()}
       <p class="cp-foot"><button type="button" class="cp-link" data-cp-action="onboarding">Revoir la présentation</button><span>🔒 Ton parcours reste sur cet appareil. Aucun compte, aucune consigne de vote.</span></p>`;
     keepOpen.forEach(id => { const d = root.querySelector(`details.impl[data-impl="${CSS.escape(id)}"]`); if (d) d.open = true; });
     if (window.Implications) Implications.refresh();
