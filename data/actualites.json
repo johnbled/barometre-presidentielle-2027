@@ -18,6 +18,20 @@
   },
   "items": [
     {
+      "id": "2026-12-07-marine-le-pen-prefere-un-budget-modifiable-a-une-loi-speciale",
+      "date": "2026-12-07",
+      "category": "campagne",
+      "title": "Marine Le Pen préfère « un mauvais budget qu'on peut changer » à une loi spéciale",
+      "summary": "Selon Public Sénat, Marine Le Pen a indiqué le 7 décembre, devant l'Association de la presse présidentielle, que le RN pourrait ne pas censurer le gouvernement si celui-ci recourt au 49.3 sur le budget de la Sécurité sociale, sous conditions. « On se dit qu'il vaut mieux un mauvais budget qu'on peut changer à notre arrivée au pouvoir, plutôt qu'une loi spéciale », a-t-elle déclaré, posant comme ligne rouge que le texte n'engage pas le président élu en mai. Elle rejette le texte actuel et précise : « Ce n'est pas une abstention, la seule question est celle de la censure. »",
+      "candidate_ids": [
+        "marine-le-pen"
+      ],
+      "topic_ids": [],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/censure-du-rn-sur-le-budget-on-se-dit-quil-vaut-mieux-un-mauvais-budget-quon-peut-changer-a-notre-arrivee-au-pouvoir-plutot-quune-loi-speciale-affirme",
+      "checked_at": "2026-12-07"
+    },
+    {
       "id": "2026-12-07-huit-candidats-detaillent-leur-rapport-a-la-presse",
       "date": "2026-12-07",
       "category": "campagne",
