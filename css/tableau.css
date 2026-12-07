@@ -194,3 +194,28 @@
  .tb-family-tax,.tb-family-side,.tb-family-allowance{padding:8px}
  .tb-family-tax b{font-size:24px}
 }
+
+/* Carte foyer : portrait familial + bloc fiscal lisible */
+.tb-familycard{--tb-accent:#d58e9b;--tb-soft:#faedf0;background:linear-gradient(145deg,#fff 28%,#fff5f6 100%);gap:9px}
+.tb-family-intro{font-size:13px;font-weight:750;color:#52675c}
+.tb-family-intro i{font-style:normal;color:#d08b98;padding:0 3px}
+.tb-family-people{display:flex;align-items:center;gap:7px;width:100%;min-height:44px;padding:7px 10px;border:1px solid #f0dfe3;border-radius:13px;background:#fff;font-size:23px}
+.tb-family-people small{margin-left:auto;font-size:10px;font-weight:750;letter-spacing:0;color:#778078;text-align:right}
+.tb-family-taxbox{display:flex;flex-direction:column;gap:3px;width:100%;padding:11px 12px;border-radius:14px;background:#173f32;color:#fff}
+.tb-family-taxbox small{font-size:10px;font-weight:750;letter-spacing:.025em;color:#d9e8dd}
+.tb-family-taxbox strong{font-size:clamp(25px,2.2vw,32px);line-height:1.05;letter-spacing:-.04em;color:#fff}
+.tb-family-taxbox strong em{font-size:11px;font-style:normal;letter-spacing:0;color:#d9e8dd;margin-left:5px}
+.tb-family-taxbox>span{font-size:10px;color:#c5d8ca}
+.tb-family-metrics{display:grid;grid-template-columns:1fr 1.4fr;gap:7px;width:100%}
+.tb-family-metrics>span{display:flex;flex-direction:column;gap:3px;padding:8px 10px;border:1px solid #f0dfe3;border-radius:12px;background:#fff;min-width:0}
+.tb-family-metrics small{font-size:10px;color:#748078;font-weight:750}
+.tb-family-metrics b{font-size:17px;color:#234a3a;overflow-wrap:anywhere}
+.tb-family-allowance{display:flex;align-items:center;justify-content:space-between;gap:7px;width:100%;padding:8px 10px;border-radius:12px;background:#f8e9ed;color:#5a3540;font-size:10px;font-weight:750}
+.tb-family-allowance b{font-size:15px;white-space:nowrap;color:#244b3b}
+.tb-family-allowance em{font-size:10px;font-style:normal;font-weight:600;margin-left:3px}
+.tb-family-hint{font-size:10px;line-height:1.4;color:#69766f}
+.tb-family-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-height:125px;padding:12px;border-radius:14px;background:#fff;font-size:26px;color:#466654;text-align:center}
+.tb-family-empty b{font-size:12px}
+.tb-family-empty small{font-size:10px;color:#778078}
+.tb-familycard .tb-cta{margin-top:auto}
+@media(max-width:760px){.tb-family-taxbox strong{font-size:27px}.tb-family-metrics b{font-size:15px}}
