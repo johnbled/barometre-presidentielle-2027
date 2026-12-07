@@ -121,3 +121,51 @@
  #tableauBord .tb-companion-host .cp-countdown{padding:8px 10px;border-radius:12px}
  #tableauBord .tb-companion-host .cp-countdown b{font-size:20px}
 }
+
+/* Tableau de bord : cartes plus éditoriales, avec des repères visuels immédiats */
+.tb-card{position:relative;overflow:hidden;gap:8px;padding:16px;border-radius:19px;box-shadow:0 5px 18px rgba(24,55,43,.055);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.tb-card::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--tb-accent,#dce8d8)}
+.tb-card:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(24,55,43,.11);border-color:#cbdac8}
+.tb-kicker{gap:9px;font-size:11px;letter-spacing:.065em}
+.tb-kicker>span{display:grid;place-items:center;width:31px;height:31px;border-radius:11px;background:var(--tb-soft,#eef4e9);font-size:17px}
+.tb-title{font-size:29px;letter-spacing:-.035em}
+.tb-sub{font-size:13px;line-height:1.45}
+.tb-cta{display:inline-flex;align-items:center;gap:7px;margin-top:auto;padding-top:8px;font-size:13px}
+.tb-cta>span{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--tb-soft,#eef4e9);transition:transform .18s ease}
+.tb-card:hover .tb-cta>span{transform:translateX(3px)}
+.tb-quizcard{--tb-accent:#83b94d;--tb-soft:#edf6df;background:linear-gradient(145deg,#fff 45%,#f3f9e9)}
+.tb-prioritycard{--tb-accent:#e9b64d;--tb-soft:#fff5df;background:linear-gradient(145deg,#fff 45%,#fffaf0)}
+.tb-proximitycard{--tb-accent:#397e65;--tb-soft:#e8f3ed;background:linear-gradient(145deg,#fff 45%,#f1f8f3)}
+.tb-pollcard{--tb-accent:#397e65;--tb-soft:#e9f2ee;background:linear-gradient(145deg,#fff 45%,#f5f8f5)}
+.tb-mapcard{--tb-accent:#7c9eaa;--tb-soft:#edf4f6}
+.tb-familycard{--tb-accent:#d5a5a9;--tb-soft:#faeff0}
+.tb-votecard{--tb-accent:#d9b45c;--tb-soft:#fbf5e5}
+.tb-favcard{--tb-accent:#b9a2d8;--tb-soft:#f3eef9}
+.tb-badgecard{--tb-accent:#d7ad55;--tb-soft:#fbf5e7}
+.tb-quizcard .tb-bar{height:10px;margin:2px 0 1px}
+.tb-quizcard .tb-title{font-size:34px}
+.tb-rank{gap:8px;margin:5px 0}
+.tb-rank li{grid-template-columns:34px 1fr auto;gap:9px;padding:2px 0}
+.tb-rank .tb-av{width:32px;height:32px;font-size:11px}
+.tb-rank b{font-size:17px;font-variant-numeric:tabular-nums}
+.tb-polls{gap:9px;margin:8px 0}
+.tb-polls li{grid-template-columns:minmax(105px,165px) 1fr 58px;gap:10px}
+.tb-pbar{height:11px;background:#e8eee8}
+.tb-pbar i{background:linear-gradient(90deg,#397e65,#1b4738)}
+.tb-map{aspect-ratio:1.9;max-height:145px;border-radius:13px;background-color:#fbfcf8}
+.tb-fig{margin-top:5px;gap:7px}
+.tb-fig b{font-size:25px;letter-spacing:-.03em}
+.tb-badges{gap:5px;font-size:19px}
+.tb-badges span{display:grid;place-items:center;width:27px;height:27px;border-radius:9px;background:#f0f2ed}
+.tb-badges span.is-on{background:#fbf3dd}
+@media(max-width:760px){
+ .tb-card{padding:13px;gap:7px;border-radius:16px}
+ .tb-kicker>span{width:28px;height:28px;border-radius:9px}
+ .tb-title{font-size:25px}
+ .tb-quizcard .tb-title{font-size:30px}
+ .tb-rank li{grid-template-columns:30px 1fr auto}
+ .tb-rank .tb-av{width:28px;height:28px}
+ .tb-polls li{grid-template-columns:minmax(90px,130px) 1fr 51px;gap:7px;font-size:12px}
+ .tb-polls b{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){.tb-card,.tb-cta>span{transition:none}}
