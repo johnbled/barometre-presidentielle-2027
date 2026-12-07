@@ -1180,6 +1180,39 @@ h2[tabindex="-1"]:focus,h3[tabindex="-1"]:focus{outline:none}
  #maps .map-detail{min-height:unset}
 }
 @media(prefers-reduced-motion:reduce){#maps .classic-plot .dot,#maps .map-nearest-btn{transition:none}}
+
+/* CIVIK map final override v54 — explicit selectors, no dependency on legacy cascade */
+#maps .mapcard.map-classic{padding:24px!important;border:1px solid #e1e9df!important;border-radius:22px!important;background:linear-gradient(145deg,#fff 0%,#f8fbf6 100%)!important;box-shadow:0 12px 34px rgba(27,71,56,.07)!important}
+#maps .map-card-head{display:flex!important;align-items:center!important;margin-bottom:14px!important}
+#maps .map-card-head .eyebrow{display:block!important;color:#78907e!important;font-size:10px!important;font-weight:850!important;letter-spacing:.13em!important;margin-bottom:5px!important}
+#maps .map-card-head h3{font-size:24px!important;letter-spacing:-.035em!important;color:#183d30!important}
+#maps .map-count{padding:7px 12px!important;border-radius:999px!important;background:#edf5df!important;color:#345a37!important;border:1px solid #dfebd2!important;font-size:11px!important;font-weight:800!important}
+#maps .map-you-note{display:flex!important;align-items:center!important;gap:9px!important;margin:12px 0 16px!important;padding:11px 14px!important;border:1px solid #e7eee2!important;border-radius:13px!important;background:#f6f9f2!important;color:#52645a!important;font-size:12px!important;line-height:1.5!important}
+#maps .classic-plot{height:clamp(390px,39vw,510px)!important;margin:18px 10px 52px 44px!important;border:1px solid #dfe8de!important;border-radius:19px!important;overflow:visible!important;background:linear-gradient(90deg,rgba(239,246,232,.62) 0 50%,rgba(245,248,241,.45) 50% 100%)!important;box-shadow:inset 0 1px 5px rgba(34,68,48,.025)!important}
+#maps .classic-plot .axisx{bottom:-39px!important;font-size:11px!important;font-weight:650!important;color:#66776d!important;line-height:1.45!important}
+#maps .classic-plot .axisy{left:-43px!important;width:34px!important;font-size:10px!important;font-weight:650!important;color:#718076!important}
+#maps .classic-plot .dot{width:76px!important;z-index:3!important;transition:transform .18s ease,filter .18s ease!important}
+#maps .classic-plot .dot:hover{z-index:8!important;transform:translate(-50%,-50%) scale(1.08)!important;filter:drop-shadow(0 5px 8px rgba(24,55,43,.13))!important}
+#maps .classic-plot .dot img,#maps .classic-plot .dot .initial{width:40px!important;height:40px!important;border:2px solid #fff!important;box-shadow:0 2px 8px rgba(24,55,43,.18)!important;background:#e8efe7!important}
+#maps .classic-plot .dot span.name{display:table!important;max-width:92px!important;margin:3px auto 0!important;padding:3px 7px!important;border:1px solid #e7ece5!important;border-radius:7px!important;background:rgba(255,255,255,.96)!important;box-shadow:0 1px 4px rgba(24,55,43,.06)!important;color:#294538!important;font-size:10px!important;font-weight:750!important;line-height:1.2!important;white-space:normal!important}
+#maps .classic-plot .dot.you .initial{width:49px!important;height:49px!important;border:3px solid #f1c96b!important;background:#174b39!important;color:#fff!important;box-shadow:0 4px 14px rgba(23,75,57,.28)!important;font-size:11px!important}
+#maps .classic-plot .dot.you .name{background:#174b39!important;color:#fff!important;border-color:#174b39!important}
+#maps .map-side{display:grid!important;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)!important;gap:12px!important;margin-top:8px!important}
+#maps .map-nearest>.eyebrow{display:block!important;margin:4px 0 9px!important;color:#7a8d7e!important;font-size:10px!important;letter-spacing:.1em!important;font-weight:850!important}
+#maps .map-nearest-btn{min-height:58px!important;padding:8px 11px!important;border:1px solid #e7ece4!important;border-radius:13px!important;background:#fff!important}
+#maps .map-nearest-btn strong{font-size:13px!important;color:#203e31!important}
+#maps .map-detail{min-height:100%!important;padding:15px!important;border:1px solid #e5ebe3!important;border-radius:15px!important;background:linear-gradient(145deg,#fff,#f8faf6)!important;color:#304a3c!important}
+@media(max-width:700px){
+ #maps .mapcard.map-classic{padding:14px!important;border-radius:17px!important}
+ #maps .map-card-head h3{font-size:19px!important}
+ #maps .classic-plot{height:390px!important;margin:14px 2px 52px 34px!important;border-radius:14px!important}
+ #maps .classic-plot .dot{width:59px!important}
+ #maps .classic-plot .dot img,#maps .classic-plot .dot .initial{width:34px!important;height:34px!important}
+ #maps .classic-plot .dot span.name{max-width:68px!important;font-size:9px!important;padding:2px 4px!important}
+ #maps .classic-plot .dot.you .initial{width:43px!important;height:43px!important}
+ #maps .map-side{grid-template-columns:1fr!important}
+ #maps .map-detail{min-height:unset!important}
+}
 </style>
 </style>
 <link rel="stylesheet" href="./news-feed.css"><link rel="stylesheet" href="./css/implications.css"><script src="./js/implications.js" defer></script><script src="./js/dates.js?v=20261207-1" defer></script><link rel="stylesheet" href="./css/compagnon.css?v=20261207-4"><script src="./js/compagnon.js?v=20261207-3" defer></script><link rel="stylesheet" href="./css/profil.css"><script src="./js/profil.js?v=20261207-4" defer></script><link rel="stylesheet" href="./css/transfert.css"><script src="./js/vendor/qrcode.js" defer></script><script src="./js/transfert.js" defer></script><link rel="stylesheet" href="./css/parcours.css"><script src="./js/parcours.js" defer></script><link rel="stylesheet" href="./css/tableau.css?v=20261207-5"><script src="./js/tableau.js?v=20261207-5" defer></script><style id="civik-navigation-refresh">
