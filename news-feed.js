@@ -6,7 +6,8 @@
 (function(){
  "use strict";
  const NEWS_URL="./data/actualites.json";
- const state={data:null,loading:null,filters:{q:"",candidate:"all",domain:"all",category:"all",period:"all",priorities:false}};
+ const PAGE=10;
+ const state={data:null,loading:null,limit:PAGE,limitKey:"",filters:{q:"",candidate:"all",domain:"all",category:"all",period:"all",priorities:false}};
  const DEFAULT_CATEGORIES={candidatures:"Candidatures",programmes:"Programmes",propositions:"Propositions",alliances:"Alliances et primaires",campagne:"Vie de campagne"};
  const CATEGORY_ICONS={candidatures:"✋",programmes:"📘",propositions:"💡",alliances:"🤝",campagne:"📣"};
 
@@ -196,8 +197,12 @@
   if(prioNote)prioNote.textContent=f.priorities?(prio.size?"Filtré sur vos "+prio.size+" sujet(s) d’importance 4 ou 5 ou en ligne rouge.":"Indiquez une importance de 4 ou 5 à des sujets du questionnaire pour activer ce filtre."):"";
   if(!all.length){feed.innerHTML='<p class="small">Le fil d’actualité n’a pas encore pu être chargé.</p>';return}
   if(!shown.length){feed.innerHTML='<div class="nf-empty"><b>Aucune actualité ne correspond à ces filtres.</b><button type="button" class="secondary" data-news-reset>Réinitialiser les filtres</button></div>';return}
-  const groups=[];shown.forEach(n=>{const g=groups[groups.length-1];if(g&&g.date===n.date)g.items.push(n);else groups.push({date:n.date,items:[n]})});
-  feed.innerHTML=groups.map(g=>'<section class="nf-day"><h3 class="nf-day-title">'+escape(formatDay(g.date))+'</h3><div class="news-grid">'+g.items.map(n=>card(n,prio)).join("")+'</div></section>').join("");
+  // Affichage par paquets de 10 : la page restait interminable sur téléphone (33 articles dépliés).
+  const key=JSON.stringify(f);if(key!==state.limitKey){state.limitKey=key;state.limit=PAGE}
+  if(/^#actu-/.test(location.hash||""))state.limit=Infinity;
+  const rest=Math.max(0,shown.length-state.limit);
+  const groups=[];shown.slice(0,state.limit).forEach(n=>{const g=groups[groups.length-1];if(g&&g.date===n.date)g.items.push(n);else groups.push({date:n.date,items:[n]})});
+  feed.innerHTML=groups.map(g=>'<section class="nf-day"><h3 class="nf-day-title">'+escape(formatDay(g.date))+'</h3><div class="news-grid">'+g.items.map(n=>card(n,prio)).join("")+'</div></section>').join("")+(rest?'<div class="nf-more"><button type="button" class="secondary" data-news-more>Voir plus d’actualités <small>('+rest+' restantes)</small></button></div>':"");
  }
 
  function renderPreview(targetId,limit=3){
@@ -226,7 +231,8 @@
   document.addEventListener("click",e=>{
    const fav=e.target.closest?e.target.closest('#newsFeed [data-collection-action="favorite"]'):null;
    if(fav){setTimeout(render,0);return}
-   const t=e.target.closest?e.target.closest("[data-news-topic],[data-news-category],[data-news-reset]"):null;if(!t)return;
+   const t=e.target.closest?e.target.closest("[data-news-topic],[data-news-category],[data-news-reset],[data-news-more]"):null;if(!t)return;
+   if(t.hasAttribute("data-news-more")){state.limit+=PAGE;render();return}
    if(t.dataset.newsTopic){e.preventDefault();openTopic(t.dataset.newsTopic);return}
    if(t.dataset.newsCategory){state.filters.category=t.dataset.newsCategory;render();return}
    if(t.hasAttribute("data-news-reset")){state.filters={q:"",candidate:"all",domain:"all",category:"all",period:"all",priorities:false};const s=document.getElementById("newsSearch");if(s)s.value="";render()}

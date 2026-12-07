@@ -128,3 +128,11 @@
  .home-featured-footer{margin-top:9px;padding-top:8px}
 }
 @media(prefers-reduced-motion:reduce){.home-featured-media>img{transition:none}}
+
+/* Audit du 7 décembre 2026 : affichage par paquets de 10, et cartes moins hautes sur téléphone */
+.nf-more{display:flex;justify-content:center;margin:18px 0 6px}
+.nf-more button{min-height:46px;padding:0 22px;border-radius:999px;font-weight:800}
+.nf-more small{font-weight:600;opacity:.75}
+@media(max-width:760px){
+ #newsFeed .news-visual{height:120px;min-height:0}
+}
