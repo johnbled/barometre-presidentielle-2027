@@ -1833,7 +1833,7 @@ function renderCandidates(){
   }).join("");
   return rows?"<details class='person-details programme-history'><summary>Évolution des programmes et publications ("+rows.length+")</summary><div class='person-detail-content'><ol>"+rows+"</ol></div></details>":"";
  };
- const pageSize=window.matchMedia("(max-width:760px)").matches?8:24;
+ const pageSize=24;
  const searching=Boolean(q)||wanted!=="all";
  if(!searching&&!(candidateVisibleCount>0))candidateVisibleCount=pageSize;
  const shown=searching?filtered:filtered.slice(0,candidateVisibleCount);

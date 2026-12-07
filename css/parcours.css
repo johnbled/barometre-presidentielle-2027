@@ -23,12 +23,17 @@ body.more-lock{overflow:hidden}
 
 /* Classement : avertissement de faible couverture */
 .ranking-thin{display:inline-block;padding:1px 7px;margin-right:4px;border-radius:99px;background:#fff1d6;color:#7a4b00;font-weight:800;font-size:11px}
+/* Mobile : même disposition que sur ordinateur, nom et détail à gauche, score à droite */
 @media(max-width:700px){
- .ranking-row>.ranking-rank,.ranking-row>.ranking-photo{grid-row:1/3}
- .ranking-row>.ranking-score{grid-column:3;grid-row:1;margin-top:0}
- .ranking-row>.ranking-body{grid-column:3;grid-row:2}
- .ranking-partial .ranking-row>.ranking-photo{grid-row:1/3}
- .ranking-partial .ranking-row>.ranking-score,.ranking-partial .ranking-row>.ranking-body{grid-column:2}
+ .ranking-row{grid-template-columns:20px 38px minmax(0,1fr) auto;gap:8px;padding:11px 10px}
+ .ranking-partial .ranking-row{grid-template-columns:38px minmax(0,1fr) auto}
+ .ranking-row{position:relative}
+ .ranking-row>.ranking-body,.ranking-partial .ranking-row>.ranking-body{grid-column:3/5;grid-row:1}
+ .ranking-partial .ranking-row>.ranking-body{grid-column:2/4}
+ .ranking-row .ranking-name{padding-right:62px}
+ .ranking-row>.ranking-score,.ranking-partial .ranking-row>.ranking-score{position:absolute;top:10px;right:10px;display:block;min-width:54px;margin-top:0;text-align:right}
+ .ranking-row>.ranking-score strong{font-size:19px}
+ .ranking-row>.ranking-photo{width:38px;height:38px;grid-row:auto}
 }
 
 /* Sommaire de « Comparer » */
@@ -89,7 +94,7 @@ details.personal-summary-theme[open]>summary::after{transform:translateY(-50%) r
  #domainNav.domain-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;scroll-snap-type:none;gap:8px;margin:12px 0 14px;padding:0}
  #domainNav .domain-tile{flex:none;grid-template-columns:34px 1fr;gap:7px;padding:8px;min-height:64px}
  #domainNav .domain-tile .domain-art{width:34px;height:34px;border-radius:10px}
- #domainNav .domain-tile-copy small{display:none}
+ #domainNav .domain-tile-copy small{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:10px;line-height:1.25}
  #domainNav .domain-tile-copy strong{font-size:11.5px}
 
  /* Mon profil : les 4 onglets visibles d'un coup */
@@ -130,3 +135,12 @@ details.personal-summary-theme[open]>summary::after{transform:translateY(-50%) r
  body.section-view-active .rubriques-bar .primary-nav{position:static;margin:0;background:rgba(251,252,248,.98)}
 }
 @media print{.rubriques-bar{display:none}}
+
+/* Mobile aligné sur l'ordinateur, 2e passe */
+@media(max-width:760px){
+ /* Questionnaire : le nom de chaque sujet sous sa pastille, comme sur ordinateur */
+ .question-stepper .stepper-dot small{display:-webkit-box;font-size:9.5px;line-height:1.2;-webkit-line-clamp:2}
+ .question-stepper .stepper-dot{padding:6px 3px}
+ /* Questionnaire : la barre « Précédent / Thème suivant » reste visible, au-dessus de la barre du bas */
+ .quiz-focus #quiz>.actions{display:flex;position:sticky;bottom:calc(76px + env(safe-area-inset-bottom));margin-top:12px}
+}
