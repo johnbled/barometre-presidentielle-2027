@@ -931,6 +931,8 @@ main>section[id]{scroll-margin-top:88px}
  .topic-compare-item-body{padding:8px}
 }
 @media(prefers-reduced-motion:reduce){.topic-compare-theme-progress b{transition:none}}
+/* Questionnaire : réponse rapide, détails facultatifs */
+.choice-heading{display:block}.choice-heading strong{display:block}.choice-heading span{display:block;margin-top:3px}.options-scale{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.opt-scale{display:flex;flex-direction:column;justify-content:flex-start;gap:8px;min-height:145px;padding:13px 12px 36px}.opt-scale .opt-copy strong{display:block;font-size:13px;line-height:1.25;color:#1f493b;margin-bottom:7px}.opt-scale .opt-copy small{display:block;font-size:11px;line-height:1.4;color:#53675d;font-weight:450}.opt-scale .opt-check{top:auto;bottom:10px;right:10px;transform:none}.choice-secondary{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.opt-secondary{min-height:0;align-items:center;padding:9px 13px 9px 38px;border-radius:999px;font-size:12px;background:#f7f8f5}.opt-secondary input{position:absolute;left:13px}.answer-advanced{margin-top:13px;border:1px solid #e5ebe4;border-radius:13px;background:#fbfcfa}.answer-advanced>summary{cursor:pointer;list-style:none;padding:11px 13px;color:#315b49;font-size:13px;font-weight:750}.answer-advanced>summary::-webkit-details-marker{display:none}.answer-advanced>summary:after{content:"＋";float:right}.answer-advanced[open]>summary:after{content:"−"}.answer-advanced>summary span{display:block;font-size:11px;color:#78877d;font-weight:500;margin-top:2px}.answer-advanced .answer-extras{border:0;border-top:1px solid #e5ebe4;border-radius:0;background:transparent}@media(max-width:850px){.options-scale{grid-template-columns:repeat(2,minmax(0,1fr))}.opt-scale{min-height:118px}}@media(max-width:520px){.options-scale{grid-template-columns:1fr}.opt-scale{min-height:0;flex-direction:row;align-items:flex-start;padding:12px 42px 12px 12px}.opt-scale .opt-copy small{margin-top:3px}.opt-scale .opt-check{top:50%;bottom:auto;transform:translateY(-50%)}}
 </style>
 <style id="ui-refresh">
 /* ===== Refonte ludique & accessible (décembre 2026) ===== */
@@ -1558,6 +1560,7 @@ function renderNav(){
  const active=n.querySelector(".domain-tile.active");
  if(active&&n.scrollWidth>n.clientWidth)n.scrollLeft=Math.max(0,active.offsetLeft-n.clientWidth/2+active.offsetWidth/2);
 }
+function choiceScaleLabel(score){return ({ "-2":"Beaucoup moins / très fortement", "-1":"Plutôt moins", "0":"Maintenir la situation", "1":"Plutôt plus", "2":"Beaucoup plus / très fortement"})[String(score)]||"Votre orientation";}
 function renderQuestions(){
  renderNav();
  const d=domains[activeDomain],list=document.getElementById("questionList");
@@ -1585,12 +1588,12 @@ function renderQuestions(){
   <div class="implication-slot" data-implication="${q.id}"></div>
   <fieldset class="choice-fieldset"><legend class="sr-only">${esc(q.title)} : quelle orientation vous correspond le mieux ?</legend>
   <div class="choice-heading" aria-hidden="true"><strong>Quelle orientation vous correspond le mieux ?</strong><span>Choisissez une seule réponse</span></div>
-  <div class="options">${options.map(([v,t,score],i)=>`<label class="opt opt-${i} ${a.stance===v?"is-selected":""}" for="s_${q.id}_${i}"><input type="radio" id="s_${q.id}_${i}" name="s_${q.id}" value="${v}" ${a.stance===v?"checked":""}><span class="opt-copy">${esc(t)}</span><span class="opt-check" aria-hidden="true">✓</span></label>`).join("")}</div></fieldset>
-  <div class="answer-extras">
+  <div class="options options-scale">${options.filter(([,t,score])=>score!==null).map(([v,t,score],i)=>`<label class="opt opt-scale opt-${i} ${a.stance===v?"is-selected":""}" for="s_${q.id}_${i}"><input type="radio" id="s_${q.id}_${i}" name="s_${q.id}" value="${v}" ${a.stance===v?"checked":""}><span class="opt-copy"><strong>${choiceScaleLabel(score)}</strong><small>${esc(t)}</small></span><span class="opt-check" aria-hidden="true">✓</span></label>`).join("")}</div><div class="choice-secondary">${options.filter(([,t,score])=>score===null).map(([v,t],i)=>`<label class="opt opt-secondary ${a.stance===v?"is-selected":""}" for="s_${q.id}_extra_${i}"><input type="radio" id="s_${q.id}_extra_${i}" name="s_${q.id}" value="${v}" ${a.stance===v?"checked":""}><span class="opt-copy">${esc(t)}</span></label>`).join("")}</div></fieldset>
+  <details class="answer-advanced"${importance||a.note||a.redline?" open":""}><summary>Affiner ma réponse <span>Importance, nuance et ligne rouge · facultatif</span></summary><div class="answer-extras">
    <div class="importance-block"><span class="importance-label" id="il_${q.id}">Quelle importance ce sujet a-t-il pour vous ?</span><div class="importance-choices" role="group" aria-labelledby="il_${q.id}">${[1,2,3,4,5].map(n=>`<button type="button" id="i_${q.id}_${n}" class="importance-choice ${importance===n?"active":""} ${importance&&n<=importance?"is-filled":""}" data-importance="${n}" aria-pressed="${importance===n?"true":"false"}" aria-label="${n} sur 5 : ${IMPORTANCE_LABELS[n]}" title="${IMPORTANCE_LABELS[n]}">${n}</button>`).join("")}</div><div class="importance-hints"><span>Secondaire</span><b class="importance-current">${importance?importance+"/5 · "+IMPORTANCE_LABELS[importance]:"Non précisée"}</b><span>Décisive</span></div></div>
    <div class="nuance-block"><label for="n_${q.id}">Une nuance, une condition ou une priorité ? <span class="optional">(facultatif)</span></label><input id="n_${q.id}" type="text" value="${esc(a.note||"")}" placeholder="Ex. : à condition de protéger les petites entreprises"></div>
   </div>
-  <label class="redline"><input type="checkbox" id="r_${q.id}" ${a.redline?"checked":""}><span><strong>🚩 Ma ligne rouge</strong><small>Ce sujet est déterminant pour mon appréciation d’un programme.</small></span></label>
+  <label class="redline"><input type="checkbox" id="r_${q.id}" ${a.redline?"checked":""}><span><strong>🚩 Ma ligne rouge</strong><small>Ce sujet est déterminant pour mon appréciation d’un programme.</small></span></label></details>
   ${quizFocusMode?`<div class="question-footer no-print">${index>0?`<button type="button" class="secondary" data-question-nav="${index-1}">← Sujet précédent</button>`:"<span></span>"}<button type="button" class="question-next${a.stance?" is-ready":""}" data-question-nav="${isLast?"next-domain":index+1}">${nextLabel}</button></div>`:""}`;
   list.appendChild(card);
   card.querySelectorAll(`input[name="s_${q.id}"]`).forEach(el=>el.addEventListener("change",()=>{
