@@ -18,6 +18,27 @@
   },
   "items": [
     {
+      "id": "2026-12-07-huit-candidats-detaillent-leur-rapport-a-la-presse",
+      "date": "2026-12-07",
+      "category": "campagne",
+      "title": "Huit candidats détaillent devant la presse présidentielle leur rapport aux médias",
+      "summary": "Selon LCP, huit candidats ont été interrogés le 7 décembre par l'Association de la presse présidentielle sur leur rapport aux médias. Marine Le Pen promet deux conférences de presse par an et veut sanctionner pénalement les publications fondées sur une violation du secret de l'enquête ; Jean-Luc Mélenchon propose d'interdire la concentration dans les médias et un « vrai conseil de déontologie » ; Éric Zemmour prône « la privatisation totale du service public », à laquelle Édouard Philippe s'oppose. Bruno Retailleau a dit qu'il dissoudrait l'Assemblée pour des législatives dès juin 2027.",
+      "candidate_ids": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "eric-zemmour",
+        "edouard-philippe",
+        "bruno-retailleau",
+        "gabriel-attal",
+        "dominique-de-villepin",
+        "raphael-glucksmann"
+      ],
+      "topic_ids": [],
+      "source_title": "LCP",
+      "url": "https://lcp.fr/actualites/presse-presidentielle-ce-qu-il-faut-retenir-du-grand-oral-des-candidats-a-l-elysee",
+      "checked_at": "2026-12-07"
+    },
+    {
       "id": "2026-12-07-gabriel-attal-juge-une-primaire-a-droite-et-au-centre-compliquee",
       "date": "2026-12-07",
       "category": "alliances",
