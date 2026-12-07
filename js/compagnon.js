@@ -258,8 +258,9 @@
   let lastFocus = null;
   let obIndex = 0;
   const OB_COUNT = 4;
-  const OB_VERSION = 2;
-  const obPlace = (icon, name, text, tab) => `<li><button type="button" class="ob-place" data-ob-tab="${tab}"><span class="ob-ico" aria-hidden="true">${icon}</span><span><b>${name}</b><small>${text}</small></span></button></li>`;
+  const OB_VERSION = 3;
+  // Carte 3 : éléments strictement informatifs, sans lien ni action.
+  const obPlace = (icon, name, text) => `<li><div class="ob-place"><span class="ob-ico" aria-hidden="true">${icon}</span><span><b>${name}</b><small>${text}</small></span></div></li>`;
   function onboardingSlides(goal) {
     return [
       `<div class="ob-art" aria-hidden="true"><img src="./assets/marque/prisme-192.png" alt="" width="96" height="91"></div>
@@ -277,13 +278,13 @@
       `<span class="ob-kicker">3 · Où trouver quoi</span>
         <h2 id="obTitle2">Ce que tu trouveras, et où</h2>
         <ul class="ob-places">
-          ${obPlace("⌂", "Mon espace", "Ton tableau de bord : tout ce que tu as rempli.", "home")}
-          ${obPlace("◉", "Personnalités", "Les fiches et positions sourcées de chacun.", "candidates")}
-          ${obPlace("👤", "Mon profil", "Les effets possibles des mesures sur ton foyer et selon le niveau de revenus.", "profil")}
-          ${obPlace("⇄", "Comparer", "Tes réponses face aux positions publiques documentées.", "compare")}
-          ${obPlace("⌖", "Cartes", "Lire les positions sur plusieurs grands thèmes.", "maps")}
-          ${obPlace("✦", "Actualité", "Ce qui bouge dans la campagne, résumé et sourcé.", "news")}
-          ${obPlace("🗳️", "Préparer à voter", "Dates clés, inscription, procuration.", "civic")}
+          ${obPlace("⌂", "Mon espace", "Ton tableau de bord : tout ce que tu as rempli.")}
+          ${obPlace("◉", "Personnalités", "Les fiches et positions sourcées de chacun.")}
+          ${obPlace("👤", "Mon profil", "Les effets possibles des mesures sur ton foyer et selon le niveau de revenus.")}
+          ${obPlace("⇄", "Comparer", "Tes réponses face aux positions publiques documentées.")}
+          ${obPlace("⌖", "Cartes", "Lire les positions sur plusieurs grands thèmes.")}
+          ${obPlace("✦", "Actualité", "Ce qui bouge dans la campagne, résumé et sourcé.")}
+          ${obPlace("🗳️", "Préparer à voter", "Dates clés, inscription, procuration.")}
         </ul>
         <p class="ob-note ob-mobile-only">📱 Sur téléphone : la barre du bas donne accès aux rubriques principales. <b>Plus</b> regroupe Mon profil, Actualité, Voter, Cartes et les sources.</p>`,
       `<span class="ob-kicker">4 · C'est parti</span>
@@ -374,8 +375,6 @@
     if (e.target.id === "companionOnboarding") { closeOnboarding(); return; }
     const g = e.target.closest("[data-ob-goal]");
     if (g) { const s = read(K.onboarding, {}); s.goal = g.dataset.obGoal; write(K.onboarding, s); closeOnboarding(nextStep().action); return; }
-    const p = e.target.closest("[data-ob-tab]");
-    if (p) { closeOnboarding("tab:" + p.dataset.obTab); return; }
     const d = e.target.closest("[data-ob-dot]");
     if (d) { goTo(Number(d.dataset.obDot)); return; }
     const b = e.target.closest("[data-ob]");
