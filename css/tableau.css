@@ -96,3 +96,28 @@
  #home.tb-on.tb-detail #tableauBord .tb-featured-host{display:none!important}
  #tableauBord .tb-featured-host{margin-bottom:11px}
 }
+
+
+/* Le point du jour devient le bloc d'accueil du tableau de bord */
+#tableauBord .tb-companion-host{margin:0 0 14px;padding:17px;border:1px solid #dfe9d6;border-radius:17px;background:linear-gradient(150deg,#fbfdf6,#fff 72%);box-shadow:none}
+#tableauBord .tb-companion-host .cp-hello{margin-bottom:12px}
+#tableauBord .tb-companion-host .cp-hello h2{font-size:clamp(23px,3vw,31px)}
+#tableauBord .tb-companion-host .cp-hello p{font-size:12px}
+#tableauBord .tb-companion-host .cp-grid{gap:10px}
+#tableauBord .tb-companion-host .cp-step{padding:16px;border-radius:16px}
+#tableauBord .tb-companion-host .cp-step h3{font-size:18px}
+#tableauBord .tb-companion-host .cp-step p{font-size:12px}
+#tableauBord .tb-companion-host .cp-daily{padding:16px;border-radius:16px}
+#tableauBord .tb-companion-host .cp-daily h3{font-size:17px}
+#tableauBord .tb-companion-host .cp-daily-q{font-size:12px;margin-bottom:9px}
+#tableauBord .tb-companion-host .cp-option{font-size:12px;padding:8px 11px;min-height:40px}
+#tableauBord .tb-companion-host .cp-foot{display:none}
+@media(max-width:760px){
+ #tableauBord .tb-companion-host{padding:12px;margin-bottom:10px}
+ #tableauBord .tb-companion-host .cp-hello{gap:8px;margin-bottom:10px}
+ #tableauBord .tb-companion-host .cp-prisme{width:48px}
+ #tableauBord .tb-companion-host .cp-grid{grid-template-columns:1fr;gap:8px}
+ #tableauBord .tb-companion-host .cp-step,#tableauBord .tb-companion-host .cp-daily{padding:13px;border-radius:14px}
+ #tableauBord .tb-companion-host .cp-countdown{padding:8px 10px;border-radius:12px}
+ #tableauBord .tb-companion-host .cp-countdown b{font-size:20px}
+}
