@@ -18,6 +18,38 @@
   },
   "items": [
     {
+      "id": "2026-12-07-gabriel-attal-juge-une-primaire-a-droite-et-au-centre-compliquee",
+      "date": "2026-12-07",
+      "category": "alliances",
+      "title": "Gabriel Attal juge « assez compliquée » une primaire de la droite et du centre",
+      "summary": "Selon Public Sénat, Gabriel Attal a jugé « assez compliqué » d'organiser une primaire entre la droite et le centre, lors du grand oral des candidats organisé le 7 décembre par l'Association de la presse présidentielle, LCP et Public Sénat. L'article rappelle qu'Édouard Philippe refuse la primaire mais accepte des débats, et que David Lisnard s'y dit favorable à condition qu'elle inclue Éric Zemmour. Gabriel Attal a dit espérer que « les quatre candidats » acceptent le débat du 12 janvier demandé par une tribune de 187 parlementaires, et s'est présenté comme « le seul à défendre un espace politique » allant « de la gauche sociale-démocrate à la droite républicaine ».",
+      "candidate_ids": [
+        "gabriel-attal",
+        "edouard-philippe",
+        "david-lisnard"
+      ],
+      "topic_ids": [],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-droite-et-du-centre-gabriel-attal-denonce-une-situation-bloquee",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-lfi-critique-les-propos-de-raphael-glucksmann-sur-le-second-tour",
+      "date": "2026-12-07",
+      "category": "campagne",
+      "title": "LFI critique les propos de Raphaël Glucksmann sur un second tour Le Pen-Mélenchon",
+      "summary": "Selon Le Nouvel Obs, lors de son meeting du 6 décembre à La Villette, Raphaël Glucksmann a qualifié de « second tour suicidaire » un duel entre Marine Le Pen et Jean-Luc Mélenchon, évoquant « fureur contre fureur, meute contre meute, Poutine contre Poutine ». Le coordinateur de La France insoumise, Manuel Bompard, lui reproche de mettre sur le même plan l'extrême droite et la candidature de gauche la mieux placée pour le second tour ; d'autres responsables insoumis ont également critiqué ces propos. Marine Tondelier, qui a annoncé un accord avec LFI, a dénoncé une dérive vers les « gauches irréconciliables ».",
+      "candidate_ids": [
+        "raphael-glucksmann",
+        "jean-luc-melenchon",
+        "marine-tondelier"
+      ],
+      "topic_ids": [],
+      "source_title": "Le Nouvel Obs, via Yahoo Actualités",
+      "url": "https://fr.news.yahoo.com/fureur-contre-fureur-meeting-glucksmann-075322784.html",
+      "checked_at": "2026-12-07"
+    },
+    {
       "id": "2026-12-07-nicolas-metzdorf-et-guillaume-kasbarian-soutiennent-david-lisnard",
       "date": "2026-12-07",
       "category": "alliances",
