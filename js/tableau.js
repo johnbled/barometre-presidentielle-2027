@@ -166,9 +166,15 @@
         <div><span class="eyebrow">MON ESPACE</span><h2>Mon tableau de bord</h2><p>Tout ce que tu as rempli, d'un coup d'œil. Touche une carte pour le détail.</p></div>
         ${days !== null ? `<button type="button" class="tb-count" data-ui-tab="civic"><b>J-${days}</b><span>1er tour</span></button>` : ""}
       </div>
+      <div id="homeFeaturedNews" class="home-featured-host tb-featured-host" aria-label="À la une · dernière actualité de la campagne" aria-live="polite"></div>
       <div class="tb-back-bar"><button type="button" class="tb-back" data-tb-back>← Mon tableau de bord</button><b class="tb-back-title">${h(DETAILS[view] || "")}</b></div>
       <div class="tb-grid">${cards.join("")}</div>
       <p class="tb-privacy"><span>🔒 Calculé sur cet appareil, rien n'est envoyé.</span>${window.Compagnon && Compagnon.openOnboarding ? `<button type="button" class="tb-replay" data-tb-action="onboarding"><span aria-hidden="true">💡</span> Revoir la présentation</button>` : ""}</p>`;
+    // Le contenu À la une est recalculé après chaque rendu du tableau de bord,
+    // car root.innerHTML remplace aussi son point de montage.
+    if (window.NewsFeed && typeof window.NewsFeed.renderFeatured === "function") {
+      window.NewsFeed.renderFeatured();
+    }
   }
 
   /* ---------- Vue détail (mobile) ---------- */
