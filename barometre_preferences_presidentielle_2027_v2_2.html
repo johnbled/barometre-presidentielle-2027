@@ -764,6 +764,94 @@ main>section[id]{scroll-margin-top:88px}
  .ranking-more>summary{align-items:flex-start;flex-wrap:wrap}
 }
 @media(prefers-reduced-motion:reduce){.ranking-feature-bar span{transition:none}}
+
+/* Synthèse personnelle : format compact, priorités et thèmes à déplier */
+.personal-summary-compact{padding:18px}
+.personal-summary-compact .personal-summary-top{align-items:center;gap:14px}
+.personal-summary-intro{flex:1 1 420px;min-width:0}
+.personal-summary-intro h2{margin:2px 0 4px;font-size:clamp(22px,2.4vw,30px)}
+.personal-summary-intro>p{margin:0;color:#6b7b70;font-size:12px}
+.personal-summary-progress{display:flex;align-items:center;gap:12px;max-width:440px;margin-top:12px}
+.personal-summary-progress>span{flex:0 0 auto;color:#687b90;font-size:10px}
+.personal-summary-progress>span b{color:#244b70;font-size:13px}
+.personal-summary-progress>i{display:block;flex:1;height:7px;overflow:hidden;border-radius:99px;background:#e8eee6}
+.personal-summary-progress>i em{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#397d61,#a4ce6f)}
+.personal-summary-compact .personal-summary-stats{flex:0 1 360px;min-width:280px}
+.personal-summary-compact .personal-summary-stats>div{padding:9px 10px}
+.personal-summary-compact .personal-summary-stats strong{font-size:20px}
+.personal-summary-compact .personal-summary-priorities{margin-top:13px;padding-top:11px}
+.personal-summary-compact .personal-summary-section-title{margin-bottom:8px}
+.personal-summary-compact .personal-summary-section-title h3{margin:0}
+.personal-summary-compact .personal-summary-section-title>span{font-size:10px}
+.personal-priority-featured{display:grid;gap:8px}
+.personal-summary-compact .personal-summary-priority-list{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.personal-priority-card{display:flex;align-items:flex-start;gap:9px;min-width:0;padding:9px 10px;border:1px solid #e3eaf2;border-radius:12px;background:linear-gradient(145deg,#fbfcfe,#fff)}
+.personal-priority-index{flex:none;display:grid;place-items:center;width:25px;height:25px;border-radius:8px;background:#eaf1e7;color:#356448;font-size:10px;font-weight:900}
+.personal-priority-card>div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.personal-priority-level{color:#587694;font-size:9px;font-weight:850}
+.personal-priority-card strong{color:#2d4965;font-size:11px;line-height:1.28}
+.personal-priority-card small{color:#8090a2;font-size:9px;line-height:1.3}
+.personal-priority-card em{align-self:flex-start;margin-top:2px;padding:2px 6px;border-radius:99px;background:#fff0e9;color:#99523f;font-size:9px;font-style:normal;font-weight:800}
+.personal-priority-more{border-top:1px solid #edf1e9;padding-top:7px}
+.personal-priority-more>summary{cursor:pointer;color:#2d7554;font-size:11px;font-weight:850;list-style:none}
+.personal-priority-more>summary::-webkit-details-marker{display:none}
+.personal-priority-more>summary:after{content:"＋";float:right;font-size:15px}
+.personal-priority-more[open]>summary:after{content:"−"}
+.personal-priority-rest{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;list-style:none;padding:8px 0 0;margin:0}
+.personal-summary-compact .personal-summary-themes{margin-top:13px;padding-top:11px}
+.personal-summary-theme-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+.personal-summary-theme{min-width:0;margin:0;padding:0;overflow:hidden;border:1px solid #e2e9f1;border-radius:12px;background:#fcfdff}
+.personal-summary-theme>summary{list-style:none;cursor:pointer}
+.personal-summary-theme>summary::-webkit-details-marker{display:none}
+.personal-summary-theme-head{display:block;padding:10px}
+.personal-theme-title{display:flex;justify-content:space-between;align-items:flex-start;gap:6px}
+.personal-theme-title h3{margin:0;color:#294965;font-size:11px;line-height:1.3}
+.personal-theme-title>span{flex:none;color:#8090a2;font-size:9px;white-space:nowrap}
+.personal-theme-progress{height:5px;margin:8px 0 6px;overflow:hidden;border-radius:99px;background:#e9eee6}
+.personal-theme-progress i{display:block;height:100%;border-radius:99px;background:#7da56a}
+.personal-summary-theme-counts{display:flex;flex-wrap:wrap;gap:4px}
+.personal-summary-theme-counts span{padding:3px 6px;font-size:9px}
+.personal-summary-theme[open]{grid-column:1/-1;background:#fff;border-color:#cddcc8}
+.personal-summary-theme[open]>.personal-summary-theme-head{background:#f8fbf5}
+.personal-summary-theme[open] .personal-theme-title h3{font-size:13px}
+.personal-summary-theme[open]>.personal-summary-theme-head:after{content:"−";float:right;color:#367253;font-size:17px}
+.personal-summary-theme:not([open])>.personal-summary-theme-head:after{content:"＋";float:right;color:#367253;font-size:15px}
+.personal-summary-compact .personal-answer-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:8px}
+.personal-summary-compact .personal-answer-item{min-width:0;margin:0;padding:0;overflow:hidden;border:1px solid #e7edf4;border-radius:10px;background:#fff}
+.personal-answer-item>summary{list-style:none;cursor:pointer;padding:9px}
+.personal-answer-item>summary::-webkit-details-marker{display:none}
+.personal-answer-summary-line{display:flex;align-items:flex-start;justify-content:space-between;gap:7px}
+.personal-answer-summary-line strong{color:#294965;font-size:11px;line-height:1.35}
+.personal-answer-summary-line>span{flex:none;padding:3px 6px;border-radius:99px;background:#eef3f8;color:#587694;font-size:9px}
+.personal-answer-item .personal-answer-choice{margin:5px 0 0;font-size:10px;line-height:1.4}
+.personal-answer-item .personal-answer-choice strong{color:#2c5276}
+.personal-answer-expanded{padding:0 9px 9px;border-top:1px solid #edf1e9}
+.personal-answer-expanded .personal-answer-question{margin:7px 0 4px;font-size:10px;line-height:1.4}
+.personal-answer-expanded .personal-answer-note{margin:5px 0 0;font-size:10px;line-height:1.45}
+.personal-answer-item[open]{border-color:#cddcc8}
+.personal-answer-redline{display:inline-block;margin-top:4px;padding:2px 6px;border-radius:99px;background:#fff0e9;color:#99523f;font-size:9px;font-style:normal;font-weight:800}
+.personal-summary-privacy{margin:11px 0 0;padding-top:8px;border-top:1px solid #edf1e9;font-size:10px}
+@media(max-width:1050px){
+ .personal-summary-compact .personal-summary-priority-list,.personal-priority-rest{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .personal-summary-theme-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:700px){
+ .personal-summary-compact{padding:13px}
+ .personal-summary-compact .personal-summary-top{gap:10px}
+ .personal-summary-compact .personal-summary-stats{min-width:0;flex:1 1 100%;width:100%}
+ .personal-summary-compact .personal-summary-stats>div{padding:7px 5px}
+ .personal-summary-compact .personal-summary-stats strong{font-size:18px}
+ .personal-summary-compact .personal-summary-progress{max-width:none}
+ .personal-summary-compact .personal-summary-priority-list,.personal-priority-rest{grid-template-columns:1fr 1fr}
+ .personal-summary-theme-grid{grid-template-columns:1fr 1fr}
+ .personal-summary-compact .personal-answer-list{grid-template-columns:1fr}
+ .personal-summary-theme-head{padding:9px}
+ .personal-theme-title{flex-direction:column;gap:2px}
+ .personal-theme-title>span{font-size:9px}
+}
+@media(max-width:390px){
+ .personal-summary-compact .personal-summary-priority-list,.personal-priority-rest,.personal-summary-theme-grid{grid-template-columns:1fr}
+}
 </style>
 <style id="ui-refresh">
 /* ===== Refonte ludique & accessible (décembre 2026) ===== */
@@ -1518,23 +1606,29 @@ function clearReference(){reference=null;renderHeroPortraits();document.getEleme
 function answerLabel(questionId,value){return (tailoredChoices[questionId]||choices).find(x=>x[0]===value)?.[1]||"Sans réponse"}
 function renderPersonalAnswerSummary(answered){
  const redlines=answered.filter(question=>answers[question.id]?.redline);
- const priorities=answered.filter(question=>(Number(answers[question.id]?.importance)||3)>=4)
-  .sort((a,b)=>(Number(answers[b.id]?.importance)||3)-(Number(answers[a.id]?.importance)||3));
+ const priorities=answered.filter(question=>(Number(answers[question.id]?.importance)||3)>=4).sort((a,b)=>(Number(answers[b.id]?.importance)||3)-(Number(answers[a.id]?.importance)||3));
+ const featured=priorities.slice(0,4),remaining=priorities.slice(4);
+ const priorityCard=(question,index)=>{
+  const importance=Number(answers[question.id]?.importance)||3;
+  return '<li class="personal-priority-card"><span class="personal-priority-index">'+String(index+1).padStart(2,"0")+'</span><div><span class="personal-priority-level">Importance '+importance+'/5</span><strong>'+esc(question.title)+'</strong><small>'+esc(question.domain)+'</small>'+(answers[question.id]?.redline?'<em>Ligne rouge</em>':"")+'</div></li>';
+ };
  const priorityHtml=priorities.length
-  ?'<ul class="personal-summary-priority-list">'+priorities.map(question=>'<li><span>Importance '+(Number(answers[question.id]?.importance)||3)+'/5</span><strong>'+esc(question.title)+'</strong><small>'+esc(question.domain)+'</small>'+(answers[question.id]?.redline?'<em>Ligne rouge</em>':"")+'</li>').join("")+'</ul>'
-  :'<p class="personal-summary-empty">Aucun sujet n’a été signalé avec une importance de 4 ou 5. Vous pouvez ajuster cette appréciation dans le questionnaire.</p>';
+  ?'<div class="personal-priority-featured"><ul class="personal-summary-priority-list">'+featured.map(priorityCard).join("")+'</ul>'+(remaining.length?'<details class="personal-priority-more"><summary>Voir les '+remaining.length+' autres priorités</summary><ul class="personal-priority-rest">'+remaining.map((q,i)=>priorityCard(q,i+featured.length)).join("")+'</ul></details>':"")+'</div>'
+  :'<p class="personal-summary-empty">Aucun sujet n’a été signalé avec une importance de 4 ou 5.</p>';
  const themeHtml=domains.map(domain=>{
   const themeQuestions=questions.filter(question=>question.domain_id===domain.id);
   const themeAnswered=themeQuestions.filter(question=>answers[question.id]?.stance);
   const themePriorities=themeAnswered.filter(question=>(Number(answers[question.id]?.importance)||3)>=4).length;
   const themeRedlines=themeAnswered.filter(question=>answers[question.id]?.redline).length;
+  const progress=themeQuestions.length?Math.round(themeAnswered.length/themeQuestions.length*100):0;
   const entries=themeAnswered.map(question=>{
    const answer=answers[question.id],importance=Number(answer.importance)||3;
-   return '<article class="personal-answer-item"><div class="personal-answer-title"><h4>'+esc(question.title)+'</h4><span>Importance '+importance+'/5</span></div><p class="personal-answer-question">'+esc(question.question)+'</p><p class="personal-answer-choice"><strong>Votre réponse :</strong> '+esc(answerLabel(question.id,answer.stance))+'</p>'+(answer.note?'<p class="personal-answer-note"><strong>Votre nuance :</strong> '+esc(answer.note)+'</p>':"")+(answer.redline?'<span class="personal-answer-redline">Ligne rouge déclarée</span>':"")+'</article>';
+   return '<details class="personal-answer-item"><summary><div class="personal-answer-summary-line"><strong>'+esc(question.title)+'</strong><span>Importance '+importance+'/5</span></div><p class="personal-answer-choice"><strong>Votre réponse :</strong> '+esc(answerLabel(question.id,answer.stance))+'</p>'+(answer.redline?'<em class="personal-answer-redline">Ligne rouge</em>':"")+'</summary><div class="personal-answer-expanded"><p class="personal-answer-question">'+esc(question.question)+'</p>'+(answer.note?'<p class="personal-answer-note"><strong>Votre nuance :</strong> '+esc(answer.note)+'</p>':"")+'</div></details>';
   }).join("");
-  return '<details class="personal-summary-theme"><summary class="personal-summary-theme-head"><div><h3>'+esc(domain.name)+'</h3><span>'+themeAnswered.length+' / '+themeQuestions.length+' sujets renseignés</span></div><div class="personal-summary-theme-counts">'+(themePriorities?'<span>'+themePriorities+' priorité(s)</span>':"")+(themeRedlines?'<span class="is-redline">'+themeRedlines+' ligne(s) rouge(s)</span>':"")+'</div></summary>'+(entries?'<div class="personal-answer-list">'+entries+'</div>':'<p class="personal-summary-empty">Aucune réponse renseignée dans ce thème pour le moment.</p>')+'</details>';
+  return '<details class="personal-summary-theme"><summary class="personal-summary-theme-head"><div class="personal-theme-title"><h3>'+esc(domain.name)+'</h3><span>'+themeAnswered.length+'/'+themeQuestions.length+' réponses</span></div><div class="personal-theme-progress" aria-label="'+progress+' % des réponses renseignées"><i style="width:'+progress+'%"></i></div><div class="personal-summary-theme-counts">'+(themePriorities?'<span>'+themePriorities+' priorité'+(themePriorities>1?'s':'')+'</span>':"")+(themeRedlines?'<span class="is-redline">'+themeRedlines+' ligne'+(themeRedlines>1?'s':'')+' rouge'+(themeRedlines>1?'s':'')+'</span>':"")+'</div></summary>'+(entries?'<div class="personal-answer-list">'+entries+'</div>':'<p class="personal-summary-empty">Aucune réponse dans ce thème.</p>')+'</details>';
  }).join("");
- return '<section class="personal-answer-summary"><div class="personal-summary-top"><div><span class="eyebrow">SYNTHÈSE PERSONNELLE</span><h2>Ce que vous avez exprimé</h2><p>Cette synthèse reprend vos choix tels que vous les avez formulés. Elle ne leur attribue aucune étiquette politique et ne déduit pas d’intention de vote.</p></div><div class="personal-summary-stats"><div><strong>'+answered.length+'<small> / '+questions.length+'</small></strong><span>réponses renseignées</span></div><div><strong>'+priorities.length+'</strong><span>sujets importance 4 ou 5</span></div><div><strong>'+redlines.length+'</strong><span>lignes rouges déclarées</span></div></div></div><div class="personal-summary-priorities"><h3>Les sujets que vous avez vous-même jugés les plus importants</h3>'+priorityHtml+'</div><div class="personal-summary-themes"><div class="personal-summary-section-title"><h3>Vos réponses par thème</h3><span>'+domains.length+' thèmes · '+questions.length+' sujets</span></div>'+themeHtml+'</div><p class="personal-summary-privacy">Vos réponses sont lues directement dans cet appareil pour construire cette synthèse. Elles ne sont pas envoyées au serveur.</p></section>';
+ const completion=questions.length?Math.round(answered.length/questions.length*100):0;
+ return '<section class="personal-answer-summary personal-summary-compact"><div class="personal-summary-top"><div class="personal-summary-intro"><span class="eyebrow">SYNTHÈSE PERSONNELLE</span><h2>Ce que vous avez exprimé</h2><p>Vos choix, sans étiquette politique ni intention de vote déduite.</p><div class="personal-summary-progress"><span><b>'+answered.length+'/'+questions.length+'</b> réponses renseignées</span><i><em style="width:'+completion+'%"></em></i></div></div><div class="personal-summary-stats"><div><strong>'+answered.length+'<small> / '+questions.length+'</small></strong><span>réponses</span></div><div><strong>'+priorities.length+'</strong><span>priorités</span></div><div><strong>'+redlines.length+'</strong><span>lignes rouges</span></div></div></div><div class="personal-summary-priorities"><div class="personal-summary-section-title"><h3>Vos priorités</h3><span>'+priorities.length+' sujet'+(priorities.length>1?'s':'')+' noté'+(priorities.length>1?'s':'')+' 4 ou 5 sur 5</span></div>'+priorityHtml+'</div><div class="personal-summary-themes"><div class="personal-summary-section-title"><h3>Vos réponses par thème</h3><span>'+domains.length+' thèmes · ouvrez un thème puis un sujet</span></div><div class="personal-summary-theme-grid">'+themeHtml+'</div></div><p class="personal-summary-privacy">🔒 Cette synthèse est calculée sur cet appareil. Vos réponses ne sont pas envoyées au serveur.</p></section>';
 }
 const RANKING_MIN_COMPARED=3,RANKING_SOLID_COMPARED=8;
 function answerValue(questionId,stance){const c=(tailoredChoices[questionId]||choices).find(x=>x[0]===stance);return c&&Number.isInteger(c[2])?c[2]:null}
