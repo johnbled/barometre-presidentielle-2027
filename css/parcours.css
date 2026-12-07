@@ -149,3 +149,29 @@ details.personal-summary-theme[open]>summary::after{transform:translateY(-50%) r
 /* Mobile : la barre des rubriques défile depuis la gauche. Centrée, elle rendait « Mon espace » inaccessible
    (coupé hors de l'écran, impossible à atteindre en faisant glisser). */
 @media(max-width:760px){.rubriques-bar .primary-nav,body.section-view-active .rubriques-bar .primary-nav{justify-content:flex-start}}
+/* Carte politique sur téléphone : plus haute et bulles plus petites, pour que chaque portrait reste
+   près de son point réel au lieu d'être repoussé loin de lui faute de place. */
+@media(max-width:700px){
+ #maps .classic-plot{height:600px}
+ #maps .classic-plot .dot{width:50px}
+ #maps .classic-plot .dot img,#maps .classic-plot .dot .initial{width:28px;height:28px;font-size:10px}
+ #maps .classic-plot .dot span.name{font-size:9px;line-height:1.1}
+}
+/* Mobile : le bandeau Confidentialité, la barre de progression et « Emporter CIVIK » ne s'affichent que dans
+   Mon espace, au lieu d'occuper près de la moitié de l'écran en haut de chaque rubrique. */
+@media(max-width:760px){
+ body[data-tab]:not([data-tab="home"]) main>.privacy-notice,
+ body[data-tab]:not([data-tab="home"]) main>.toolbar,
+ body[data-tab]:not([data-tab="home"]) #installPanel{display:none!important}
+}
+/* Personnalités : fiche détaillée repliable (repliée par défaut sur téléphone) */
+.person-more>summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:6px;margin:2px 0 6px;padding:8px 14px;border-radius:999px;background:#eef5e8;color:#1b4738;font-weight:800;font-size:12.5px}
+.person-more>summary::-webkit-details-marker{display:none}
+.person-more>summary::after{content:"▾";font-size:11px}
+.person-more[open]>summary::after{content:"▴"}
+@media(min-width:761px){.person-more>summary{display:none}}
+/* Personnalités sur téléphone : portrait en vignette à côté du nom au lieu d'une grande image pleine largeur */
+@media(max-width:760px){
+ #candidates .person-head{grid-template-columns:76px 1fr;gap:12px;align-items:start}
+ #candidates .person-photo{width:76px;height:88px;border-radius:12px;font-size:22px}
+}
