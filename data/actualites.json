@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-07",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,77 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2026-12-06-premier-meeting-de-raphael-glucksmann-a-paris",
+      "date": "2026-12-06",
+      "category": "campagne",
+      "title": "Raphaël Glucksmann tient son premier meeting de campagne à Paris",
+      "summary": "Selon l'AFP, Raphaël Glucksmann a réuni environ 12 000 personnes, d'après les organisateurs, pour son premier meeting de campagne à Paris, le 6 décembre. Il a présenté la présidentielle comme la nouvelle étape d'« une guerre contre la démocratie » et affirmé que « si la France tombe » du côté de l'extrême droite, « alors toute l'Europe tombera ». Il a déclaré que « rien n'est joué » et rejeté un second tour qu'il a qualifié de « meute contre meute », une allusion, selon l'AFP, à un duel entre Marine Le Pen et Jean-Luc Mélenchon. La dépêche ne rapporte pas de proposition chiffrée.",
+      "candidate_ids": [
+        "raphael-glucksmann",
+        "marine-le-pen",
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [],
+      "source_title": "AFP, via L'essentiel",
+      "url": "https://www.lessentiel.lu/fr/story/politique-si-la-france-tombe-l-europe-tombera-dit-glucksmann-103680325",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "2026-12-06-a-avion-fabien-roussel-lance-sa-campagne",
+      "date": "2026-12-06",
+      "category": "campagne",
+      "title": "À Avion, Fabien Roussel lance sa campagne et détaille ses priorités sociales",
+      "summary": "Selon Horizon Actu, Fabien Roussel a tenu le 6 décembre à Avion (Pas-de-Calais) son premier grand meeting de campagne devant plusieurs milliers de personnes. Il a proposé un Smic à 2 200 euros bruts par mois, aucune pension inférieure au Smic revalorisé, un grand plan de construction de logements avec une hausse des APL, et le développement du nucléaire aux côtés des renouvelables. Il a dit vouloir convaincre les électeurs tentés par le RN dans le bassin minier et élargir son camp à gauche.",
+      "candidate_ids": [
+        "fabien-roussel"
+      ],
+      "topic_ids": [
+        "salaires",
+        "retraites",
+        "logement",
+        "nucleaire"
+      ],
+      "source_title": "Horizon Actu",
+      "url": "https://www.horizonactu.fr/actualite-50779-presidentielle-2027-a-avion-fabien-roussel-veut-relancer-sa-campagne-en-promettant-un-nouvel-espoir-pour-la-gauche",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "2026-12-06-pres-de-190-parlementaires-demandent-un-debat-a-droite-et-au-centre",
+      "date": "2026-12-06",
+      "category": "alliances",
+      "title": "Près de 190 parlementaires demandent un débat entre Attal, Lisnard, Philippe et Retailleau",
+      "summary": "Selon Reuters, qui cite une tribune parue dans La Tribune Dimanche, près de 190 parlementaires LR, Renaissance, Horizons, MoDem et LIOT demandent un débat entre Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau, avec des règles identiques pour tous. Les signataires disent vouloir éviter une dispersion des voix au premier tour et un second tour entre Marine Le Pen et Jean-Luc Mélenchon. Édouard Philippe a indiqué qu'il y participerait « avec plaisir » ; selon plusieurs médias citant leur entourage, Gabriel Attal et Bruno Retailleau donneraient aussi leur accord.",
+      "candidate_ids": [
+        "gabriel-attal",
+        "david-lisnard",
+        "edouard-philippe",
+        "bruno-retailleau"
+      ],
+      "topic_ids": [],
+      "source_title": "Reuters, via Boursorama",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/france-presidentielle-pres-de-190-elus-demandent-un-debat-du-centre-et-de-la-droite-la-tribune-dimanche-5108bca5a3760dedfbbc489d7138c060",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "2026-12-05-au-havre-jean-luc-melenchon-appelle-a-elargir-la-base-de-lfi",
+      "date": "2026-12-05",
+      "category": "campagne",
+      "title": "Au Havre, Jean-Luc Mélenchon appelle à élargir la base électorale de LFI",
+      "summary": "Selon L'Express, Jean-Luc Mélenchon a affirmé lors de son meeting du Havre, le 5 décembre, que La France insoumise devait élargir sa base électorale pour accéder au second tour. Il a rappelé sa proposition de retour à la retraite à 60 ans avec 40 annuités, ainsi que son projet de VIe République rédigée par une assemblée constituante, avec référendum d'initiative citoyenne et référendum révocatoire. Il a aussi interpellé la droite opposée à une alliance avec le RN et visé David Lisnard. Sur l'Ukraine, il a nié proposer des concessions territoriales à la Russie.",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "david-lisnard"
+      ],
+      "topic_ids": [
+        "retraites",
+        "constitution",
+        "referendum"
+      ],
+      "source_title": "L'Express (6Médias, via Orange Actualités)",
+      "url": "https://actu.orange.fr/politique/presidentielle-2027-au-havre-jean-luc-melenchon-a-fait-passer-un-message-a-une-partie-de-la-droite-l-express-via-6medias-CNT000002udrJV.html",
+      "checked_at": "2026-12-07"
+    },
     {
       "id": "2026-12-05-jean-luc-mlenchon-et-raphal-glucksmann-tiennent-de",
       "date": "2026-12-05",
@@ -403,5 +474,6 @@
       "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
       "checked_at": "2026-12-05"
     }
-  ]
+  ],
+  "checked_at": "2026-12-07"
 }
