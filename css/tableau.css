@@ -86,3 +86,13 @@
 @media(max-width:760px){
  body[data-tab=home] main>.toolbar,body[data-tab=home] #installPanel{display:none!important}
 }
+
+
+/* Le module éditorial À la une est intégré en tête du tableau de bord */
+#tableauBord .tb-featured-host{margin:0 0 14px}
+#tableauBord .tb-featured-host .home-featured{min-height:188px}
+#tableauBord .tb-featured-host .home-featured-media{min-height:188px}
+@media(max-width:760px){
+ #home.tb-on.tb-detail #tableauBord .tb-featured-host{display:none!important}
+ #tableauBord .tb-featured-host{margin-bottom:11px}
+}
