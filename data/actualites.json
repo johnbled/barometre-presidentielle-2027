@@ -18,6 +18,20 @@
   },
   "items": [
     {
+      "id": "2026-12-07-nicolas-metzdorf-et-guillaume-kasbarian-soutiennent-david-lisnard",
+      "date": "2026-12-07",
+      "category": "alliances",
+      "title": "Les députés Nicolas Metzdorf et Guillaume Kasbarian soutiennent David Lisnard",
+      "summary": "Selon Les Nouvelles Calédoniennes, qui reprennent Outremers360, le député Renaissance de Nouvelle-Calédonie Nicolas Metzdorf a annoncé dans un entretien au JDD, le dimanche 6 décembre, son soutien à David Lisnard pour la présidentielle. Il se présente comme l'aile droite du macronisme et estime que David Lisnard correspond le mieux à ses convictions, notamment en matière économique. L'article indique que l'ancien ministre du Logement Guillaume Kasbarian soutient lui aussi le maire de Cannes, dont il juge le projet « authentiquement libéral et réformateur ».",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [],
+      "source_title": "Les Nouvelles Calédoniennes (Outremers360)",
+      "url": "https://www.lnc.nc/article/presidentielle-2027-nicolas-metzdorf-annonce-son-soutien-a-david-lisnard",
+      "checked_at": "2026-12-07"
+    },
+    {
       "id": "2026-12-06-premier-meeting-de-raphael-glucksmann-a-paris",
       "date": "2026-12-06",
       "category": "campagne",
