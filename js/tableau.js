@@ -8,7 +8,6 @@
   const pct = (a, b) => (b ? Math.round(a / b * 100) : 0);
   const plural = (n, one, many) => n + " " + (n > 1 ? many : one);
   const DETAILS = {
-    companionToday: "Ton point du jour",
     homeFavorites: "Mes favoris",
     dashboardBadges: "Mes badges",
     priorities: "Mes sujets clés",
@@ -90,7 +89,6 @@
     const foyer = window.Profil && Profil.summary ? Profil.summary() : null;
     const cards = [];
 
-    if (st && st.step) cards.push(card({ cls: "tb-wide tb-step", action: st.step.action, icon: st.step.icon || "✦", kicker: "Ta prochaine étape", title: h(st.step.title), cta: st.step.cta || "J'y vais" }));
 
     cards.push(card({ tab: "quiz", icon: q.level[2], kicker: "Questionnaire",
       title: `${q.done}<small>/${q.total}</small>`,
@@ -140,10 +138,6 @@
         title: c.total ? `${c.done}<small>/${c.total}</small>` : "—",
         body: `${c.total ? bar(c.done, c.total) : ""}<span class="tb-sub">${st.event ? `${h(st.event.emoji || "📅")} ${h(st.event.title)} · ${h(st.event.label)}` : "Calendrier en chargement"}</span>`,
         cta: "Ma check-list" }));
-      if (st.daily) cards.push(card({ detail: "companionToday", icon: st.daily.answered ? "✅" : "💬", kicker: "Question du jour",
-        title: h(st.daily.title),
-        body: `<span class="tb-sub">${st.daily.answered ? "Répondue aujourd'hui" : "30 secondes"}${st.streak ? ` · 🔥 ${plural(st.streak, "jour", "jours")}` : ""}</span>`,
-        cta: st.daily.answered ? "Mon point du jour" : "Répondre" }));
     }
 
     cards.push(card({ detail: "homeFavorites", icon: "☆", kicker: "Mes favoris",
@@ -160,18 +154,20 @@
       body: `<span class="tb-sub">Tout reste sur cet appareil. Passe-les sur ton téléphone ou ton ordinateur, ou télécharge-les.</span>`,
       cta: "Transférer ou télécharger" }));
 
-    const days = st && st.daysToFirstRound !== null && st.daysToFirstRound >= 0 ? st.daysToFirstRound : null;
     const view = (document.getElementById("home") || {}).dataset ? document.getElementById("home").dataset.tbView : "";
     root.innerHTML = `<div class="tb-head">
-        <div><span class="eyebrow">MON ESPACE</span><h2>Mon tableau de bord</h2><p>Tout ce que tu as rempli, d'un coup d'œil. Touche une carte pour le détail.</p></div>
-        ${days !== null ? `<button type="button" class="tb-count" data-ui-tab="civic"><b>J-${days}</b><span>1er tour</span></button>` : ""}
+        <div><span class="eyebrow">MON ESPACE</span><h2>Mon tableau de bord</h2><p>Ton point du jour, tes repères et l’actualité : tout au même endroit.</p></div>
       </div>
+      <div id="companionToday" class="tb-companion-host companion-today" aria-label="Ton point du jour"></div>
       <div id="homeFeaturedNews" class="home-featured-host tb-featured-host" aria-label="À la une · dernière actualité de la campagne" aria-live="polite"></div>
       <div class="tb-back-bar"><button type="button" class="tb-back" data-tb-back>← Mon tableau de bord</button><b class="tb-back-title">${h(DETAILS[view] || "")}</b></div>
       <div class="tb-grid">${cards.join("")}</div>
       <p class="tb-privacy"><span>🔒 Calculé sur cet appareil, rien n'est envoyé.</span>${window.Compagnon && Compagnon.openOnboarding ? `<button type="button" class="tb-replay" data-tb-action="onboarding"><span aria-hidden="true">💡</span> Revoir la présentation</button>` : ""}</p>`;
-    // Le contenu À la une est recalculé après chaque rendu du tableau de bord,
-    // car root.innerHTML remplace aussi son point de montage.
+    // Ces deux modules remplacent leur point de montage lors du rendu du tableau.
+    // On les réinjecte ensuite, sans reconstituer de cartes redondantes.
+    if (window.Compagnon && typeof window.Compagnon.render === "function") {
+      window.Compagnon.render();
+    }
     if (window.NewsFeed && typeof window.NewsFeed.renderFeatured === "function") {
       window.NewsFeed.renderFeatured();
     }
@@ -261,7 +257,6 @@
     }
     const visible = [...document.querySelectorAll("main>section[id]")].find(x => !x.classList.contains("hidden"));
     if (visible) document.body.dataset.tab = visible.id;
-    document.addEventListener("compagnon:rendu", () => { try { render(); } catch (err) { console.error(err); } });
     render();
   }
   window.Tableau = { render, openDetail, closeDetail };
