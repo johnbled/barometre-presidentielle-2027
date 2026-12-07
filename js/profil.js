@@ -673,7 +673,7 @@
   /* Synthèse pour le tableau de bord de « Mon espace » (rien n'est envoyé). */
   function summary() {
     const b = data ? bilan(data.parametres, profile) : null;
-    return { filled: filled(), kept: Boolean(profile.garder), couple: profile.couple, enfants: profile.enfants.length, logement: LOGEMENTS[profile.logement] || "", ir: b ? b.ir : null, irConnu: b ? b.irConnu : false, af: b ? b.af / 12 : null, ars: b ? b.ars : null, eur };
+    return { filled: filled(), kept: Boolean(profile.garder), couple: profile.couple, enfants: profile.enfants.length, logement: LOGEMENTS[profile.logement] || "", ir: b ? b.ir : null, irConnu: b ? b.irConnu : false, af: b ? b.af / 12 : null, ars: b ? b.ars : null, parts: b ? b.parts : null, eur };
   }
   root.Profil = { render, calc: Calc, summary };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
