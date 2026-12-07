@@ -184,3 +184,12 @@ body.ob-lock{overflow:hidden}
 }
 @media(prefers-reduced-motion:reduce){.cp-presentation-shortcut{transition:none}}
 @media print{.cp-presentation-shortcut{display:none!important}}
+
+/* Audit du 7 décembre 2026 : la règle générale « button:not(:disabled){position:relative} » l'emportait,
+   le raccourci tombait en bas de page, à moitié hors de l'écran. */
+button.cp-presentation-shortcut{position:fixed}
+@media(max-width:700px){
+ /* Sur téléphone, une simple pastille ronde au-dessus de la barre du bas pour ne pas masquer le contenu. */
+ button.cp-presentation-shortcut{width:44px;height:44px;min-height:44px;padding:0;border-radius:50%}
+ button.cp-presentation-shortcut>span:last-child{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+}

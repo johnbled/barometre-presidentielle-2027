@@ -215,9 +215,9 @@ body{background:var(--bg);color:#24362d;font-family:Inter,ui-sans-serif,system-u
 .hero-portrait-caption b{font-size:10px;line-height:1.1;font-weight:850;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .hero-portrait-caption small{font-size:9px;line-height:1.1;color:#d9efb2;font-weight:750}
 .hero-portrait-initial{display:grid;place-items:center;width:100%;height:100%;font-size:40px;font-weight:900;color:#17372c}
-.hero-portrait.is-missing{background:linear-gradient(145deg,#d9d3ff,#c8f169)}
+.hero-portrait.is-missing{background:linear-gradient(145deg,#d9d3ff,#c8f169)}.hero-portrait.is-missing img{visibility:hidden}
 .hero-portrait:focus-visible{outline:3px solid #c8f169;outline-offset:3px}
-.hero-visual-caption{position:relative;z-index:2;font-size:9px;color:#d5e1da;margin-top:18px}
+.hero-visual-caption{position:relative;z-index:2;font-size:11px;color:#d5e1da;margin-top:18px}
 .hero-portrait-placeholder{grid-column:1/-1;min-height:220px;border-radius:18px;background:linear-gradient(135deg,#d9d3ff,#c8f169);display:flex;flex-direction:column;justify-content:center;align-items:center;color:#17372c}
 .hero-portrait-placeholder span{font-size:12px;font-weight:900;letter-spacing:.2em}
 .hero-portrait-placeholder strong{font-size:24px;line-height:1.05;text-align:center;margin-top:8px;letter-spacing:-.04em}
@@ -352,7 +352,7 @@ h3{color:#254436;letter-spacing:-.02em}
  .hero-portraits{gap:7px}
  .hero-portrait{border-radius:12px}
  .hero-portrait figcaption{font-size:8px;left:4px;right:4px;bottom:4px}
- .hero-visual-caption{font-size:8px;margin-top:13px;padding-right:25px}
+ .hero-visual-caption{font-size:10px;margin-top:13px;padding-right:25px}
  .hero-sticker{right:-7px;bottom:-13px;padding:9px 13px;font-size:10px}
  main{padding:15px 12px 86px}
  .primary-nav{top:4px;justify-content:flex-start;border-radius:17px;padding:6px;margin:12px 0 17px}
@@ -429,7 +429,7 @@ h3{color:#254436;letter-spacing:-.02em}
 .home-favorites{margin-top:15px}.favorite-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(225px,1fr));gap:9px}.favorite-card,.favorite-news{display:flex;align-items:center;gap:10px;padding:10px;border:1px solid #e8ede3;border-radius:14px;background:#fcfdf9;min-width:0}.favorite-card>img,.favorite-initial{width:48px;height:54px;object-fit:cover;border-radius:10px;flex:none;background:#d9d3ff}.favorite-initial{display:grid;place-items:center;font-size:18px;font-weight:900;color:#345640}.favorite-card>div{min-width:0;display:flex;flex-direction:column;gap:3px;flex:1}.favorite-card b,.favorite-news b{font-size:11px;color:#2b4936}.favorite-card small,.favorite-news small{font-size:9px;color:#7e8d80;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.favorite-card .collection-btn{padding:5px 7px;font-size:9px}.favorite-news{align-items:flex-start;flex-direction:column;gap:5px}.favorite-news .collection-btn{margin-top:3px}.empty-favorites{border:1px dashed #dce5d5;border-radius:16px;padding:23px;text-align:center;background:#fafcf7}.empty-favorites>span{font-size:30px;color:#84a777}.empty-favorites>b{display:block;color:#385542;font-size:13px}.empty-favorites p{font-size:11px;color:#849185}.local-data-note{display:flex;align-items:center;gap:8px;margin-top:14px;padding-top:12px;border-top:1px solid #edf0e9;color:#758578;font-size:10px}
 .dashboard-report-actions{display:flex;gap:8px;justify-content:flex-end;margin:12px 0 18px}.person-card-actions{display:flex;justify-content:flex-end;gap:6px;flex-wrap:wrap;margin-bottom:8px}.collection-btn{border:1px solid #dfe8d8;border-radius:999px;background:#f8faf5;color:#45644d;font-size:10px;font-weight:800;padding:7px 10px;cursor:pointer;line-height:1.2}.collection-btn:hover{border-color:#a9c49b;background:#f0f7e9}.collection-btn.is-active{background:#e6f4d8;border-color:#c3dfab;color:#315f37}.compare-selection-summary{padding:13px 17px;margin:12px 0}.compare-selection-summary strong{font-size:13px;color:#294936}.compare-selection-summary p{margin:4px 0 8px}.compare-selection-summary{display:flex;align-items:center;justify-content:space-between;gap:12px}.compare-selection-summary button[hidden]{display:none}.mobile-bottom-nav{display:none}
 @media(max-width:700px){body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}.topbar-note{max-width:none;gap:5px}.brand-separator{display:none}.network-status{padding:5px 7px}.dashboard-hero{grid-template-columns:1fr;gap:0;padding:23px 20px 10px;border-radius:20px}.dashboard-hero h2{font-size:38px}.dashboard-hero-art{min-height:175px}.dashboard-orbit-core{width:98px;height:98px;border-radius:30px}.dashboard-orbit-core strong{font-size:37px}.orbit-one{width:185px;height:135px}.orbit-two{width:145px;height:175px}.dashboard-stat-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.dashboard-stat{padding:12px 13px;border-radius:14px}.dashboard-stat>strong{font-size:25px}.dashboard-lower-grid{grid-template-columns:1fr;gap:10px;margin:10px 0}.dashboard-priorities,.dashboard-quicklinks,.home-favorites{padding:14px}.dashboard-priority-list{grid-template-columns:1fr}.dashboard-priority-item{padding:10px}.favorite-grid{grid-template-columns:1fr}.favorite-card{gap:8px}.dashboard-report-actions{display:grid;grid-template-columns:1fr}.dashboard-report-actions button{width:100%}.person-card-actions{justify-content:flex-start}.collection-btn{font-size:9px;padding:7px 9px}.mobile-bottom-nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));position:fixed;z-index:100;left:0;right:0;bottom:0;padding:7px 8px calc(7px + env(safe-area-inset-bottom));background:#fffffff2;border-top:1px solid #e1e8dc;box-shadow:0 -7px 25px #18372e12;backdrop-filter:blur(16px)}.mobile-bottom-nav button{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;padding:3px 1px;border:0;border-radius:10px;background:transparent;color:#7b887e;font-size:9px;min-width:0}.mobile-bottom-nav button span{font-size:19px;line-height:1.1}.mobile-bottom-nav button b{font-size:8px;font-weight:800;white-space:nowrap}.mobile-bottom-nav button.active{background:#edf5e6;color:#28553a}.actions{bottom:calc(76px + env(safe-area-inset-bottom))}#homeFavorites{scroll-margin-top:15px}}
-@media(max-width:390px){.topbar-note{font-size:8px}.network-status b{font-size:8px}.brand-mark{width:34px}.brand-wordmark{height:25px}.dashboard-hero-actions{display:grid}.dashboard-hero-actions button{width:100%}}
+@media(max-width:390px){.topbar-note{font-size:10px}.network-status b{font-size:9.5px}.topbar-version{display:none}.brand-mark{width:34px}.brand-wordmark{height:25px}.dashboard-hero-actions{display:grid}.dashboard-hero-actions button{width:100%}}
 @media print{.mobile-bottom-nav,.dashboard-report-actions,.person-card-actions,.collection-btn{display:none!important}.dashboard-hero-art{display:none}.dashboard-hero{grid-template-columns:1fr}.dashboard-stat-grid{grid-template-columns:repeat(4,1fr)}}
 
 /* Reliable pointer/touch interaction across desktop and iOS */
@@ -1122,7 +1122,7 @@ h2[tabindex="-1"]:focus,h3[tabindex="-1"]:focus{outline:none}
 @media(max-width:700px){.classic-plot{height:360px;margin:16px 2px 52px 34px}.classic-plot .dot{width:60px}.classic-plot .dot img,.classic-plot .dot .initial{width:34px;height:34px}.classic-plot .dot span.name{font-size:9px}.map-side{grid-template-columns:1fr}.strip-track{margin:8px 18px 0}.classic-plot .axisy{left:-36px}}
 @media(prefers-reduced-motion:reduce){#maps *{transition:none!important}}
 </style>
-<link rel="stylesheet" href="./news-feed.css"><link rel="stylesheet" href="./css/implications.css"><script src="./js/implications.js" defer></script><link rel="stylesheet" href="./css/compagnon.css?v=20261207-3"><script src="./js/compagnon.js?v=20261207-3" defer></script><link rel="stylesheet" href="./css/profil.css"><script src="./js/profil.js?v=20261207-4" defer></script><link rel="stylesheet" href="./css/transfert.css"><script src="./js/vendor/qrcode.js" defer></script><script src="./js/transfert.js" defer></script><link rel="stylesheet" href="./css/parcours.css"><script src="./js/parcours.js" defer></script><link rel="stylesheet" href="./css/tableau.css?v=20261207-5"><script src="./js/tableau.js?v=20261207-5" defer></script><style id="civik-navigation-refresh">
+<link rel="stylesheet" href="./news-feed.css"><link rel="stylesheet" href="./css/implications.css"><script src="./js/implications.js" defer></script><script src="./js/dates.js?v=20261207-1" defer></script><link rel="stylesheet" href="./css/compagnon.css?v=20261207-4"><script src="./js/compagnon.js?v=20261207-3" defer></script><link rel="stylesheet" href="./css/profil.css"><script src="./js/profil.js?v=20261207-4" defer></script><link rel="stylesheet" href="./css/transfert.css"><script src="./js/vendor/qrcode.js" defer></script><script src="./js/transfert.js" defer></script><link rel="stylesheet" href="./css/parcours.css"><script src="./js/parcours.js" defer></script><link rel="stylesheet" href="./css/tableau.css?v=20261207-5"><script src="./js/tableau.js?v=20261207-5" defer></script><style id="civik-navigation-refresh">
 .primary-nav{justify-content:center;gap:6px;overflow:visible}
 .primary-nav .tab{min-height:44px;padding:11px 20px;font-size:13px}
 .primary-nav .tab.active{background:#1b4738;color:#fff}
@@ -1208,7 +1208,7 @@ h2[tabindex="-1"]:focus,h3[tabindex="-1"]:focus{outline:none}
   <div class="hero-visual">
    <div class="hero-visual-heading"><span>UN PANORAMA POUR COMPRENDRE</span><strong>Les 6 personnalités<br>les mieux placées dans les sondages.</strong></div>
    <div id="heroPortraits" class="hero-portraits"><div class="hero-portrait-placeholder"><span>2027</span><strong>Découvrir<br>les personnalités</strong></div></div>
-   <div class="hero-visual-caption">Moyenne des intentions de vote au 1er tour sur 30 jours · 9 enquêtes · relevé au 5 décembre 2026. Cliquez sur un portrait pour découvrir sa fiche. Un sondage n’est pas une prédiction.</div>
+   <div class="hero-visual-caption" id="heroVisualCaption">Moyenne des intentions de vote au 1er tour. Cliquez sur un portrait pour découvrir sa fiche. Un sondage n’est pas une prédiction.</div>
    <div class="hero-sticker"><span>✦</span> À vous de jouer</div>
   </div>
  </div>
@@ -1919,16 +1919,13 @@ function renderHeroPortraits(){
  const host=document.getElementById("heroPortraits");
  if(!host)return;
  if(!reference){host.innerHTML='<div class="hero-portrait-placeholder"><span>2027</span><strong>Découvrir<br>les personnalités</strong></div>';const total=document.getElementById("heroCandidateCount");if(total)total.textContent="—";return;}
- // Sélection fondée sur le classement des moyennes d'intentions de vote sur 30 jours,
- // publié au 5 décembre 2026 à partir de 9 enquêtes.
- const pollingLeaders=[
-  {id:"marine-le-pen",score:"31,7 %"},
-  {id:"jean-luc-melenchon",score:"17,8 %"},
-  {id:"edouard-philippe",score:"10,5 %"},
-  {id:"raphael-glucksmann",score:"10,3 %"},
-  {id:"david-lisnard",score:"9,9 %"},
-  {id:"bruno-retailleau",score:"4,7 %"}
- ];
+ // Les 6 premiers de la moyenne des sondages (même calcul que « Mon espace » et l'onglet Sondages),
+ // recalculée à chaque ouverture à partir de data/referentiel.json : rien n'est figé dans le code.
+ const average=pollAverage();
+ const fmtScore=v=>String(v).replace(".",",")+" %";
+ const pollingLeaders=(average?.rows||[]).slice(0,6).map(r=>({id:r.id,score:fmtScore(r.avg)}));
+ const caption=document.getElementById("heroVisualCaption");
+ if(caption&&average){const d=x=>x.toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"});caption.textContent="Moyenne des intentions de vote au 1er tour · dernière enquête de "+average.kept.length+" instituts · publiées jusqu’au "+d(average.last)+". Cliquez sur un portrait pour découvrir sa fiche. Un sondage n’est pas une prédiction."}
  const people=pollingLeaders.map(item=>({candidate:(reference.candidates||[]).find(p=>p.id===item.id),score:item.score})).filter(item=>item.candidate);
  if(!people.length){host.innerHTML='<div class="hero-portrait-placeholder"><span>2027</span><strong>Découvrir<br>les personnalités</strong></div>';return;}
  host.innerHTML=people.map((item,i)=>{
