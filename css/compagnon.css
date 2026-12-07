@@ -193,3 +193,10 @@ button.cp-presentation-shortcut{position:fixed}
  button.cp-presentation-shortcut{width:44px;height:44px;min-height:44px;padding:0;border-radius:50%}
  button.cp-presentation-shortcut>span:last-child{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 }
+
+/* Question du jour : sur téléphone, les propositions s'ouvrent d'un geste au lieu d'occuper tout l'écran */
+.cp-daily-open{display:none}
+@media(max-width:760px){
+ .cp-daily:not(.is-open):not(.is-done) .cp-options{display:none}
+ .cp-daily-open{display:inline-flex;align-items:center;justify-content:center;min-height:46px;margin-top:10px;padding:0 20px;border:0;border-radius:999px;background:#1b4738;color:#fff;font-weight:800;font-size:14px;cursor:pointer}
+}

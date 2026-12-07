@@ -238,6 +238,7 @@
   /* Ouvre la rubrique des sondages (dans Personnalités), positionnée sur la moyenne. */
   function openPolls() {
     if (has("showTab")) showTab("candidates");
+    if (window.showMobilePane) showMobilePane("candidates", "polls");
     const first = document.getElementById("pollFirstTab");
     if (first && first.getAttribute("aria-selected") === "false") first.click();
     setTimeout(() => {

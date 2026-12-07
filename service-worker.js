@@ -1,4 +1,4 @@
-const CACHE_NAME = "barometre-presidentielle-2027-v56";
+const CACHE_NAME = "barometre-presidentielle-2027-v57";
 const IMAGE_CACHE = "barometre-presidentielle-2027-images-v1";
 const APP_SHELL = [
   "./index.html",
@@ -24,7 +24,8 @@ const APP_SHELL = [
   "./css/parcours.css",
   "./js/tableau.js",
   "./css/tableau.css",
-  "./js/dates.js"
+  "./js/dates.js",
+  "./js/mobile-tabs.js"
 ];
 
 self.addEventListener("install", (event) => {

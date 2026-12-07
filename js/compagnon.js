@@ -163,6 +163,7 @@
     }
     const intro = s.revisit ? `<p class="cp-daily-revisit">Tu as répondu aux 40 sujets. Toujours du même avis qu'avant ? Réponds à nouveau ou garde ton choix.</p>` : "";
     return `<div class="cp-daily" id="cpDaily">${head}${intro}
+      <button type="button" class="cp-daily-open" onclick="this.closest('.cp-daily').classList.add('is-open');this.remove()">Répondre en 30 secondes</button>
       <div class="cp-options" role="group" aria-labelledby="cpDailyTitle">${options.map(([key, text]) => `<button type="button" class="cp-option${a.stance === key ? " is-current" : ""}" data-cp-answer="${h(key)}">${h(text)}</button>`).join("")}</div>
       ${s.revisit && a.stance ? `<button type="button" class="cp-link" data-cp-action="keep">Garder ma réponse</button>` : ""}</div>`;
   }
