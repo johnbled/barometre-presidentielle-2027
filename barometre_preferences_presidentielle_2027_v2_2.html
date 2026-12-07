@@ -852,6 +852,85 @@ main>section[id]{scroll-margin-top:88px}
 @media(max-width:390px){
  .personal-summary-compact .personal-summary-priority-list,.personal-priority-rest,.personal-summary-theme-grid{grid-template-columns:1fr}
 }
+
+/* Comparaison par thème : vue compacte à déplier */
+.topic-compare-overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:12px 0 16px}
+.topic-compare-overview>div{display:flex;align-items:baseline;gap:8px;min-width:0;padding:11px 13px;border:1px solid #e1e9df;border-radius:13px;background:linear-gradient(140deg,#fbfcf8,#fff)}
+.topic-compare-overview strong{color:#1b4738;font-size:20px;line-height:1;white-space:nowrap}
+.topic-compare-overview span{color:#738075;font-size:10px;font-weight:700;line-height:1.35}
+.topic-compare-intro{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin:13px 0 9px}
+.topic-compare-intro strong{color:#1b4738;font-size:17px}
+.topic-compare-intro p{margin:3px 0 0;color:#718075;font-size:11px}
+.topic-compare-intro>span{max-width:290px;color:#7a897d;font-size:10px;text-align:right}
+.topic-compare-theme-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:9px 0 18px}
+.topic-compare-theme{min-width:0;overflow:hidden;border:1px solid #dfe8dc;border-radius:15px;background:#fff;box-shadow:0 4px 15px #1a355207}
+.topic-compare-theme>summary{position:relative;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;cursor:pointer;list-style:none;min-height:75px}
+.topic-compare-theme>summary::-webkit-details-marker{display:none}
+.topic-compare-theme-head:after{content:"＋";flex:none;color:#397455;font-size:17px;font-weight:700}
+.topic-compare-theme[open]{grid-column:1/-1;border-color:#c5d8bf}
+.topic-compare-theme[open]>summary{background:#f6faf2}
+.topic-compare-theme[open]>.topic-compare-theme-head:after{content:"−"}
+.topic-compare-theme-title{display:flex;align-items:center;gap:10px;min-width:0}
+.topic-compare-theme-index{flex:none;display:grid;place-items:center;width:29px;height:29px;border-radius:9px;background:#edf4e8;color:#35684a;font-size:10px;font-weight:900}
+.topic-compare-theme-title>div{display:flex;flex-direction:column;gap:4px;min-width:0}
+.topic-compare-theme-title strong{color:#244536;font-size:12px;line-height:1.25}
+.topic-compare-theme-title small{color:#819084;font-size:9px;line-height:1.35}
+.topic-compare-theme-stats{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px;max-width:145px}
+.topic-compare-theme-stats span{padding:4px 7px;border-radius:99px;background:#f0f4ee;color:#647567;font-size:9px;font-weight:750;white-space:nowrap}
+.topic-compare-theme-stats .is-redline{background:#fff0eb;color:#9e4937}
+.topic-compare-theme-progress{position:absolute;left:14px;right:14px;bottom:0;height:3px;overflow:hidden;border-radius:99px;background:#edf1e9}
+.topic-compare-theme-progress b{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#4a8d69,#a3c96c)}
+.topic-compare-items{display:grid;gap:6px;padding:9px 10px 11px;background:#fbfcf9}
+.topic-compare-item{overflow:hidden;border:1px solid #e4eae1;border-radius:11px;background:#fff}
+.topic-compare-item>summary{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 12px;cursor:pointer;list-style:none}
+.topic-compare-item>summary::-webkit-details-marker{display:none}
+.topic-compare-item>summary:after{content:"＋";flex:none;color:#397455;font-size:15px;font-weight:800}
+.topic-compare-item[open]>summary{background:#f8fbf5}
+.topic-compare-item[open]>summary:after{content:"−"}
+.topic-compare-item-main{display:flex;flex-direction:column;gap:3px;min-width:0}
+.topic-compare-item-main strong{color:#263f32;font-size:12px;line-height:1.35}
+.topic-compare-item-main small{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;color:#778477;font-size:10px;line-height:1.4}
+.topic-compare-item-tags{display:flex;flex:none;flex-wrap:wrap;justify-content:flex-end;gap:4px}
+.topic-compare-item-tags span{padding:4px 7px;border-radius:99px;background:#edf3f7;color:#62768b;font-size:9px;font-weight:750;white-space:nowrap}
+.topic-compare-item-tags .is-redline{background:#fff0eb;color:#9e4937}
+.topic-compare-item-body{padding:10px 12px 12px;border-top:1px solid #edf1e9}
+.topic-compare-yours{padding:10px 11px;border:1px solid #dce8f1;background:#f6f9fc;border-radius:10px;margin-bottom:10px}
+.topic-compare-yours .eyebrow{margin-bottom:3px;font-size:9px}
+.topic-compare-yours p{margin:0;color:#2c4962;font-size:12px;line-height:1.5}
+.topic-compare-yours>small{display:block;margin-top:5px;color:#718096;font-size:10px;line-height:1.45}
+.topic-compare-redline{display:inline-block;margin-top:5px;padding:3px 7px;border-radius:99px;background:#fff0e9;color:#99523f;font-size:9px;font-style:normal;font-weight:800}
+.topic-compare-public{margin-top:8px}
+.topic-compare-public-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:7px}
+.topic-compare-public-head strong{color:#355779;font-size:11px}
+.topic-compare-public-head span{color:#8090a2;font-size:10px}
+.topic-compare-person strong{font-size:11px}
+.topic-compare-person small{display:block}
+.topic-compare-items .topic-result-positions{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.topic-compare-items .topic-result-position{padding:9px}
+.topic-compare-items .topic-result-position p{font-size:11px;line-height:1.45}
+.topic-compare-items .topic-result-position>small{font-size:9px}
+.topic-compare-items .topic-result-missing{margin-top:5px;padding:10px;font-size:10px;line-height:1.45}
+@media(max-width:900px){
+ .topic-compare-theme-grid{grid-template-columns:1fr 1fr}
+ .topic-compare-theme-stats{max-width:125px}
+}
+@media(max-width:620px){
+ .topic-compare-overview{gap:5px}
+ .topic-compare-overview>div{align-items:flex-start;flex-direction:column;gap:4px;padding:9px}
+ .topic-compare-overview strong{font-size:17px}
+ .topic-compare-overview span{font-size:9px}
+ .topic-compare-theme-grid{grid-template-columns:1fr}
+ .topic-compare-theme[open]{grid-column:auto}
+ .topic-compare-intro{align-items:flex-start;flex-direction:column;gap:3px}
+ .topic-compare-intro>span{text-align:left}
+ .topic-compare-theme>summary{padding:10px 11px;min-height:67px}
+ .topic-compare-theme-stats{max-width:116px}
+ .topic-compare-item>summary{align-items:flex-start;padding:9px}
+ .topic-compare-item-tags{max-width:118px}
+ .topic-compare-items .topic-result-positions{grid-template-columns:1fr}
+ .topic-compare-item-body{padding:8px}
+}
+@media(prefers-reduced-motion:reduce){.topic-compare-theme-progress b{transition:none}}
 </style>
 <style id="ui-refresh">
 /* ===== Refonte ludique & accessible (décembre 2026) ===== */
@@ -1723,27 +1802,45 @@ function renderTopicComparison(){
  const allCandidates=reference.candidates||[];
  const documented=allCandidates.flatMap(candidate=>(candidate.positions||[])
   .filter(position=>position.topic_id&&position.stance&&position.source_url)
-  .map(position=>({candidate,position})));
+  .map(item=>({candidate,position:item})));
  const coveredTopics=new Set(documented.map(item=>item.position.topic_id));
- const header='<div class="topic-result-summary"><strong>Positions publiques documentées</strong><span>'+documented.length+' position(s) avec source dans le référentiel</span><span>'+coveredTopics.size+' sujet(s) couverts sur '+questions.length+'</span></div>';
+ const header='<div class="topic-compare-overview"><div><strong>'+answered.length+'/'+questions.length+'</strong><span>réponses à comparer</span></div><div><strong>'+coveredTopics.size+'/'+questions.length+'</strong><span>sujets couverts par des sources</span></div><div><strong>'+documented.length+'</strong><span>positions publiques sourcées</span></div></div>';
  if(!answered.length){
   root.innerHTML=personalSummary+header+'<div class="topic-result-empty"><strong>Votre comparaison apparaîtra au fil de vos réponses.</strong><p>Renseignez les questions qui vous intéressent ; vos réponses restent enregistrées localement sur cet appareil.</p></div>';
   return;
  }
- const cards=answered.map(question=>{
-  const answer=answers[question.id],positions=allCandidates.map(candidate=>{
-   const position=(candidate.positions||[]).find(item=>item.topic_id===question.id&&item.stance&&item.source_url);
-   return position?{candidate,position}:null;
-  }).filter(Boolean).sort((a,b)=>a.candidate.name.localeCompare(b.candidate.name,"fr"));
-  const importance=Number(answer.importance)||3;
-  const redline=answer.redline?'<span class="topic-result-redline">Ligne rouge</span>':"";
-  const positionHtml=positions.length?'<div class="topic-result-positions">'+positions.map(({candidate,position})=>{
-   const meta=[candidate.party,candidate.status_label||candidate.status].filter(Boolean).map(esc).join(" · ");
-   return '<div class="topic-result-position"><div><strong>'+esc(candidate.name)+'</strong><small>'+meta+'</small></div><p>'+esc(position.stance)+'</p><small>'+esc(position.source_title||"Source")+(position.source_date?" · "+esc(position.source_date)+(position.consulted_at?" · consultée le "+esc(position.consulted_at):""):"")+' · <a href="'+esc(position.source_url)+'" target="_blank" rel="noopener">Voir la source</a></small></div>';
-  }).join("")+'</div>':'<p class="topic-result-missing">Aucune position suffisamment documentée et sourcée n’est encore intégrée pour ce sujet. Cela ne signifie pas que les personnalités n’ont pas de position : l’information n’est simplement pas disponible dans le référentiel consulté.</p>';
-  return '<details class="topic-result-card"><summary class="topic-result-heading"><div><span class="topic-result-domain">'+esc(question.domain)+'</span><h3>'+esc(question.title)+'</h3><small class="topic-result-peek">Votre réponse : '+esc(answerLabel(question.id,answer.stance))+'</small></div><div class="topic-result-tags"><span>Importance '+importance+'/5</span>'+redline+'<span class="topic-result-npos">'+positions.length+' position'+(positions.length>1?'s':'')+' sourcée'+(positions.length>1?'s':'')+'</span></div></summary><div class="topic-result-yours"><strong>Votre réponse</strong><p>'+esc(answerLabel(question.id,answer.stance))+'</p>'+(answer.note?'<small>Votre nuance : '+esc(answer.note)+'</small>':"")+'</div><div class="implication-slot" data-implication="'+esc(question.id)+'"></div><div class="topic-result-public"><strong>Positions publiques documentées</strong><span class="topic-result-count">'+positions.length+' profil(s) avec source</span>'+positionHtml+'</div></details>';
+ const themeHtml=domains.map(domain=>{
+  const themeQuestions=questions.filter(question=>question.domain_id===domain.id);
+  const themeAnswered=themeQuestions.filter(question=>answers[question.id]?.stance);
+  if(!themeAnswered.length)return "";
+  const topicData=themeAnswered.map(question=>{
+   const answer=answers[question.id],importance=Number(answer.importance)||3;
+   const positions=allCandidates.map(candidate=>{
+    const position=(candidate.positions||[]).find(item=>item.topic_id===question.id&&item.stance&&item.source_url);
+    return position?{candidate,position}:null;
+   }).filter(Boolean).sort((a,b)=>a.candidate.name.localeCompare(b.candidate.name,"fr"));
+   return {question,answer,importance,positions};
+  });
+  const sourceCount=topicData.reduce((sum,item)=>sum+item.positions.length,0);
+  const coveredCount=topicData.filter(item=>item.positions.length>0).length;
+  const priorityCount=topicData.filter(item=>item.importance>=4).length;
+  const redlineCount=topicData.filter(item=>item.answer.redline).length;
+  const progress=themeQuestions.length?Math.round(themeAnswered.length/themeQuestions.length*100):0;
+  const topicsHtml=topicData.map(({question,answer,importance,positions})=>{
+   const answerText=answerLabel(question.id,answer.stance);
+   const answerBlock='<div class="topic-compare-yours"><span class="eyebrow">VOTRE POSITION</span><p>'+esc(answerText)+'</p>'+(answer.note?'<small>Votre nuance : '+esc(answer.note)+'</small>':"")+(answer.redline?'<em class="topic-compare-redline">Ligne rouge déclarée</em>':"")+'</div>';
+   const positionHtml=positions.length
+    ?'<div class="topic-result-positions">'+positions.map(({candidate,position})=>{
+      const meta=[candidate.party,candidate.status_label||candidate.status].filter(Boolean).map(esc).join(" · ");
+      return '<article class="topic-result-position"><div class="topic-compare-person"><strong>'+esc(candidate.name)+'</strong><small>'+meta+'</small></div><p>'+esc(position.stance)+'</p><small>'+esc(position.source_title||"Source")+(position.source_date?" · "+esc(position.source_date):"")+(position.consulted_at?" · consultée le "+esc(position.consulted_at):"")+' · <a href="'+esc(position.source_url)+'" target="_blank" rel="noopener">Voir la source ↗</a></small></article>';
+     }).join("")+'</div>'
+    :'<p class="topic-result-missing">Aucune position suffisamment documentée et sourcée n’est intégrée pour ce sujet. Cela ne signifie pas que les personnalités n’ont pas de position : l’information n’est simplement pas disponible dans le référentiel consulté.</p>';
+   const publicBlock='<div class="topic-compare-public"><div class="topic-compare-public-head"><strong>Positions publiques documentées</strong><span>'+positions.length+' personnalité'+(positions.length>1?'s':'')+' avec source</span></div>'+positionHtml+'</div>';
+   return '<details class="topic-compare-item"><summary><div class="topic-compare-item-main"><strong>'+esc(question.title)+'</strong><small>Votre réponse : '+esc(answerText)+'</small></div><div class="topic-compare-item-tags"><span>Importance '+importance+'/5</span>'+(answer.redline?'<span class="is-redline">Ligne rouge</span>':"")+'<span>'+positions.length+' source'+(positions.length>1?'s':'')+'</span></div></summary><div class="topic-compare-item-body">'+answerBlock+'<div class="implication-slot" data-implication="'+esc(question.id)+'"></div>'+publicBlock+'</div></details>';
+  }).join("");
+  return '<details class="topic-compare-theme"><summary class="topic-compare-theme-head"><div class="topic-compare-theme-title"><span class="topic-compare-theme-index">'+String(domains.indexOf(domain)+1).padStart(2,"0")+'</span><div><strong>'+esc(domain.name)+'</strong><small>'+themeAnswered.length+'/'+themeQuestions.length+' réponses renseignées · '+coveredCount+'/'+themeAnswered.length+' sujets avec sources</small></div></div><div class="topic-compare-theme-stats"><span>'+sourceCount+' positions sourcées</span>'+(priorityCount?'<span>'+priorityCount+' priorités</span>':"")+(redlineCount?'<span class="is-redline">'+redlineCount+' ligne'+(redlineCount>1?'s':'')+' rouge'+(redlineCount>1?'s':'')+'</span>':"")+'</div><i class="topic-compare-theme-progress"><b style="width:'+progress+'%"></b></i></summary><div class="topic-compare-items">'+topicsHtml+'</div></details>';
  }).join("");
- root.innerHTML=personalSummary+header+'<div class="topic-result-intro" id="compareByTopic">La suite confronte chaque réponse aux positions publiques disponibles, thème par thème. Touchez un sujet pour voir les positions et leurs sources. Les informations manquantes sont explicitement signalées.</div><div class="topic-result-list">'+cards+'</div>';
+ root.innerHTML=personalSummary+header+'<div class="topic-compare-intro"><div><strong>Comparer par thème</strong><p>Ouvrez un thème, puis un sujet pour voir votre réponse, les positions publiques disponibles et leurs sources.</p></div><span>Une information manquante ne vaut pas absence de position.</span></div><div class="topic-compare-theme-grid">'+themeHtml+'</div>';
 }
 function renderComparison(){
  const root=document.getElementById("comparisonResults");if(!root)return;
