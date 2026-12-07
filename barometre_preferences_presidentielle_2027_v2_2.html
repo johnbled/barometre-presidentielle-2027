@@ -674,6 +674,96 @@ main>section[id]{scroll-margin-top:88px}
 .poll-snapshot-foot{margin-top:7px;font-size:9px;color:#89948a}
 @media(max-width:600px){.poll-snapshot-head{align-items:flex-start;flex-direction:column}.poll-snapshot-head small{text-align:left}}
 
+
+/* Classement personnel : podium compact + autres résultats repliés */
+.ranking-panel{overflow:hidden}
+.ranking-panel>.ranking-head{margin-bottom:14px}
+.ranking-overview{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0 18px}
+.ranking-overview>div{display:flex;align-items:baseline;gap:8px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(140deg,#fbfcf8,#fff)}
+.ranking-overview strong{font-size:22px;line-height:1;color:var(--ink)}
+.ranking-overview span{font-size:11px;color:var(--muted);font-weight:700}
+.ranking-section-heading{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:0 0 8px}
+.ranking-section-heading h3{margin:2px 0 0;font-size:19px;color:var(--ink)}
+.ranking-section-hint{font-size:10px;color:var(--muted)}
+.ranking-podium{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px;margin:10px 0 16px}
+.ranking-feature{min-width:0;padding:15px;border:1px solid var(--line);border-radius:18px;background:#fff;box-shadow:0 7px 22px rgba(27,52,40,.045)}
+.ranking-feature.is-first{background:linear-gradient(150deg,#f1f8e9,#fff 68%);border-color:#b9d1a9;box-shadow:0 10px 26px rgba(40,90,54,.09)}
+.ranking-feature.has-redline{border-color:#e7ad9f}
+.ranking-feature-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}
+.ranking-feature-rank{font-size:10px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#4f7956}
+.ranking-feature-score{font-size:29px;line-height:1;font-weight:900;letter-spacing:-.05em;color:var(--ink);white-space:nowrap}
+.ranking-feature-score small{font-size:15px;margin-left:2px}
+.ranking-feature-person{display:flex;align-items:center;gap:10px;min-width:0}
+.ranking-feature-photo{flex:0 0 54px;width:54px;height:54px;display:grid;place-items:center;overflow:hidden;border-radius:16px;background:var(--pale);color:var(--ink);font-weight:850}
+.ranking-feature-photo img{width:100%;height:100%;object-fit:cover}
+.ranking-feature-name{min-width:0;display:flex;flex-direction:column;gap:3px}
+.ranking-feature-name strong{font-size:15px;line-height:1.15;color:var(--ink)}
+.ranking-feature-name small{font-size:10px;line-height:1.3;color:var(--muted)}
+.ranking-feature-bar{height:7px;margin:13px 0 8px;overflow:hidden;border-radius:99px;background:#e8eee5}
+.ranking-feature-bar span{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#397d61,#8ebf70);transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.ranking-feature-coverage{display:flex;flex-wrap:wrap;justify-content:space-between;gap:3px 8px;color:#627267;font-size:10px}
+.ranking-feature-coverage b{color:var(--ink)}
+.ranking-feature-signal{margin:10px 0 0;padding-top:8px;border-top:1px solid #e8eee5;color:#4d6651;font-size:10px;line-height:1.4}
+.ranking-feature-signal b{display:block;margin-bottom:2px;font-size:9px;letter-spacing:.05em;text-transform:uppercase;color:#477453}
+.ranking-feature-signal.is-diff{color:#755c55}
+.ranking-feature-signal.is-diff b{color:#a35442}
+.ranking-redline-note{margin:9px 0 0;padding:7px 9px;border-radius:9px;background:#fff0eb;color:#9e4937;font-size:10px;font-weight:800;line-height:1.4}
+.ranking-detail{margin-top:11px;padding-top:9px;border-top:1px solid #e8eee5}
+.ranking-detail>summary{cursor:pointer;color:#246548;font-size:11px;font-weight:850;list-style:none}
+.ranking-detail>summary::-webkit-details-marker{display:none}
+.ranking-detail>summary:after{content:"＋";float:right;font-size:15px}
+.ranking-detail[open]>summary:after{content:"−"}
+.ranking-detail ul{display:grid;gap:8px;list-style:none;margin:10px 0 0;padding:0}
+.ranking-detail li{padding:8px 9px;border-radius:10px;background:#f7f9f4}
+.ranking-detail li>div{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.ranking-detail li strong{font-size:11px;color:var(--ink)}
+.ranking-detail li span,.ranking-detail li small{font-size:10px;color:var(--muted)}
+.ranking-detail li small{display:block;margin-top:3px;line-height:1.45}
+.ranking-detail a{color:#28684c;font-weight:750}
+.ranking-redline-label{color:#a8432a}
+.ranking-more{margin-top:10px;border:1px solid var(--line);border-radius:15px;background:#fff;overflow:hidden}
+.ranking-more>summary{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:47px;padding:11px 14px;cursor:pointer;list-style:none;color:var(--ink);font-size:12px;font-weight:850}
+.ranking-more>summary::-webkit-details-marker{display:none}
+.ranking-more>summary:after{content:"＋";margin-left:auto;color:#367253;font-size:17px}
+.ranking-more[open]>summary:after{content:"−"}
+.ranking-more>summary small{color:var(--muted);font-size:10px;font-weight:650;text-align:right}
+.ranking-compact-list{display:grid;gap:0;list-style:none;margin:0;padding:0 12px 8px}
+.ranking-compact-row{display:grid;grid-template-columns:24px 40px minmax(0,1fr) auto;gap:10px;align-items:center;padding:11px 3px;border-top:1px solid #edf1e9}
+.ranking-compact-rank{font-size:13px;font-weight:900;color:#6b816e;text-align:center}
+.ranking-compact-photo{width:40px;height:40px;display:grid;place-items:center;overflow:hidden;border-radius:50%;background:var(--pale);color:var(--ink);font-size:11px;font-weight:850}
+.ranking-compact-photo img{width:100%;height:100%;object-fit:cover}
+.ranking-compact-main{min-width:0}
+.ranking-compact-main>b{display:block;color:var(--ink);font-size:12px}
+.ranking-compact-main>small{display:block;color:var(--muted);font-size:10px;line-height:1.35}
+.ranking-compact-main .ranking-bar{height:5px;margin:5px 0 3px}
+.ranking-compact-score{color:var(--ink);font-size:16px;white-space:nowrap}
+.ranking-compact-row.has-redline{background:#fffaf8}
+.ranking-more-note{margin:0 14px 9px;color:var(--muted);font-size:11px;line-height:1.5}
+.ranking-footnote{margin:10px 0 0;color:var(--muted);font-size:11px}
+.ranking-method{margin-top:14px;padding-top:10px;border-top:1px solid var(--line)}
+.ranking-method>summary{list-style:none}
+.ranking-method>summary::-webkit-details-marker{display:none}
+.ranking-method>summary:after{content:"＋";float:right;color:#367253}
+.ranking-method[open]>summary:after{content:"−"}
+.ranking-method ul{padding-left:19px;line-height:1.55}
+@media(max-width:920px){.ranking-podium{grid-template-columns:repeat(2,minmax(0,1fr))}.ranking-feature.is-first{grid-column:1/-1}.ranking-feature.is-first .ranking-feature-person{gap:13px}}
+@media(max-width:600px){
+ .ranking-overview{gap:6px}.ranking-overview>div{display:flex;flex-direction:column;gap:4px;padding:10px}
+ .ranking-overview strong{font-size:20px}.ranking-overview span{font-size:9px;line-height:1.3}
+ .ranking-section-heading{align-items:flex-start;flex-direction:column;gap:3px}
+ .ranking-podium{grid-template-columns:1fr;gap:8px}
+ .ranking-feature{padding:13px}
+ .ranking-feature.is-first{grid-column:auto}
+ .ranking-feature-top{margin-bottom:8px}
+ .ranking-feature-score{font-size:25px}
+ .ranking-feature-signal{margin-top:7px;padding-top:6px}
+ .ranking-compact-row{grid-template-columns:20px 34px minmax(0,1fr) auto;gap:7px}
+ .ranking-compact-photo{width:34px;height:34px}
+ .ranking-compact-score{font-size:14px}
+ .ranking-detail li>div{align-items:flex-start;flex-direction:column;gap:2px}
+ .ranking-more>summary{align-items:flex-start;flex-wrap:wrap}
+}
+@media(prefers-reduced-motion:reduce){.ranking-feature-bar span{transition:none}}
 </style>
 <style id="ui-refresh">
 /* ===== Refonte ludique & accessible (décembre 2026) ===== */
@@ -1475,30 +1565,58 @@ function computeRanking(){
 }
 function renderRanking(){
  const root=document.getElementById("rankingResults");if(!root)return;
- const method='<details class="ranking-method"><summary>Comment le score est-il calculé ?</summary><ul><li>Chaque réponse du questionnaire correspond à une position sur une échelle de −2 à +2. Les positions publiques des personnalités sont placées sur la même échelle uniquement lorsqu’une source précise est associée au sujet.</li><li>Accord sur un sujet : 100 % si la position est identique, 75 % pour un cran d’écart, 50 % pour deux, 25 % pour trois, 0 % pour des positions opposées.</li><li>Le score est la moyenne de ces accords, pondérée par l’importance que vous avez donnée à chaque sujet (1 à 5, 3 par défaut).</li><li>Les sujets sans position documentée ne comptent ni pour ni contre : ils sont exclus du calcul et la couverture est affichée. Les réponses « compromis » et « sans avis » ne sont pas comparées.</li><li>Une personnalité entre dans le classement principal à partir de '+RANKING_SOLID_COMPARED+' sujets comparés. Entre '+RANKING_MIN_COMPARED+' et '+(RANKING_SOLID_COMPARED-1)+' sujets, son score est montré à part, sans rang, comme indicatif ; en dessous, elle n’a pas de score. Un désaccord d’au moins deux crans sur l’une de vos lignes rouges est signalé.</li><li>Le calcul se fait dans votre navigateur : vos réponses ne sont pas transmises.</li></ul></details>';
+ const method='<details class="ranking-method"><summary>Comprendre le calcul du score</summary><ul><li>Chaque réponse est rapprochée d’une position publique sur une échelle commune de −2 à +2, uniquement lorsqu’une source précise est disponible.</li><li>Accord : 100 % si la position est identique, 75 % pour un cran d’écart, 50 % pour deux, 25 % pour trois et 0 % pour des positions opposées.</li><li>Le score est la moyenne des accords, pondérée par l’importance que vous avez donnée à chaque sujet (1 à 5, 3 par défaut).</li><li>Les sujets sans position documentée sont exclus du calcul. Les réponses « compromis » et « sans avis » ne sont pas comparées.</li><li>Le classement principal exige au moins '+RANKING_SOLID_COMPARED+' sujets comparés. Entre '+RANKING_MIN_COMPARED+' et '+(RANKING_SOLID_COMPARED-1)+' sujets, le score reste indicatif et sans rang. Un désaccord d’au moins deux crans sur une ligne rouge est signalé.</li><li>Le calcul est effectué dans votre navigateur : vos réponses ne sont pas transmises.</li></ul></details>';
  const head=(text)=>'<div class="ranking-head"><div><span class="eyebrow">CLASSEMENT PERSONNEL</span><h2>Les personnalités les plus proches de vos réponses</h2><p>'+text+'</p></div></div>';
  if(!reference){root.innerHTML='<section class="panel ranking-panel">'+head("Le classement apparaîtra lorsque le référentiel public sera chargé.")+method+'</section>';return}
  const {comparable,ranked,partial,withoutData}=computeRanking();
- if(!comparable.length){root.innerHTML='<section class="panel ranking-panel">'+head("Répondez à quelques questions du questionnaire (hors « compromis » et « sans avis ») pour obtenir un classement.")+method+'</section>';return}
- const row=(r,i)=>{
+ if(!comparable.length){root.innerHTML='<section class="panel ranking-panel">'+head("Répondez à quelques questions du questionnaire (hors « compromis » et « sans avis ») pour faire apparaître vos premiers rapprochements.")+method+'</section>';return}
+
+ const detailPanel=(r)=>{
+  const rows=r.details.map(d=>'<li><div><strong>'+esc(d.question.title)+'</strong><span>Accord '+Math.round(d.agreement*100)+' % · importance '+d.importance+'/5'+(d.redline?' · <b class="ranking-redline-label">ligne rouge</b>':'')+'</span></div><small>'+esc(d.position.stance||"Position documentée")+' · <a href="'+esc(d.position.source_url)+'" target="_blank" rel="noopener">'+esc(d.position.source_title||"Source")+(d.position.source_date?" · "+esc(d.position.source_date):"")+' ↗</a></small></li>').join("");
+  return '<details class="ranking-detail"><summary>Voir les '+r.compared+' sujets comparés et leurs sources</summary><ul>'+rows+'</ul></details>';
+ };
+ const getSignals=(r)=>{
+  const best=r.details.slice().sort((a,b)=>b.agreement-a.agreement||b.importance-a.importance).filter(d=>d.agreement>=.75).slice(0,2);
+  const worst=r.details.slice().sort((a,b)=>a.agreement-b.agreement||b.importance-a.importance).filter(d=>d.agreement<=.5).slice(0,2);
+  return {best,worst};
+ };
+ const signalHtml=(arr)=>arr.map(d=>esc(d.question.title)).join(" · ");
+ const redlineHtml=(r)=>r.redlineConflicts.length
+  ? '<p class="ranking-redline-note">⚑ Désaccord sur '+r.redlineConflicts.length+' ligne'+(r.redlineConflicts.length>1?'s':'')+' rouge'+(r.redlineConflicts.length>1?'s':'')+' : '+r.redlineConflicts.slice(0,2).map(d=>esc(d.question.title)).join(" · ")+(r.redlineConflicts.length>2?'…':'')+'</p>'
+  : "";
+ const podiumCard=(r,i)=>{
+  const c=r.candidate,coverage=Math.round(r.compared/comparable.length*100);
+  const initials=esc((c.name||"?").split(" ").map(p=>p[0]).slice(0,2).join("").toUpperCase());
+  const photo=c.portrait_url?'<img loading="lazy" src="'+esc(c.portrait_url)+'" alt="Portrait de '+esc(c.name)+'">':'<span>'+initials+'</span>';
+  const signals=getSignals(r);
+  return '<article class="ranking-feature'+(i===0?' is-first':'')+(r.redlineConflicts.length?' has-redline':'')+'">'+
+   '<div class="ranking-feature-top"><span class="ranking-feature-rank">#'+(i+1)+(i===0?' · Plus proche':'')+'</span><span class="ranking-feature-score">'+r.score+'<small>%</small></span></div>'+
+   '<div class="ranking-feature-person"><span class="ranking-feature-photo">'+photo+'</span><span class="ranking-feature-name"><strong>'+esc(c.name)+'</strong><small>'+[c.party,c.status_label||c.status].filter(Boolean).map(esc).join(" · ")+'</small></span></div>'+
+   '<div class="ranking-feature-bar" aria-hidden="true"><span style="width:'+r.score+'%"></span></div>'+
+   '<div class="ranking-feature-coverage"><b>'+r.compared+'/'+comparable.length+'</b> sujets comparés <span>Couverture '+coverage+' %</span></div>'+
+   (signals.best.length?'<p class="ranking-feature-signal"><b>Points de rapprochement</b>'+signalHtml(signals.best)+'</p>':'')+
+   (signals.worst.length?'<p class="ranking-feature-signal is-diff"><b>Points de divergence</b>'+signalHtml(signals.worst)+'</p>':'')+
+   redlineHtml(r)+detailPanel(r)+'</article>';
+ };
+ const compactRow=(r,i)=>{
   const c=r.candidate,coverage=Math.round(r.compared/comparable.length*100);
   const initials=esc((c.name||"?").split(" ").map(p=>p[0]).slice(0,2).join("").toUpperCase());
   const photo=c.portrait_url?'<img loading="lazy" src="'+esc(c.portrait_url)+'" alt="">':'<span>'+initials+'</span>';
-  const best=r.details.slice().sort((a,b)=>b.agreement-a.agreement||b.importance-a.importance).slice(0,3).filter(d=>d.agreement>=.75);
-  const worst=r.details.slice().sort((a,b)=>a.agreement-b.agreement||b.importance-a.importance).slice(0,3).filter(d=>d.agreement<=.5);
-  const list=(arr)=>arr.map(d=>esc(d.question.title)+' ('+Math.round(d.agreement*100)+' %)').join(", ");
-  const detailRows=r.details.map(d=>'<li><strong>'+esc(d.question.title)+'</strong> · accord '+Math.round(d.agreement*100)+' % · importance '+d.importance+'/5'+(d.redline?' · ligne rouge':'')+'<br><small>'+esc(d.position.stance||"")+' · <a href="'+esc(d.position.source_url)+'" target="_blank" rel="noopener">'+esc(d.position.source_title||"source")+(d.position.source_date?" · "+esc(d.position.source_date):"")+'</a></small></li>').join("");
-  return '<li class="ranking-row'+(r.redlineConflicts.length?' has-redline':'')+'">'+(i!==null?'<span class="ranking-rank">'+(i+1)+'</span>':'')+'<span class="ranking-photo">'+photo+'</span><div class="ranking-body"><div class="ranking-name"><strong>'+esc(c.name)+'</strong><small>'+[c.party,c.status_label||c.status].filter(Boolean).map(esc).join(" · ")+'</small></div><div class="ranking-bar" aria-hidden="true"><span style="width:'+r.score+'%"></span></div><div class="ranking-meta">'+(r.compared<RANKING_SOLID_COMPARED&&r.compared>=RANKING_MIN_COMPARED?'<span class="ranking-thin" title="Score calculé sur peu de sujets : il peut beaucoup changer quand de nouvelles positions sourcées seront ajoutées.">Base fragile</span> ':'')+r.compared+' sujet'+(r.compared>1?'s':'')+' comparé'+(r.compared>1?'s':'')+' sur '+comparable.length+' · couverture '+coverage+' %'+(r.redlineConflicts.length?' · <b>désaccord sur '+r.redlineConflicts.length+' ligne(s) rouge(s) : '+r.redlineConflicts.map(d=>esc(d.question.title)).join(", ")+'</b>':'')+'</div>'+(best.length?'<div class="ranking-meta">Points d’accord : '+list(best)+'</div>':'')+(worst.length?'<div class="ranking-meta">Points de désaccord : '+list(worst)+'</div>':'')+'<details><summary>Détail par sujet</summary><ul>'+detailRows+'</ul></details></div><span class="ranking-score"><strong>'+r.score+' %</strong><small>d’accord</small></span></li>';
+  return '<li class="ranking-compact-row'+(r.redlineConflicts.length?' has-redline':'')+'"><span class="ranking-compact-rank">'+(i+1)+'</span><span class="ranking-compact-photo">'+photo+'</span><div class="ranking-compact-main"><b>'+esc(c.name)+'</b><small>'+[c.party,c.status_label||c.status].filter(Boolean).map(esc).join(" · ")+'</small><div class="ranking-bar" aria-hidden="true"><span style="width:'+r.score+'%"></span></div><small>'+r.compared+' sujets · couverture '+coverage+' %'+(r.redlineConflicts.length?' · désaccord ligne rouge':'')+'</small>'+detailPanel(r)+'</div><strong class="ranking-compact-score">'+r.score+' %</strong></li>';
  };
- let body='';
- const solid=ranked.filter(r=>r.compared>=RANKING_SOLID_COMPARED),indicative=ranked.filter(r=>r.compared<RANKING_SOLID_COMPARED);
- if(solid.length)body+='<ol class="ranking-list">'+solid.map(row).join("")+'</ol>';
- else if(indicative.length)body+='<div class="topic-result-empty"><strong>Aucune personnalité n’a encore '+RANKING_SOLID_COMPARED+' sujets comparables avec vos réponses.</strong><p>Les scores ci-dessous sont seulement indicatifs. Répondre à davantage de sujets, ou l’ajout de nouvelles positions sourcées, permettra d’établir le classement principal.</p></div>';
- if(indicative.length)body+='<section class="ranking-partial ranking-indicative"><h3>Scores indicatifs, sur peu de sujets</h3><p class="small">Ces personnalités ont entre '+RANKING_MIN_COMPARED+' et '+(RANKING_SOLID_COMPARED-1)+' sujets comparables avec vos réponses. Leur score peut beaucoup changer : il est présenté à part, sans rang, et ne se compare pas directement au classement principal.</p><ol class="ranking-list">'+indicative.map(r=>row(r,null)).join("")+'</ol></section>';
- if(!ranked.length)body+='<div class="topic-result-empty"><strong>Aucune personnalité ne peut encore être classée.</strong><p>Il faut au moins '+RANKING_MIN_COMPARED+' sujets où votre réponse et une position publique sourcée peuvent être comparées. Le référentiel actuel ne contient pas encore assez de positions documentées sur les sujets auxquels vous avez répondu. Le classement se remplira automatiquement à mesure que des positions sourcées seront publiées.</p></div>';
- if(partial.length)body+='<details class="ranking-partial"><summary>'+partial.length+' personnalité(s) non classée(s) faute de données suffisantes (moins de '+RANKING_MIN_COMPARED+' sujets comparables)</summary><ol class="ranking-list">'+partial.map(r=>row(r,null)).join("")+'</ol></details>';
- if(withoutData)body+='<p class="small">'+withoutData+' personnalité(s) sans aucune position documentée sur vos sujets : elles ne sont ni classées ni pénalisées.</p>';
- root.innerHTML='<section class="panel ranking-panel">'+head('Score d’accord calculé sur '+comparable.length+' de vos réponses, à partir des seules positions publiques sourcées. Un score élevé avec une faible couverture reste peu fiable : regardez le nombre de sujets comparés. Ce classement est un outil de lecture, pas une consigne de vote.')+body+method+'</section>';
+ const solid=ranked.filter(r=>r.compared>=RANKING_SOLID_COMPARED);
+ const indicative=ranked.filter(r=>r.compared<RANKING_SOLID_COMPARED);
+ const podium=solid.slice(0,3);
+ const more=solid.slice(3);
+ let body='<div class="ranking-overview"><div><strong>'+comparable.length+'</strong><span>réponses comparables</span></div><div><strong>'+solid.length+'</strong><span>personnalités classées</span></div><div><strong>'+ranked.reduce((n,r)=>n+r.compared,0)+'</strong><span>comparaisons documentées</span></div></div>';
+ if(podium.length)body+='<section class="ranking-podium-section"><div class="ranking-section-heading"><div><span class="eyebrow">VOTRE TOP '+podium.length+'</span><h3>Vos proximités principales</h3></div><span class="ranking-section-hint">Scores pondérés par vos priorités</span></div><div class="ranking-podium">'+podium.map(podiumCard).join("")+'</div></section>';
+ else if(indicative.length)body+='<div class="topic-result-empty"><strong>Aucune personnalité n’a encore '+RANKING_SOLID_COMPARED+' sujets comparables avec vos réponses.</strong><p>Les résultats ci-dessous restent indicatifs. Le classement principal apparaîtra à mesure que davantage de positions publiques seront documentées.</p></div>';
+ if(more.length)body+='<details class="ranking-more"><summary><span>Voir les '+more.length+' autres personnalités classées</span><small>À partir du rang 4</small></summary><ol class="ranking-compact-list">'+more.map((r,i)=>compactRow(r,i+3)).join("")+'</ol></details>';
+ if(indicative.length)body+='<details class="ranking-more ranking-indicative"><summary><span>Scores indicatifs · '+indicative.length+' personnalité'+(indicative.length>1?'s':'')+'</span><small>Moins de '+RANKING_SOLID_COMPARED+' sujets comparés · sans rang</small></summary><p class="ranking-more-note">Ces scores peuvent beaucoup changer lorsque de nouvelles positions publiques sourcées sont ajoutées. Ils ne se comparent pas directement au classement principal.</p><ol class="ranking-compact-list">'+indicative.map((r,i)=>compactRow(r,i)).join("")+'</ol></details>';
+ if(!ranked.length)body+='<div class="topic-result-empty"><strong>Aucune personnalité ne peut encore être classée.</strong><p>Il faut au moins '+RANKING_MIN_COMPARED+' sujets où votre réponse et une position publique sourcée peuvent être comparées. Le classement se remplira automatiquement à mesure que des positions seront documentées.</p></div>';
+ if(partial.length)body+='<details class="ranking-more ranking-unranked"><summary><span>'+partial.length+' personnalité'+(partial.length>1?'s':'')+' non classée'+(partial.length>1?'s':'')+'</span><small>Moins de '+RANKING_MIN_COMPARED+' sujets comparables</small></summary><ol class="ranking-compact-list">'+partial.map((r,i)=>'<li class="ranking-compact-row"><span class="ranking-compact-rank">—</span><span class="ranking-compact-photo">'+(r.candidate.portrait_url?'<img loading="lazy" src="'+esc(r.candidate.portrait_url)+'" alt="">':'<span>'+esc((r.candidate.name||"?").slice(0,1))+'</span>')+'</span><div class="ranking-compact-main"><b>'+esc(r.candidate.name)+'</b><small>'+r.compared+' sujet'+(r.compared>1?'s':'')+' comparable'+(r.compared>1?'s':'')+' · données insuffisantes pour calculer un score fiable</small></div></li>').join("")+'</ol></details>';
+ if(withoutData)body+='<p class="ranking-footnote">'+withoutData+' personnalité'+(withoutData>1?'s':'')+' sans position documentée sur vos sujets : non classée'+(withoutData>1?'s':'')+' et non pénalisée'+(withoutData>1?'s':'')+'.</p>';
+ root.innerHTML='<section class="panel ranking-panel">'+head('Votre classement s’appuie sur '+comparable.length+' réponses et uniquement sur les positions publiques documentées. Ouvrez une carte pour examiner les sujets et les sources : un score élevé avec une faible couverture reste à interpréter avec prudence.')+body+method+'</section>';
 }
 function renderTopicComparison(){
  const root=document.getElementById("matchResults");if(!root)return;
