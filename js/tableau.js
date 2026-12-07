@@ -125,11 +125,20 @@
     }
 
     if (foyer) {
-      const who = (foyer.couple ? "Couple" : "Seul·e") + (foyer.enfants ? ` · ${plural(foyer.enfants, "enfant", "enfants")}` : "");
+      const who = (foyer.couple ? "Couple" : "Personne seule") + (foyer.enfants ? ` · ${plural(foyer.enfants, "enfant", "enfants")}` : " · sans enfant");
+      const familyIcons = `${foyer.couple ? "👫" : "🧑"}${"🧒".repeat(Math.min(foyer.enfants || 0, 5))}`;
       const body = foyer.filled
-        ? `<span class="tb-sub">${h(who)}</span>${foyer.ir !== null ? `<span class="tb-fig"><small>Impôt ${foyer.irConnu ? "" : "estimé"}</small><b>${h(foyer.eur(foyer.ir))}</b><small>/an</small></span>` : ""}${foyer.kept ? "" : `<span class="tb-note">Non gardé sur cet appareil</span>`}`
-        : `<span class="tb-sub">Pas encore rempli. 2 minutes pour voir ce que changent les programmes pour toi.</span>`;
-      cards.push(card({ cls: "tb-familycard", tab: "profil", icon: "👪", kicker: "Mon foyer", title: foyer.filled ? "" : "", body, cta: foyer.filled ? "Voir l'impact" : "Remplir" }));
+        ? `<span class="tb-sub tb-family-who">${h(who)}</span>
+          <span class="tb-family-people" aria-hidden="true">${familyIcons}<small>${foyer.couple ? 2 : 1} adulte${foyer.couple ? "s" : ""} · ${foyer.enfants} enfant${foyer.enfants > 1 ? "s" : ""}</small></span>
+          <span class="tb-family-stats">
+            <span class="tb-family-tax"><small>Impôt sur le revenu ${foyer.irConnu ? "déclaré" : "estimé"}</small><b>${h(foyer.eur(foyer.ir))}<em>/an</em></b></span>
+            <span class="tb-family-side"><small>Parts fiscales</small><b>${foyer.parts != null ? String(foyer.parts).replace(".", ",") : "—"}</b></span>
+            ${foyer.af !== null && foyer.af > 0 ? `<span class="tb-family-allowance"><small>Allocations familiales estimées</small><b>${h(foyer.eur(foyer.af))}<em>/mois</em></b></span>` : ""}
+          </span>
+          <span class="tb-family-hint">Découvre ce que les propositions changeraient pour ton foyer.</span>
+          ${foyer.kept ? "" : `<span class="tb-note">Informations non conservées sur cet appareil</span>`}`
+        : `<span class="tb-sub">Présente ta situation familiale pour découvrir les effets possibles des propositions.</span><span class="tb-family-empty">👫　👧　👦<b>Un aperçu adapté à ton quotidien</b></span>`;
+      cards.push(card({ cls: "tb-familycard", tab: "profil", icon: "👪", kicker: "Mon foyer", body, cta: foyer.filled ? "Explorer l'impact" : "Créer mon profil" }));
     }
 
     if (st) {
