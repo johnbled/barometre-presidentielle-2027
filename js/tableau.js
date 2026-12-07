@@ -90,12 +90,12 @@
     const cards = [];
 
 
-    cards.push(card({ tab: "quiz", icon: q.level[2], kicker: "Questionnaire",
+    cards.push(card({ cls: "tb-quizcard", tab: "quiz", icon: q.level[2], kicker: "Questionnaire",
       title: `${q.done}<small>/${q.total}</small>`,
       body: `${bar(q.done, q.total)}<span class="tb-sub">${h(q.level[1])} · ${q.themes.filter(t => t.total && t.done === t.total).length}/${q.themes.length} thèmes</span>`,
       cta: q.done === 0 ? "Commencer" : q.done < q.total ? "Continuer" : "Revoir" }));
 
-    cards.push(card({ detail: "priorities", icon: "🎯", kicker: "Mes sujets clés",
+    cards.push(card({ cls: "tb-prioritycard", detail: "priorities", icon: "🎯", kicker: "Mes sujets clés",
       title: `${pr.high}<small> priorité${pr.high > 1 ? "s" : ""}</small>`,
       body: `<span class="tb-sub">${pr.redlines ? `🚩 ${plural(pr.redlines, "ligne rouge", "lignes rouges")}` : "Aucune ligne rouge"}</span>${pr.top.length ? `<span class="tb-list">${pr.top.slice(0, 2).map(x => `<span>${h(x.title)}</span>`).join("")}</span>` : ""}`,
       cta: "Détail" }));
@@ -104,7 +104,7 @@
       const body = rk.top.length
         ? `<ol class="tb-rank">${rk.top.map(r => `<li><span class="tb-av">${h(initials(r.candidate.name))}</span><span class="tb-name">${h(r.candidate.name)}</span><b>${r.score} %</b></li>`).join("")}</ol><span class="tb-note">Proximité avec tes réponses, d'après les positions sourcées. Pas une consigne de vote.</span>`
         : `<span class="tb-sub">${rk.comparable ? `Pas encore assez de sujets comparables (il en faut ${rk.solidMin}).` : "Réponds au questionnaire pour voir de qui tu es le plus proche."}</span>`;
-      cards.push(card({ cls: "tb-wide", tab: "compare", icon: "⇄", kicker: "Mes proximités", body, cta: "Voir le classement complet" }));
+      cards.push(card({ cls: "tb-wide tb-proximitycard", tab: "compare", icon: "⇄", kicker: "Mes proximités", body, cta: "Voir le classement complet" }));
     }
 
     const pl = polls();
@@ -121,7 +121,7 @@
       const body = mp.placed
         ? `<span class="tb-map" aria-hidden="true">${mp.others.map(p => `<i style="left:${pos(p.x.value)}%;top:${100 - pos(p.y.value)}%"></i>`).join("")}<b style="left:${pos(mp.x)}%;top:${100 - pos(mp.y)}%"></b></span><span class="tb-sub">Près de ${mp.near.map(p => h(p.candidate.name.split(" ").slice(-1)[0])).join(", ")}</span>`
         : `<span class="tb-sub">Encore quelques réponses en économie et société pour te placer.</span>`;
-      cards.push(card({ tab: "maps", icon: "⌖", kicker: "Ma carte", body, cta: "Ouvrir" }));
+      cards.push(card({ cls: "tb-mapcard", tab: "maps", icon: "⌖", kicker: "Ma carte", body, cta: "Ouvrir" }));
     }
 
     if (foyer) {
@@ -129,23 +129,23 @@
       const body = foyer.filled
         ? `<span class="tb-sub">${h(who)}</span>${foyer.ir !== null ? `<span class="tb-fig"><small>Impôt ${foyer.irConnu ? "" : "estimé"}</small><b>${h(foyer.eur(foyer.ir))}</b><small>/an</small></span>` : ""}${foyer.kept ? "" : `<span class="tb-note">Non gardé sur cet appareil</span>`}`
         : `<span class="tb-sub">Pas encore rempli. 2 minutes pour voir ce que changent les programmes pour toi.</span>`;
-      cards.push(card({ tab: "profil", icon: "👪", kicker: "Mon foyer", title: foyer.filled ? "" : "", body, cta: foyer.filled ? "Voir l'impact" : "Remplir" }));
+      cards.push(card({ cls: "tb-familycard", tab: "profil", icon: "👪", kicker: "Mon foyer", title: foyer.filled ? "" : "", body, cta: foyer.filled ? "Voir l'impact" : "Remplir" }));
     }
 
     if (st) {
       const c = st.checklist;
-      cards.push(card({ tab: "civic", icon: "🗳️", kicker: "Prêt·e à voter",
+      cards.push(card({ cls: "tb-votecard", tab: "civic", icon: "🗳️", kicker: "Prêt·e à voter",
         title: c.total ? `${c.done}<small>/${c.total}</small>` : "—",
         body: `${c.total ? bar(c.done, c.total) : ""}<span class="tb-sub">${st.event ? `${h(st.event.emoji || "📅")} ${h(st.event.title)} · ${h(st.event.label)}` : "Calendrier en chargement"}</span>`,
         cta: "Ma check-list" }));
     }
 
-    cards.push(card({ detail: "homeFavorites", icon: "☆", kicker: "Mes favoris",
+    cards.push(card({ cls: "tb-favcard", detail: "homeFavorites", icon: "☆", kicker: "Mes favoris",
       title: `${fav.count}`,
       body: fav.people.length ? `<span class="tb-avs">${fav.people.map(c => `<span class="tb-av" title="${h(c.name)}">${h(initials(c.name))}</span>`).join("")}</span>` : `<span class="tb-sub">${fav.count ? plural(fav.news, "actualité", "actualités") : "Ajoute des profils ou des actus en favoris"}</span>`,
       cta: "Voir" }));
 
-    cards.push(card({ detail: "dashboardBadges", icon: "🏅", kicker: "Mes badges",
+    cards.push(card({ cls: "tb-badgecard", detail: "dashboardBadges", icon: "🏅", kicker: "Mes badges",
       title: `${bd.won}<small>/${bd.total}</small>`,
       body: `<span class="tb-badges" aria-hidden="true">${bd.list.map(b => `<span class="${b.ok ? "is-on" : ""}">${b.icon}</span>`).join("")}</span>`,
       cta: "Voir" }));
