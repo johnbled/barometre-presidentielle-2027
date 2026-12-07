@@ -18,6 +18,37 @@
   },
   "items": [
     {
+      "id": "2026-12-07-debat-de-la-droite-et-du-centre-david-lisnard-n-a-pas-encore-repondu",
+      "date": "2026-12-07",
+      "category": "alliances",
+      "title": "Débat de la droite et du centre : David Lisnard n'a pas encore répondu",
+      "summary": "Selon Public Sénat, Édouard Philippe, Gabriel Attal et Bruno Retailleau ont dit ou fait savoir qu'ils étaient favorables au débat demandé par 187 parlementaires dans La Tribune Dimanche, tandis que David Lisnard n'avait pas encore répondu. L'article rappelle que le refus d'une primaire par Édouard Philippe a conduit David Lisnard à refuser des débats sans sélection préalable. Il rapporte aussi qu'un cadre pro-Lisnard du groupe LR du Sénat défend un ticket Lisnard-Retailleau, et que David Lisnard est attendu jeudi sur France 2 puis dimanche en meeting à Lyon.",
+      "candidate_ids": [
+        "david-lisnard",
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau"
+      ],
+      "topic_ids": [],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/debat-entre-les-candidats-de-la-droite-et-du-centre-vers-un-ticket-lisnard-retailleau",
+      "checked_at": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-marine-le-pen-prefere-un-budget-modifiable-a-une-loi-speciale",
+      "date": "2026-12-07",
+      "category": "campagne",
+      "title": "Marine Le Pen préfère « un mauvais budget qu'on peut changer » à une loi spéciale",
+      "summary": "Selon Public Sénat, Marine Le Pen a indiqué le 7 décembre, devant l'Association de la presse présidentielle, que le RN pourrait, à certaines conditions, ne pas censurer le gouvernement en cas de recours au 49.3 sur les textes budgétaires. Elle préfère « un mauvais budget qu'on peut changer à notre arrivée au pouvoir » à une loi spéciale, et pose comme ligne rouge que le texte n'enferme pas « celui qui sera élu en mai prochain ». Elle exprime son rejet du texte actuel et précise : « Ce n'est pas une abstention, la seule question est celle de la censure. »",
+      "candidate_ids": [
+        "marine-le-pen"
+      ],
+      "topic_ids": [],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/censure-du-rn-sur-le-budget-on-se-dit-quil-vaut-mieux-un-mauvais-budget-quon-peut-changer-a-notre-arrivee-au-pouvoir-plutot-quune-loi-speciale-affirme",
+      "checked_at": "2026-12-07"
+    },
+    {
       "id": "2026-12-07-huit-candidats-detaillent-leur-rapport-a-la-presse",
       "date": "2026-12-07",
       "category": "campagne",
