@@ -144,3 +144,8 @@ details.personal-summary-theme[open]>summary::after{transform:translateY(-50%) r
  /* Questionnaire : la barre « Précédent / Thème suivant » reste visible, au-dessus de la barre du bas */
  .quiz-focus #quiz>.actions{display:flex;position:sticky;bottom:calc(76px + env(safe-area-inset-bottom));margin-top:12px}
 }
+
+/* Audit du 7 décembre 2026 */
+/* Mobile : la barre des rubriques défile depuis la gauche. Centrée, elle rendait « Mon espace » inaccessible
+   (coupé hors de l'écran, impossible à atteindre en faisant glisser). */
+@media(max-width:760px){.rubriques-bar .primary-nav,body.section-view-active .rubriques-bar .primary-nav{justify-content:flex-start}}
