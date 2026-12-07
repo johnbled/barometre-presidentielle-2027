@@ -169,3 +169,28 @@
  .tb-polls b{font-size:13px}
 }
 @media(prefers-reduced-motion:reduce){.tb-card,.tb-cta>span{transition:none}}
+
+
+/* Carte Mon foyer : composition visuelle et repères concrets */
+.tb-familycard{--tb-accent:#d5a5a9;--tb-soft:#faeff0;background:linear-gradient(150deg,#fff 34%,#fff5f5 100%);gap:10px}
+.tb-familycard .tb-family-who{font-size:13px;color:#58665f}
+.tb-family-people{display:flex;align-items:center;gap:8px;min-height:43px;padding:7px 10px;border-radius:13px;background:rgba(255,255,255,.82);border:1px solid #f1e4e4;font-size:23px;letter-spacing:1px}
+.tb-family-people small{margin-left:auto;font-size:10px;letter-spacing:0;color:#6b7770;font-weight:700;text-align:right}
+.tb-family-stats{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(72px,.75fr);gap:8px}
+.tb-family-tax,.tb-family-side,.tb-family-allowance{display:flex;flex-direction:column;justify-content:center;gap:3px;padding:9px 10px;border-radius:13px;background:rgba(255,255,255,.88);border:1px solid #f0e2e3;min-width:0}
+.tb-family-tax small,.tb-family-side small,.tb-family-allowance small{font-size:10px;line-height:1.3;color:#69756f;font-weight:700}
+.tb-family-tax b{font-size:clamp(22px,2vw,29px);line-height:1.15;letter-spacing:-.04em;color:#173d30;white-space:nowrap}
+.tb-family-tax em,.tb-family-allowance em{font-size:11px;font-style:normal;font-weight:600;letter-spacing:0;margin-left:4px;color:#78837d}
+.tb-family-side b{font-size:23px;line-height:1.1;color:#244a3b}
+.tb-family-allowance{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between}
+.tb-family-allowance b{font-size:17px;color:#244a3b;white-space:nowrap}
+.tb-family-hint{font-size:11px;line-height:1.4;color:#65736b;padding:1px 2px}
+.tb-family-empty{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:100px;border-radius:14px;background:rgba(255,255,255,.75);color:#4d685a;font-size:27px}
+.tb-family-empty b{font-size:12px;font-weight:700}
+.tb-familycard .tb-cta{margin-top:auto}
+@media(max-width:760px){
+ .tb-family-people{font-size:20px;min-height:38px;padding:6px 8px}
+ .tb-family-people small{font-size:9px}
+ .tb-family-tax,.tb-family-side,.tb-family-allowance{padding:8px}
+ .tb-family-tax b{font-size:24px}
+}
