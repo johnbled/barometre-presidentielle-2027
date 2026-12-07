@@ -42,6 +42,7 @@
     if(!data||!Array.isArray(data.items))throw Error("Format invalide");
     state.data=data;
     const r=ref();if(r)attach(r);
+    renderFeatured();
     if(typeof renderCandidates==="function")renderCandidates();
     if(typeof renderPollChart==="function")renderPollChart();
     if(typeof renderDashboard==="function")renderDashboard();
@@ -79,6 +80,24 @@
   if(!date)return "Date non précisée";
   const d=new Date(date+"T12:00:00Z");
   return d.toLocaleDateString("fr-FR",{weekday:"long",day:"numeric",month:"long",year:"numeric",timeZone:"Europe/Paris"});
+ }
+
+ // Mise en avant compacte sur l'accueil : toujours le premier article du fil trié par date.
+ function renderFeatured(){
+  const host=document.getElementById("homeFeaturedNews");if(!host)return;
+  const latest=items()[0];
+  if(!latest){host.innerHTML="";return}
+  const cats=categories();
+  const media=latest.image_url
+   ? '<img src="'+escape(latest.image_url)+'" alt="'+escape(latest.image_alt||"")+'" loading="eager" decoding="async" onerror="this.remove()">'
+   : '<span class="home-featured-fallback" aria-hidden="true">CIVIK · 2027</span>';
+  const credit=latest.image_credit?'<small class="home-featured-credit">'+escape(latest.image_credit)+'</small>':"";
+  host.innerHTML='<article class="home-featured">'+
+   '<a class="home-featured-media" href="'+escape(latest.url||"#")+'" target="_blank" rel="noopener" aria-label="Ouvrir l’article : '+escape(latest.title||"Actualité")+'">'+media+'<span class="home-featured-label">À LA UNE</span>'+credit+'</a>'+
+   '<div class="home-featured-copy"><div class="home-featured-meta"><span>'+(cats[latest.category]?escape(cats[latest.category]):"Actualité")+'</span><time datetime="'+escape(latest.date||"")+'">'+escape(formatDay(latest.date))+'</time></div>'+
+   '<h2><a id="homeFeaturedTitle" href="'+escape(latest.url||"#")+'" target="_blank" rel="noopener">'+escape(latest.title||"Actualité")+'</a></h2>'+
+   '<p>'+escape(latest.summary||"Les dernières informations de la campagne présidentielle.")+'</p>'+
+   '<div class="home-featured-footer"><span>'+escape(latest.source_title||"Source")+'</span><a href="'+escape(latest.url||"#")+'" target="_blank" rel="noopener">Lire l’article <span aria-hidden="true">↗</span></a></div></div></article>';
  }
 
  function personChips(n){
@@ -214,6 +233,6 @@
   });
  }
 
- window.NewsFeed={load,render,renderPreview,attach,openTopic,items};
+ window.NewsFeed={load,render,renderPreview,renderFeatured,attach,openTopic,items};
  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",()=>{bind();load()});else{bind();load()}
 })();
