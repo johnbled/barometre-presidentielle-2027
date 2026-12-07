@@ -397,7 +397,20 @@
   });
 
   /* ---------- Démarrage ---------- */
+  function ensurePresentationShortcut() {
+    if (document.getElementById("companionPresentationShortcut")) return;
+    const button = document.createElement("button");
+    button.id = "companionPresentationShortcut";
+    button.type = "button";
+    button.className = "cp-presentation-shortcut";
+    button.dataset.cpAction = "onboarding";
+    button.innerHTML = '<span aria-hidden="true">💡</span><span>Revoir la présentation</span>';
+    button.setAttribute("aria-label", "Revoir la présentation de CIVIK");
+    document.body.appendChild(button);
+  }
+
   function start() {
+    ensurePresentationShortcut();
     if (typeof renderDashboard === "function") {
       const base = renderDashboard;
       window.renderDashboard = function () { const r = base.apply(this, arguments); try { renderToday(); } catch (err) { console.error(err); } return r; };
