@@ -1,10 +1,10 @@
 {
-  "id": "./barometre_preferences_presidentielle_2027_v2_2.html",
+  "id": "./barometre_preferences_presidentielle_2027_v2_2.html?v=35",
   "name": "CIVIK · Ton compagnon citoyen",
   "short_name": "CIVIK",
   "description": "CIVIK, ton compagnon citoyen pour la présidentielle 2027 : comprendre les enjeux, comparer les positions sourcées et te forger ton opinion.",
   "lang": "fr-FR",
-  "start_url": "./barometre_preferences_presidentielle_2027_v2_2.html",
+  "start_url": "./barometre_preferences_presidentielle_2027_v2_2.html?v=35",
   "scope": "./",
   "display": "standalone",
   "display_override": [
@@ -53,12 +53,12 @@
     {
       "name": "Questionnaire",
       "short_name": "Questionnaire",
-      "url": "./barometre_preferences_presidentielle_2027_v2_2.html#quiz"
+      "url": "./barometre_preferences_presidentielle_2027_v2_2.html?v=35#quiz"
     },
     {
       "name": "Candidats et actualité",
       "short_name": "Candidats",
-      "url": "./barometre_preferences_presidentielle_2027_v2_2.html#candidates"
+      "url": "./barometre_preferences_presidentielle_2027_v2_2.html?v=35#candidates"
     }
   ]
 }

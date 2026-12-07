@@ -70,7 +70,7 @@
  .tb-step .tb-title{font-size:17px}
  /* Vue d'ensemble : seul le tableau de bord reste, chaque carte ouvre son détail */
  #home.tb-on>*:not(#tableauBord):not(.tb-shown){display:none!important}
- #home.tb-on.tb-detail #tableauBord .tb-head,#home.tb-on.tb-detail #tableauBord .tb-grid,#home.tb-on.tb-detail #tableauBord .tb-privacy{display:none}
+ #home.tb-on.tb-detail #tableauBord .tb-head,#home.tb-on.tb-detail #tableauBord .tb-grid,#home.tb-on.tb-detail #tableauBord .tb-privacy,#home.tb-on.tb-detail #tableauBord .tb-activity{display:none}
  #home.tb-on.tb-detail #tableauBord{padding:8px 10px;background:#fff}
  #home.tb-on.tb-detail .tb-back-bar{display:flex;align-items:center;gap:10px}
  .tb-back{border:0;background:#edf5e6;color:#17352b;font-weight:800;border-radius:999px;padding:10px 14px;min-height:44px;cursor:pointer}
@@ -86,3 +86,44 @@
 @media(max-width:760px){
  body[data-tab=home] main>.toolbar,body[data-tab=home] #installPanel{display:none!important}
 }
+
+
+/* Journal d’activité personnel — activation volontaire et stockage local uniquement */
+.tb-activity{margin-top:14px;padding:17px 18px;border:1px solid #e1e9dd;border-radius:18px;background:linear-gradient(145deg,#fbfdf8,#fff);min-width:0}
+.tb-activity-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:12px}
+.tb-activity-head h3{margin:3px 0 4px;color:#18372e;font-size:19px;letter-spacing:-.03em}
+.tb-activity-head p{margin:0;color:#6b7b70;font-size:12px;line-height:1.45}
+.tb-activity-status{flex:none;padding:6px 9px;border-radius:999px;background:#eef1ed;color:#6c786e;font-size:10px;font-weight:800}
+.tb-activity-status.is-on{background:#e8f4df;color:#345a36}
+.tb-activity-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px;list-style:none;padding:0;margin:6px 0 12px}
+.tb-activity-list li{display:flex;align-items:flex-start;gap:9px;padding:9px 0;border-bottom:1px solid #edf1e9;min-width:0}
+.tb-activity-dot{flex:none;width:8px;height:8px;margin-top:5px;border-radius:50%;background:#83a76e;box-shadow:0 0 0 4px #83a76e1c}
+.tb-activity-copy{display:flex;flex-direction:column;gap:3px;min-width:0}
+.tb-activity-copy b{font-size:11px;line-height:1.35;color:#344d3a;font-weight:750}
+.tb-activity-copy small{color:#879187;font-size:10px;font-variant-numeric:tabular-nums}
+.tb-activity-empty{margin:9px 0 12px;padding:13px;border-radius:12px;background:#f4f7f0;color:#6c7b6e;font-size:12px;line-height:1.5}
+.tb-activity-more{margin:2px 0 8px}
+.tb-activity-more summary{display:inline-flex;align-items:center;min-height:40px;padding:7px 11px;border-radius:999px;background:#f1f5ed;color:#476247;font-size:11px;font-weight:800;cursor:pointer}
+.tb-activity-more .tb-activity-list{margin-top:5px}
+.tb-activity-enable{display:inline-flex;align-items:center;gap:12px;min-height:44px;padding:10px 15px;border:0;border-radius:999px;background:#c8f169;color:#17372c;font-size:12px;font-weight:850;cursor:pointer}
+.tb-activity-enable span{font-size:17px}
+.tb-activity-actions{display:flex;flex-wrap:wrap;gap:8px;margin:9px 0 5px}
+.tb-activity-link{min-height:40px;padding:8px 12px;border:1px solid #dfe8da;border-radius:999px;background:#fff;color:#36563e;font-size:11px;font-weight:800;cursor:pointer}
+.tb-activity-link.is-muted{color:#7d6a64}
+.tb-activity-link:disabled{opacity:.42;cursor:not-allowed}
+.tb-activity-privacy{display:flex;align-items:flex-start;gap:7px;margin:12px 0 0;padding-top:10px;border-top:1px solid #edf1e9;color:#7a877b;font-size:10px;line-height:1.5}
+.tb-activity-privacy span{flex:none}
+.tb-activity button:focus-visible{outline:3px solid #57946b;outline-offset:3px}
+@media(max-width:760px){
+ .tb-activity{padding:14px;margin-top:10px}
+ .tb-activity-head{gap:8px}
+ .tb-activity-head h3{font-size:17px}
+ .tb-activity-status{font-size:9px;padding:6px 7px}
+ .tb-activity-list{grid-template-columns:1fr}
+ .tb-activity-list li{padding:8px 0}
+ .tb-activity-actions{display:grid;grid-template-columns:1fr 1fr}
+ .tb-activity-link{min-height:44px}
+ .tb-activity-link.is-muted{grid-column:1/-1}
+ .tb-activity-enable{width:100%;justify-content:center}
+}
+@media(prefers-reduced-motion:reduce){.tb-activity *{scroll-behavior:auto!important;transition:none!important}}

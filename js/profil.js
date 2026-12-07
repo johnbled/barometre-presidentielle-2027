@@ -232,7 +232,7 @@
   }
   function foyersDeComparaison(P, p) {
     const D = P.niveaux_de_vie.deciles;
-    return [["modeste", "10 % les plus modestes", "à leur seuil", D[0]], ["moitie", "50 % les moins aisés", "foyer typique, au quart de la distribution", (D[1] + D[2]) / 2], ["median", "Classes moyennes", "au niveau de vie médian", D[4]], ["aise", "10 % les plus aisés", "à leur seuil", D[8]]]
+    return [["modeste", "Foyer repère des 10 % les plus modestes", "au seuil d’entrée du 1er décile", D[0]], ["moitie", "Foyer repère parmi les 50 % les moins aisés", "autour du 25e percentile ; ce n’est pas la moyenne de tout le groupe", (D[1] + D[2]) / 2], ["median", "Foyer repère au niveau médian", "au 5e décile", D[4]], ["aise", "Foyer repère des 10 % les plus aisés", "au seuil d’entrée du dernier décile", D[8]]]
       .map(([id, label, def, nv]) => { const fp = foyerType(P, p, nv); return { id, label, def, profil: fp, ...contexte(P, fp) }; });
   }
   /* Lecture neutre : à qui la mesure profite-t-elle le plus, en part du revenu disponible ? */
@@ -368,7 +368,7 @@
       <p>Niveau de vie estimé de ton foyer : <b>${eur(me.nv / 12)} par mois</b> et par unité de consommation. Tu te situes ${where} : environ <b>${pos.pct} %</b> des personnes vivent avec moins.</p>
       <div class="pf-scale" role="img" aria-label="Échelle des niveaux de vie en dix tranches, ton foyer est à environ ${pos.pct} %">${D.concat([null]).map((_, i) => `<i class="${i + 1 === pos.dixieme ? "is-me" : ""}"></i>`).join("")}<b style="left:${Math.min(98, Math.max(2, pos.pct))}%">Toi</b></div>
       <div class="pf-scale-legend"><span>10 % les plus modestes<br>&lt; ${eur(D[0] / 12)}/mois</span><span>Médiane<br>${eur(D[4] / 12)}/mois</span><span>10 % les plus aisés<br>&gt; ${eur(D[8] / 12)}/mois</span></div>
-      <p class="pf-question">🤔 <b>Voter seulement pour soi ?</b> Chaque carte montre l'effet des mêmes mesures sur ton foyer et sur des foyers comme le tien dans les autres tranches : les 10 % les plus modestes, les 50 % les moins aisés, les classes moyennes et les 10 % les plus aisés, en euros et en part du revenu. À toi de peser ce qui compte.</p>
+      <p class="pf-question">🤔 <b>Un programme ne touche pas tous les foyers de la même façon.</b> Pour chaque mesure chiffrable, compare l’effet estimé sur ton foyer avec celui de foyers de même composition situés à différents niveaux de vie. Tu peux ainsi regarder à la fois ton intérêt direct et la répartition des gains ou des coûts dans la société.</p>
       <p class="small">${h(P.niveaux_de_vie.note)} ${src(P.niveaux_de_vie.source, "Insee, déciles " + P.niveaux_de_vie.annee)}</p></div>`;
   }
   function compareHtml(me, rows) {
@@ -381,10 +381,10 @@
     const others = rows.map(r => r.t.mid);
     const u = me.t.mid;
     const verdict = !filled() ? "" : u > Math.max(...others) + 50 ? "Ton foyer fait partie de ceux qui y gagnent le plus." : u < Math.min(...others) - 50 ? "Ton foyer y gagne moins que les autres tranches comparées." : "";
-    return `<div class="pf-compare"><h4>Pour toi et pour les autres</h4>
+    return `<div class="pf-compare"><h4>Effet cumulé des mesures chiffrées : pour toi et pour les autres</h4>
       <ul>${all.map(x => `<li class="${x.id === "toi" ? "is-me" : ""}"><span class="pf-cmp-label"><b>${h(x.label)}</b><small>${h(x.def)}</small></span><span class="pf-cmp-bar"><i class="${x.t.mid < 0 ? "is-neg" : ""}" style="width:${(Math.abs(x.t.mid) / max * 100).toFixed(1)}%"></i></span><span class="pf-cmp-val">${fmt(x.t)}<small>${x.dispo > 0 ? (x.t.mid / x.dispo * 100).toFixed(1).replace(".", ",") + " % du revenu" : ""}</small></span></li>`).join("")}</ul>
       ${verdict ? `<p class="pf-detail">${verdict}</p>` : ""}
-      <p class="pf-hint">Gain par an et en part du revenu disponible, d'après les seules mesures chiffrées, pour des foyers de même composition que le tien. Les hausses d'impôts sont comptées quand elles sont chiffrables (barème de l'impôt sur le revenu) ; les autres, et les économies, sont listées juste en dessous, sans montant.</p></div>`;
+      <p class="pf-hint">Solde annuel estimé des seules mesures chiffrables, pour des foyers de même composition. Ce total ne représente pas l'ensemble du programme : son financement, les effets indirects sur les prix et l'emploi, les services publics et les mesures non chiffrées ne sont pas inclus.</p></div>`;
   }
   const SENS = { hausse: ["is-up", "Hausse d'impôt"], baisse: ["is-down", "Baisse d'impôt"], stable: ["is-flat", "Pas de hausse"] };
   function quiPaieHtml(autres, eco) {
@@ -395,6 +395,41 @@
       ${eco.length ? `<ul>${eco.map(x => `<li><span class="pf-sens is-eco">Finances publiques</span><span><b>${h(x.stance)}</b><small>Effet par tranche non détaillé · <a href="${h(safeUrl(x.source_url))}" target="_blank" rel="noopener">${h(x.source_title || "Source")} ↗</a></small></span></li>`).join("")}</ul>` : ""}
     </div>`;
   }
+  /* Effet direct d’une mesure pour le foyer de la personne et quatre foyers repères de même composition. */
+  function distributionMeasureHtml(m, own, refs, P, me) {
+    const rows = [
+      { id: "toi", label: "Ton foyer", def: "selon les informations que tu as renseignées", result: own, dispo: me.dispo },
+      ...refs.map(f => ({ id: f.id, label: f.label, def: f.def, result: mesure(P, m, f.profil, f.ctx), dispo: f.dispo }))
+    ];
+    const shown = rows.map(x => {
+      let value = "";
+      let share = "";
+      let isNA = false;
+      if (x.id === "toi" && !filled()) {
+        value = "Renseigne ton foyer pour voir ton effet";
+        isNA = true;
+      } else if (!x.result) {
+        value = "Non concerné selon les critères modélisés";
+        isNA = true;
+      } else if (x.result.chiffre === false) {
+        value = "Non chiffrable avec les informations publiées";
+        isNA = true;
+      } else {
+        value = rangeHtml(x.result);
+        if (x.dispo > 0) {
+          const formatPct = n => (n > 0 ? "+" : n < 0 ? "−" : "") + Math.abs(n).toFixed(1).replace(".", ",") + " %";
+          const low = Number(x.result.min || 0) / x.dispo * 100;
+          const high = Number(x.result.max || 0) / x.dispo * 100;
+          if (x.result.upTo) share = "Jusqu’à " + formatPct(high) + " du revenu disponible";
+          else if (Number(x.result.min) !== Number(x.result.max)) share = "De " + formatPct(low) + " à " + formatPct(high) + " du revenu disponible";
+          else share = formatPct(high) + " du revenu disponible";
+        }
+      }
+      return '<li class="' + (x.id === "toi" ? "is-me" : "") + '"><span class="pf-dist-label"><b>' + h(x.label) + '</b><small>' + h(x.def) + '</small></span><span class="pf-dist-value' + (isNA ? " is-na" : "") + '">' + value + (share ? '<small>' + h(share) + '</small>' : "") + '</span></li>';
+    }).join("");
+    return '<details class="pf-distribution"><summary>Voir l’effet de cette mesure selon le niveau de vie</summary><p class="pf-dist-intro">Même mesure, même composition de foyer, revenus différents. Le montant indique une variation annuelle estimée en euros ; le pourcentage la rapporte au revenu disponible actuel du foyer repère.</p><ul>' + shown + '</ul><p class="pf-dist-note">Le foyer repère parmi les 50 % les moins aisés est situé autour du 25e percentile : il ne représente pas chaque foyer de cette moitié de la population. Ces simulations portent sur l’effet direct chiffrable de cette mesure, pas sur le bien-être, la qualité de vie ni l’ensemble des effets économiques du programme. ' + src(P.niveaux_de_vie.source, "Seuils de niveau de vie Insee") + '.</p></details>';
+  }
+
   function programmesHtml() {
     const R = ref();
     if (!R || !R.candidates) return '<p class="small">Chargement des positions des candidats…</p>';
@@ -426,12 +461,12 @@
         <div class="pf-cand-body">
           ${any ? compareHtml({ t, dispo: me.dispo, nv: me.nv, pos: filled() ? positionDecile(P, me.nv) : null }, rows) : ""}
           ${quiPaieHtml(autres, eco)}
-          ${ms.length ? `<h4>Pour ton foyer</h4><ul class="pf-measures">${ms.map(({ m, r }) => `<li><div><span class="pf-tag">${h(m.theme)}</span><b>${h(m.titre)}</b><p>${h(m.texte)}</p>${r.detail ? `<p class="pf-detail">${h(r.detail)}</p>` : ""}<span class="pf-src">${src(m.source)}${m.source2 ? " · " + src(m.source2, "Autre source") : ""}${m.verification ? ` <small class="pf-detail">⚠️ ${h(m.verification)}</small>` : ""}</span></div>${rangeHtml(r)}</li>`).join("")}</ul>` : ""}
+          ${ms.length ? `<h4>Pour ton foyer</h4><ul class="pf-measures">${ms.map(({ m, r }) => `<li><div><span class="pf-tag">${h(m.theme)}</span><b>${h(m.titre)}</b><p>${h(m.texte)}</p>${r.detail ? `<p class="pf-detail">${h(r.detail)}</p>` : ""}<span class="pf-src">${src(m.source)}${m.source2 ? " · " + src(m.source2, "Autre source") : ""}${m.verification ? ` <small class="pf-detail">⚠️ ${h(m.verification)}</small>` : ""}</span>${distributionMeasureHtml(m, r, refs, P, me)}</div>${rangeHtml(r)}</li>`).join("")}</ul>` : ""}
           ${shownPos.length ? `<h4>Ses engagements sur ce qui te concerne</h4><ul class="pf-stances">${shownPos.map(x => `<li><span class="pf-tag">${h(RELEVANT[x.topic_id])}</span><span>${h(x.stance)} <a href="${h(safeUrl(x.source_url))}" target="_blank" rel="noopener">${h(x.source_title || "Source")}${x.source_date ? ` · ${h(srcDate(x.source_date))}` : ""} ↗</a></span></li>`).join("")}</ul>` : ""}
         </div></details>`;
     }).join("");
-    return `<div class="pf-prog-intro"><p><b>Ce que chaque programme changerait directement pour ton foyer, et pour les autres</b>, quand une mesure est assez précise pour être chiffrée, puis ses engagements sur les sujets qui te concernent. Ordre alphabétique, sans classement.</p>
-        <p class="pf-warn">⚖️ <b>Simulations indicatives</b>, calculées d'après les annonces des candidats : un ordre de grandeur pour se repérer, pas une promesse. Le financement des mesures (économies, autres impôts), les effets sur les prix et l'emploi, et les mesures encore floues ne sont pas comptés. Un candidat qui chiffre peu n'en propose pas moins.</p></div>
+    return `<div class="pf-prog-intro"><p><b>Deux lectures complémentaires :</b> ce que les mesures changeraient pour ton foyer, puis comment la même mesure pourrait affecter des foyers comparables à différents niveaux de revenus. Chaque comparaison est disponible dans la fiche de la mesure. Ordre alphabétique, sans classement.</p>
+        <p class="pf-warn">⚖️ <b>Simulations indicatives</b>, fondées sur les mesures assez précises pour être chiffrées : un ordre de grandeur pour se repérer, pas une promesse. Les mesures peuvent interagir ; leur financement, les effets sur les prix et l'emploi, les services publics et les mesures encore floues ne sont pas chiffrés ici. Un candidat qui chiffre peu n'en propose pas moins.</p></div>
       ${filled() ? "" : '<p class="pf-empty">Renseigne au moins ton salaire ou tes enfants dans « Mon foyer » pour voir des montants.</p>'}
       ${placeHtml(me)}
       <div class="pf-cands">${cards || '<p class="small">Aucune position documentée pour l\'instant.</p>'}</div>
@@ -517,7 +552,7 @@
     if (!rootEl) return;
     if (!data) { rootEl.innerHTML = '<div class="panel"><p class="small">Chargement…</p></div>'; return; }
     rootEl.innerHTML = `<div class="panel pf-hero"><div><span class="eyebrow">MON PROFIL · SIMULATIONS INDICATIVES</span><h2>Et pour mon foyer, ça change quoi ?</h2>
-        <p>Décris ta situation en quelques cases, facultatives. On estime ton impôt et tes aides avec les barèmes officiels, puis ce que chaque programme changerait pour toi.</p></div>
+        <p>Renseigne quelques éléments facultatifs sur ton foyer. Tu peux estimer tes impôts et tes aides, puis comparer l’effet des mesures sur ta situation avec celui de foyers de même composition à différents niveaux de revenus. Pour voir qui gagne, qui perd et dans quelle proportion.</p></div>
         <div class="pf-lock" aria-hidden="true">🔒<small>Rien n'est envoyé</small></div></div>
       <div class="pf-tabs" role="tablist" aria-label="Rubriques de Mon profil">${VIEWS.map(([k, ic, lb]) => `<button type="button" role="tab" id="pfTab-${k}" aria-controls="pfView" aria-selected="${view === k}" class="${view === k ? "is-on" : ""}" data-pf-view="${k}"><span aria-hidden="true">${ic}</span>${lb}</button>`).join("")}</div>
       <div id="pfSummary"></div>

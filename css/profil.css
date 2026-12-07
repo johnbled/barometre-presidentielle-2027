@@ -104,6 +104,36 @@
 .pf-measures b{display:block;color:#1f2740;margin:4px 0 2px}
 .pf-measures p{margin:0;font-size:13px;color:#4a5570;line-height:1.45}
 .pf-measures .pf-detail{margin-top:4px;color:#2a2357;font-weight:700}
+
+/* Comparaison de l'effet direct d'une mesure entre foyers de niveaux de vie différents */
+.pf-distribution{width:100%;margin-top:10px;padding:10px 11px;border:1px solid #e4e9e2;border-radius:12px;background:#fff}
+.pf-distribution summary{display:flex;align-items:center;gap:8px;min-height:40px;color:#315b43;font-size:12px;font-weight:850;cursor:pointer;list-style:none}
+.pf-distribution summary::-webkit-details-marker{display:none}
+.pf-distribution summary::after{content:"＋";margin-left:auto;font-size:16px;color:#6b8b68}
+.pf-distribution[open] summary::after{content:"−"}
+.pf-dist-intro{margin:4px 0 8px!important;color:#6b7780!important;font-size:11.5px!important;line-height:1.45!important}
+.pf-distribution ul{display:flex;flex-direction:column;gap:4px;list-style:none;margin:0;padding:0}
+.pf-distribution li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:7px 8px;border-radius:9px;background:#f7f9f5}
+.pf-distribution li.is-me{background:#edf4e8;border:1px solid #d6e5ca}
+.pf-dist-label{display:flex;flex-direction:column;gap:2px;min-width:0}
+.pf-dist-label b{margin:0!important;color:#344a39!important;font-size:11.5px!important}
+.pf-dist-label small{color:#7b877c;font-size:10px;line-height:1.3}
+.pf-dist-value{display:flex;flex-direction:column;align-items:flex-end;flex:none;color:#236447;font-weight:850;font-size:12px;text-align:right}
+.pf-dist-value .pf-val{font-size:12px}
+.pf-dist-value .pf-val small{display:inline;margin-left:3px;font-size:10px}
+.pf-dist-value>small{margin-top:2px;color:#718174;font-size:10px;font-weight:650;white-space:nowrap}
+.pf-dist-value.is-na{max-width:48%;color:#7c8790;font-size:10.5px;font-weight:700;line-height:1.3}
+.pf-dist-note{margin:9px 0 0!important;padding-top:8px;border-top:1px solid #edf0ea;color:#7a847b!important;font-size:10.5px!important;line-height:1.45!important}
+.pf-dist-note a{font-weight:750}
+@media(max-width:620px){
+ .pf-distribution{padding:9px}
+ .pf-distribution li{gap:7px;padding:7px 6px}
+ .pf-dist-label b{font-size:10.5px!important}
+ .pf-dist-label small{font-size:9.5px}
+ .pf-dist-value{font-size:11px}
+ .pf-dist-value>small{font-size:9px;white-space:normal}
+ .pf-dist-value.is-na{max-width:46%}
+}
 .pf-src{display:block;margin-top:4px;font-size:12px}
 .pf-tag{display:inline-block;font-size:10.5px;font-weight:900;text-transform:uppercase;letter-spacing:.06em;background:#efeaff;color:#5b4fa8;border-radius:999px;padding:2px 8px;margin-right:6px;white-space:nowrap}
 .pf-stances li{display:flex;gap:4px;align-items:baseline;font-size:13.5px;line-height:1.45;color:#33405a;flex-wrap:wrap}

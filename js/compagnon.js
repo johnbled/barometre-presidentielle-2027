@@ -13,8 +13,10 @@
     checklist: "barometre-presidentielle-2027.compagnon.pret-a-voter.v1"
   };
   const GOALS = {
-    comprendre: { icon: "💡", label: "Comprendre les enjeux", text: "Des explications simples, sujet par sujet." },
-    situer: { icon: "📍", label: "Savoir où je me situe", text: "Mes idées face aux positions publiques." },
+    comprendre: { icon: "💡", label: "Comprendre un sujet", text: "Une question, des explications claires et des sources." },
+    situer: { icon: "📍", label: "Construire mes repères", text: "Exprimer mes idées et découvrir mes proximités." },
+    profil: { icon: "👤", label: "Voir ce qui me concerne", text: "Explorer les effets possibles des mesures sur mon foyer." },
+    decouvrir: { icon: "◉", label: "Découvrir les personnalités", text: "Parcourir les profils, les idées et les programmes." },
     suivre: { icon: "📰", label: "Suivre la campagne", text: "Ce qui bouge, chaque jour, avec les sources." },
     voter: { icon: "🗳️", label: "Préparer mon vote", text: "Dates clés, inscription, procuration." }
   };
@@ -84,8 +86,10 @@
     if (done === 0) {
       if (goal === "suivre") return { icon: "📰", title: "Découvre ce qui a bougé dans la campagne", text: "Les dernières annonces, résumées et sourcées. Tu pourras ensuite filtrer sur tes sujets.", cta: "Ouvrir le fil", action: "tab:news" };
       if (goal === "voter") return { icon: "🗳️", title: "Prépare ton vote en 6 étapes", text: "Inscription, procuration, dates clés : coche ce qui est fait, on garde la liste sur ton appareil.", cta: "Je suis prêt·e ?", action: "tab:civic" };
+      if (goal === "profil") return { icon: "👤", title: "Découvre ce que les mesures changeraient pour ton foyer", text: "Renseigne quelques informations facultatives pour explorer des simulations indicatives et leur répartition selon les niveaux de revenus.", cta: "Voir Mon profil", action: "tab:profil" };
+      if (goal === "decouvrir") return { icon: "◉", title: "Fais connaissance avec les personnalités", text: "Parcours leurs profils, leurs positions documentées et les programmes disponibles.", cta: "Voir les personnalités", action: "tab:candidates" };
       if (goal === "comprendre") return { icon: "💡", title: "Commence par la question du jour", text: "Un sujet, 30 secondes, puis une fiche claire sur ce que chaque choix implique.", cta: "Voir la question", action: "daily" };
-      return { icon: "📍", title: "Construis tes repères en 3 minutes", text: "Commence par un thème de 5 questions. Pas de bonne ou de mauvaise réponse : seulement ton avis.", cta: "Commencer", action: "quiz:0" };
+      return { icon: "📍", title: "Construis tes repères à ton rythme", text: "Commence par un thème de 5 questions. Pas de bonne ou de mauvaise réponse : seulement ton avis.", cta: "Commencer", action: "quiz:0" };
     }
     const doms = typeof domains !== "undefined" ? domains : [];
     const open = doms.map((d, i) => ({ d, i, left: qs().filter(q => q.domain_id === d.id && !a[q.id]?.stance).length, started: qs().some(q => q.domain_id === d.id && a[q.id]?.stance) }));
@@ -254,34 +258,37 @@
   let lastFocus = null;
   let obIndex = 0;
   const OB_COUNT = 4;
+  const OB_VERSION = 2;
   const obPlace = (icon, name, text, tab) => `<li><button type="button" class="ob-place" data-ob-tab="${tab}"><span class="ob-ico" aria-hidden="true">${icon}</span><span><b>${name}</b><small>${text}</small></span></button></li>`;
   function onboardingSlides(goal) {
     return [
       `<div class="ob-art" aria-hidden="true"><img src="./assets/marque/prisme-192.png" alt="" width="96" height="91"></div>
         <span class="ob-kicker">1 · Bienvenue</span>
-        <h2 id="obTitle0">Salut ! Je suis Civik, ton compagnon pour la présidentielle 2027.</h2>
-        <p>Ici, tu compares <b>tes idées</b> aux positions publiques des personnalités, sujet par sujet, à ton rythme. Pas de bonne ou de mauvaise réponse.</p>
+        <h2 id="obTitle0">La présidentielle 2027, en clair et à ton rythme.</h2>
+        <p>CIVIK t’aide à découvrir les personnalités, comprendre les programmes et comparer les positions publiques. Tu n’as rien à remplir pour commencer : explore librement et construis tes propres repères.</p>
         <ul class="ob-chips"><li><span aria-hidden="true">⚖️</span><b>Neutre</b><small>aucune consigne de vote</small></li><li><span aria-hidden="true">🔒</span><b>Privé</b><small>pas de compte, rien n'est envoyé</small></li><li><span aria-hidden="true">📚</span><b>Sourcé</b><small>chaque info a sa source</small></li></ul>`,
       `<span class="ob-kicker">2 · Toi d'abord</span>
-        <h2 id="obTitle1">Deux choses à remplir, quand tu veux</h2>
+        <h2 id="obTitle1">Deux espaces pour mieux comprendre ton point de vue et ta situation</h2>
         <ol class="ob-fill">
-          <li><span class="ob-ico" aria-hidden="true">☷</span><div><b>Le questionnaire</b><small>Ton avis sur 40 sujets concrets, en 8 thèmes. Tu peux t'arrêter à tout moment.</small><em>→ Tes proximités et ta place sur la carte.</em></div></li>
-          <li><span class="ob-ico" aria-hidden="true">€</span><div><b>Mon profil</b><small>Ton foyer en 2 minutes : situation, enfants, revenus.</small><em>→ Ce que chaque programme changerait pour toi.</em></div></li>
+          <li><span class="ob-ico" aria-hidden="true">☷</span><div><b>Le questionnaire</b><small>Exprime ton avis sur 40 sujets répartis en 8 thèmes. Tu peux répondre à ton rythme, préciser tes priorités et ajouter des nuances.</small><em>→ Tes repères, tes proximités et les comparaisons avec les positions publiques sourcées.</em></div></li>
+          <li><span class="ob-ico" aria-hidden="true">€</span><div><b>Mon profil</b><small>Renseigne, si tu le souhaites, quelques éléments sur ton foyer, le logement et les revenus.</small><em>→ Les effets possibles des mesures pour ton foyer, mais aussi leur répartition entre foyers modestes, médians et aisés.</em></div></li>
         </ol>
-        <p class="ob-note">🔒 Tout reste sur ton appareil. Tu retrouves l'ensemble dans <b>Mon espace</b>, ton tableau de bord.</p>`,
+        <p class="ob-note">🔒 Ces deux démarches sont facultatives. Les calculs se font dans ton navigateur ; certaines informations ne sont conservées sur cet appareil que si tu le demandes. <b>Mon espace</b> rassemble ta progression et tes sélections.</p>`,
       `<span class="ob-kicker">3 · Où trouver quoi</span>
         <h2 id="obTitle2">Ce que tu trouveras, et où</h2>
         <ul class="ob-places">
           ${obPlace("⌂", "Mon espace", "Ton tableau de bord : tout ce que tu as rempli.", "home")}
           ${obPlace("◉", "Personnalités", "Les fiches et positions sourcées de chacun.", "candidates")}
-          ${obPlace("⇄", "Comparer et Cartes", "Qui est proche de tes réponses, et où tu te situes.", "compare")}
+          ${obPlace("👤", "Mon profil", "Les effets possibles des mesures sur ton foyer et selon le niveau de revenus.", "profil")}
+          ${obPlace("⇄", "Comparer", "Tes réponses face aux positions publiques documentées.", "compare")}
+          ${obPlace("⌖", "Cartes", "Lire les positions sur plusieurs grands thèmes.", "maps")}
           ${obPlace("✦", "Actualité", "Ce qui bouge dans la campagne, résumé et sourcé.", "news")}
-          ${obPlace("🗳️", "Voter", "Dates clés, inscription, procuration.", "civic")}
+          ${obPlace("🗳️", "Préparer à voter", "Dates clés, inscription, procuration.", "civic")}
         </ul>
-        <p class="ob-note ob-mobile-only">📱 Sur téléphone : la barre en bas, et <b>☰ Plus</b> pour Actualité, Voter et Cartes.</p>`,
+        <p class="ob-note ob-mobile-only">📱 Sur téléphone : la barre du bas donne accès aux rubriques principales. <b>Plus</b> regroupe Mon profil, Actualité, Voter, Cartes et les sources.</p>`,
       `<span class="ob-kicker">4 · C'est parti</span>
-        <h2 id="obTitle3">Par où veux-tu commencer ?</h2>
-        <p>Choisis une porte d'entrée. Tu pourras tout explorer ensuite.</p>
+        <h2 id="obTitle3">Qu’aimerais-tu faire en premier ?</h2>
+        <p>Il n’y a pas de parcours obligatoire. Choisis une porte d’entrée ; tu pourras explorer le reste ensuite.</p>
         <div class="ob-goals">${Object.entries(GOALS).map(([k, g]) => `<button type="button" class="ob-goal${goal === k ? " is-on" : ""}" data-ob-goal="${k}"><span aria-hidden="true">${g.icon}</span><b>${h(g.label)}</b><small>${h(g.text)}</small></button>`).join("")}</div>
         <p class="ob-note">Tu pourras revoir cette présentation depuis <b>Mon espace</b>.</p>`
     ];
@@ -355,6 +362,7 @@
   function closeOnboarding(action) {
     const s = read(K.onboarding, {});
     s.done = true;
+    s.version = OB_VERSION;
     write(K.onboarding, s);
     const dlg = document.getElementById("companionOnboarding");
     if (dlg) dlg.classList.remove("is-open");
@@ -433,7 +441,7 @@
       .catch(() => { const root = document.getElementById("civicContent"); if (root) root.innerHTML = '<p class="small">Calendrier indisponible pour le moment.</p>'; });
     const ob = read(K.onboarding, {});
     const params = new URLSearchParams(location.search);
-    if (!ob.done && !params.has("sans-accueil") && (typeof answeredCount !== "function" || answeredCount() === 0)) setTimeout(openOnboarding, 400);
+    if (ob.version !== OB_VERSION && !params.has("sans-accueil")) setTimeout(openOnboarding, 400);
   }
   /* Synthèse pour le tableau de bord de « Mon espace ». */
   function status() {

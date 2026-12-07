@@ -15,6 +15,188 @@
     trCard: "Mes données"
   };
 
+  /* ---------- Journal personnel, facultatif et local ---------- */
+  const ACTIVITY_KEY = "barometre-presidentielle-2027.activity.v1";
+  const ACTIVITY_CONSENT_KEY = "barometre-presidentielle-2027.activity-enabled.v1";
+  const ACTIVITY_LIMIT = 100;
+  const ACTIVITY_TITLES = {
+    enabled: "Journal personnel activé",
+    home: "Espace personnel consulté",
+    candidates: "Répertoire des personnalités consulté",
+    news: "Actualité consultée",
+    profil: "Simulation personnelle consultée",
+    civic: "Préparation du vote consultée",
+    quiz: "Questionnaire consulté",
+    compare: "Comparateur consulté",
+    maps: "Cartes interactives consultées",
+    update: "Données et sources consultées",
+    answer: "Réponse au questionnaire mise à jour",
+    priority: "Importance d’un sujet ajustée",
+    redline: "Ligne rouge mise à jour",
+    favorite: "Favoris modifiés",
+    comparison: "Sélection de comparaison modifiée",
+    biography: "Fiche de personnalité consultée",
+    source: "Source consultée",
+    checklist: "Check-list de préparation mise à jour",
+    household: "Simulation personnelle modifiée",
+    daily: "Question du jour traitée",
+    export: "Données personnelles exportées",
+    import: "Données personnelles importées",
+    answersCleared: "Réponses du questionnaire effacées",
+    favoritesCleared: "Favoris effacés",
+    comparisonCleared: "Sélection de comparaison effacée",
+    profileReset: "Simulation personnelle réinitialisée",
+    print: "Espace personnel imprimé ou enregistré"
+  };
+  const ACTIVITY_ALLOWED_TITLES = new Set(Object.values(ACTIVITY_TITLES));
+  const ACTIVITY_NAV = new Set(["home","candidates","news","profil","civic","quiz","compare","maps","update"]);
+
+  function activityEnabled() {
+    try { return localStorage.getItem(ACTIVITY_CONSENT_KEY) === "on"; }
+    catch (e) { return false; }
+  }
+  function readActivity() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(ACTIVITY_KEY) || "[]");
+      if (!Array.isArray(raw)) return [];
+      return raw.filter(x => x && Number.isFinite(Number(x.at)) && ACTIVITY_ALLOWED_TITLES.has(x.title))
+        .slice(-ACTIVITY_LIMIT);
+    } catch (e) { return []; }
+  }
+  function recordActivity(kind) {
+    if (!activityEnabled() || !ACTIVITY_TITLES[kind]) return;
+    try {
+      const entries = readActivity();
+      const now = Date.now(), title = ACTIVITY_TITLES[kind], last = entries[entries.length - 1];
+      if (last && last.title === title && now - Number(last.at) < 8000) return;
+      entries.push({ at: now, title });
+      localStorage.setItem(ACTIVITY_KEY, JSON.stringify(entries.slice(-ACTIVITY_LIMIT)));
+      renderActivity();
+    } catch (e) { /* Le journal reste facultatif si le stockage est indisponible. */ }
+  }
+  function activityDate(value) {
+    return new Date(Number(value)).toLocaleString("fr-FR", {
+      day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit"
+    });
+  }
+  function activityMarkup() {
+    const enabled = activityEnabled(), entries = readActivity().slice().reverse();
+    const status = enabled ? "Activé sur cet appareil" : "Désactivé";
+    const rows = items => items.map(item =>
+      '<li><span class="tb-activity-dot" aria-hidden="true"></span><span class="tb-activity-copy"><b>' + h(item.title) + '</b><small>' + h(activityDate(item.at)) + '</small></span></li>'
+    ).join("");
+    const list = entries.length
+      ? '<ol class="tb-activity-list">' + rows(entries.slice(0, 6)) + '</ol>' +
+        (entries.length > 6 ? '<details class="tb-activity-more"><summary>Voir les ' + (entries.length - 6) + ' autres actions</summary><ol class="tb-activity-list">' + rows(entries.slice(6)) + '</ol></details>' : '')
+      : '<p class="tb-activity-empty">' + (enabled
+          ? "Ton journal commencera à se remplir au fil de tes prochaines actions."
+          : "Active le journal pour retrouver ici les principales rubriques consultées et les actions effectuées.") + '</p>';
+    const controls = enabled
+      ? '<div class="tb-activity-actions"><button type="button" class="tb-activity-link" data-tb-activity-action="export" ' + (entries.length ? "" : "disabled") + '>Exporter le journal</button><button type="button" class="tb-activity-link" data-tb-activity-action="clear" ' + (entries.length ? "" : "disabled") + '>Effacer l’historique</button><button type="button" class="tb-activity-link is-muted" data-tb-activity-action="disable">Désactiver et effacer</button></div>'
+      : '<button type="button" class="tb-activity-enable" data-tb-activity-action="enable">Activer mon journal <span aria-hidden="true">→</span></button>';
+    return '<section class="tb-activity" aria-labelledby="tbActivityTitle"><div class="tb-activity-head"><div><span class="eyebrow">MÉMOIRE DE VOTRE ESPACE</span><h3 id="tbActivityTitle">Mon activité</h3><p>Jusqu’aux 100 dernières actions utiles pour retrouver où tu en es.</p></div><span class="tb-activity-status ' + (enabled ? "is-on" : "") + '">' + status + '</span></div>' +
+      list + controls +
+      '<p class="tb-activity-privacy"><span aria-hidden="true">🔒</span> Facultatif et conservé uniquement sur cet appareil. CIVIK ne journalise pas tes réponses politiques, tes notes, tes recherches, les noms consultés ni les données de ton foyer.</p></section>';
+  }
+  function renderActivity() {
+    const root = document.getElementById("tbActivityHost");
+    if (root) root.innerHTML = activityMarkup();
+  }
+  function enableActivity() {
+    try {
+      localStorage.setItem(ACTIVITY_CONSENT_KEY, "on");
+      localStorage.setItem(ACTIVITY_KEY, JSON.stringify([{ at: Date.now(), title: ACTIVITY_TITLES.enabled }]));
+      renderActivity();
+    } catch (e) {
+      try { localStorage.removeItem(ACTIVITY_CONSENT_KEY); localStorage.removeItem(ACTIVITY_KEY); } catch (ignore) {}
+      alert("Le stockage local n’est pas disponible dans ce navigateur. Le journal n’a pas été activé.");
+    }
+  }
+  function clearActivity() {
+    if (!confirm("Effacer tout l’historique de ton activité sur cet appareil ?")) return;
+    try { localStorage.removeItem(ACTIVITY_KEY); } catch (e) {}
+    renderActivity();
+  }
+  function disableActivity() {
+    if (!confirm("Désactiver le journal et effacer définitivement son historique sur cet appareil ?")) return;
+    try {
+      localStorage.removeItem(ACTIVITY_KEY);
+      localStorage.removeItem(ACTIVITY_CONSENT_KEY);
+    } catch (e) {}
+    renderActivity();
+  }
+  function exportActivity() {
+    const payload = {
+      app: "CIVIK",
+      format_version: 1,
+      exported_at: new Date().toISOString(),
+      note: "Historique local des catégories d’actions. Aucune réponse politique, note personnelle ou donnée de foyer n’est incluse.",
+      entries: readActivity()
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url; link.download = "civik-journal-activite.json";
+    document.body.appendChild(link); link.click(); link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    recordActivity("export");
+  }
+  function bindActivityTracking() {
+    if (document.documentElement.dataset.tbActivityBound === "1") return;
+    document.documentElement.dataset.tbActivityBound = "1";
+    document.addEventListener("click", event => {
+      const target = event.target;
+      if (!target || !target.closest) return;
+      const nav = target.closest("[data-ui-tab]");
+      if (nav && ACTIVITY_NAV.has(nav.dataset.uiTab)) { recordActivity(nav.dataset.uiTab); return; }
+      const collection = target.closest("[data-collection-action]");
+      if (collection) {
+        if (collection.dataset.collectionAction === "favorite") recordActivity("favorite");
+        if (collection.dataset.collectionAction === "compare") recordActivity("comparison");
+        return;
+      }
+      const localAction = target.closest("[data-local-action]");
+      if (localAction) {
+        if (localAction.dataset.localAction === "clear-favorites") recordActivity("favoritesCleared");
+        if (localAction.dataset.localAction === "clear-compare") recordActivity("comparisonCleared");
+        return;
+      }
+      if (target.closest("[data-importance]")) { recordActivity("priority"); return; }
+      if (target.closest("[data-ui-action='export-answers']")) { recordActivity("export"); return; }
+      if (target.closest("[data-ui-action='import']")) { recordActivity("import"); return; }
+      if (target.closest("[data-ui-action='clear-answers']")) { recordActivity("answersCleared"); return; }
+      if (target.closest("[data-ui-action='print']")) { recordActivity("print"); return; }
+      if (target.closest("[data-cp-answer]")) { recordActivity("daily"); return; }
+      if (target.closest("[data-pf-view]")) { recordActivity("profil"); return; }
+      if (target.closest("[data-pf-couple],[data-pf-kids],[data-pf-logement],[data-pf-reset],[data-pf-ticket],[data-pf-reveal]")) {
+        recordActivity(target.closest("[data-pf-reset]") ? "profileReset" : "household"); return;
+      }
+      if (target.closest("a.nf-source,a.nf-spotlight-link")) { recordActivity("source"); return; }
+    });
+    document.addEventListener("change", event => {
+      const target = event.target;
+      if (!target) return;
+      if (target.matches && target.matches('input[name^="s_"]')) { recordActivity("answer"); return; }
+      if (target.matches && target.matches('[id^="r_"]')) { recordActivity("redline"); return; }
+      if (target.matches && target.matches("[data-cv-check]")) { recordActivity("checklist"); return; }
+      if (target.closest && target.closest("#profilContent")) recordActivity("household");
+    });
+    document.addEventListener("toggle", event => {
+      const target = event.target;
+      if (target && target.matches && target.matches("details.person-details") && target.open) recordActivity("biography");
+    }, true);
+    document.addEventListener("click", event => {
+      const button = event.target && event.target.closest ? event.target.closest("[data-tb-activity-action]") : null;
+      if (!button) return;
+      const action = button.dataset.tbActivityAction;
+      if (action === "enable") enableActivity();
+      else if (action === "clear") clearActivity();
+      else if (action === "disable") disableActivity();
+      else if (action === "export") exportActivity();
+    });
+  }
+
+
   /* ---------- Données ---------- */
   function quizInfo() {
     const total = typeof questions !== "undefined" ? questions.length : 40;
@@ -168,6 +350,7 @@
       </div>
       <div class="tb-back-bar"><button type="button" class="tb-back" data-tb-back>← Mon tableau de bord</button><b class="tb-back-title">${h(DETAILS[view] || "")}</b></div>
       <div class="tb-grid">${cards.join("")}</div>
+      <div id="tbActivityHost" aria-live="polite">${activityMarkup()}</div>
       <p class="tb-privacy"><span>🔒 Calculé sur cet appareil, rien n'est envoyé.</span>${window.Compagnon && Compagnon.openOnboarding ? `<button type="button" class="tb-replay" data-tb-action="onboarding"><span aria-hidden="true">💡</span> Revoir la présentation</button>` : ""}</p>`;
   }
 
@@ -238,6 +421,7 @@
     if (!home) return;
     if (!document.getElementById("tableauBord")) home.insertAdjacentHTML("afterbegin", '<div id="tableauBord" class="panel tableau-bord" aria-label="Mon tableau de bord"></div>');
     home.classList.add("tb-on");
+    bindActivityTracking();
     if (has("renderDashboard")) {
       const base = window.renderDashboard;
       window.renderDashboard = function () { const r = base.apply(this, arguments); try { render(); } catch (err) { console.error(err); } return r; };
@@ -258,6 +442,6 @@
     document.addEventListener("compagnon:rendu", () => { try { render(); } catch (err) { console.error(err); } });
     render();
   }
-  window.Tableau = { render, openDetail, closeDetail };
+  window.Tableau = { render, openDetail, closeDetail, recordActivity };
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();
