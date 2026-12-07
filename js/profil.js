@@ -450,14 +450,14 @@
     }).filter(x => x.ms.length || x.pos.length || x.any || x.autres.length).sort((a, b2) => lastNameKey(a.c.name).localeCompare(lastNameKey(b2.c.name), "fr"));
     const cards = cands.map(({ c, ms, t, rows, pos, autres, eco, any }) => {
       const num = ms.filter(x => x.r.chiffre !== false);
-      const total = num.length ? rangeHtml({ min: t.lo, max: t.hi, upTo: t.upTo }) : '<span class="pf-val is-na">Rien de chiffrable pour ton foyer</span>';
+      const total = num.length ? rangeHtml({ min: t.lo, max: t.hi, upTo: t.upTo }) : '<span class="pf-val is-na">Pas de montant chiffrable pour ton foyer</span>';
       const lean = any ? LEANS[lecture(rows[1], rows[3])] : null;
       const shownPos = pos.slice().sort((a, b2) => Object.keys(RELEVANT).indexOf(a.topic_id) - Object.keys(RELEVANT).indexOf(b2.topic_id));
       const words = c.name.split(" ").filter(w => /^[A-ZÀ-Ý]/.test(w)); const initials = (words[0] || "")[0] + ((words[words.length - 1] || "")[0] || "");
       return `<details class="pf-cand" data-pf-cand="${h(c.id)}"${openCards.has(c.id) ? " open" : ""}><summary>
           <span class="pf-avatar" aria-hidden="true">${c.portrait_url && /^https:/.test(c.portrait_url) ? `<img src="${h(c.portrait_url)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}<i>${h(initials)}</i></span>
           <span class="pf-cand-name"><b>${h(c.name)}</b><small>${h(c.party || "")}</small>${lean ? `<span class="pf-lean ${lean[0]}">${h(lean[1])}</span>` : ""}</span>
-          <span class="pf-cand-total">${num.length ? "<small>Simulation indicative</small>" : ""}${total}</span></summary>
+          <span class="pf-cand-total"><small>${num.length ? "Estimation annuelle" : "Non chiffrable"}</small>${total}</span></summary>
         <div class="pf-cand-body">
           ${any ? compareHtml({ t, dispo: me.dispo, nv: me.nv, pos: filled() ? positionDecile(P, me.nv) : null }, rows) : ""}
           ${quiPaieHtml(autres, eco)}
@@ -465,10 +465,13 @@
           ${shownPos.length ? `<h4>Ses engagements sur ce qui te concerne</h4><ul class="pf-stances">${shownPos.map(x => `<li><span class="pf-tag">${h(RELEVANT[x.topic_id])}</span><span>${h(x.stance)} <a href="${h(safeUrl(x.source_url))}" target="_blank" rel="noopener">${h(x.source_title || "Source")}${x.source_date ? ` · ${h(srcDate(x.source_date))}` : ""} ↗</a></span></li>`).join("")}</ul>` : ""}
         </div></details>`;
     }).join("");
-    return `<div class="pf-prog-intro"><p><b>Deux lectures complémentaires :</b> ce que les mesures changeraient pour ton foyer, puis comment la même mesure pourrait affecter des foyers comparables à différents niveaux de revenus. Chaque comparaison est disponible dans la fiche de la mesure. Ordre alphabétique, sans classement.</p>
+    const quantifiedCount = cands.filter(x => x.ms.some(item => item.r.chiffre !== false)).length;
+    const resultsHeader = `<div class="pf-results-head"><div><h3>Les effets estimés sur ton foyer</h3><p>Ouvre une carte pour consulter les mesures, les comparaisons entre niveaux de vie et les sources.</p></div><div class="pf-results-stats"><span><b>${cands.length}</b> personnalités</span><span><b>${quantifiedCount}</b> avec montant estimable</span></div></div>`;
+    return `<div class="pf-prog-intro"><p><b>Impact estimé par personnalité.</b> Les montants annuels concernent les mesures publiées qui peuvent être chiffrées pour ton foyer. Les effets selon le niveau de vie sont détaillés dans chaque fiche. Le classement reste alphabétique, sans recommandation de vote.</p>
         <p class="pf-warn">⚖️ <b>Simulations indicatives</b>, fondées sur les mesures assez précises pour être chiffrées : un ordre de grandeur pour se repérer, pas une promesse. Les mesures peuvent interagir ; leur financement, les effets sur les prix et l'emploi, les services publics et les mesures encore floues ne sont pas chiffrés ici. Un candidat qui chiffre peu n'en propose pas moins.</p></div>
       ${filled() ? "" : '<p class="pf-empty">Renseigne au moins ton salaire ou tes enfants dans « Mon foyer » pour voir des montants.</p>'}
       ${placeHtml(me)}
+      ${resultsHeader}
       <div class="pf-cands">${cards || '<p class="small">Aucune position documentée pour l\'instant.</p>'}</div>
       <p class="small">Positions issues du référentiel public du site ; mesures chiffrées et barèmes : <a href="./data/foyer.json" target="_blank" rel="noopener">data/foyer.json</a>. Une erreur ? <a href="https://github.com/johnbled/barometre-presidentielle-2027/issues" target="_blank" rel="noopener">Signale-la</a>.</p>`;
   }
