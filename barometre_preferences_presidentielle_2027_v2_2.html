@@ -940,23 +940,7 @@ h2[tabindex="-1"]:focus,h3[tabindex="-1"]:focus{outline:none}
 <div class="install-panel no-print" id="installPanel"><div class="install-copy"><strong>Emporter CIVIK sur votre téléphone</strong><p>Ajoutez-le à l’écran d’accueil pour l’ouvrir comme une application.</p></div><button class="secondary" id="installAppButton" type="button" data-ui-action="install" hidden>Installer l’application</button><details class="install-help"><summary>Comment l’ajouter ?</summary><p><strong>Sur iPhone ou iPad :</strong> ouvrez cette page dans Safari, touchez le bouton Partager, puis « Sur l’écran d’accueil ».</p><p><strong>Sur Android :</strong> ouvrez cette page dans Chrome, puis choisissez « Installer l’application » ou « Ajouter à l’écran d’accueil » dans le menu.</p></details></div><nav class="tabs no-print primary-nav" aria-label="Navigation principale"><button class="tab active" id="tabHome" data-ui-tab="home">Mon espace</button><button class="tab" id="tabCandidates" data-ui-tab="candidates">Personnalités</button><button class="tab" id="tabQuiz" data-ui-tab="quiz">Questionnaire</button><button class="tab" id="tabCompare" data-ui-tab="compare">Comparer</button><button class="tab" id="tabExplore" type="button" data-explorer-open aria-haspopup="dialog" aria-controls="explorerMenu" aria-expanded="false">Explorer <span aria-hidden="true">⌄</span></button></nav>
 <section id="home">
  <div id="companionToday" class="panel companion-today" aria-label="Ton point du jour"></div>
- <div class="dashboard-hero panel">
-  <div class="dashboard-hero-copy">
-   <span class="eyebrow">VOTRE ESPACE PERSONNEL</span>
-   <h2>Ton compagnon CIVIK,<br><em>pour comprendre 2027.</em></h2>
-   <p>Décrypte les idées, suis les actualités et compare les propositions. Avance à ton rythme, avec des informations sourcées et des explications accessibles.</p>
-   <div class="dashboard-hero-actions">
-    <button type="button" class="dashboard-primary" data-ui-tab="quiz">Découvrir mes idées <span>↗</span></button>
-    <button type="button" class="dashboard-secondary" data-ui-tab="candidates">Découvrir les personnalités</button>
-   </div>
-  </div>
-  <div class="dashboard-hero-art" aria-hidden="true">
-   <div class="dashboard-orbit orbit-one"></div><div class="dashboard-orbit orbit-two"></div>
-   <div class="dashboard-orbit-core"><span>2027</span><strong>✦</strong></div>
-   <div class="dashboard-float-card float-card-one"><b>40</b><span>sujets</span></div>
-   <div class="dashboard-float-card float-card-two"><b>8</b><span>thèmes</span></div>
-  </div>
- </div>
+ <div id="homeFeaturedNews" class="home-featured-host" aria-label="Dernière actualité de la campagne" aria-live="polite"></div>
  <div id="personalDashboard" class="personal-dashboard"></div>
  <div id="dashboardBadges" class="panel badges-panel" aria-labelledby="badgesTitle"></div>
  <div class="dashboard-lower-grid">
