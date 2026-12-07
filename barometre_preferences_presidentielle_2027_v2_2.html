@@ -1121,6 +1121,66 @@ h2[tabindex="-1"]:focus,h3[tabindex="-1"]:focus{outline:none}
 .map-sliders summary{cursor:pointer}
 @media(max-width:700px){.classic-plot{height:360px;margin:16px 2px 52px 34px}.classic-plot .dot{width:60px}.classic-plot .dot img,.classic-plot .dot .initial{width:34px;height:34px}.classic-plot .dot span.name{font-size:9px}.map-side{grid-template-columns:1fr}.strip-track{margin:8px 18px 0}.classic-plot .axisy{left:-36px}}
 @media(prefers-reduced-motion:reduce){#maps *{transition:none!important}}
+
+<style id="civik-map-redesign">
+/* Carte politique : lecture immédiate, repères doux et portraits interactifs */
+#maps .mapcard.map-classic{padding:clamp(16px,2.2vw,26px);border:1px solid #e4e9df;border-radius:22px;background:linear-gradient(145deg,#fff 0%,#fbfcf8 100%);box-shadow:0 12px 34px rgba(27,71,56,.055)}
+#maps .map-card-head{align-items:center;margin-bottom:12px}
+#maps .map-card-head .eyebrow{display:inline-block;margin-bottom:5px;color:#7a8d7e;font-size:10px;font-weight:850;letter-spacing:.13em}
+#maps .map-card-head h3{font-size:clamp(19px,2vw,25px);letter-spacing:-.035em;color:#183d30}
+#maps .map-count{padding:7px 12px;background:#edf5df;color:#345a37;border:1px solid #dfebd2;font-size:11px;font-weight:800}
+#maps .map-you-note{display:flex;align-items:center;gap:8px;margin:12px 0 16px;padding:11px 14px;border:1px solid #e9eee4;border-radius:13px;background:#f7f9f3;color:#52645a;font-size:12px;line-height:1.5}
+#maps .map-you-note:before{content:"◎";display:grid;place-items:center;flex:none;width:27px;height:27px;border-radius:9px;background:#e8f1df;color:#39734e;font-size:17px;font-weight:800}
+#maps .classic-plot{height:clamp(390px,39vw,510px);margin:18px 10px 52px 44px;border:1px solid #e0e8df;border-radius:19px;overflow:visible;
+ background:
+ linear-gradient(90deg,rgba(239,246,232,.62) 0 50%,rgba(245,248,241,.45) 50% 100%),
+ linear-gradient(0deg,transparent calc(50% - .5px),#cbd8cc 50%,transparent calc(50% + .5px)),
+ linear-gradient(90deg,transparent calc(50% - .5px),#cbd8cc 50%,transparent calc(50% + .5px));
+ box-shadow:inset 0 1px 5px rgba(34,68,48,.025)}
+#maps .classic-plot:before,#maps .classic-plot:after{background:#d6e0d5;opacity:.8}
+#maps .classic-plot .axisx{bottom:-39px;font-size:11px;font-weight:650;color:#66776d;line-height:1.45}
+#maps .classic-plot .axisy{left:-43px;width:34px;font-size:10px;font-weight:650;color:#718076}
+#maps .classic-plot .dot{width:76px;z-index:3;transition:transform .18s ease,filter .18s ease}
+#maps .classic-plot .dot:hover{z-index:8;transform:translate(-50%,-50%) scale(1.08);filter:drop-shadow(0 5px 8px rgba(24,55,43,.13))}
+#maps .classic-plot .dot img,#maps .classic-plot .dot .initial{width:40px;height:40px;border:2px solid #fff;box-shadow:0 2px 8px rgba(24,55,43,.18);background:#e8efe7}
+#maps .classic-plot .dot span.name{display:table;max-width:92px;margin:3px auto 0;padding:3px 7px;border:1px solid #e7ece5;border-radius:7px;background:rgba(255,255,255,.94);box-shadow:0 1px 4px rgba(24,55,43,.06);color:#294538;font-size:10px;font-weight:750;line-height:1.2;white-space:normal}
+#maps .classic-plot .dot.is-selected img,#maps .classic-plot .dot.is-selected .initial{outline:3px solid #e5a84e;outline-offset:2px}
+#maps .classic-plot .dot.you{z-index:7;width:72px}
+#maps .classic-plot .dot.you .initial{width:49px;height:49px;border:3px solid #f1c96b;background:#174b39;color:#fff;box-shadow:0 4px 14px rgba(23,75,57,.28);font-size:11px;letter-spacing:.02em}
+#maps .classic-plot .dot.you .name{background:#174b39;color:#fff;border-color:#174b39;font-size:10px}
+#maps .map-anchor{width:6px;height:6px;background:#829b87;box-shadow:0 0 0 3px rgba(255,255,255,.75);z-index:2}
+#maps .map-leader line{stroke:#9aada0;stroke-width:1;stroke-dasharray:2 2}
+#maps .map-side{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:12px;margin-top:8px}
+#maps .map-nearest>.eyebrow{display:block;margin:4px 0 9px;color:#7a8d7e;font-size:10px;letter-spacing:.1em;font-weight:850}
+#maps .map-nearest ol{gap:7px}
+#maps .map-nearest-btn{min-height:58px;padding:8px 11px;border:1px solid #e7ece4;border-radius:13px;background:#fff;transition:transform .16s ease,border-color .16s ease,box-shadow .16s ease}
+#maps .map-nearest-btn:hover{transform:translateY(-1px);border-color:#cbdacb;box-shadow:0 4px 12px rgba(24,55,43,.06)}
+#maps .map-nearest-btn strong{font-size:13px;color:#203e31}
+#maps .map-nearest-btn small{margin-top:2px;font-size:11px}
+#maps .map-detail{min-height:100%;padding:15px;border:1px solid #e5ebe3;border-radius:15px;background:linear-gradient(145deg,#fff,#f8faf6);color:#304a3c}
+#maps .map-detail-head{gap:11px}
+#maps .map-detail-avatar,#maps .map-detail-avatar img,#maps .map-detail-avatar .initial{width:43px;height:43px}
+#maps .map-detail-axis h4{color:#264c39}
+#maps .map-fragile-note{border:1px solid #f1e4c9;background:#fff8e9;color:#795d2d}
+#maps .map-unplaced{padding:10px 12px;border:1px solid #e8ece4;border-radius:12px;background:#fafbf8}
+#maps .map-classic>p.small{margin:12px 2px 0;color:#77837a;font-size:11px;line-height:1.5}
+@media(max-width:700px){
+ #maps .mapcard.map-classic{padding:14px;border-radius:17px}
+ #maps .map-card-head{align-items:flex-start}
+ #maps .map-card-head h3{font-size:19px}
+ #maps .map-count{font-size:10px;padding:6px 9px}
+ #maps .map-you-note{align-items:flex-start;font-size:11px}
+ #maps .classic-plot{height:390px;margin:14px 2px 52px 34px;border-radius:14px}
+ #maps .classic-plot .dot{width:59px}
+ #maps .classic-plot .dot img,#maps .classic-plot .dot .initial{width:34px;height:34px}
+ #maps .classic-plot .dot span.name{max-width:68px;font-size:9px;padding:2px 4px}
+ #maps .classic-plot .dot.you .initial{width:43px;height:43px}
+ #maps .classic-plot .axisx{font-size:10px}
+ #maps .map-side{grid-template-columns:1fr;gap:10px}
+ #maps .map-detail{min-height:unset}
+}
+@media(prefers-reduced-motion:reduce){#maps .classic-plot .dot,#maps .map-nearest-btn{transition:none}}
+</style>
 </style>
 <link rel="stylesheet" href="./news-feed.css"><link rel="stylesheet" href="./css/implications.css"><script src="./js/implications.js" defer></script><script src="./js/dates.js?v=20261207-1" defer></script><link rel="stylesheet" href="./css/compagnon.css?v=20261207-4"><script src="./js/compagnon.js?v=20261207-3" defer></script><link rel="stylesheet" href="./css/profil.css"><script src="./js/profil.js?v=20261207-4" defer></script><link rel="stylesheet" href="./css/transfert.css"><script src="./js/vendor/qrcode.js" defer></script><script src="./js/transfert.js" defer></script><link rel="stylesheet" href="./css/parcours.css"><script src="./js/parcours.js" defer></script><link rel="stylesheet" href="./css/tableau.css?v=20261207-5"><script src="./js/tableau.js?v=20261207-5" defer></script><style id="civik-navigation-refresh">
 .primary-nav{justify-content:center;gap:6px;overflow:visible}
