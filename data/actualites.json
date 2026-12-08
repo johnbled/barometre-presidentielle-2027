@@ -206,6 +206,37 @@
       "checked_at": "2026-12-08"
     },
     {
+      "id": "2026-12-07-david-lisnard-reunit-les-parlementaires-qui-le-soutiennent",
+      "date": "2026-12-07",
+      "category": "alliances",
+      "title": "David Lisnard réunit les parlementaires qui le soutiennent",
+      "summary": "Selon Public Sénat, David Lisnard réunit le mardi 8 décembre au soir, à huis clos, les députés et sénateurs de son « cercle des parlementaires », une trentaine d'élus au total, après une réunion préalable avec des sénateurs intéressés par sa démarche. L'article cite des sénateurs LR et centristes qui le soutiennent et le ralliement du député Guillaume Kasbarian. Une sénatrice ralliée y déclare : « Avoir des parlementaires, ça crédibilise aussi un candidat à la présidentielle. »",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/avoir-des-parlementaires-ca-credibilise-aussi-un-candidat-a-la-presidentielle-david-lisnard-reunit-discretement-ses-soutiens-ce-mardi",
+      "checked_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-07-debat-de-la-droite-et-du-centre-david-lisnard-n-a-pas-encore-repondu",
+      "date": "2026-12-07",
+      "category": "alliances",
+      "title": "Débat de la droite et du centre : David Lisnard n'a pas encore répondu",
+      "summary": "Selon Public Sénat, Édouard Philippe, Gabriel Attal et Bruno Retailleau ont déclaré ou fait savoir qu’ils étaient favorables au débat demandé par 187 parlementaires dans La Tribune Dimanche, tandis que David Lisnard réservait sa réponse. L’article rappelle que le refus d’une primaire par Édouard Philippe a entraîné celui de David Lisnard de participer à des débats sans cette sélection. Il cite aussi un sénateur soutien de David Lisnard, sous couvert d’anonymat, qui dit souhaiter « un ticket Lisnard/Retailleau », et indique que David Lisnard est invité jeudi sur France 2 avant son meeting de Lyon, dimanche.",
+      "candidate_ids": [
+        "david-lisnard",
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau"
+      ],
+      "topic_ids": [],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/debat-entre-les-candidats-de-la-droite-et-du-centre-vers-un-ticket-lisnard-retailleau",
+      "checked_at": "2026-12-08"
+    },
+    {
       "id": "2026-12-06-pres-de-190-parlementaires-demandent-un-debat-a-droite-et-au-centre",
       "date": "2026-12-06",
       "category": "alliances",
@@ -425,5 +456,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-07"
+  "checked_at": "2026-12-08"
 }
