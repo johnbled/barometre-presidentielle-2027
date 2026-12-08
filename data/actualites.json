@@ -42,10 +42,7 @@
       "candidate_ids": [
         "marine-le-pen"
       ],
-      "topic_ids": [
-        "retraites",
-        "finances-publiques"
-      ],
+      "topic_ids": [],
       "source_title": "Reuters",
       "url": "https://www.reuters.com/world/france-may-force-budget-through-after-pension-concession-le-pens-rn-2026-12-08/",
       "checked_at": "2026-12-08"
@@ -59,10 +56,7 @@
       "candidate_ids": [
         "raphael-glucksmann"
       ],
-      "topic_ids": [
-        "institutions",
-        "elections"
-      ],
+      "topic_ids": [],
       "source_title": "Le Monde",
       "url": "https://www.lemonde.fr/politique/article/2026/12/08/presidentielle-2027-raphael-glucksmann-veut-instaurer-la-proportionnelle-pour-rompre-avec-la-pratique-jupiterienne-d-emmanuel-macron_6819434_823448.html",
       "checked_at": "2026-12-08"
