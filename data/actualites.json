@@ -66,12 +66,7 @@
       "candidate_ids": [
         "marine-le-pen"
       ],
-      "topic_ids": [
-        "budget",
-        "depenses_publiques",
-        "retraites",
-        "impots_menages"
-      ],
+      "topic_ids": [],
       "source_title": "Reuters",
       "url": "https://www.reuters.com/world/frances-le-pen-says-bad-2027-budget-is-better-than-no-budget-2026-12-07/",
       "checked_at": "2026-12-08"
