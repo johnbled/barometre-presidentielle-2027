@@ -38,6 +38,23 @@
       "checked_at": "2026-12-08"
     },
     {
+      "id": "2026-12-08-un-sondage-odoxa-place-david-lisnard-devant-edouard-philippe",
+      "date": "2026-12-08",
+      "category": "campagne",
+      "title": "Un sondage Odoxa place David Lisnard devant Édouard Philippe",
+      "summary": "Selon Public Sénat, un sondage Odoxa réalisé les 2 et 3 décembre pour Public Sénat, la presse régionale et Le Nouvel Obs crédite David Lisnard de 17,5 % des intentions de vote et Édouard Philippe de 9 % dans l'hypothèse où ils se présentent tous deux, derrière Marine Le Pen (30,5 %) et Jean-Luc Mélenchon (19,5 %). Dans l'hypothèse où David Lisnard serait le seul candidat de la droite et du centre, l'article indique 31,5 % pour Marine Le Pen, 21 % pour Jean-Luc Mélenchon et 20 % pour David Lisnard. Selon la même enquête, 61 % des Français jugent que la droite et le centre devraient présenter un candidat unique au premier tour.",
+      "candidate_ids": [
+        "david-lisnard",
+        "edouard-philippe",
+        "marine-le-pen",
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/sondage-la-fusee-lisnard-bouscule-le-jeu-a-droite-et-fait-chuter-edouard-philippe",
+      "checked_at": "2026-12-08"
+    },
+    {
       "id": "2026-12-07-enquete-ipsos-bva-lisnard-progresse-presidentielle",
       "date": "2026-12-07",
       "category": "campagne",
@@ -160,6 +177,54 @@
       "image_alt": "Nicolas Metzdorf prend la parole au micro lors d'une réunion publique.",
       "image_credit": "Photo Archives LNC / Anne-Claire Pophillat",
       "checked_at": "2026-12-07"
+    },
+    {
+      "id": "2026-12-07-david-lisnard-reunit-les-parlementaires-qui-le-soutiennent",
+      "date": "2026-12-07",
+      "category": "alliances",
+      "title": "David Lisnard réunit les parlementaires qui le soutiennent",
+      "summary": "Selon Public Sénat, David Lisnard réunit le mardi 8 décembre au soir, à huis clos, les députés et sénateurs de son « cercle des parlementaires », une trentaine d'élus au total, après une réunion préalable avec des sénateurs intéressés par sa démarche. L'article cite des sénateurs LR et centristes qui le soutiennent et le ralliement du député Guillaume Kasbarian. Une sénatrice ralliée y déclare : « Avoir des parlementaires, ça crédibilise aussi un candidat à la présidentielle. »",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/avoir-des-parlementaires-ca-credibilise-aussi-un-candidat-a-la-presidentielle-david-lisnard-reunit-discretement-ses-soutiens-ce-mardi",
+      "checked_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-07-raphael-glucksmann-promet-la-proportionnelle-avant-une-dissolution",
+      "date": "2026-12-07",
+      "category": "propositions",
+      "title": "Raphaël Glucksmann promet la proportionnelle avant une dissolution",
+      "summary": "Selon LCP, Raphaël Glucksmann a déclaré lors de son meeting parisien du 6 décembre que, s'il était élu, il instaurerait la proportionnelle avant de dissoudre l'Assemblée nationale, afin qu'elle soit « représentative des choix du peuple français ». Il propose aussi de généraliser le référendum d'initiative citoyenne, de rendre obligatoire le vote de confiance et de créer une « motion de censure constructive », qui permettrait selon lui de supprimer le 49.3. L'article rappelle qu'une loi instaurant la proportionnelle devrait être adoptée par le Parlement.",
+      "candidate_ids": [
+        "raphael-glucksmann"
+      ],
+      "topic_ids": [
+        "constitution",
+        "referendum"
+      ],
+      "source_title": "LCP",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l",
+      "checked_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-07-debat-de-la-droite-et-du-centre-david-lisnard-n-a-pas-encore-repondu",
+      "date": "2026-12-07",
+      "category": "alliances",
+      "title": "Débat de la droite et du centre : David Lisnard n'a pas encore répondu",
+      "summary": "Selon Public Sénat, Édouard Philippe, Gabriel Attal et Bruno Retailleau ont déclaré ou fait savoir qu’ils étaient favorables au débat demandé par 187 parlementaires dans La Tribune Dimanche, tandis que David Lisnard réservait sa réponse. L’article rappelle que le refus d’une primaire par Édouard Philippe a entraîné celui de David Lisnard de participer à des débats sans cette sélection. Il rapporte aussi que des sénateurs LR soutiens de Bruno Retailleau et de David Lisnard évoquent un ticket Lisnard-Retailleau, et que David Lisnard est invité jeudi sur France 2 avant un meeting à Lyon dimanche.",
+      "candidate_ids": [
+        "david-lisnard",
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau"
+      ],
+      "topic_ids": [],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/debat-entre-les-candidats-de-la-droite-et-du-centre-vers-un-ticket-lisnard-retailleau",
+      "checked_at": "2026-12-08"
     },
     {
       "id": "2026-12-06-premier-meeting-de-raphael-glucksmann-a-paris",
@@ -619,5 +684,5 @@
       "checked_at": "2026-12-05"
     }
   ],
-  "checked_at": "2026-12-07"
+  "checked_at": "2026-12-08"
 }
