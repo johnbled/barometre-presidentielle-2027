@@ -168,6 +168,18 @@
       ${s.revisit && a.stance ? `<button type="button" class="cp-link" data-cp-action="keep">Garder ma réponse</button>` : ""}</div>`;
   }
 
+  /* ---------- Actualités illustrées sur l’accueil ---------- */
+  function newsPreview() {
+    const illustrated = newsItems().filter(n => n && n.image_url && /^https:\/\//.test(n.image_url) && /^https:\/\//.test(n.url)).slice(0, 4);
+    if (!illustrated.length) return "";
+    return '<section class="cp-news-section" aria-labelledby="cpNewsTitle">' +
+      '<div class="cp-section-head"><div><span class="eyebrow">À LA UNE</span><h3 id="cpNewsTitle">Les dernières actualités</h3><p>Des articles sourcés, avec leur photo.</p></div><button type="button" class="cp-link" data-cp-action="tab:news">Tout le fil d’actualité →</button></div>' +
+      '<ul class="cp-news cp-news-illustrated">' + illustrated.map(n => '<li>' +
+        '<a class="cp-news-image" href="' + h(safeUrl(n.url)) + '" target="_blank" rel="noopener" aria-label="Lire : ' + h(n.title) + '"><img src="' + h(n.image_url) + '" alt="' + h(n.image_alt || n.title || "Photo de l’article") + '" loading="lazy" decoding="async"></a>' +
+        '<small>' + h(n.date || "") + ' · ' + h(n.source_title || "Source") + '</small>' +
+        '<a class="cp-news-title" href="' + h(safeUrl(n.url)) + '" target="_blank" rel="noopener"><b>' + h(n.title || "Actualité") + '</b></a></li>').join("") + '</ul></section>';
+  }
+
   /* ---------- Bloc accueil ---------- */
   function greeting() {
     const hr = new Date().getHours();
@@ -191,8 +203,8 @@
         <div class="cp-step"><span class="cp-step-icon" aria-hidden="true">${h(step.icon)}</span><span class="eyebrow">TA PROCHAINE ÉTAPE</span><h3>${h(step.title)}</h3><p>${h(step.text)}</p><button type="button" class="cp-primary" data-cp-action="${h(step.action)}">${h(step.cta)} <span aria-hidden="true">→</span></button>
           ${ev ? `<button type="button" class="cp-deadline" data-cp-action="tab:civic"><span>${h(ev.emoji)}</span><span><small>Prochaine date clé · ${h(countdownLabel(daysUntil(ev.date)))}</small><b>${h(ev.title)}</b><small>${ev.precision ? h(ev.precision) + " le " : ""}${h(longDate(ev.date))}</small></span><i aria-hidden="true">→</i></button>` : ""}
         </div>
-        ${dailyHtml()}
       </div>
+      ${newsPreview()}
       <p class="cp-foot"><button type="button" class="cp-link" data-cp-action="onboarding">Revoir la présentation</button><span>🔒 Ton parcours reste sur cet appareil. Aucun compte, aucune consigne de vote.</span></p>`;
     keepOpen.forEach(id => { const d = root.querySelector(`details.impl[data-impl="${CSS.escape(id)}"]`); if (d) d.open = true; });
     if (window.Implications) Implications.refresh();
