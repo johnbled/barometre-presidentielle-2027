@@ -200,3 +200,18 @@ button.cp-presentation-shortcut{position:fixed}
  .cp-daily:not(.is-open):not(.is-done) .cp-options{display:none}
  .cp-daily-open{display:inline-flex;align-items:center;justify-content:center;min-height:46px;margin-top:10px;padding:0 20px;border:0;border-radius:999px;background:#1b4738;color:#fff;font-weight:800;font-size:14px;cursor:pointer}
 }
+
+/* Actualités illustrées du tableau de bord */
+.cp-grid{grid-template-columns:minmax(0,1fr)}
+.cp-news-section{margin-top:22px}
+.cp-news-illustrated{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cp-news-illustrated li{padding:0;overflow:hidden;gap:7px}
+.cp-news-image{display:block;position:relative;aspect-ratio:16/9;overflow:hidden;background:#e8eee5}
+.cp-news-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s ease}
+.cp-news-image:hover img{transform:scale(1.035)}
+.cp-news-illustrated li>small,.cp-news-illustrated .cp-news-title{margin-left:12px;margin-right:12px}
+.cp-news-illustrated li>small{margin-top:5px}
+.cp-news-illustrated .cp-news-title{margin-bottom:13px;font-size:13px;line-height:1.35}
+.cp-news-illustrated .cp-news-title b{font-weight:800}
+@media(max-width:900px){.cp-news-illustrated{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.cp-news-illustrated{grid-template-columns:1fr 1fr}.cp-news-illustrated li>small{font-size:10px}.cp-news-illustrated .cp-news-title{font-size:12px}}
