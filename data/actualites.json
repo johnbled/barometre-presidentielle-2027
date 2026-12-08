@@ -37,8 +37,8 @@
       "id": "2026-12-08-reuters-budget-concession-retraites-rn-le-pen",
       "date": "2026-12-08",
       "category": "campagne",
-      "title": "Budget 2027 : l’indexation des retraites rapproche le gouvernement d’un accord avec le RN",
-      "summary": "Reuters rapporte que le gouvernement a annoncé le 8 décembre l’indexation intégrale des pensions sur l’inflation dans le projet de budget de la Sécurité sociale, répondant à une demande du Rassemblement national. Cette concession intervient après que Marine Le Pen a déclaré préférer un budget imparfait à l’absence de budget. Le RN n’a toutefois pas garanti qu’il s’abstiendrait sur une éventuelle motion de censure, et Sébastien Chenu indique que le parti n’a pas encore tranché.",
+      "title": "Budget 2027 : Sébastien Lecornu engage le 49.3, le RN au centre des équilibres",
+      "summary": "Reuters rapporte que Sébastien Lecornu a engagé le 8 décembre l’article 49.3 pour faire adopter le projet de loi de financement de la Sécurité sociale sans vote. Le gouvernement a annoncé l’indexation intégrale des pensions sur l’inflation, répondant à une demande du Rassemblement national, tandis que Marine Le Pen avait indiqué préférer un budget imparfait à l’absence de budget. L’issue dépend notamment de la position du RN sur une éventuelle motion de censure.",
       "candidate_ids": [
         "marine-le-pen"
       ],
@@ -79,6 +79,26 @@
       "topic_ids": [],
       "source_title": "Associated Press",
       "url": "https://apnews.com/article/961b382a7cc6d109e013cf9f9d96ef1a",
+      "checked_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-la-depeche-programmes-candidats-tardent-sortir",
+      "date": "2026-12-08",
+      "category": "programmes",
+      "title": "Présidentielle 2027 : pourquoi les programmes des candidats tardent-ils à sortir ?",
+      "summary": "Publié le 8 décembre, ce décryptage de La Dépêche compare l’état d’avancement des projets présidentiels. Jean-Luc Mélenchon a déjà publié un livre-programme, Marine Le Pen a présenté un contre-budget, tandis que Raphaël Glucksmann prévoit de dévoiler son programme à la fin janvier. À droite et au centre, les propositions de David Lisnard et d’Édouard Philippe restent partielles ou peu chiffrées ; Gabriel Attal et Bruno Retailleau ont également commencé à préciser leurs orientations.",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "marine-le-pen",
+        "raphael-glucksmann",
+        "david-lisnard",
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau"
+      ],
+      "topic_ids": [],
+      "source_title": "La Dépêche du Midi",
+      "url": "https://www.ladepeche.fr/2026/12/08/decryptage-presidentielle-2027-a-droite-cest-un-tel-pataques-pourquoi-les-programmes-des-candidats-tardent-ils-a-sortir-13691114.php",
       "checked_at": "2026-12-08"
     },
     {
