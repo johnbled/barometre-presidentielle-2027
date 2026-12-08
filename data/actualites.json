@@ -102,6 +102,23 @@
       "checked_at": "2026-12-08"
     },
     {
+      "id": "2026-12-08-le-monde-lisnard-primaire-sauvage-droite-centre",
+      "date": "2026-12-08",
+      "category": "alliances",
+      "title": "Présidentielle 2027 : David Lisnard rebat les cartes de la « primaire sauvage » à droite et au centre",
+      "summary": "Publié le 8 décembre, cet article du Monde analyse la progression de David Lisnard dans l’enquête Ipsos BVA-CESI réalisée du 26 novembre au 3 décembre : il atteint 13,5 % des intentions de vote, devant Édouard Philippe (7,5 %), Gabriel Attal et Bruno Retailleau (3 % chacun) dans la configuration décrite. L’article rapporte aussi les soutiens annoncés durant le week-end par les députés Guillaume Kasbarian et Nicolas Metzdorf, ainsi que les pressions croissantes en faveur d’un débat entre les prétendants de droite et du centre. Il décrit une compétition sans procédure commune de départage, que les sondages contribuent à structurer.",
+      "candidate_ids": [
+        "david-lisnard",
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau"
+      ],
+      "topic_ids": [],
+      "source_title": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/08/presidentielle-2027-david-lisnard-rebat-les-cartes-de-la-primaire-sauvage-a-droite-et-au-centre_6819439_823448.html",
+      "checked_at": "2026-12-08"
+    },
+    {
       "id": "2026-12-07-primaire-droite-centre-debat-12-janvier",
       "date": "2026-12-07",
       "category": "alliances",
