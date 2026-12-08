@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,82 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2026-12-08-france-divisee-centre-gauche-presidentielle-2027",
+      "date": "2026-12-08",
+      "category": "alliances",
+      "title": "Présidentielle 2027 : un centre et une gauche divisés face à la perspective du second tour",
+      "summary": "L’Associated Press décrit les divisions du centre et de la gauche à l’approche de la présidentielle. À droite et au centre, Édouard Philippe, Gabriel Attal et David Lisnard se disputent un électorat proche ; à gauche, les discussions autour d’une alliance entre les écologistes et La France insoumise suscitent des tensions. L’agence relève aussi que certains responsables modérés ne souhaitent pas nécessairement soutenir Jean-Luc Mélenchon face à Marine Le Pen dans un éventuel second tour.",
+      "candidate_ids": [
+        "edouard-philippe",
+        "gabriel-attal",
+        "david-lisnard",
+        "raphael-glucksmann",
+        "jean-luc-melenchon",
+        "marine-le-pen",
+        "marine-tondelier"
+      ],
+      "topic_ids": [],
+      "source_title": "Associated Press",
+      "url": "https://apnews.com/article/961b382a7cc6d109e013cf9f9d96ef1a",
+      "checked_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-07-enquete-ipsos-bva-lisnard-progresse-presidentielle",
+      "date": "2026-12-07",
+      "category": "campagne",
+      "title": "Sondage présidentielle : David Lisnard progresse, Marine Le Pen reste en tête",
+      "summary": "L’enquête électorale Ipsos-BVA réalisée pour Le Monde, le Cevipof, la Fondation Jean-Jaurès et l’Institut Montaigne teste plusieurs configurations de premier tour. Dans l’hypothèse réunissant quatre candidats de droite et du centre, Marine Le Pen obtient 29,5 %, Jean-Luc Mélenchon 17,5 % et David Lisnard 13,5 %, devant Raphaël Glucksmann (11 %) et Édouard Philippe (7,5 %). Les résultats varient selon les configurations ; ils ne constituent pas une prévision du résultat du scrutin.",
+      "candidate_ids": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "david-lisnard",
+        "raphael-glucksmann",
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau"
+      ],
+      "topic_ids": [],
+      "source_title": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/06/enquete-electorale-presidentielle-2027-david-lisnard-confirme-sa-percee-le-socle-de-marine-le-pen-s-effrite_6818842_823448.html",
+      "checked_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-07-marine-le-pen-budget-2027-mauvais-budget",
+      "date": "2026-12-07",
+      "category": "propositions",
+      "title": "Marine Le Pen estime qu’un budget imparfait vaut mieux qu’une absence de budget",
+      "summary": "Devant l’Association de la presse présidentielle, Marine Le Pen a déclaré qu’un budget 2027 qu’elle juge mauvais serait préférable à l’absence de budget. Elle a notamment évoqué la possibilité que le Rassemblement national ne vote pas une motion de censure liée à l’usage du 49.3. Reuters rapporte également qu’elle cherche à renforcer la crédibilité économique de son mouvement et évoque un objectif de réduction des dépenses publiques de 140 milliards d’euros sur un quinquennat si elle était élue.",
+      "candidate_ids": [
+        "marine-le-pen"
+      ],
+      "topic_ids": [
+        "budget",
+        "depenses_publiques",
+        "retraites",
+        "impots_menages"
+      ],
+      "source_title": "Reuters",
+      "url": "https://www.reuters.com/world/frances-le-pen-says-bad-2027-budget-is-better-than-no-budget-2026-12-07/",
+      "checked_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-07-primaire-droite-centre-debat-12-janvier",
+      "date": "2026-12-07",
+      "category": "alliances",
+      "title": "Primaire à droite et au centre : Gabriel Attal juge la situation bloquée",
+      "summary": "Lors du grand oral de l’Association de la presse présidentielle, Gabriel Attal a estimé que l’organisation d’une primaire à droite et au centre était bloquée, notamment en raison du refus d’Édouard Philippe d’y participer. Il s’est dit favorable à un débat entre les quatre principales personnalités de cet espace politique le 12 janvier, comme le demandent 187 parlementaires. Édouard Philippe, Gabriel Attal et Bruno Retailleau ont donné leur accord au débat ; la réponse de David Lisnard n’était pas connue au moment du direct du Monde.",
+      "candidate_ids": [
+        "gabriel-attal",
+        "edouard-philippe",
+        "bruno-retailleau",
+        "david-lisnard"
+      ],
+      "topic_ids": [],
+      "source_title": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-presidentielle-2027-quels-sont-les-principaux-enseignements-de-l-enquete-electorale-posez-vos-questions-a-blanche-leridon-directrice-des-etudes-france-de-l-institut-montaigne_6818550_823448.html",
+      "checked_at": "2026-12-08"
+    },
     {
       "id": "2026-12-07-huit-candidats-detaillent-leur-rapport-a-la-presse",
       "date": "2026-12-07",
