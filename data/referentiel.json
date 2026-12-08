@@ -10276,6 +10276,38 @@
   ],
   "news": [
     {
+      "date": "2026-12-08",
+      "title": "Sondage Odoxa : David Lisnard donné vainqueur face à Marine Le Pen au second tour",
+      "summary": "Reuters rapporte qu’une enquête Odoxa publiée le 8 décembre place David Lisnard en tête face à Marine Le Pen dans l’hypothèse d’un second tour, avec 53 % des intentions de vote. Au premier tour, Marine Le Pen reste en tête selon les scénarios testés, tandis que Jean-Luc Mélenchon est deuxième et David Lisnard se rapproche. Odoxa souligne toutefois que la dynamique de David Lisnard demeure fragile et que sa notoriété comme celle de son programme restent limitées.",
+      "source_title": "Reuters",
+      "url": "https://www.reuters.com/world/conservative-lisnard-seen-beating-le-pen-if-he-reaches-runoff-poll-shows-2026-12-08/",
+      "candidate_ids": [
+        "david-lisnard",
+        "marine-le-pen",
+        "jean-luc-melenchon"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Raphaël Glucksmann veut instaurer la proportionnelle avant une dissolution de l’Assemblée",
+      "summary": "Dans son premier grand meeting de campagne, tenu à Paris le 6 décembre, Raphaël Glucksmann a proposé de faire adopter le scrutin proportionnel aux élections législatives avant de dissoudre l’Assemblée nationale s’il était élu président. Le Monde présente cette annonce comme l’une des propositions institutionnelles marquantes de son discours et souligne les difficultés politiques d’une telle réforme dans un Parlement fragmenté.",
+      "source_title": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/08/presidentielle-2027-raphael-glucksmann-veut-instaurer-la-proportionnelle-pour-rompre-avec-la-pratique-jupiterienne-d-emmanuel-macron_6819434_823448.html",
+      "candidate_ids": [
+        "raphael-glucksmann"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Budget 2027 : l’indexation des retraites rapproche le gouvernement d’un accord avec le RN",
+      "summary": "Reuters rapporte que le gouvernement a annoncé le 8 décembre l’indexation intégrale des pensions sur l’inflation dans le projet de budget de la Sécurité sociale, répondant à une demande du Rassemblement national. Cette concession intervient après que Marine Le Pen a déclaré préférer un budget imparfait à l’absence de budget. Le RN n’a toutefois pas garanti qu’il s’abstiendrait sur une éventuelle motion de censure, et Sébastien Chenu indique que le parti n’a pas encore tranché.",
+      "source_title": "Reuters",
+      "url": "https://www.reuters.com/world/france-may-force-budget-through-after-pension-concession-le-pens-rn-2026-12-08/",
+      "candidate_ids": [
+        "marine-le-pen"
+      ]
+    },
+    {
       "date": "2026-12-07",
       "title": "Huit personnalités participent au grand oral de l’Association de la presse présidentielle",
       "summary": "LCP diffuse les échanges du 7 décembre avec Édouard Philippe, Dominique de Villepin, Gabriel Attal, Raphaël Glucksmann, Éric Zemmour, Bruno Retailleau, Marine Le Pen et Jean-Luc Mélenchon. L’émission porte notamment sur le rapport à la presse, la liberté d’informer et la place d’une information indépendante. Il s’agit d’une audition médiatique, pas d’un débat contradictoire ni d’une investiture.",
