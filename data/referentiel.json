@@ -1,7 +1,7 @@
 {
   "schema_version": "1.3",
-  "updated_at": "2026-12-07",
-  "methodology": "Mise à jour du 5 décembre 2026. Répertoire de profils suivis par plusieurs observatoires indépendants, non assimilable à la liste officielle des candidats. Statut de candidature, investiture et validation institutionnelle sont distincts. Les 500 présentations et le contrôle du Conseil constitutionnel interviendront selon le calendrier légal de 2027. Les divergences entre observatoires sont signalées dans les fiches ; une annonce de candidature rapportée par une base tierce ne vaut pas validation officielle. Les positions restent vides lorsqu'aucune pièce individuelle suffisamment précise n'est associée au thème. Les propositions anciennes, de parti ou thématiques ne sont pas transformées en engagements personnels 2027. Depuis le 5 décembre 2026, dix-sept profils disposent de positions placées sur l'échelle −2 à +2 du questionnaire (champ answer_value), à partir de mesures recensées par PresiTracker2027 et de leurs sources primaires, ou de sources consultées directement (programme, presse) lorsque le champ evidence_status l'indique. Ce placement est une interprétation de la mesure citée ; il peut être contesté et corrigé. Contrôle effectué le 2026-12-06 : la notice officielle Ifop-Fiducial n°10405 du 1er décembre a été relue hypothèse par hypothèse. Les autres notices 10406, 10407 et 10408 présentes en décembre dans l'espace de la Commission ne sont pas des intentions de vote et sont exclues. Les propositions d'IA de Gabriel Attal sont reprises de son site de campagne, donc attribuées comme source auto-publiée ; aucun score de proximité n'est déduit lorsque la correspondance avec l'échelle de réponse est incertaine. Mise à jour du 7 décembre 2026 : intégration de la notice officielle Toluna Harris Interactive n°10414 (publication du 6 décembre), avec une entrée distincte par chacune des six hypothèses de premier tour et deux duels de second tour. Les bases utiles diffèrent selon les configurations ; les intervalles individuels ne sont pas ajoutés faute de relevé fiable par candidat. Actualités du 5 au 6 décembre ajoutées avec distinction entre discours, proposition partielle et document de programme.",
+  "updated_at": "2026-12-08",
+  "methodology": "Mise à jour du 5 décembre 2026. Répertoire de profils suivis par plusieurs observatoires indépendants, non assimilable à la liste officielle des candidats. Statut de candidature, investiture et validation institutionnelle sont distincts. Les 500 présentations et le contrôle du Conseil constitutionnel interviendront selon le calendrier légal de 2027. Les divergences entre observatoires sont signalées dans les fiches ; une annonce de candidature rapportée par une base tierce ne vaut pas validation officielle. Les positions restent vides lorsqu'aucune pièce individuelle suffisamment précise n'est associée au thème. Les propositions anciennes, de parti ou thématiques ne sont pas transformées en engagements personnels 2027. Depuis le 5 décembre 2026, dix-sept profils disposent de positions placées sur l'échelle −2 à +2 du questionnaire (champ answer_value), à partir de mesures recensées par PresiTracker2027 et de leurs sources primaires, ou de sources consultées directement (programme, presse) lorsque le champ evidence_status l'indique. Ce placement est une interprétation de la mesure citée ; il peut être contesté et corrigé. Contrôle effectué le 2026-12-06 : la notice officielle Ifop-Fiducial n°10405 du 1er décembre a été relue hypothèse par hypothèse. Les autres notices 10406, 10407 et 10408 présentes en décembre dans l'espace de la Commission ne sont pas des intentions de vote et sont exclues. Les propositions d'IA de Gabriel Attal sont reprises de son site de campagne, donc attribuées comme source auto-publiée ; aucun score de proximité n'est déduit lorsque la correspondance avec l'échelle de réponse est incertaine. Mise à jour du 7 décembre 2026 : intégration de la notice officielle Toluna Harris Interactive n°10414 (publication du 6 décembre), avec une entrée distincte par chacune des six hypothèses de premier tour et deux duels de second tour. Les bases utiles diffèrent selon les configurations ; les intervalles individuels ne sont pas ajoutés faute de relevé fiable par candidat. Actualités du 5 au 6 décembre ajoutées avec distinction entre discours, proposition partielle et document de programme. Veille du 8 décembre 2026 : contrôle de l’espace officiel de la Commission des sondages ; la notice IV la plus récente repérée reste la n°10415, publiée le 6 décembre. Les notices n°10416 (relations présidence-presse), n°10417 (alimentation) et les baromètres n°10412/n°10413 ne sont pas des intentions de vote et ne sont pas intégrés comme sondages. Actualités du 6 et 7 décembre ajoutées avec leurs statuts de preuve ; les déclarations de campagne restent distinguées des programmes publiés.",
   "sources": [
     {
       "title": "PresiTracker2027 — profils et statuts des 74 personnalités suivies, pointage du 5 décembre 2026",
@@ -493,6 +493,30 @@
       "publisher": "TF1 Info",
       "checked_at": "2026-12-07",
       "role": "Compte rendu journalistique de déclarations de campagne."
+    },
+    {
+      "title": "LCP — Grand oral des personnalités présidentielles devant l’Association de la presse présidentielle, 7 décembre 2026",
+      "url": "https://www.youtube.com/watch?v=KvWqB0xieQ0",
+      "date": "2026-12-07",
+      "publisher": "LCP — Assemblée nationale",
+      "checked_at": "2026-12-08",
+      "role": "Source audiovisuelle primaire de l’audition ; huit personnalités participantes."
+    },
+    {
+      "title": "Le Monde — Marine Le Pen réfléchit à un passage en force contre le Conseil constitutionnel",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/06/presidentielle-2027-marine-le-pen-reflechit-a-un-passage-en-force-contre-le-conseil-constitutionnel_6818780_6205049.html",
+      "date": "2026-12-06",
+      "publisher": "Le Monde",
+      "checked_at": "2026-12-08",
+      "role": "Information journalistique attribuée au quotidien et à ses sources ; à ne pas confondre avec un acte juridique ou une décision officielle."
+    },
+    {
+      "title": "Le Monde — En direct présidentielle 2027, 7 décembre 2026",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-presidentielle-2027-quels-sont-les-principaux-enseignements-de-l-enquete-electorale-posez-vos-questions-a-blanche-leridon-directrice-des-etudes-france-de-l-institut-montaigne_6818550_823448.html",
+      "date": "2026-12-07",
+      "publisher": "Le Monde",
+      "checked_at": "2026-12-08",
+      "role": "Compte rendu des déclarations faites devant l’Association de la presse présidentielle, notamment sur la primaire droite-centre."
     }
   ],
   "candidates": [
@@ -10252,6 +10276,46 @@
   ],
   "news": [
     {
+      "date": "2026-12-07",
+      "title": "Huit personnalités participent au grand oral de l’Association de la presse présidentielle",
+      "summary": "LCP diffuse les échanges du 7 décembre avec Édouard Philippe, Dominique de Villepin, Gabriel Attal, Raphaël Glucksmann, Éric Zemmour, Bruno Retailleau, Marine Le Pen et Jean-Luc Mélenchon. L’émission porte notamment sur le rapport à la presse, la liberté d’informer et la place d’une information indépendante. Il s’agit d’une audition médiatique, pas d’un débat contradictoire ni d’une investiture.",
+      "source_title": "LCP — Présidentielle 2027 : le grand oral des candidats face à la presse présidentielle",
+      "url": "https://www.youtube.com/watch?v=KvWqB0xieQ0",
+      "candidate_ids": [
+        "edouard-philippe",
+        "dominique-de-villepin",
+        "gabriel-attal",
+        "raphael-glucksmann",
+        "eric-zemmour",
+        "bruno-retailleau",
+        "marine-le-pen",
+        "jean-luc-melenchon"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Gabriel Attal juge la primaire de la droite et du centre « bloquée »",
+      "summary": "Devant l’Association de la presse présidentielle, Gabriel Attal estime que l’organisation d’une primaire est très compliquée, notamment parce qu’Édouard Philippe refuse d’y participer. Attal se dit favorable à un débat entre les quatre personnalités le 12 janvier, demandé par 187 parlementaires. La tenue de la primaire reste incertaine ; le débat n’est pas une investiture.",
+      "source_title": "Le Monde — En direct : présidentielle 2027, actualité politique du 7 décembre",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-presidentielle-2027-quels-sont-les-principaux-enseignements-de-l-enquete-electorale-posez-vos-questions-a-blanche-leridon-directrice-des-etudes-france-de-l-institut-montaigne_6818550_823448.html",
+      "candidate_ids": [
+        "gabriel-attal",
+        "edouard-philippe",
+        "bruno-retailleau",
+        "david-lisnard"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Raphaël Glucksmann annonce vouloir faire voter la proportionnelle avant une dissolution",
+      "summary": "Lors d’une séquence de campagne rapportée le 7 décembre, Raphaël Glucksmann indique qu’il ferait voter la représentation proportionnelle avant de dissoudre l’Assemblée nationale afin que sa composition reflète les choix des électeurs. Cette déclaration publique est à distinguer du programme détaillé annoncé pour janvier 2027.",
+      "source_title": "La Dépêche du Midi — Direct présidentielle 2027 du 7 décembre",
+      "url": "https://www.ladepeche.fr/2026/12/07/direct-election-presidentielle-2027-david-lisnard-talonne-jean-luc-melenchon-segolene-royal-sen-prend-a-raphael-glucksmann-suivez-les-dernieres-infos-13690255.php",
+      "candidate_ids": [
+        "raphael-glucksmann"
+      ]
+    },
+    {
       "date": "2026-12-06",
       "title": "Toluna Harris Interactive publie huit scénarios d’intentions de vote",
       "summary": "La notice n°10414, publiée le 6 décembre pour M6, RTL et L’Express, présente six hypothèses de premier tour et deux duels de second tour. Les bases utiles diffèrent selon les scénarios ; les configurations sont conservées séparément. La notice rappelle que les résultats sont une photographie et non une prédiction.",
@@ -10306,6 +10370,16 @@
       "summary": "Invitée sur LCI le samedi 5 décembre, Marine Le Pen déclare qu’en cas de défaite au printemps elle ne se représenterait pas à une présidentielle ultérieure. Cette déclaration porte sur une éventuelle candidature future et ne constitue pas un retrait de sa candidature actuelle à 2027.",
       "source_title": "TF1 Info — entretien de Marine Le Pen sur LCI",
       "url": "https://www.tf1info.fr/politique/elections/presidentielle/",
+      "candidate_ids": [
+        "marine-le-pen"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Le RN étudie les voies d’un référendum sur l’immigration malgré un éventuel avis défavorable du Conseil constitutionnel",
+      "summary": "Selon des informations publiées par Le Monde le 6 décembre, l’équipe de Marine Le Pen a demandé des notes juridiques sur les suites possibles d’un avis négatif ou d’une annulation d’un référendum envisagé sur l’immigration. Le journal rapporte que plusieurs options ne sont pas arbitrées. Il s’agit d’informations attribuées au quotidien et de déclarations de responsables de campagne, non d’une décision institutionnelle ni d’un texte juridique adopté.",
+      "source_title": "Le Monde — Marine Le Pen réfléchit à un passage en force contre le Conseil constitutionnel",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/06/presidentielle-2027-marine-le-pen-reflechit-a-un-passage-en-force-contre-le-conseil-constitutionnel_6818780_6205049.html",
       "candidate_ids": [
         "marine-le-pen"
       ]
@@ -10392,50 +10466,6 @@
       "url": "https://www.lcp.fr/actualites/presidentielle-2027-gabriel-attal-devoile-74-engagements-pour-la-france",
       "candidate_ids": [
         "gabriel-attal"
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Dîner autour de Gérard Larcher : les divergences demeurent entre les candidats de droite et du centre",
-      "summary": "Le 30 novembre, Gérard Larcher a réuni Bruno Retailleau, David Lisnard, Gabriel Attal et Édouard Philippe pour tenter de définir une méthode de départage et une candidature commune. Les divergences sur la méthode et les débats préalables demeurent, selon les comptes rendus publiés le 1er décembre.",
-      "source_title": "Le Figaro",
-      "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-les-candidats-du-centre-et-de-la-droite-autour-de-gerard-larcher-pour-sortir-de-l-impasse-20261130",
-      "candidate_ids": [
-        "bruno-retailleau",
-        "david-lisnard",
-        "gabriel-attal",
-        "edouard-philippe"
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "title": "Bruno Le Maire annonce qu'il ne sera pas candidat en 2027",
-      "summary": "L'ancien ministre de l'Économie annonce qu'il ne sera pas candidat, tout en indiquant continuer à défendre un projet. Ses 50 propositions de novembre ne doivent donc pas être présentées comme un programme de candidature.",
-      "source_title": "Le Monde",
-      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/bruno-le-maire-annonce-ne-pas-etre-candidat-a-l-election_6817163_6205049.html",
-      "candidate_ids": [
-        "bruno-le-maire"
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Accord de coalition annoncé entre les Écologistes et La France insoumise",
-      "summary": "Le 30 novembre, Marine Tondelier et Jean-Luc Mélenchon ont annoncé un accord de coalition gouvernementale. La consultation des adhérents écologistes est prévue le 13 décembre ; TF1 précise que le retrait formel de Tondelier dépend du résultat de ce vote. D’autres bases de suivi la classent déjà retirée : son statut est donc à confirmer.",
-      "source_title": "TF1 Info",
-      "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-marine-tondelier-et-jean-luc-melenchon-d-accord-pour-une-coalition-gouvernementale-2479081.html",
-      "candidate_ids": [
-        "marine-tondelier",
-        "jean-luc-melenchon"
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Teddy Riner confronté à plusieurs départs dans son équipe de campagne",
-      "summary": "TF1-LCI rapporte le 30 novembre les départs de Cédric Viot, chargé de la recherche des parrainages, et de Sophie Baumont, responsable des relations presse, après le départ de la directrice de communication.",
-      "source_title": "TF1 Info",
-      "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-des-desaccords-profonds-sur-la-strategie-de-campagne-teddy-riner-confronte-a-plusieurs-demissions-au-sein-de-son-equipe-2479020.html",
-      "candidate_ids": [
-        "teddy-riner"
       ]
     }
   ],
@@ -10572,6 +10602,21 @@
       "date": "2026-12-07",
       "type": "actualite",
       "summary": "Ajout des actualités des 5 et 6 décembre sur l’enquête Ipsos publiée par Le Monde, le meeting de Raphaël Glucksmann, le discours de Jean-Luc Mélenchon au Havre et la déclaration de Marine Le Pen sur une éventuelle candidature ultérieure."
+    },
+    {
+      "date": "2026-12-08",
+      "type": "sondages",
+      "summary": "Contrôle de l’espace officiel de la Commission des sondages : aucune nouvelle notice d’intentions de vote après la n°10415 du 6 décembre. Les notices 10416 et 10417 et les baromètres de décembre ont été écartés. Historique polls conservé sans nouveau point."
+    },
+    {
+      "date": "2026-12-08",
+      "type": "actualite",
+      "summary": "Ajout des actualités des 6 et 7 décembre : grand oral de huit personnalités devant l’Association de la presse présidentielle, déclarations de Gabriel Attal sur la primaire, informations du Monde sur les scénarios étudiés par l’équipe de Marine Le Pen concernant un référendum, et déclaration de Raphaël Glucksmann sur la proportionnelle."
+    },
+    {
+      "date": "2026-12-08",
+      "type": "methodologie",
+      "summary": "Vérification croisée du relevé Hémicycle : 36 candidatures déclarées au 30 novembre, huit personnalités sans déclaration ferme et un retrait selon cet observatoire. Le répertoire de 74 profils conserve son périmètre élargi ; aucune candidature n’est qualifiée institutionnellement avant la décision du Conseil constitutionnel."
     }
   ],
   "unknown_topics": [
@@ -15997,15 +16042,15 @@
     "chart_rule": "Le graphique affiche des points d'enquête et leurs intervalles de confiance lorsque disponibles ; il ne relie pas les points par une courbe et ne calcule aucune moyenne. Les configurations, dates de terrain, dates de publication, effectifs utiles et notices restent consultables.",
     "uncertainty": "Les fourchettes à 95 % affichées sont celles relevées dans les notices ou leur transcription. Les chiffres sans intervalle vérifié n'en affichent pas. Une différence de score ne doit pas être interprétée comme une évolution certaine lorsque les intervalles se chevauchent ou que les hypothèses diffèrent.",
     "news_context": "Les événements d'actualité peuvent être affichés en repères chronologiques à côté des sondages, mais aucune variation ne leur est attribuée automatiquement : une chronologie ne démontre pas un lien causal.",
-    "last_checked": "2026-12-07",
+    "last_checked": "2026-12-08",
     "official_source": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026",
     "second_round_rule": "Les duels de second tour sont affichés comme des hypothèses distinctes. Les résultats d’un duel ne doivent pas être comparés à ceux d’un autre duel comme s’il s’agissait d’un classement. Les scores sont exprimés en pourcentage des suffrages exprimés.",
     "last_notice_review": {
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "latest_iv_notice": "10415",
       "latest_iv_publication_date": "2026-12-06",
       "latest_iv_institute": "Ipsos bva – Cesi École d’ingénieurs",
-      "result": "Nouvelle notice IV n°10415 (Ipsos bva, Enquête électorale française vague 4, diffusion du 6 décembre 2026) : cinq hypothèses de premier tour intégrées séparément, aucun duel de second tour. La notice 10416 (Ifop, rapports entre la présidence et la presse) n’est pas une intention de vote. La notice 10414 (Toluna Harris Interactive) reste intégrée."
+      "result": "Aucune nouvelle notice d’intentions de vote publiée après la n°10415 n’a été identifiée dans l’espace officiel consulté le 8 décembre. Les notices n°10416 (rapports entre la présidence et la presse politique), n°10417 (observatoire de l’alimentation), n°10412 (baromètre politique), n°10413 (pression des proches) et les autres baromètres ne sont pas des intentions de vote. Les données de sondage existantes sont conservées sans ajout ni modification."
     }
   },
   "programme_tracking": {
@@ -16022,10 +16067,11 @@
     "measures_coverage_note": "1 771 mesures relevées dans 9 programmes analysés selon la notice du jeu de données au 3 décembre 2026. Le suivi porte sur 27 profils et ne couvre donc pas les 74 personnalités du répertoire.",
     "classification_note": "Distinguer programme complet, premières propositions, document en cours d’écriture et absence de document identifié. Un programme de parti n’est pas automatiquement un programme personnel de candidature.",
     "scope_note": "Le dataset public décrit 27 profils ; les 1 771 mesures ne sont pas extrapolées aux 74 profils du baromètre. Le relevé du 3 décembre indique 6 programmes publiés, 9 candidats avec premières propositions et 12 sans programme identifié dans ce périmètre.",
-    "last_checked": "2026-12-07"
+    "last_checked": "2026-12-08",
+    "coverage_note": "Contrôle du 8 décembre : les pages de suivi des programmes restent des sources secondaires de repérage. Les statistiques consolidées conservées sont celles du dataset au 3 décembre 2026 (27 profils seulement) ; elles ne sont pas extrapolées aux 74 profils du référentiel. La campagne de Bruno Retailleau publie un projet en cours d’écriture, version du 2 décembre ; les plans de Marine Le Pen sont des documents partiels, non un programme complet."
   },
   "candidate_tracking": {
-    "checked_at": "2026-12-05",
+    "checked_at": "2026-12-08",
     "repository_scope": {
       "profiles_tracked": 74,
       "status_counts": {
@@ -16066,7 +16112,7 @@
         "declared": 36,
         "not_firmly_declared": 8,
         "withdrawn": 1,
-        "note": "Pointage des annonces publiques au 30 novembre 2026 ; la liste institutionnelle définitive relève du Conseil constitutionnel après contrôle des parrainages."
+        "note": "Page consultée le 8 décembre 2026 ; elle affiche un relevé de 36 candidatures déclarées au 30 novembre, huit personnalités sans déclaration ferme et un retrait. Le total est un périmètre d’annonces publiques, distinct du répertoire éditorial de 74 profils et de la future liste officielle du Conseil constitutionnel."
       },
       {
         "source": "Source Civique",
