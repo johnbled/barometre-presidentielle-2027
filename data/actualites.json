@@ -243,6 +243,36 @@
       "checked_at": "2026-12-08"
     },
     {
+      "id": "2026-12-07-david-lisnard-reunit-les-parlementaires-qui-le-soutiennent",
+      "date": "2026-12-07",
+      "category": "alliances",
+      "title": "David Lisnard réunit les parlementaires qui le soutiennent",
+      "summary": "Selon Public Sénat, David Lisnard réunit le mardi 8 décembre au soir, à l’abri des caméras, les députés et sénateurs de son « cercle des parlementaires », qui compte une trentaine d’élus au total, dont près d’une vingtaine de sénateurs, après une réunion préalable avec les seuls sénateurs intéressés par sa démarche. L’article cite des sénateurs du groupe Les Républicains qui le soutiennent, évoque des soutiens possibles au groupe Union centriste et rapporte le ralliement du député Guillaume Kasbarian. Une sénatrice ralliée y déclare : « Avoir des parlementaires, ça crédibilise aussi un candidat à la présidentielle. »",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/avoir-des-parlementaires-ca-credibilise-aussi-un-candidat-a-la-presidentielle-david-lisnard-reunit-discretement-ses-soutiens-ce-mardi",
+      "checked_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-07-raphael-glucksmann-met-en-cause-les-positions-de-jean-luc-melenchon-sur-l-ukraine",
+      "date": "2026-12-07",
+      "category": "campagne",
+      "title": "Raphaël Glucksmann met en cause les positions de Jean-Luc Mélenchon sur l’Ukraine",
+      "summary": "Selon LCP, Raphaël Glucksmann a déclaré le 7 décembre, lors de son grand oral devant la presse présidentielle, que Jean-Luc Mélenchon et Marine Le Pen « mettent en danger les intérêts vitaux de notre pays », tout en refusant de les placer sur un même pied d’égalité. Il reproche à Jean-Luc Mélenchon de « reprendre les éléments de langage de M. Lavrov » et estime que ceux qui « remettent en cause le soutien à la résistance ukrainienne participent de l’affaiblissement de la France ». Il a ajouté : « il ne faut pas qu’il dirige la France ».",
+      "candidate_ids": [
+        "raphael-glucksmann",
+        "jean-luc-melenchon",
+        "marine-le-pen"
+      ],
+      "topic_ids": [],
+      "source_title": "LCP",
+      "url": "https://lcp.fr/actualites/il-ne-faut-pas-que-jean-luc-melenchon-dirige-la-france-raphael-glucksmann-met-en-cause",
+      "checked_at": "2026-12-08"
+    },
+    {
       "id": "2026-12-06-pres-de-190-parlementaires-demandent-un-debat-a-droite-et-au-centre",
       "date": "2026-12-06",
       "category": "alliances",
@@ -462,5 +492,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-07"
+  "checked_at": "2026-12-08"
 }
