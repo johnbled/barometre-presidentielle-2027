@@ -18,6 +18,56 @@
   },
   "items": [
     {
+      "id": "2026-12-08-reuters-lisnard-battrait-le-pen-second-tour-sondage-odoxa",
+      "date": "2026-12-08",
+      "category": "campagne",
+      "title": "Sondage Odoxa : David Lisnard donné vainqueur face à Marine Le Pen au second tour",
+      "summary": "Reuters rapporte qu’une enquête Odoxa publiée le 8 décembre place David Lisnard en tête face à Marine Le Pen dans l’hypothèse d’un second tour, avec 53 % des intentions de vote. Au premier tour, Marine Le Pen reste en tête selon les scénarios testés, tandis que Jean-Luc Mélenchon est deuxième et David Lisnard se rapproche. Odoxa souligne toutefois que la dynamique de David Lisnard demeure fragile et que sa notoriété comme celle de son programme restent limitées.",
+      "candidate_ids": [
+        "david-lisnard",
+        "marine-le-pen",
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [],
+      "source_title": "Reuters",
+      "url": "https://www.reuters.com/world/conservative-lisnard-seen-beating-le-pen-if-he-reaches-runoff-poll-shows-2026-12-08/",
+      "checked_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-reuters-budget-concession-retraites-rn-le-pen",
+      "date": "2026-12-08",
+      "category": "campagne",
+      "title": "Budget 2027 : l’indexation des retraites rapproche le gouvernement d’un accord avec le RN",
+      "summary": "Reuters rapporte que le gouvernement a annoncé le 8 décembre l’indexation intégrale des pensions sur l’inflation dans le projet de budget de la Sécurité sociale, répondant à une demande du Rassemblement national. Cette concession intervient après que Marine Le Pen a déclaré préférer un budget imparfait à l’absence de budget. Le RN n’a toutefois pas garanti qu’il s’abstiendrait sur une éventuelle motion de censure, et Sébastien Chenu indique que le parti n’a pas encore tranché.",
+      "candidate_ids": [
+        "marine-le-pen"
+      ],
+      "topic_ids": [
+        "retraites",
+        "finances-publiques"
+      ],
+      "source_title": "Reuters",
+      "url": "https://www.reuters.com/world/france-may-force-budget-through-after-pension-concession-le-pens-rn-2026-12-08/",
+      "checked_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-glucksmann-proportionnelle-avant-dissolution-le-monde",
+      "date": "2026-12-08",
+      "category": "propositions",
+      "title": "Raphaël Glucksmann veut instaurer la proportionnelle avant une dissolution de l’Assemblée",
+      "summary": "Dans son premier grand meeting de campagne, tenu à Paris le 6 décembre, Raphaël Glucksmann a proposé de faire adopter le scrutin proportionnel aux élections législatives avant de dissoudre l’Assemblée nationale s’il était élu président. Le Monde présente cette annonce comme l’une des propositions institutionnelles marquantes de son discours et souligne les difficultés politiques d’une telle réforme dans un Parlement fragmenté.",
+      "candidate_ids": [
+        "raphael-glucksmann"
+      ],
+      "topic_ids": [
+        "institutions",
+        "elections"
+      ],
+      "source_title": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/08/presidentielle-2027-raphael-glucksmann-veut-instaurer-la-proportionnelle-pour-rompre-avec-la-pratique-jupiterienne-d-emmanuel-macron_6819434_823448.html",
+      "checked_at": "2026-12-08"
+    },
+    {
       "id": "2026-12-08-france-divisee-centre-gauche-presidentielle-2027",
       "date": "2026-12-08",
       "category": "alliances",
@@ -38,24 +88,38 @@
       "checked_at": "2026-12-08"
     },
     {
-      "id": "2026-12-07-enquete-ipsos-bva-lisnard-progresse-presidentielle",
+      "id": "2026-12-07-primaire-droite-centre-debat-12-janvier",
       "date": "2026-12-07",
-      "category": "campagne",
-      "title": "Sondage présidentielle : David Lisnard progresse, Marine Le Pen reste en tête",
-      "summary": "L’enquête électorale Ipsos-BVA réalisée pour Le Monde, le Cevipof, la Fondation Jean-Jaurès et l’Institut Montaigne teste plusieurs configurations de premier tour. Dans l’hypothèse réunissant quatre candidats de droite et du centre, Marine Le Pen obtient 29,5 %, Jean-Luc Mélenchon 17,5 % et David Lisnard 13,5 %, devant Raphaël Glucksmann (11 %) et Édouard Philippe (7,5 %). Les résultats varient selon les configurations ; ils ne constituent pas une prévision du résultat du scrutin.",
+      "category": "alliances",
+      "title": "Primaire à droite et au centre : Gabriel Attal juge la situation bloquée",
+      "summary": "Lors du grand oral de l’Association de la presse présidentielle, Gabriel Attal a estimé que l’organisation d’une primaire à droite et au centre était bloquée, notamment en raison du refus d’Édouard Philippe d’y participer. Il s’est dit favorable à un débat entre les quatre principales personnalités de cet espace politique le 12 janvier, comme le demandent 187 parlementaires. Édouard Philippe, Gabriel Attal et Bruno Retailleau ont donné leur accord au débat ; la réponse de David Lisnard n’était pas connue au moment du direct du Monde.",
       "candidate_ids": [
-        "marine-le-pen",
-        "jean-luc-melenchon",
-        "david-lisnard",
-        "raphael-glucksmann",
-        "edouard-philippe",
         "gabriel-attal",
-        "bruno-retailleau"
+        "edouard-philippe",
+        "bruno-retailleau",
+        "david-lisnard"
       ],
       "topic_ids": [],
       "source_title": "Le Monde",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/06/enquete-electorale-presidentielle-2027-david-lisnard-confirme-sa-percee-le-socle-de-marine-le-pen-s-effrite_6818842_823448.html",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-presidentielle-2027-quels-sont-les-principaux-enseignements-de-l-enquete-electorale-posez-vos-questions-a-blanche-leridon-directrice-des-etudes-france-de-l-institut-montaigne_6818550_823448.html",
       "checked_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-07-nicolas-metzdorf-et-guillaume-kasbarian-soutiennent-david-lisnard",
+      "date": "2026-12-07",
+      "category": "alliances",
+      "title": "Les députés Nicolas Metzdorf et Guillaume Kasbarian soutiennent David Lisnard",
+      "summary": "Selon Les Nouvelles Calédoniennes, qui reprennent Outremers360, le député Renaissance de Nouvelle-Calédonie Nicolas Metzdorf a annoncé dans un entretien au JDD, le dimanche 6 décembre, son soutien à David Lisnard pour la présidentielle. Il se présente comme l'aile droite du macronisme et estime que David Lisnard correspond le mieux à ses convictions, notamment en matière économique. L'article indique que l'ancien ministre du Logement Guillaume Kasbarian soutient lui aussi le maire de Cannes, dont il juge le projet « authentiquement libéral et réformateur ».",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [],
+      "source_title": "Les Nouvelles Calédoniennes (Outremers360)",
+      "url": "https://www.lnc.nc/article/presidentielle-2027-nicolas-metzdorf-annonce-son-soutien-a-david-lisnard",
+      "image_url": "https://www.lnc.nc/sites/default/files/styles/article_principale/public/melody/315838/ad984075c51b6b1a885a84v_00137690.jpg?itok=XMUylUxi",
+      "image_alt": "Nicolas Metzdorf prend la parole au micro lors d'une réunion publique.",
+      "image_credit": "Photo Archives LNC / Anne-Claire Pophillat",
+      "checked_at": "2026-12-07"
     },
     {
       "id": "2026-12-07-marine-le-pen-budget-2027-mauvais-budget",
@@ -72,21 +136,20 @@
       "checked_at": "2026-12-08"
     },
     {
-      "id": "2026-12-07-primaire-droite-centre-debat-12-janvier",
+      "id": "2026-12-07-lfi-critique-les-propos-de-raphael-glucksmann-sur-le-second-tour",
       "date": "2026-12-07",
-      "category": "alliances",
-      "title": "Primaire à droite et au centre : Gabriel Attal juge la situation bloquée",
-      "summary": "Lors du grand oral de l’Association de la presse présidentielle, Gabriel Attal a estimé que l’organisation d’une primaire à droite et au centre était bloquée, notamment en raison du refus d’Édouard Philippe d’y participer. Il s’est dit favorable à un débat entre les quatre principales personnalités de cet espace politique le 12 janvier, comme le demandent 187 parlementaires. Édouard Philippe, Gabriel Attal et Bruno Retailleau ont donné leur accord au débat ; la réponse de David Lisnard n’était pas connue au moment du direct du Monde.",
+      "category": "campagne",
+      "title": "LFI critique les propos de Raphaël Glucksmann sur un second tour Le Pen-Mélenchon",
+      "summary": "Selon Le Nouvel Obs, lors de son meeting du 6 décembre à La Villette, Raphaël Glucksmann a qualifié de « second tour suicidaire » un duel entre Marine Le Pen et Jean-Luc Mélenchon, évoquant « fureur contre fureur, meute contre meute, Poutine contre Poutine ». Le coordinateur de La France insoumise, Manuel Bompard, lui reproche de mettre sur le même plan l'extrême droite et la candidature de gauche la mieux placée pour le second tour ; d'autres responsables insoumis ont également critiqué ces propos. Marine Tondelier, qui a annoncé un accord avec LFI, a dénoncé une dérive vers les « gauches irréconciliables ».",
       "candidate_ids": [
-        "gabriel-attal",
-        "edouard-philippe",
-        "bruno-retailleau",
-        "david-lisnard"
+        "raphael-glucksmann",
+        "jean-luc-melenchon",
+        "marine-tondelier"
       ],
       "topic_ids": [],
-      "source_title": "Le Monde",
-      "url": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-presidentielle-2027-quels-sont-les-principaux-enseignements-de-l-enquete-electorale-posez-vos-questions-a-blanche-leridon-directrice-des-etudes-france-de-l-institut-montaigne_6818550_823448.html",
-      "checked_at": "2026-12-08"
+      "source_title": "Le Nouvel Obs, via Yahoo Actualités",
+      "url": "https://fr.news.yahoo.com/fureur-contre-fureur-meeting-glucksmann-075322784.html",
+      "checked_at": "2026-12-07"
     },
     {
       "id": "2026-12-07-huit-candidats-detaillent-leur-rapport-a-la-presse",
@@ -129,36 +192,40 @@
       "checked_at": "2026-12-07"
     },
     {
-      "id": "2026-12-07-lfi-critique-les-propos-de-raphael-glucksmann-sur-le-second-tour",
+      "id": "2026-12-07-enquete-ipsos-bva-lisnard-progresse-presidentielle",
       "date": "2026-12-07",
       "category": "campagne",
-      "title": "LFI critique les propos de Raphaël Glucksmann sur un second tour Le Pen-Mélenchon",
-      "summary": "Selon Le Nouvel Obs, lors de son meeting du 6 décembre à La Villette, Raphaël Glucksmann a qualifié de « second tour suicidaire » un duel entre Marine Le Pen et Jean-Luc Mélenchon, évoquant « fureur contre fureur, meute contre meute, Poutine contre Poutine ». Le coordinateur de La France insoumise, Manuel Bompard, lui reproche de mettre sur le même plan l'extrême droite et la candidature de gauche la mieux placée pour le second tour ; d'autres responsables insoumis ont également critiqué ces propos. Marine Tondelier, qui a annoncé un accord avec LFI, a dénoncé une dérive vers les « gauches irréconciliables ».",
+      "title": "Sondage présidentielle : David Lisnard progresse, Marine Le Pen reste en tête",
+      "summary": "L’enquête électorale Ipsos-BVA réalisée pour Le Monde, le Cevipof, la Fondation Jean-Jaurès et l’Institut Montaigne teste plusieurs configurations de premier tour. Dans l’hypothèse réunissant quatre candidats de droite et du centre, Marine Le Pen obtient 29,5 %, Jean-Luc Mélenchon 17,5 % et David Lisnard 13,5 %, devant Raphaël Glucksmann (11 %) et Édouard Philippe (7,5 %). Les résultats varient selon les configurations ; ils ne constituent pas une prévision du résultat du scrutin.",
       "candidate_ids": [
-        "raphael-glucksmann",
+        "marine-le-pen",
         "jean-luc-melenchon",
-        "marine-tondelier"
+        "david-lisnard",
+        "raphael-glucksmann",
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau"
       ],
       "topic_ids": [],
-      "source_title": "Le Nouvel Obs, via Yahoo Actualités",
-      "url": "https://fr.news.yahoo.com/fureur-contre-fureur-meeting-glucksmann-075322784.html",
-      "checked_at": "2026-12-07"
+      "source_title": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/06/enquete-electorale-presidentielle-2027-david-lisnard-confirme-sa-percee-le-socle-de-marine-le-pen-s-effrite_6818842_823448.html",
+      "checked_at": "2026-12-08"
     },
     {
-      "id": "2026-12-07-nicolas-metzdorf-et-guillaume-kasbarian-soutiennent-david-lisnard",
-      "date": "2026-12-07",
+      "id": "2026-12-06-pres-de-190-parlementaires-demandent-un-debat-a-droite-et-au-centre",
+      "date": "2026-12-06",
       "category": "alliances",
-      "title": "Les députés Nicolas Metzdorf et Guillaume Kasbarian soutiennent David Lisnard",
-      "summary": "Selon Les Nouvelles Calédoniennes, qui reprennent Outremers360, le député Renaissance de Nouvelle-Calédonie Nicolas Metzdorf a annoncé dans un entretien au JDD, le dimanche 6 décembre, son soutien à David Lisnard pour la présidentielle. Il se présente comme l'aile droite du macronisme et estime que David Lisnard correspond le mieux à ses convictions, notamment en matière économique. L'article indique que l'ancien ministre du Logement Guillaume Kasbarian soutient lui aussi le maire de Cannes, dont il juge le projet « authentiquement libéral et réformateur ».",
+      "title": "Près de 190 parlementaires demandent un débat entre Attal, Lisnard, Philippe et Retailleau",
+      "summary": "Selon Reuters, qui cite une tribune parue dans La Tribune Dimanche, près de 190 parlementaires LR, Renaissance, Horizons, MoDem et LIOT demandent un débat entre Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau, avec des règles identiques pour tous. Les signataires disent vouloir éviter une dispersion des voix au premier tour et un second tour entre Marine Le Pen et Jean-Luc Mélenchon. Édouard Philippe a indiqué qu'il y participerait « avec plaisir » ; selon plusieurs médias citant leur entourage, Gabriel Attal et Bruno Retailleau donneraient aussi leur accord.",
       "candidate_ids": [
-        "david-lisnard"
+        "gabriel-attal",
+        "david-lisnard",
+        "edouard-philippe",
+        "bruno-retailleau"
       ],
       "topic_ids": [],
-      "source_title": "Les Nouvelles Calédoniennes (Outremers360)",
-      "url": "https://www.lnc.nc/article/presidentielle-2027-nicolas-metzdorf-annonce-son-soutien-a-david-lisnard",
-      "image_url": "https://www.lnc.nc/sites/default/files/styles/article_principale/public/melody/315838/ad984075c51b6b1a885a84v_00137690.jpg?itok=XMUylUxi",
-      "image_alt": "Nicolas Metzdorf prend la parole au micro lors d'une réunion publique.",
-      "image_credit": "Photo Archives LNC / Anne-Claire Pophillat",
+      "source_title": "Reuters, via Boursorama",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/france-presidentielle-pres-de-190-elus-demandent-un-debat-du-centre-et-de-la-droite-la-tribune-dimanche-5108bca5a3760dedfbbc489d7138c060",
       "checked_at": "2026-12-07"
     },
     {
@@ -197,42 +264,6 @@
       "checked_at": "2026-12-07"
     },
     {
-      "id": "2026-12-06-pres-de-190-parlementaires-demandent-un-debat-a-droite-et-au-centre",
-      "date": "2026-12-06",
-      "category": "alliances",
-      "title": "Près de 190 parlementaires demandent un débat entre Attal, Lisnard, Philippe et Retailleau",
-      "summary": "Selon Reuters, qui cite une tribune parue dans La Tribune Dimanche, près de 190 parlementaires LR, Renaissance, Horizons, MoDem et LIOT demandent un débat entre Gabriel Attal, David Lisnard, Édouard Philippe et Bruno Retailleau, avec des règles identiques pour tous. Les signataires disent vouloir éviter une dispersion des voix au premier tour et un second tour entre Marine Le Pen et Jean-Luc Mélenchon. Édouard Philippe a indiqué qu'il y participerait « avec plaisir » ; selon plusieurs médias citant leur entourage, Gabriel Attal et Bruno Retailleau donneraient aussi leur accord.",
-      "candidate_ids": [
-        "gabriel-attal",
-        "david-lisnard",
-        "edouard-philippe",
-        "bruno-retailleau"
-      ],
-      "topic_ids": [],
-      "source_title": "Reuters, via Boursorama",
-      "url": "https://www.boursorama.com/actualite-economique/actualites/france-presidentielle-pres-de-190-elus-demandent-un-debat-du-centre-et-de-la-droite-la-tribune-dimanche-5108bca5a3760dedfbbc489d7138c060",
-      "checked_at": "2026-12-07"
-    },
-    {
-      "id": "2026-12-05-au-havre-jean-luc-melenchon-appelle-a-elargir-la-base-de-lfi",
-      "date": "2026-12-05",
-      "category": "campagne",
-      "title": "Au Havre, Jean-Luc Mélenchon appelle à élargir la base électorale de LFI",
-      "summary": "Selon L'Express, Jean-Luc Mélenchon a affirmé lors de son meeting du Havre, le 5 décembre, que La France insoumise devait élargir sa base électorale pour accéder au second tour. Il a rappelé sa proposition de retour à la retraite à 60 ans avec 40 annuités, ainsi que son projet de VIe République rédigée par une assemblée constituante, avec référendum d'initiative citoyenne et référendum révocatoire. Il a aussi interpellé la droite opposée à une alliance avec le RN et visé David Lisnard. Sur l'Ukraine, il a nié proposer des concessions territoriales à la Russie.",
-      "candidate_ids": [
-        "jean-luc-melenchon",
-        "david-lisnard"
-      ],
-      "topic_ids": [
-        "retraites",
-        "constitution",
-        "referendum"
-      ],
-      "source_title": "L'Express (6Médias, via Orange Actualités)",
-      "url": "https://actu.orange.fr/politique/presidentielle-2027-au-havre-jean-luc-melenchon-a-fait-passer-un-message-a-une-partie-de-la-droite-l-express-via-6medias-CNT000002udrJV.html",
-      "checked_at": "2026-12-07"
-    },
-    {
       "id": "2026-12-05-jean-luc-mlenchon-et-raphal-glucksmann-tiennent-de",
       "date": "2026-12-05",
       "category": "campagne",
@@ -258,6 +289,25 @@
         "watch": "Les suites données à ces rassemblements, les éventuelles propositions détaillées, les soutiens annoncés et les possibilités de rapprochement ou de concurrence durable.",
         "caveat": "Une proposition rapportée dans un article n’équivaut pas à un programme officiel complet."
       }
+    },
+    {
+      "id": "2026-12-05-au-havre-jean-luc-melenchon-appelle-a-elargir-la-base-de-lfi",
+      "date": "2026-12-05",
+      "category": "campagne",
+      "title": "Au Havre, Jean-Luc Mélenchon appelle à élargir la base électorale de LFI",
+      "summary": "Selon L'Express, Jean-Luc Mélenchon a affirmé lors de son meeting du Havre, le 5 décembre, que La France insoumise devait élargir sa base électorale pour accéder au second tour. Il a rappelé sa proposition de retour à la retraite à 60 ans avec 40 annuités, ainsi que son projet de VIe République rédigée par une assemblée constituante, avec référendum d'initiative citoyenne et référendum révocatoire. Il a aussi interpellé la droite opposée à une alliance avec le RN et visé David Lisnard. Sur l'Ukraine, il a nié proposer des concessions territoriales à la Russie.",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "david-lisnard"
+      ],
+      "topic_ids": [
+        "retraites",
+        "constitution",
+        "referendum"
+      ],
+      "source_title": "L'Express (6Médias, via Orange Actualités)",
+      "url": "https://actu.orange.fr/politique/presidentielle-2027-au-havre-jean-luc-melenchon-a-fait-passer-un-message-a-une-partie-de-la-droite-l-express-via-6medias-CNT000002udrJV.html",
+      "checked_at": "2026-12-07"
     },
     {
       "id": "2026-12-04-les-positions-de-marine-le-pen-et-jean-luc-mlencho",
@@ -379,244 +429,6 @@
         "watch": "Les mesures détaillées, les chiffrages, les priorités, les modalités de mise en œuvre et les éventuelles versions ultérieures du document.",
         "caveat": "Le nombre d’engagements ne renseigne pas, à lui seul, sur leur degré de précision ni sur leur faisabilité."
       }
-    },
-    {
-      "id": "2026-12-01-comparatif-des-propositions-sur-les-retraites",
-      "date": "2026-12-01",
-      "category": "propositions",
-      "title": "Retraites : sept projets, des âges de départ et des financements très différents",
-      "summary": "Les Décodeurs du Monde mettent en regard les orientations de Gabriel Attal, Raphaël Glucksmann, Marine Le Pen, David Lisnard, Jean-Luc Mélenchon, Édouard Philippe et Bruno Retailleau. Les écarts portent notamment sur l’âge de départ, la durée de cotisation, la prise en compte de la pénibilité et la place éventuelle de la capitalisation. Plusieurs modalités restent à préciser par les équipes concernées.",
-      "candidate_ids": [
-        "gabriel-attal",
-        "raphael-glucksmann",
-        "marine-le-pen",
-        "david-lisnard",
-        "jean-luc-melenchon",
-        "edouard-philippe",
-        "bruno-retailleau"
-      ],
-      "topic_ids": [
-        "retraites"
-      ],
-      "source_title": "Le Monde — Les Décodeurs",
-      "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/01/reforme-des-retraites-que-proposent-les-candidats-a-la-presidentielle-de-2027_6816946_4355770.html",
-      "checked_at": "2026-12-05",
-      "explainer": {
-        "what": "Une comparaison journalistique met en regard les orientations de sept personnalités sur les retraites.",
-        "meaning": "La réforme des retraites combine plusieurs paramètres : âge légal, durée de cotisation, carrières longues, pénibilité, niveau des pensions et financement. Une mesure isolée ne suffit donc pas à comparer deux projets.",
-        "positions": "Les différences rapportées portent sur l’âge de départ, la durée de cotisation, la prise en compte de la pénibilité et la place éventuelle de la capitalisation. Plusieurs modalités restent à préciser.",
-        "watch": "Les conditions d’éligibilité, les transitions entre générations, les hypothèses financières, les effets sur les pensions et les sources de financement.",
-        "caveat": "Comparer les orientations ne remplace pas l’examen des textes détaillés et des chiffrages complets de chaque équipe."
-      }
-    },
-    {
-      "id": "2026-12-01-dner-autour-de-grard-larcher-les-divergences-demeu",
-      "date": "2026-12-01",
-      "category": "alliances",
-      "title": "Dîner autour de Gérard Larcher : les divergences demeurent entre les candidats de droite et du centre",
-      "summary": "Le 30 novembre, Gérard Larcher a réuni Bruno Retailleau, David Lisnard, Gabriel Attal et Édouard Philippe pour tenter de définir une méthode de départage et une candidature commune. Les divergences sur la méthode et les débats préalables demeurent, selon les comptes rendus publiés le 1er décembre.",
-      "candidate_ids": [
-        "bruno-retailleau",
-        "david-lisnard",
-        "gabriel-attal",
-        "edouard-philippe"
-      ],
-      "topic_ids": [],
-      "source_title": "Le Figaro",
-      "url": "https://www.lefigaro.fr/elections/presidentielles/en-direct-presidentielle-2027-les-candidats-du-centre-et-de-la-droite-autour-de-gerard-larcher-pour-sortir-de-l-impasse-20261130",
-      "checked_at": "2026-12-05"
-    },
-    {
-      "id": "2026-12-01-bruno-le-maire-annonce-qu-il-ne-sera-pas-candidat",
-      "date": "2026-12-01",
-      "category": "candidatures",
-      "title": "Bruno Le Maire annonce qu'il ne sera pas candidat en 2027",
-      "summary": "L'ancien ministre de l'Économie annonce qu'il ne sera pas candidat, tout en indiquant continuer à défendre un projet. Ses 50 propositions de novembre ne doivent donc pas être présentées comme un programme de candidature.",
-      "candidate_ids": [
-        "bruno-le-maire"
-      ],
-      "topic_ids": [],
-      "source_title": "Le Monde",
-      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/01/bruno-le-maire-annonce-ne-pas-etre-candidat-a-l-election_6817163_6205049.html",
-      "checked_at": "2026-12-05"
-    },
-    {
-      "id": "2026-11-30-accord-de-coalition-annonc-entre-les-cologistes-et",
-      "date": "2026-11-30",
-      "category": "alliances",
-      "title": "Accord de coalition annoncé entre les Écologistes et La France insoumise",
-      "summary": "Le 30 novembre, Marine Tondelier et Jean-Luc Mélenchon ont annoncé un accord de coalition gouvernementale. La consultation des adhérents écologistes est prévue le 13 décembre ; TF1 précise que le retrait formel de Tondelier dépend du résultat de ce vote. D’autres bases de suivi la classent déjà retirée : son statut est donc à confirmer.",
-      "candidate_ids": [
-        "marine-tondelier",
-        "jean-luc-melenchon"
-      ],
-      "topic_ids": [],
-      "source_title": "TF1 Info",
-      "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-marine-tondelier-et-jean-luc-melenchon-d-accord-pour-une-coalition-gouvernementale-2479081.html",
-      "checked_at": "2026-12-05"
-    },
-    {
-      "id": "2026-11-30-teddy-riner-confront-plusieurs-dparts-dans-son-qui",
-      "date": "2026-11-30",
-      "category": "campagne",
-      "title": "Teddy Riner confronté à plusieurs départs dans son équipe de campagne",
-      "summary": "TF1-LCI rapporte le 30 novembre les départs de Cédric Viot, chargé de la recherche des parrainages, et de Sophie Baumont, responsable des relations presse, après le départ de la directrice de communication.",
-      "candidate_ids": [
-        "teddy-riner"
-      ],
-      "topic_ids": [],
-      "source_title": "TF1 Info",
-      "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-des-desaccords-profonds-sur-la-strategie-de-campagne-teddy-riner-confronte-a-plusieurs-demissions-au-sein-de-son-equipe-2479020.html",
-      "checked_at": "2026-12-05"
-    },
-    {
-      "id": "2026-11-27-marine-le-pen-dtaille-ses-promesses-pour-les-outre",
-      "date": "2026-11-27",
-      "category": "propositions",
-      "title": "Marine Le Pen détaille ses promesses pour les outre-mer",
-      "summary": "Marine Le Pen propose une loi de programmation de douze ans pour les outre-mer, visant l'autonomie économique et l'autosuffisance alimentaire et énergétique, ainsi qu'un « bouclier tarifaire » offrant un aller-retour annuel à prix plafonné vers l'Hexagone. Jordan Bardella annonce une hausse de 10 % de l'effort de l'État (environ 3 milliards d'euros sur le quinquennat). Pour la Guyane et Mayotte, elle évoque la suppression du droit du sol. Le texte complet de la loi n'était pas encore publié.",
-      "candidate_ids": [
-        "marine-le-pen",
-        "jordan-bardella"
-      ],
-      "topic_ids": [
-        "outremer",
-        "immigration",
-        "sante"
-      ],
-      "source_title": "LCP — Assemblée nationale",
-      "url": "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux",
-      "checked_at": "2026-12-05"
-    },
-    {
-      "id": "2026-11-20-dominique-de-villepin-se-dclare-candidat-et-publie",
-      "date": "2026-11-20",
-      "category": "programmes",
-      "title": "Dominique de Villepin se déclare candidat et publie 258 propositions",
-      "summary": "Le programme s'ouvre sur une loi organique fixant une trajectoire de réduction du déficit sous 3 % du PIB d'ici 2031. Sur les retraites et l'immigration, il propose une méthode (conférences d'experts, convention citoyenne, débat parlementaire, puis référendum pour les retraites en avril 2028) plutôt qu'une réforme arrêtée. Il défend aussi le vote à 16 ans, la reconnaissance du vote blanc et des référendums réguliers.",
-      "candidate_ids": [
-        "dominique-de-villepin"
-      ],
-      "topic_ids": [
-        "dette",
-        "retraites",
-        "immigration",
-        "referendum",
-        "constitution"
-      ],
-      "source_title": "LCP — Assemblée nationale",
-      "url": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
-      "checked_at": "2026-12-05"
-    },
-    {
-      "id": "2026-11-18-douard-philippe-prsente-le-premier-volume-de-son-p",
-      "date": "2026-11-18",
-      "category": "programmes",
-      "title": "Édouard Philippe présente le premier volume de son programme (142 propositions)",
-      "summary": "Édouard Philippe promet des « réformes radicales » : peines planchers, 30 000 places de prison supplémentaires, division par deux de l'immigration avec un moratoire sur le regroupement familial, déficit sous 2,5 % du PIB en 2032, hausse de 20 % du salaire des enseignants sur cinq ans et sélection à l'université. Un second volume est annoncé pour début 2027. Il refuse toujours une primaire commune.",
-      "candidate_ids": [
-        "edouard-philippe"
-      ],
-      "topic_ids": [
-        "securite",
-        "justice",
-        "immigration",
-        "dette",
-        "ecole",
-        "enseignement_superieur"
-      ],
-      "source_title": "LCP — Assemblée nationale",
-      "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-promet-des-reformes-radicales-pour-relancer-sa",
-      "checked_at": "2026-12-05"
-    },
-    {
-      "id": "2026-11-18-les-quipes-d-attal-retailleau-et-lisnard-travaille",
-      "date": "2026-11-18",
-      "category": "alliances",
-      "title": "Les équipes d'Attal, Retailleau et Lisnard travaillent à une primaire ouverte",
-      "summary": "Le 17 novembre, les équipes de campagne de Gabriel Attal, Bruno Retailleau et David Lisnard se sont réunies pour préparer une primaire ouverte de la droite et du centre, avec une date possible fin janvier. Une nouvelle réunion devait fixer les règles, les parrainages et les débats télévisés. Édouard Philippe reste invité mais répète qu'il n'y participera pas.",
-      "candidate_ids": [
-        "gabriel-attal",
-        "bruno-retailleau",
-        "david-lisnard",
-        "edouard-philippe"
-      ],
-      "topic_ids": [],
-      "source_title": "LCP — Assemblée nationale",
-      "url": "https://lcp.fr/actualites/presidentielle-2027-entre-gabriel-attal-bruno-retailleau-et-david-lisnard-une-primaire",
-      "checked_at": "2026-12-05"
-    },
-    {
-      "id": "2026-11-17-marine-le-pen-veut-engager-sa-rforme-des-retraites",
-      "date": "2026-11-17",
-      "category": "propositions",
-      "title": "Marine Le Pen veut engager sa réforme des retraites dès son arrivée au pouvoir",
-      "summary": "Marine Le Pen indique que sa réforme, qui ramènerait l'âge légal à 62 ans voire 60 ans selon les carrières, abrogerait la réforme Borne à partir du 1er janvier 2028. Le financement présenté par Jordan Bardella comprend notamment une décote portée à 2,5 % par trimestre manquant (dans la limite de 50 %) et un pilier obligatoire par capitalisation. Elle privilégie la voie parlementaire sans exclure un référendum.",
-      "candidate_ids": [
-        "marine-le-pen",
-        "jordan-bardella"
-      ],
-      "topic_ids": [
-        "retraites"
-      ],
-      "source_title": "Sud Radio (AFP)",
-      "url": "https://www.sudradio.fr/societe/le-pen-affirme-que-sa-reforme-des-retraites-sera-engagee-des-son-arrivee-au-pouvoir-et-sera-appliquee-au-1er-janvier-2028",
-      "checked_at": "2026-12-05"
-    },
-    {
-      "id": "2026-11-12-bruno-retailleau-propose-une-primaire-de-la-droite",
-      "date": "2026-11-12",
-      "category": "alliances",
-      "title": "Bruno Retailleau propose une primaire de la droite et du centre les 31 janvier et 7 février",
-      "summary": "Dans un courrier à Édouard Philippe, Gabriel Attal et David Lisnard, le président des Républicains propose une primaire en deux tours fin janvier et début février 2027, afin d'éviter selon lui un duel entre le Rassemblement national et La France insoumise. Le porte-parole d'Édouard Philippe a répondu qu'il n'y participerait pas.",
-      "candidate_ids": [
-        "bruno-retailleau",
-        "edouard-philippe",
-        "gabriel-attal",
-        "david-lisnard"
-      ],
-      "topic_ids": [],
-      "source_title": "LCP — Assemblée nationale",
-      "url": "https://lcp.fr/actualites/presidentielle-bruno-retailleau-propose-une-primaire-les-31-janvier-et-7-fevrier-445008",
-      "checked_at": "2026-12-05"
-    },
-    {
-      "id": "2026-11-10-ric-zemmour-annonce-sa-candidature-la-prsidentiell",
-      "date": "2026-11-10",
-      "category": "candidatures",
-      "title": "Éric Zemmour annonce sa candidature à la présidentielle",
-      "summary": "Sur TF1, le président de Reconquête annonce sa deuxième candidature après 2022 (7 % au premier tour). Il promet de réduire la population immigrée de deux millions de personnes d'ici la fin du mandat, notamment en expulsant les étrangers au chômage depuis plus de six mois. Le premier tour est prévu le 18 avril 2027 ; les 500 parrainages doivent parvenir au Conseil constitutionnel avant le 18 mars.",
-      "candidate_ids": [
-        "eric-zemmour"
-      ],
-      "topic_ids": [
-        "immigration"
-      ],
-      "source_title": "Euronews",
-      "url": "https://fr.euronews.com/2026/11/10/eric-zemmour-annonce-sa-candidature-a-la-presidentielle",
-      "checked_at": "2026-12-05"
-    },
-    {
-      "id": "2026-11-06-jean-luc-mlenchon-publie-la-nouvelle-version-de-l",
-      "date": "2026-11-06",
-      "category": "programmes",
-      "title": "Jean-Luc Mélenchon publie la nouvelle version de « L'Avenir en commun »",
-      "summary": "Le programme de La France insoumise compte 1 069 mesures, dont 238 nouvelles, et s'ouvre désormais sur l'écologie (−65 % d'émissions d'ici 2033). Il reprend le SMIC à 1 700 € net, la retraite à 60 ans après 40 annuités, l'ISF climatique et l'impôt à 14 tranches, la VIe République par référendum et la sortie du commandement intégré de l'OTAN. Nouveautés : conscription citoyenne écologique et autorité d'autorisation des IA « à haut risque ».",
-      "candidate_ids": [
-        "jean-luc-melenchon"
-      ],
-      "topic_ids": [
-        "climat",
-        "salaires",
-        "retraites",
-        "impots_menages",
-        "constitution",
-        "otan",
-        "numerique"
-      ],
-      "source_title": "LCP — Assemblée nationale",
-      "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
-      "checked_at": "2026-12-05"
     }
   ],
   "checked_at": "2026-12-07"
