@@ -10277,6 +10277,29 @@
   "news": [
     {
       "date": "2026-12-08",
+      "title": "Présidentielle 2027 : Marine Le Pen, David Lisnard et Édouard Philippe en tête sur la confiance en matière de défense",
+      "summary": "Publié le 8 décembre, cet article du Figaro présente une enquête Ifop réalisée pour l’agence Vae Solis, en partenariat avec le quotidien, sur la place de la défense dans le choix présidentiel. Selon l’introduction de l’étude, 79 % des électeurs interrogés estiment que les propositions des candidats sur cet enjeu pèseront dans leur vote en 2027. Marine Le Pen, David Lisnard et Édouard Philippe sont les trois personnalités auxquelles les Français feraient d’abord confiance sur ce sujet ; il s’agit d’une mesure de confiance thématique, distincte d’une intention de vote.",
+      "source_title": "Le Figaro",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-les-francais-font-d-abord-confiance-a-marine-le-pen-david-lisnard-et-edouard-philippe-pour-la-defense-du-pays-20261208",
+      "candidate_ids": [
+        "marine-le-pen",
+        "david-lisnard",
+        "edouard-philippe"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Bruno Retailleau saisit le Conseil constitutionnel pour contester les dates de la présidentielle 2027",
+      "summary": "Publié le 8 décembre, Public Sénat rapporte que Bruno Retailleau a saisi le Conseil constitutionnel au sujet du calendrier du scrutin. Il demande que les deux tours soient organisés les 11 et 25 avril 2027 plutôt que les 18 avril et 2 mai, estimant que les manifestations du 1er mai pourraient perturber la période de silence électoral avant le second tour. Le juriste interrogé par le média estime la saisine a priori recevable, sans préjuger de la décision des Sages ; le gouvernement exclut pour l’instant de modifier les dates.",
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/atteinte-grave-a-la-sincerite-du-scrutin-bruno-retailleau-souhaite-modifier-les-dates-de-lelection-presidentielle",
+      "candidate_ids": [
+        "bruno-retailleau",
+        "raphael-glucksmann"
+      ]
+    },
+    {
+      "date": "2026-12-08",
       "title": "Sondage Odoxa : David Lisnard donné vainqueur face à Marine Le Pen au second tour",
       "summary": "Reuters rapporte qu’une enquête Odoxa publiée le 8 décembre place David Lisnard en tête face à Marine Le Pen dans l’hypothèse d’un second tour, avec 53 % des intentions de vote. Au premier tour, Marine Le Pen reste en tête selon les scénarios testés, tandis que Jean-Luc Mélenchon est deuxième et David Lisnard se rapproche. Odoxa souligne toutefois que la dynamique de David Lisnard demeure fragile et que sa notoriété comme celle de son programme restent limitées.",
       "source_title": "Reuters",
