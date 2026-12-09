@@ -50,6 +50,25 @@
       "checked_at": "2026-12-09"
     },
     {
+      "id": "2026-12-09-bfmtv-edouard-philippe-face-a-face-retraites",
+      "date": "2026-12-09",
+      "category": "propositions",
+      "title": "Édouard Philippe annonce qu’une réforme des retraites serait sa première mesure s’il est élu",
+      "summary": "Invité du Face-à-Face de BFMTV et RMC le 9 décembre, Édouard Philippe a indiqué, selon BFMTV, que sa première mesure s’il est élu président serait une réforme des retraites. Il a aussi dit vouloir modifier la Constitution pour faciliter la tenue chaque année d’une « question aux Français », et présenté l’école comme « la première priorité », avec une plus grande autonomie pour les établissements. Il a estimé que la France est « aujourd’hui le pays d’Europe qui tient le moins bien ses comptes ».",
+      "candidate_ids": [
+        "edouard-philippe"
+      ],
+      "topic_ids": [
+        "retraites",
+        "referendum",
+        "ecole",
+        "dette"
+      ],
+      "source_title": "BFMTV (vidéo reprise par Orange Actualités)",
+      "url": "https://actu.orange.fr/videos/politique/la-premiere-mesure-d-edouard-philippe-candidat-horizons-s-il-est-elu-president-serait-une-reforme-des-retraites-CNT000002ufrR0.html",
+      "checked_at": "2026-12-09"
+    },
+    {
       "id": "2026-12-08-reuters-lisnard-battrait-le-pen-second-tour-sondage-odoxa",
       "date": "2026-12-08",
       "category": "campagne",
