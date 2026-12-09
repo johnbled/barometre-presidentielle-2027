@@ -18,6 +18,24 @@
   },
   "items": [
     {
+      "id": "2026-12-09-le-monde-haro-couple-franco-allemand-candidats",
+      "date": "2026-12-09",
+      "category": "campagne",
+      "title": "Présidentielle 2027 : haro sur le couple franco-allemand, trop « romantique » pour Marine Le Pen et Jean-Luc Mélenchon",
+      "summary": "Publié le 9 décembre, Le Monde analyse les visions opposées du couple franco-allemand portées par Marine Le Pen et Jean-Luc Mélenchon, et la stratégie d’Édouard Philippe qui doit se rendre à Berlin les 10 et 11 décembre pour défendre le renforcement des liens entre les deux pays. L’article replace aussi ces positions dans les débats sur la défense européenne, l’industrie et la politique étrangère, en évoquant les prises de position de Raphaël Glucksmann et David Lisnard. Le déplacement à Berlin est un événement annoncé pour les 10 et 11 décembre, distinct de la date de publication.",
+      "candidate_ids": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "edouard-philippe",
+        "raphael-glucksmann",
+        "david-lisnard"
+      ],
+      "topic_ids": [],
+      "source_title": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/09/presidentielle-2027-haro-sur-le-couple-franco-allemand-trop-romantique-pour-marine-le-pen-et-jean-luc-melenchon_6819743_823448.html",
+      "checked_at": "2026-12-09"
+    },
+    {
       "id": "2026-12-08-reuters-lisnard-battrait-le-pen-second-tour-sondage-odoxa",
       "date": "2026-12-08",
       "category": "campagne",
@@ -148,6 +166,26 @@
       "source_title": "Associated Press",
       "url": "https://apnews.com/article/961b382a7cc6d109e013cf9f9d96ef1a",
       "checked_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-ap-france-centre-fracture-gauche-divisee-presidentielle-europe",
+      "date": "2026-12-08",
+      "category": "alliances",
+      "title": "France’s fractured center and divided left face an election that could reshape Europe",
+      "summary": "Publié le 8 décembre par l’Associated Press, ce reportage analyse comment la fragmentation du centre et les divisions de la gauche pourraient faciliter l’accès de Marine Le Pen au second tour et compliquer la constitution d’un front commun face à elle. Il examine les positions de Raphaël Glucksmann, Jean-Luc Mélenchon, Édouard Philippe, David Lisnard et Gabriel Attal, ainsi que les conséquences possibles des choix de politique étrangère sur l’Ukraine, l’OTAN et l’Union européenne. L’article rapporte notamment les déclarations de François Bayrou sur un éventuel duel Le Pen-Mélenchon.",
+      "candidate_ids": [
+        "marine-le-pen",
+        "raphael-glucksmann",
+        "jean-luc-melenchon",
+        "edouard-philippe",
+        "david-lisnard",
+        "gabriel-attal",
+        "francois-bayrou"
+      ],
+      "topic_ids": [],
+      "source_title": "Associated Press",
+      "url": "https://apnews.com/article/paris-france-election-2027-center-far-right-961b382a7cc6d109e013cf9f9d96ef1a",
+      "checked_at": "2026-12-09"
     },
     {
       "id": "2026-12-07-raphael-glucksmann-met-en-cause-les-positions-de-jean-luc-melenchon-sur-l-ukraine",
@@ -574,5 +612,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-08"
+  "checked_at": "2026-12-09"
 }
