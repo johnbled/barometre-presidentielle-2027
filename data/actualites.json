@@ -48,6 +48,74 @@
       "checked_at": "2026-12-08"
     },
     {
+      "id": "2026-12-08-public-senat-retailleau-conteste-dates-presidentielle",
+      "date": "2026-12-08",
+      "category": "campagne",
+      "title": "Bruno Retailleau saisit le Conseil constitutionnel pour contester les dates de la présidentielle 2027",
+      "summary": "Publié le 8 décembre, Public Sénat rapporte que Bruno Retailleau a saisi le Conseil constitutionnel au sujet du calendrier du scrutin. Il demande que les deux tours soient organisés les 11 et 25 avril 2027 plutôt que les 18 avril et 2 mai, estimant que les manifestations du 1er mai pourraient perturber la période de silence électoral avant le second tour. Le juriste interrogé par le média estime la saisine a priori recevable, sans préjuger de la décision des Sages ; le gouvernement exclut pour l’instant de modifier les dates.",
+      "candidate_ids": [
+        "bruno-retailleau",
+        "raphael-glucksmann"
+      ],
+      "topic_ids": [],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/atteinte-grave-a-la-sincerite-du-scrutin-bruno-retailleau-souhaite-modifier-les-dates-de-lelection-presidentielle",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "2026-12-08-le-monde-lisnard-primaire-sauvage-droite-centre",
+      "date": "2026-12-08",
+      "category": "alliances",
+      "title": "Présidentielle 2027 : David Lisnard rebat les cartes de la « primaire sauvage » à droite et au centre",
+      "summary": "Publié le 8 décembre, cet article du Monde analyse la progression de David Lisnard dans l’enquête Ipsos BVA-CESI réalisée du 26 novembre au 3 décembre : il atteint 13,5 % des intentions de vote, devant Édouard Philippe (7,5 %), Gabriel Attal et Bruno Retailleau (3 % chacun) dans la configuration décrite. L’article rapporte aussi les soutiens annoncés durant le week-end par les députés Guillaume Kasbarian et Nicolas Metzdorf, ainsi que les pressions croissantes en faveur d’un débat entre les prétendants de droite et du centre. Il décrit une compétition sans procédure commune de départage, que les sondages contribuent à structurer.",
+      "candidate_ids": [
+        "david-lisnard",
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau"
+      ],
+      "topic_ids": [],
+      "source_title": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/08/presidentielle-2027-david-lisnard-rebat-les-cartes-de-la-primaire-sauvage-a-droite-et-au-centre_6819439_823448.html",
+      "checked_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-08-le-figaro-ifop-confiance-defense-candidats",
+      "date": "2026-12-08",
+      "category": "campagne",
+      "title": "Présidentielle 2027 : Marine Le Pen, David Lisnard et Édouard Philippe en tête sur la confiance en matière de défense",
+      "summary": "Publié le 8 décembre, cet article du Figaro présente une enquête Ifop réalisée pour l’agence Vae Solis, en partenariat avec le quotidien, sur la place de la défense dans le choix présidentiel. Selon l’introduction de l’étude, 79 % des électeurs interrogés estiment que les propositions des candidats sur cet enjeu pèseront dans leur vote en 2027. Marine Le Pen, David Lisnard et Édouard Philippe sont les trois personnalités auxquelles les Français feraient d’abord confiance sur ce sujet ; il s’agit d’une mesure de confiance thématique, distincte d’une intention de vote.",
+      "candidate_ids": [
+        "marine-le-pen",
+        "david-lisnard",
+        "edouard-philippe"
+      ],
+      "topic_ids": [],
+      "source_title": "Le Figaro",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-les-francais-font-d-abord-confiance-a-marine-le-pen-david-lisnard-et-edouard-philippe-pour-la-defense-du-pays-20261208",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "2026-12-08-la-depeche-programmes-candidats-tardent-sortir",
+      "date": "2026-12-08",
+      "category": "programmes",
+      "title": "Présidentielle 2027 : pourquoi les programmes des candidats tardent-ils à sortir ?",
+      "summary": "Publié le 8 décembre, ce décryptage de La Dépêche compare l’état d’avancement des projets présidentiels. Jean-Luc Mélenchon a déjà publié un livre-programme, Marine Le Pen a présenté un contre-budget, tandis que Raphaël Glucksmann prévoit de dévoiler son programme à la fin janvier. À droite et au centre, les propositions de David Lisnard et d’Édouard Philippe restent partielles ou peu chiffrées ; Gabriel Attal et Bruno Retailleau ont également commencé à préciser leurs orientations.",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "marine-le-pen",
+        "raphael-glucksmann",
+        "david-lisnard",
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau"
+      ],
+      "topic_ids": [],
+      "source_title": "La Dépêche du Midi",
+      "url": "https://www.ladepeche.fr/2026/12/08/decryptage-presidentielle-2027-a-droite-cest-un-tel-pataques-pourquoi-les-programmes-des-candidats-tardent-ils-a-sortir-13691114.php",
+      "checked_at": "2026-12-08"
+    },
+    {
       "id": "2026-12-08-glucksmann-proportionnelle-avant-dissolution-le-monde",
       "date": "2026-12-08",
       "category": "propositions",
@@ -82,72 +150,20 @@
       "checked_at": "2026-12-08"
     },
     {
-      "id": "2026-12-08-la-depeche-programmes-candidats-tardent-sortir",
-      "date": "2026-12-08",
-      "category": "programmes",
-      "title": "Présidentielle 2027 : pourquoi les programmes des candidats tardent-ils à sortir ?",
-      "summary": "Publié le 8 décembre, ce décryptage de La Dépêche compare l’état d’avancement des projets présidentiels. Jean-Luc Mélenchon a déjà publié un livre-programme, Marine Le Pen a présenté un contre-budget, tandis que Raphaël Glucksmann prévoit de dévoiler son programme à la fin janvier. À droite et au centre, les propositions de David Lisnard et d’Édouard Philippe restent partielles ou peu chiffrées ; Gabriel Attal et Bruno Retailleau ont également commencé à préciser leurs orientations.",
+      "id": "2026-12-07-raphael-glucksmann-met-en-cause-les-positions-de-jean-luc-melenchon-sur-l-ukraine",
+      "date": "2026-12-07",
+      "category": "campagne",
+      "title": "Raphaël Glucksmann met en cause les positions de Jean-Luc Mélenchon sur l’Ukraine",
+      "summary": "Selon LCP, Raphaël Glucksmann a déclaré le 7 décembre, lors de son grand oral devant la presse présidentielle, que Jean-Luc Mélenchon et Marine Le Pen « mettent en danger les intérêts vitaux de notre pays », tout en refusant de les placer sur un même pied d’égalité. Il reproche à Jean-Luc Mélenchon de « reprendre les éléments de langage de M. Lavrov » et estime que ceux qui « remettent en cause le soutien à la résistance ukrainienne participent de l’affaiblissement de la France ». Il a ajouté : « il ne faut pas qu’il dirige la France ».",
       "candidate_ids": [
-        "jean-luc-melenchon",
-        "marine-le-pen",
         "raphael-glucksmann",
-        "david-lisnard",
-        "edouard-philippe",
-        "gabriel-attal",
-        "bruno-retailleau"
+        "jean-luc-melenchon",
+        "marine-le-pen"
       ],
       "topic_ids": [],
-      "source_title": "La Dépêche du Midi",
-      "url": "https://www.ladepeche.fr/2026/12/08/decryptage-presidentielle-2027-a-droite-cest-un-tel-pataques-pourquoi-les-programmes-des-candidats-tardent-ils-a-sortir-13691114.php",
+      "source_title": "LCP",
+      "url": "https://lcp.fr/actualites/il-ne-faut-pas-que-jean-luc-melenchon-dirige-la-france-raphael-glucksmann-met-en-cause",
       "checked_at": "2026-12-08"
-    },
-    {
-      "id": "2026-12-08-le-monde-lisnard-primaire-sauvage-droite-centre",
-      "date": "2026-12-08",
-      "category": "alliances",
-      "title": "Présidentielle 2027 : David Lisnard rebat les cartes de la « primaire sauvage » à droite et au centre",
-      "summary": "Publié le 8 décembre, cet article du Monde analyse la progression de David Lisnard dans l’enquête Ipsos BVA-CESI réalisée du 26 novembre au 3 décembre : il atteint 13,5 % des intentions de vote, devant Édouard Philippe (7,5 %), Gabriel Attal et Bruno Retailleau (3 % chacun) dans la configuration décrite. L’article rapporte aussi les soutiens annoncés durant le week-end par les députés Guillaume Kasbarian et Nicolas Metzdorf, ainsi que les pressions croissantes en faveur d’un débat entre les prétendants de droite et du centre. Il décrit une compétition sans procédure commune de départage, que les sondages contribuent à structurer.",
-      "candidate_ids": [
-        "david-lisnard",
-        "edouard-philippe",
-        "gabriel-attal",
-        "bruno-retailleau"
-      ],
-      "topic_ids": [],
-      "source_title": "Le Monde",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/08/presidentielle-2027-david-lisnard-rebat-les-cartes-de-la-primaire-sauvage-a-droite-et-au-centre_6819439_823448.html",
-      "checked_at": "2026-12-08"
-    },
-    {
-      "id": "2026-12-08-public-senat-retailleau-conteste-dates-presidentielle",
-      "date": "2026-12-08",
-      "category": "campagne",
-      "title": "Bruno Retailleau saisit le Conseil constitutionnel pour contester les dates de la présidentielle 2027",
-      "summary": "Publié le 8 décembre, Public Sénat rapporte que Bruno Retailleau a saisi le Conseil constitutionnel au sujet du calendrier du scrutin. Il demande que les deux tours soient organisés les 11 et 25 avril 2027 plutôt que les 18 avril et 2 mai, estimant que les manifestations du 1er mai pourraient perturber la période de silence électoral avant le second tour. Le juriste interrogé par le média estime la saisine a priori recevable, sans préjuger de la décision des Sages ; le gouvernement exclut pour l’instant de modifier les dates.",
-      "candidate_ids": [
-        "bruno-retailleau",
-        "raphael-glucksmann"
-      ],
-      "topic_ids": [],
-      "source_title": "Public Sénat",
-      "url": "https://www.publicsenat.fr/actualites/politique/atteinte-grave-a-la-sincerite-du-scrutin-bruno-retailleau-souhaite-modifier-les-dates-de-lelection-presidentielle",
-      "checked_at": "2026-12-09"
-    },
-    {
-      "id": "2026-12-08-le-figaro-ifop-confiance-defense-candidats",
-      "date": "2026-12-08",
-      "category": "campagne",
-      "title": "Présidentielle 2027 : Marine Le Pen, David Lisnard et Édouard Philippe en tête sur la confiance en matière de défense",
-      "summary": "Publié le 8 décembre, cet article du Figaro présente une enquête Ifop réalisée pour l’agence Vae Solis, en partenariat avec le quotidien, sur la place de la défense dans le choix présidentiel. Selon l’introduction de l’étude, 79 % des électeurs interrogés estiment que les propositions des candidats sur cet enjeu pèseront dans leur vote en 2027. Marine Le Pen, David Lisnard et Édouard Philippe sont les trois personnalités auxquelles les Français feraient d’abord confiance sur ce sujet ; il s’agit d’une mesure de confiance thématique, distincte d’une intention de vote.",
-      "candidate_ids": [
-        "marine-le-pen",
-        "david-lisnard",
-        "edouard-philippe"
-      ],
-      "topic_ids": [],
-      "source_title": "Le Figaro",
-      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-les-francais-font-d-abord-confiance-a-marine-le-pen-david-lisnard-et-edouard-philippe-pour-la-defense-du-pays-20261208",
-      "checked_at": "2026-12-09"
     },
     {
       "id": "2026-12-07-primaire-droite-centre-debat-12-janvier",
@@ -288,19 +304,40 @@
       "checked_at": "2026-12-08"
     },
     {
-      "id": "2026-12-07-raphael-glucksmann-met-en-cause-les-positions-de-jean-luc-melenchon-sur-l-ukraine",
-      "date": "2026-12-07",
+      "id": "2026-12-06-rtl-sondages-font-le-casting-presidentielle",
+      "date": "2026-12-06",
       "category": "campagne",
-      "title": "Raphaël Glucksmann met en cause les positions de Jean-Luc Mélenchon sur l’Ukraine",
-      "summary": "Selon LCP, Raphaël Glucksmann a déclaré le 7 décembre, lors de son grand oral devant la presse présidentielle, que Jean-Luc Mélenchon et Marine Le Pen « mettent en danger les intérêts vitaux de notre pays », tout en refusant de les placer sur un même pied d’égalité. Il reproche à Jean-Luc Mélenchon de « reprendre les éléments de langage de M. Lavrov » et estime que ceux qui « remettent en cause le soutien à la résistance ukrainienne participent de l’affaiblissement de la France ». Il a ajouté : « il ne faut pas qu’il dirige la France ».",
+      "title": "Présidentielle 2027 : comment les sondages influencent la sélection des candidats",
+      "summary": "Publié le 6 décembre, cet article de RTL analyse le rôle pris par les enquêtes d’intentions de vote dans la structuration de la campagne et les choix des prétendants. Il revient sur la progression de David Lisnard, les retraits à gauche de François Ruffin et Karim Bouamrane, ainsi que les critiques de Dominique de Villepin sur l’effet de mode autour des sondages. Les responsables d’instituts interrogés rappellent que les projections restent fragiles tant que la liste des candidats et les configurations de premier tour ne sont pas stabilisées : elles ne constituent pas une prévision du résultat.",
       "candidate_ids": [
-        "raphael-glucksmann",
+        "david-lisnard",
+        "marine-le-pen",
         "jean-luc-melenchon",
-        "marine-le-pen"
+        "dominique-de-villepin",
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau",
+        "marine-tondelier",
+        "francois-ruffin",
+        "karim-bouamrane"
       ],
       "topic_ids": [],
-      "source_title": "LCP",
-      "url": "https://lcp.fr/actualites/il-ne-faut-pas-que-jean-luc-melenchon-dirige-la-france-raphael-glucksmann-met-en-cause",
+      "source_title": "RTL",
+      "url": "https://www.rtl.fr/actu/politique/c-est-l-intention-de-vote-qui-fait-le-casting-comment-les-sondages-dictent-la-campagne-presidentielle-2027-7900704162",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "2026-12-06-rtl-portrait-programme-david-lisnard",
+      "date": "2026-12-06",
+      "category": "campagne",
+      "title": "Présidentielle 2027 : libéralisme, nucléaire, immigration… quelle droite se cache derrière la candidature de David Lisnard ?",
+      "summary": "Publié le 6 décembre et mis à jour le 7 décembre, ce portrait de RTL examine les orientations défendues par David Lisnard au-delà de son positionnement libéral en matière économique. L’article décrit notamment ses positions sur l’autorité et la sécurité, l’immigration, le nucléaire et l’écologie, en les distinguant de son programme présidentiel encore en construction. Il rappelle également que le candidat n’a pas détaillé ses propositions lors de plusieurs débats thématiques récents.",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [],
+      "source_title": "RTL",
+      "url": "https://www.rtl.fr/actu/politique/presidentielle-2027-liberalisme-nucleaire-immigration-quelle-droite-se-cache-vraiment-derriere-la-candidature-de-david-lisnard-7900703988",
       "checked_at": "2026-12-08"
     },
     {
@@ -337,6 +374,20 @@
       "checked_at": "2026-12-07"
     },
     {
+      "id": "2026-12-06-le-monde-le-pen-meloni-rapprochement-atreju",
+      "date": "2026-12-06",
+      "category": "alliances",
+      "title": "Entre Marine Le Pen et Giorgia Meloni, un rapprochement sans effusions",
+      "summary": "Dans un article publié le 6 décembre et mis à jour le 7 décembre, Le Monde rend compte de la rencontre de Marine Le Pen et Giorgia Meloni à Rome, en marge du festival politique Atreju. Le déplacement vise notamment à afficher des possibilités de coopération sur l’orientation de l’Union européenne, mais les deux dirigeantes ont aussi souligné leurs divergences et n’ont pas mis en scène une alliance formelle. L’article replace cette rencontre dans la stratégie de Marine Le Pen pour donner une dimension internationale à sa campagne présidentielle.",
+      "candidate_ids": [
+        "marine-le-pen"
+      ],
+      "topic_ids": [],
+      "source_title": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/06/entre-marine-le-pen-et-giorgia-meloni-un-rapprochement-sans-effusions_6818859_3210.html",
+      "checked_at": "2026-12-09"
+    },
+    {
       "id": "2026-12-06-a-avion-fabien-roussel-lance-sa-campagne",
       "date": "2026-12-06",
       "category": "campagne",
@@ -354,20 +405,6 @@
       "source_title": "Horizon Actu",
       "url": "https://www.horizonactu.fr/actualite-50779-presidentielle-2027-a-avion-fabien-roussel-veut-relancer-sa-campagne-en-promettant-un-nouvel-espoir-pour-la-gauche",
       "checked_at": "2026-12-07"
-    },
-    {
-      "id": "2026-12-06-rtl-portrait-programme-david-lisnard",
-      "date": "2026-12-06",
-      "category": "campagne",
-      "title": "Présidentielle 2027 : libéralisme, nucléaire, immigration… quelle droite se cache derrière la candidature de David Lisnard ?",
-      "summary": "Publié le 6 décembre et mis à jour le 7 décembre, ce portrait de RTL examine les orientations défendues par David Lisnard au-delà de son positionnement libéral en matière économique. L’article décrit notamment ses positions sur l’autorité et la sécurité, l’immigration, le nucléaire et l’écologie, en les distinguant de son programme présidentiel encore en construction. Il rappelle également que le candidat n’a pas détaillé ses propositions lors de plusieurs débats thématiques récents.",
-      "candidate_ids": [
-        "david-lisnard"
-      ],
-      "topic_ids": [],
-      "source_title": "RTL",
-      "url": "https://www.rtl.fr/actu/politique/presidentielle-2027-liberalisme-nucleaire-immigration-quelle-droite-se-cache-vraiment-derriere-la-candidature-de-david-lisnard-7900703988",
-      "checked_at": "2026-12-08"
     },
     {
       "id": "2026-12-05-jean-luc-mlenchon-et-raphal-glucksmann-tiennent-de",
