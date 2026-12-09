@@ -1,7 +1,7 @@
 {
   "schema_version": "1.3",
   "updated_at": "2026-12-09",
-  "methodology": "Mise à jour du 5 décembre 2026. Répertoire de profils suivis par plusieurs observatoires indépendants, non assimilable à la liste officielle des candidats. Statut de candidature, investiture et validation institutionnelle sont distincts. Les 500 présentations et le contrôle du Conseil constitutionnel interviendront selon le calendrier légal de 2027. Les divergences entre observatoires sont signalées dans les fiches ; une annonce de candidature rapportée par une base tierce ne vaut pas validation officielle. Les positions restent vides lorsqu'aucune pièce individuelle suffisamment précise n'est associée au thème. Les propositions anciennes, de parti ou thématiques ne sont pas transformées en engagements personnels 2027. Depuis le 5 décembre 2026, dix-sept profils disposent de positions placées sur l'échelle −2 à +2 du questionnaire (champ answer_value), à partir de mesures recensées par PresiTracker2027 et de leurs sources primaires, ou de sources consultées directement (programme, presse) lorsque le champ evidence_status l'indique. Ce placement est une interprétation de la mesure citée ; il peut être contesté et corrigé. Contrôle effectué le 2026-12-06 : la notice officielle Ifop-Fiducial n°10405 du 1er décembre a été relue hypothèse par hypothèse. Les autres notices 10406, 10407 et 10408 présentes en décembre dans l'espace de la Commission ne sont pas des intentions de vote et sont exclues. Les propositions d'IA de Gabriel Attal sont reprises de son site de campagne, donc attribuées comme source auto-publiée ; aucun score de proximité n'est déduit lorsque la correspondance avec l'échelle de réponse est incertaine. Mise à jour du 7 décembre 2026 : intégration de la notice officielle Toluna Harris Interactive n°10414 (publication du 6 décembre), avec une entrée distincte par chacune des six hypothèses de premier tour et deux duels de second tour. Les bases utiles diffèrent selon les configurations ; les intervalles individuels ne sont pas ajoutés faute de relevé fiable par candidat. Actualités du 5 au 6 décembre ajoutées avec distinction entre discours, proposition partielle et document de programme. Veille du 8 décembre 2026 : contrôle de l’espace officiel de la Commission des sondages ; la notice IV la plus récente repérée reste la n°10415, publiée le 6 décembre. Les notices n°10416 (relations présidence-presse), n°10417 (alimentation) et les baromètres n°10412/n°10413 ne sont pas des intentions de vote et ne sont pas intégrés comme sondages. Actualités du 6 et 7 décembre ajoutées avec leurs statuts de preuve ; les déclarations de campagne restent distinguées des programmes publiés.",
+  "methodology": "Mise à jour du 5 décembre 2026. Répertoire de profils suivis par plusieurs observatoires indépendants, non assimilable à la liste officielle des candidats. Statut de candidature, investiture et validation institutionnelle sont distincts. Les 500 présentations et le contrôle du Conseil constitutionnel interviendront selon le calendrier légal de 2027. Les divergences entre observatoires sont signalées dans les fiches ; une annonce de candidature rapportée par une base tierce ne vaut pas validation officielle. Les positions restent vides lorsqu'aucune pièce individuelle suffisamment précise n'est associée au thème. Les propositions anciennes, de parti ou thématiques ne sont pas transformées en engagements personnels 2027. Depuis le 5 décembre 2026, dix-sept profils disposent de positions placées sur l'échelle −2 à +2 du questionnaire (champ answer_value), à partir de mesures recensées par PresiTracker2027 et de leurs sources primaires, ou de sources consultées directement (programme, presse) lorsque le champ evidence_status l'indique. Ce placement est une interprétation de la mesure citée ; il peut être contesté et corrigé. Contrôle effectué le 2026-12-06 : la notice officielle Ifop-Fiducial n°10405 du 1er décembre a été relue hypothèse par hypothèse. Les autres notices 10406, 10407 et 10408 présentes en décembre dans l'espace de la Commission ne sont pas des intentions de vote et sont exclues. Les propositions d'IA de Gabriel Attal sont reprises de son site de campagne, donc attribuées comme source auto-publiée ; aucun score de proximité n'est déduit lorsque la correspondance avec l'échelle de réponse est incertaine. Mise à jour du 7 décembre 2026 : intégration de la notice officielle Toluna Harris Interactive n°10414 (publication du 6 décembre), avec une entrée distincte par chacune des six hypothèses de premier tour et deux duels de second tour. Les bases utiles diffèrent selon les configurations ; les intervalles individuels ne sont pas ajoutés faute de relevé fiable par candidat. Actualités du 5 au 6 décembre ajoutées avec distinction entre discours, proposition partielle et document de programme. Veille du 8 décembre 2026 : contrôle de l’espace officiel de la Commission des sondages ; la notice IV la plus récente repérée reste la n°10415, publiée le 6 décembre. Les notices n°10416 (relations présidence-presse), n°10417 (alimentation) et les baromètres n°10412/n°10413 ne sont pas des intentions de vote et ne sont pas intégrés comme sondages. Actualités du 6 et 7 décembre ajoutées avec leurs statuts de preuve ; les déclarations de campagne restent distinguées des programmes publiés. Veille du 9 décembre 2026 : notice Odoxa n°10419 intégrée après contrôle de la Commission des sondages et du rapport original ; les trois hypothèses de premier tour et quatre duels de second tour restent distincts. Accord Écologistes-LFI encore soumis au vote des adhérents (10–13 décembre) : le retrait de Marine Tondelier n’est pas considéré comme acquis.",
   "sources": [
     {
       "title": "PresiTracker2027 — profils et statuts des 74 personnalités suivies, pointage du 5 décembre 2026",
@@ -517,6 +517,22 @@
       "publisher": "Le Monde",
       "checked_at": "2026-12-08",
       "role": "Compte rendu des déclarations faites devant l’Association de la presse présidentielle, notamment sur la primaire droite-centre."
+    },
+    {
+      "title": "Commission des sondages — notice n°10419, Odoxa, intentions de vote présidentielle 2027",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "date": "2026-12-09",
+      "publisher": "Commission des sondages / Odoxa",
+      "checked_at": "2026-12-09",
+      "role": "Notice officielle : vérification de la nature IV, du commanditaire, de la date, de l’échantillon et des hypothèses."
+    },
+    {
+      "title": "Odoxa — Intentions de vote des Français à l’élection présidentielle 2027, vague de décembre 2026",
+      "url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "date": "2026-12-09",
+      "publisher": "Odoxa",
+      "checked_at": "2026-12-09",
+      "role": "Rapport original : transcription des résultats des trois hypothèses de premier tour et quatre duels de second tour."
     }
   ],
   "candidates": [
@@ -2516,6 +2532,16 @@
           "source_date": "2026-08-25",
           "evidence_status": "Mesure recensée par PresiTracker2027 (5 décembre 2026)",
           "precision": "Placement sur l'échelle −2…+2 du questionnaire déduit de la mesure citée"
+        },
+        {
+          "topic_id": "proportionnelle",
+          "stance": "Déclare vouloir instaurer la représentation proportionnelle avant toute dissolution de l’Assemblée nationale ; proposition rapportée dans la presse, sans document programmatique primaire retrouvé lors de cette veille.",
+          "stance_score": null,
+          "evidence_status": "declaration",
+          "source_title": "Le Monde — Raphaël Glucksmann veut instaurer la proportionnelle avant une dissolution de l’Assemblée",
+          "source_url": "https://www.lemonde.fr/politique/article/2026/12/08/presidentielle-2027-raphael-glucksmann-veut-instaurer-la-proportionnelle-pour-rompre-avec-la-pratique-jupiterienne-d-emmanuel-macron_6819434_823448.html",
+          "source_date": "2026-12-08",
+          "precision": "Proposition rapportée le 8 décembre 2026 ; modalités, calendrier législatif et engagement formel dans un programme 2027 non établis."
         }
       ],
       "presentation": {
@@ -9862,11 +9888,11 @@
       "party": "Les Écologistes",
       "family": "Gauche et écologistes",
       "status": "pressenti",
-      "status_label": "Retrait envisagé — vote des adhérents du 10 au 13 décembre",
-      "status_detail": "Le 30 novembre, Marine Tondelier a annoncé un accord de coalition gouvernementale, programmatique et législative avec LFI et dit souhaiter faire campagne pour Jean-Luc Mélenchon. Le retrait de sa candidature est envisagé mais dépend du vote des adhérents écologistes du 10 au 13 décembre ; il n'est pas encore acté au 5 décembre.",
-      "source_title": "PresiTracker2027 — données du 4 décembre 2026",
-      "source_url": "https://presitracker2027.fr/candidats",
-      "source_date": "2026-12-04",
+      "status_label": "Candidature sous réserve du vote des adhérents (10–13 décembre) ; accord de soutien à Mélenchon annoncé",
+      "status_detail": "Le 30 novembre, la direction des Écologistes a annoncé un accord de coalition avec LFI : le parti soutiendrait Jean-Luc Mélenchon et Marine Tondelier ferait campagne à ses côtés. La validation par les adhérents est prévue du 10 au 13 décembre 2026 ; au 9 décembre, le vote n’a pas encore eu lieu et le retrait personnel de sa candidature n’est donc pas acté.",
+      "source_title": "Les Écologistes — protocole d’accord de coalition avec La France insoumise",
+      "source_url": "https://lesecologistes.fr/document/5aaH2VyUySaU3GsMOg2Yvl/accord-coalition-v2.pdf",
+      "source_date": "2026-12-01",
       "profile_url": "https://presitracker2027.fr/candidats",
       "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-95ba3294bcde6952.jpg",
       "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
@@ -10360,6 +10386,26 @@
       ]
     },
     {
+      "date": "2026-12-08",
+      "title": "Odoxa publie trois hypothèses de premier tour et quatre duels de second tour pour 2027",
+      "summary": "L’enquête Odoxa réalisée les 2 et 3 décembre, publiée le 8 décembre, teste trois configurations de premier tour (Philippe et Lisnard ensemble, Philippe seul, Lisnard seul) et quatre duels de second tour. La notice n°10419 de la Commission des sondages confirme l’institut, les commanditaires, les effectifs et le terrain. Les résultats restent attachés à chaque hypothèse ; les configurations ne doivent pas être fusionnées.",
+      "source_title": "Odoxa ; Commission des sondages, notice n°10419",
+      "url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "raphael-glucksmann",
+        "edouard-philippe",
+        "david-lisnard",
+        "marine-le-pen",
+        "marine-tondelier",
+        "fabien-roussel",
+        "nathalie-arthaud",
+        "nicolas-dupont-aignan",
+        "eric-zemmour",
+        "teddy-riner"
+      ]
+    },
+    {
       "date": "2026-12-07",
       "title": "David Lisnard réunit les parlementaires qui le soutiennent",
       "summary": "Selon Public Sénat, David Lisnard réunit le mardi 8 décembre au soir, à l’abri des caméras, les députés et sénateurs de son « cercle des parlementaires », qui compte une trentaine d’élus au total, dont près d’une vingtaine de sénateurs, après une réunion préalable avec les seuls sénateurs intéressés par sa démarche. L’article cite des sénateurs du groupe Les Républicains qui le soutiennent, évoque des soutiens possibles au groupe Union centriste et rapporte le ralliement du député Guillaume Kasbarian. Une sénatrice ralliée y déclare : « Avoir des parlementaires, ça crédibilise aussi un candidat à la présidentielle. »",
@@ -10733,6 +10779,21 @@
   },
   "notice": "Mise à jour du 5 décembre 2026. Les statuts sont ceux rapportés par les sources à la date indiquée, non une validation du Conseil constitutionnel. Les fiches qui n'ont pas de positions détaillées affichent explicitement l'absence de données plutôt qu'une inférence. Les cartes politiques ne doivent pas être interprétées comme des évaluations.",
   "changes_since_previous": [
+    {
+      "date": "2026-12-09",
+      "type": "statut",
+      "summary": "Précision du statut de Marine Tondelier : accord de coalition avec LFI annoncé le 30 novembre, soutien à Jean-Luc Mélenchon conditionné au vote des adhérents du 10 au 13 décembre ; retrait non encore acté au 9 décembre."
+    },
+    {
+      "date": "2026-12-09",
+      "type": "positions",
+      "summary": "Ajout pour Raphaël Glucksmann d’une déclaration sur l’instauration de la proportionnelle avant dissolution, sourcée par Le Monde du 8 décembre ; stance_score laissé à null faute de correspondance univoque avec l’échelle de réponse."
+    },
+    {
+      "date": "2026-12-09",
+      "type": "sondages",
+      "summary": "Ajout de la notice Odoxa n°10419 (publiée le 8 décembre) : 3 hypothèses de premier tour dans polls et 4 duels de second tour dans second_round_polls ; résultats, effectifs utiles et scénarios conservés séparément."
+    },
     {
       "date": "2026-12-07",
       "type": "sondages",
@@ -16180,22 +16241,336 @@
         }
       ],
       "note": "Base : inscrits certains d’aller voter ayant exprimé une intention de vote. La notice publie une marge globale variable selon le score (±1,4 à ±2,9 points) ; aucun intervalle individuel n’est transcrit ici."
+    },
+    {
+      "id": "odoxa-10419-1t-philippe-lisnard",
+      "publication_date": "2026-12-09",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "institute": "Odoxa",
+      "sponsor": "Public Sénat, la Presse Régionale et Le Nouvel Obs",
+      "notice_number": "10419",
+      "sample_size": 1302,
+      "registered_sample": 1202,
+      "mode": "Enquête en ligne, méthode des quotas ; redressement sociodémographique et sur vote 2022",
+      "source_title": "Odoxa — Intentions de vote des Français à l’élection présidentielle 2027, vague de décembre 2026",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "round": "Premier tour",
+      "hypothesis_id": "odoxa-10419-1t-philippe-lisnard",
+      "hypothesis_label": "Édouard Philippe et David Lisnard tous deux présents",
+      "effective_sample_size": 929,
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 0.5,
+          "score_label": "0,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 19.5,
+          "score_label": "19,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 11.5,
+          "score_label": "11,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 9,
+          "score_label": "9 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 17.5,
+          "score_label": "17,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 30.5,
+          "score_label": "30,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 3.5,
+          "score_label": "3,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "teddy-riner",
+          "candidate_name": "Teddy Riner",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Base utile : inscrits ayant l’intention de voter et ayant exprimé une intention. La notice donne 929/881/889 personnes selon l’hypothèse. Le rapport indique des marges variables d’environ ±2,5 points sur les scores principaux ; aucun intervalle individuel complet n’est ajouté ici. Les configurations ne sont pas comparables comme une série temporelle."
+    },
+    {
+      "id": "odoxa-10419-1t-philippe-seul",
+      "publication_date": "2026-12-09",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "institute": "Odoxa",
+      "sponsor": "Public Sénat, la Presse Régionale et Le Nouvel Obs",
+      "notice_number": "10419",
+      "sample_size": 1302,
+      "registered_sample": 1202,
+      "mode": "Enquête en ligne, méthode des quotas ; redressement sociodémographique et sur vote 2022",
+      "source_title": "Odoxa — Intentions de vote des Français à l’élection présidentielle 2027, vague de décembre 2026",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "round": "Premier tour",
+      "hypothesis_id": "odoxa-10419-1t-philippe-seul",
+      "hypothesis_label": "Édouard Philippe seul candidat du centre et de la droite",
+      "effective_sample_size": 881,
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 21,
+          "score_label": "21 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 1.5,
+          "score_label": "1,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 13,
+          "score_label": "13 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 15.5,
+          "score_label": "15,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 37,
+          "score_label": "37 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 5,
+          "score_label": "5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "teddy-riner",
+          "candidate_name": "Teddy Riner",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Base utile : inscrits ayant l’intention de voter et ayant exprimé une intention. La notice donne 929/881/889 personnes selon l’hypothèse. Le rapport indique des marges variables d’environ ±2,5 points sur les scores principaux ; aucun intervalle individuel complet n’est ajouté ici. Les configurations ne sont pas comparables comme une série temporelle."
+    },
+    {
+      "id": "odoxa-10419-1t-lisnard-seul",
+      "publication_date": "2026-12-09",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "institute": "Odoxa",
+      "sponsor": "Public Sénat, la Presse Régionale et Le Nouvel Obs",
+      "notice_number": "10419",
+      "sample_size": 1302,
+      "registered_sample": 1202,
+      "mode": "Enquête en ligne, méthode des quotas ; redressement sociodémographique et sur vote 2022",
+      "source_title": "Odoxa — Intentions de vote des Français à l’élection présidentielle 2027, vague de décembre 2026",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "round": "Premier tour",
+      "hypothesis_id": "odoxa-10419-1t-lisnard-seul",
+      "hypothesis_label": "David Lisnard seul candidat du centre et de la droite",
+      "effective_sample_size": 889,
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 21,
+          "score_label": "21 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 1.5,
+          "score_label": "1,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 14,
+          "score_label": "14 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 20,
+          "score_label": "20 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 31.5,
+          "score_label": "31,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 4.5,
+          "score_label": "4,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "teddy-riner",
+          "candidate_name": "Teddy Riner",
+          "score": 3.5,
+          "score_label": "3,5 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Base utile : inscrits ayant l’intention de voter et ayant exprimé une intention. La notice donne 929/881/889 personnes selon l’hypothèse. Le rapport indique des marges variables d’environ ±2,5 points sur les scores principaux ; aucun intervalle individuel complet n’est ajouté ici. Les configurations ne sont pas comparables comme une série temporelle."
     }
   ],
   "polling_methodology": {
-    "description": "Les données distinguent les intentions de vote du premier tour, présentées enquête par enquête, et les hypothèses de duel du second tour, présentées séparément. Chaque résultat conserve sa date, son institut, son terrain, son échantillon lorsqu’il est disponible, son scénario et sa notice. Aucune moyenne n’est calculée entre des configurations différentes.",
+    "description": "Les données distinguent les intentions de vote du premier tour, présentées enquête par enquête, et les hypothèses de duel du second tour, présentées séparément. Chaque résultat conserve sa date, son institut, son terrain, son échantillon lorsqu’il est disponible, son scénario et sa notice. Aucune moyenne n’est calculée entre des configurations différentes. Mise à jour du 9 décembre : ajout des trois hypothèses de premier tour et des quatre duels de second tour de la notice Odoxa n°10419, publication du 8 décembre 2026.",
     "chart_rule": "Le graphique affiche des points d'enquête et leurs intervalles de confiance lorsque disponibles ; il ne relie pas les points par une courbe et ne calcule aucune moyenne. Les configurations, dates de terrain, dates de publication, effectifs utiles et notices restent consultables.",
     "uncertainty": "Les fourchettes à 95 % affichées sont celles relevées dans les notices ou leur transcription. Les chiffres sans intervalle vérifié n'en affichent pas. Une différence de score ne doit pas être interprétée comme une évolution certaine lorsque les intervalles se chevauchent ou que les hypothèses diffèrent.",
     "news_context": "Les événements d'actualité peuvent être affichés en repères chronologiques à côté des sondages, mais aucune variation ne leur est attribuée automatiquement : une chronologie ne démontre pas un lien causal.",
-    "last_checked": "2026-12-08",
+    "last_checked": "2026-12-09",
     "official_source": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026",
     "second_round_rule": "Les duels de second tour sont affichés comme des hypothèses distinctes. Les résultats d’un duel ne doivent pas être comparés à ceux d’un autre duel comme s’il s’agissait d’un classement. Les scores sont exprimés en pourcentage des suffrages exprimés.",
     "last_notice_review": {
-      "date": "2026-12-08",
-      "latest_iv_notice": "10415",
-      "latest_iv_publication_date": "2026-12-06",
-      "latest_iv_institute": "Ipsos bva – Cesi École d’ingénieurs",
-      "result": "Aucune nouvelle notice d’intentions de vote publiée après la n°10415 n’a été identifiée dans l’espace officiel consulté le 8 décembre. Les notices n°10416 (rapports entre la présidence et la presse politique), n°10417 (observatoire de l’alimentation), n°10412 (baromètre politique), n°10413 (pression des proches) et les autres baromètres ne sont pas des intentions de vote. Les données de sondage existantes sont conservées sans ajout ni modification."
+      "date": "2026-12-09",
+      "latest_iv_notice": "10419",
+      "latest_iv_publication_date": "2026-12-09",
+      "latest_iv_institute": "Odoxa",
+      "result": "Nouvelle notice officielle d’intentions de vote n°10419, publiée le 8 décembre 2026, identifiée et vérifiée. Trois hypothèses de premier tour et quatre duels de second tour sont ajoutés séparément. La notice 10419 est la plus récente notice IV visible dans l’espace officiel consulté le 9 décembre ; les notices non-IV (10416 et 10417 notamment) et baromètres sont exclus."
     }
   },
   "programme_tracking": {
@@ -16767,6 +17142,158 @@
           "ci_high": null
         }
       ]
+    },
+    {
+      "id": "odoxa-10419-2t-melenchon-lepen",
+      "publication_date": "2026-12-09",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "institute": "Odoxa",
+      "sponsor": "Public Sénat, la Presse Régionale et Le Nouvel Obs",
+      "notice_number": "10419",
+      "sample_size": 1302,
+      "registered_sample": 1202,
+      "mode": "Enquête en ligne, méthode des quotas ; redressement sociodémographique et sur vote 2022",
+      "source_title": "Odoxa — Intentions de vote des Français à l’élection présidentielle 2027, vague de décembre 2026",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "round": "Second tour",
+      "hypothesis_id": "odoxa-10419-2t-melenchon-lepen",
+      "hypothesis_label": "Duel Jean-Luc Mélenchon – Marine Le Pen",
+      "effective_sample_size": 770,
+      "results": [
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 36,
+          "score_label": "36 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 64,
+          "score_label": "64 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Base utile : inscrits comptant voter au second tour et ayant exprimé une intention ; effectif distinct par duel. Les duels restent séparés du graphique de premier tour. La notice indique des marges de ±1,4 à 3,3 points selon le score."
+    },
+    {
+      "id": "odoxa-10419-2t-lisnard-lepen",
+      "publication_date": "2026-12-09",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "institute": "Odoxa",
+      "sponsor": "Public Sénat, la Presse Régionale et Le Nouvel Obs",
+      "notice_number": "10419",
+      "sample_size": 1302,
+      "registered_sample": 1202,
+      "mode": "Enquête en ligne, méthode des quotas ; redressement sociodémographique et sur vote 2022",
+      "source_title": "Odoxa — Intentions de vote des Français à l’élection présidentielle 2027, vague de décembre 2026",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "round": "Second tour",
+      "hypothesis_id": "odoxa-10419-2t-lisnard-lepen",
+      "hypothesis_label": "Duel David Lisnard – Marine Le Pen",
+      "effective_sample_size": 774,
+      "results": [
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 53,
+          "score_label": "53 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 47,
+          "score_label": "47 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Base utile : inscrits comptant voter au second tour et ayant exprimé une intention ; effectif distinct par duel. Les duels restent séparés du graphique de premier tour. La notice indique des marges de ±1,4 à 3,3 points selon le score."
+    },
+    {
+      "id": "odoxa-10419-2t-philippe-lepen",
+      "publication_date": "2026-12-09",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "institute": "Odoxa",
+      "sponsor": "Public Sénat, la Presse Régionale et Le Nouvel Obs",
+      "notice_number": "10419",
+      "sample_size": 1302,
+      "registered_sample": 1202,
+      "mode": "Enquête en ligne, méthode des quotas ; redressement sociodémographique et sur vote 2022",
+      "source_title": "Odoxa — Intentions de vote des Français à l’élection présidentielle 2027, vague de décembre 2026",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "round": "Second tour",
+      "hypothesis_id": "odoxa-10419-2t-philippe-lepen",
+      "hypothesis_label": "Duel Édouard Philippe – Marine Le Pen",
+      "effective_sample_size": 841,
+      "results": [
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 46.5,
+          "score_label": "46,5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 53.5,
+          "score_label": "53,5 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Base utile : inscrits comptant voter au second tour et ayant exprimé une intention ; effectif distinct par duel. Les duels restent séparés du graphique de premier tour. La notice indique des marges de ±1,4 à 3,3 points selon le score."
+    },
+    {
+      "id": "odoxa-10419-2t-glucksmann-lepen",
+      "publication_date": "2026-12-09",
+      "fieldwork_start": "2026-12-02",
+      "fieldwork_end": "2026-12-03",
+      "institute": "Odoxa",
+      "sponsor": "Public Sénat, la Presse Régionale et Le Nouvel Obs",
+      "notice_number": "10419",
+      "sample_size": 1302,
+      "registered_sample": 1202,
+      "mode": "Enquête en ligne, méthode des quotas ; redressement sociodémographique et sur vote 2022",
+      "source_title": "Odoxa — Intentions de vote des Français à l’élection présidentielle 2027, vague de décembre 2026",
+      "source_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10419-pres-iv-odoxa-8-decembre.pdf",
+      "round": "Second tour",
+      "hypothesis_id": "odoxa-10419-2t-glucksmann-lepen",
+      "hypothesis_label": "Duel Raphaël Glucksmann – Marine Le Pen",
+      "effective_sample_size": 868,
+      "results": [
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 46,
+          "score_label": "46 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 54,
+          "score_label": "54 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Base utile : inscrits comptant voter au second tour et ayant exprimé une intention ; effectif distinct par duel. Les duels restent séparés du graphique de premier tour. La notice indique des marges de ±1,4 à 3,3 points selon le score."
     }
   ]
 }
