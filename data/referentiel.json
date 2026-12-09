@@ -1,6 +1,6 @@
 {
   "schema_version": "1.3",
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "methodology": "Mise à jour du 5 décembre 2026. Répertoire de profils suivis par plusieurs observatoires indépendants, non assimilable à la liste officielle des candidats. Statut de candidature, investiture et validation institutionnelle sont distincts. Les 500 présentations et le contrôle du Conseil constitutionnel interviendront selon le calendrier légal de 2027. Les divergences entre observatoires sont signalées dans les fiches ; une annonce de candidature rapportée par une base tierce ne vaut pas validation officielle. Les positions restent vides lorsqu'aucune pièce individuelle suffisamment précise n'est associée au thème. Les propositions anciennes, de parti ou thématiques ne sont pas transformées en engagements personnels 2027. Depuis le 5 décembre 2026, dix-sept profils disposent de positions placées sur l'échelle −2 à +2 du questionnaire (champ answer_value), à partir de mesures recensées par PresiTracker2027 et de leurs sources primaires, ou de sources consultées directement (programme, presse) lorsque le champ evidence_status l'indique. Ce placement est une interprétation de la mesure citée ; il peut être contesté et corrigé. Contrôle effectué le 2026-12-06 : la notice officielle Ifop-Fiducial n°10405 du 1er décembre a été relue hypothèse par hypothèse. Les autres notices 10406, 10407 et 10408 présentes en décembre dans l'espace de la Commission ne sont pas des intentions de vote et sont exclues. Les propositions d'IA de Gabriel Attal sont reprises de son site de campagne, donc attribuées comme source auto-publiée ; aucun score de proximité n'est déduit lorsque la correspondance avec l'échelle de réponse est incertaine. Mise à jour du 7 décembre 2026 : intégration de la notice officielle Toluna Harris Interactive n°10414 (publication du 6 décembre), avec une entrée distincte par chacune des six hypothèses de premier tour et deux duels de second tour. Les bases utiles diffèrent selon les configurations ; les intervalles individuels ne sont pas ajoutés faute de relevé fiable par candidat. Actualités du 5 au 6 décembre ajoutées avec distinction entre discours, proposition partielle et document de programme. Veille du 8 décembre 2026 : contrôle de l’espace officiel de la Commission des sondages ; la notice IV la plus récente repérée reste la n°10415, publiée le 6 décembre. Les notices n°10416 (relations présidence-presse), n°10417 (alimentation) et les baromètres n°10412/n°10413 ne sont pas des intentions de vote et ne sont pas intégrés comme sondages. Actualités du 6 et 7 décembre ajoutées avec leurs statuts de preuve ; les déclarations de campagne restent distinguées des programmes publiés.",
   "sources": [
     {
@@ -10277,18 +10277,6 @@
   "news": [
     {
       "date": "2026-12-08",
-      "title": "Présidentielle 2027 : Marine Le Pen, David Lisnard et Édouard Philippe en tête sur la confiance en matière de défense",
-      "summary": "Publié le 8 décembre, cet article du Figaro présente une enquête Ifop réalisée pour l’agence Vae Solis, en partenariat avec le quotidien, sur la place de la défense dans le choix présidentiel. Selon l’introduction de l’étude, 79 % des électeurs interrogés estiment que les propositions des candidats sur cet enjeu pèseront dans leur vote en 2027. Marine Le Pen, David Lisnard et Édouard Philippe sont les trois personnalités auxquelles les Français feraient d’abord confiance sur ce sujet ; il s’agit d’une mesure de confiance thématique, distincte d’une intention de vote.",
-      "source_title": "Le Figaro",
-      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-les-francais-font-d-abord-confiance-a-marine-le-pen-david-lisnard-et-edouard-philippe-pour-la-defense-du-pays-20261208",
-      "candidate_ids": [
-        "marine-le-pen",
-        "david-lisnard",
-        "edouard-philippe"
-      ]
-    },
-    {
-      "date": "2026-12-08",
       "title": "Bruno Retailleau saisit le Conseil constitutionnel pour contester les dates de la présidentielle 2027",
       "summary": "Publié le 8 décembre, Public Sénat rapporte que Bruno Retailleau a saisi le Conseil constitutionnel au sujet du calendrier du scrutin. Il demande que les deux tours soient organisés les 11 et 25 avril 2027 plutôt que les 18 avril et 2 mai, estimant que les manifestations du 1er mai pourraient perturber la période de silence électoral avant le second tour. Le juriste interrogé par le média estime la saisine a priori recevable, sans préjuger de la décision des Sages ; le gouvernement exclut pour l’instant de modifier les dates.",
       "source_title": "Public Sénat",
@@ -10300,34 +10288,37 @@
     },
     {
       "date": "2026-12-08",
-      "title": "Sondage Odoxa : David Lisnard donné vainqueur face à Marine Le Pen au second tour",
-      "summary": "Reuters rapporte qu’une enquête Odoxa publiée le 8 décembre place David Lisnard en tête face à Marine Le Pen dans l’hypothèse d’un second tour, avec 53 % des intentions de vote. Au premier tour, Marine Le Pen reste en tête selon les scénarios testés, tandis que Jean-Luc Mélenchon est deuxième et David Lisnard se rapproche. Odoxa souligne toutefois que la dynamique de David Lisnard demeure fragile et que sa notoriété comme celle de son programme restent limitées.",
-      "source_title": "Reuters",
-      "url": "https://www.reuters.com/world/conservative-lisnard-seen-beating-le-pen-if-he-reaches-runoff-poll-shows-2026-12-08/",
-      "candidate_ids": [
-        "david-lisnard",
-        "marine-le-pen",
-        "jean-luc-melenchon"
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Raphaël Glucksmann veut instaurer la proportionnelle avant une dissolution de l’Assemblée",
-      "summary": "Dans son premier grand meeting de campagne, tenu à Paris le 6 décembre, Raphaël Glucksmann a proposé de faire adopter le scrutin proportionnel aux élections législatives avant de dissoudre l’Assemblée nationale s’il était élu président. Le Monde présente cette annonce comme l’une des propositions institutionnelles marquantes de son discours et souligne les difficultés politiques d’une telle réforme dans un Parlement fragmenté.",
-      "source_title": "Le Monde",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/08/presidentielle-2027-raphael-glucksmann-veut-instaurer-la-proportionnelle-pour-rompre-avec-la-pratique-jupiterienne-d-emmanuel-macron_6819434_823448.html",
-      "candidate_ids": [
-        "raphael-glucksmann"
-      ]
-    },
-    {
-      "date": "2026-12-08",
       "title": "Budget 2027 : Sébastien Lecornu engage le 49.3, le RN au centre des équilibres",
       "summary": "Reuters rapporte que Sébastien Lecornu a engagé le 8 décembre l’article 49.3 pour faire adopter le projet de loi de financement de la Sécurité sociale sans vote. Le gouvernement a annoncé l’indexation intégrale des pensions sur l’inflation, répondant à une demande du Rassemblement national, tandis que Marine Le Pen avait indiqué préférer un budget imparfait à l’absence de budget. L’issue dépend notamment de la position du RN sur une éventuelle motion de censure.",
       "source_title": "Reuters",
       "url": "https://www.reuters.com/world/france-may-force-budget-through-after-pension-concession-le-pens-rn-2026-12-08/",
       "candidate_ids": [
         "marine-le-pen"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Présidentielle 2027 : David Lisnard rebat les cartes de la « primaire sauvage » à droite et au centre",
+      "summary": "Publié le 8 décembre, cet article du Monde analyse la progression de David Lisnard dans l’enquête Ipsos BVA-CESI réalisée du 26 novembre au 3 décembre : il atteint 13,5 % des intentions de vote, devant Édouard Philippe (7,5 %), Gabriel Attal et Bruno Retailleau (3 % chacun) dans la configuration décrite. L’article rapporte aussi les soutiens annoncés durant le week-end par les députés Guillaume Kasbarian et Nicolas Metzdorf, ainsi que les pressions croissantes en faveur d’un débat entre les prétendants de droite et du centre. Il décrit une compétition sans procédure commune de départage, que les sondages contribuent à structurer.",
+      "source_title": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/08/presidentielle-2027-david-lisnard-rebat-les-cartes-de-la-primaire-sauvage-a-droite-et-au-centre_6819439_823448.html",
+      "candidate_ids": [
+        "david-lisnard",
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Présidentielle 2027 : Marine Le Pen, David Lisnard et Édouard Philippe en tête sur la confiance en matière de défense",
+      "summary": "Publié le 8 décembre, cet article du Figaro présente une enquête Ifop réalisée pour l’agence Vae Solis, en partenariat avec le quotidien, sur la place de la défense dans le choix présidentiel. Selon l’introduction de l’étude, 79 % des électeurs interrogés estiment que les propositions des candidats sur cet enjeu pèseront dans leur vote en 2027. Marine Le Pen, David Lisnard et Édouard Philippe sont les trois personnalités auxquelles les Français feraient d’abord confiance sur ce sujet ; il s’agit d’une mesure de confiance thématique, distincte d’une intention de vote.",
+      "source_title": "Le Figaro",
+      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-les-francais-font-d-abord-confiance-a-marine-le-pen-david-lisnard-et-edouard-philippe-pour-la-defense-du-pays-20261208",
+      "candidate_ids": [
+        "marine-le-pen",
+        "david-lisnard",
+        "edouard-philippe"
       ]
     },
     {
@@ -10348,15 +10339,47 @@
     },
     {
       "date": "2026-12-08",
-      "title": "Présidentielle 2027 : David Lisnard rebat les cartes de la « primaire sauvage » à droite et au centre",
-      "summary": "Publié le 8 décembre, cet article du Monde analyse la progression de David Lisnard dans l’enquête Ipsos BVA-CESI réalisée du 26 novembre au 3 décembre : il atteint 13,5 % des intentions de vote, devant Édouard Philippe (7,5 %), Gabriel Attal et Bruno Retailleau (3 % chacun) dans la configuration décrite. L’article rapporte aussi les soutiens annoncés durant le week-end par les députés Guillaume Kasbarian et Nicolas Metzdorf, ainsi que les pressions croissantes en faveur d’un débat entre les prétendants de droite et du centre. Il décrit une compétition sans procédure commune de départage, que les sondages contribuent à structurer.",
+      "title": "Raphaël Glucksmann veut instaurer la proportionnelle avant une dissolution de l’Assemblée",
+      "summary": "Dans son premier grand meeting de campagne, tenu à Paris le 6 décembre, Raphaël Glucksmann a proposé de faire adopter le scrutin proportionnel aux élections législatives avant de dissoudre l’Assemblée nationale s’il était élu président. Le Monde présente cette annonce comme l’une des propositions institutionnelles marquantes de son discours et souligne les difficultés politiques d’une telle réforme dans un Parlement fragmenté.",
       "source_title": "Le Monde",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/08/presidentielle-2027-david-lisnard-rebat-les-cartes-de-la-primaire-sauvage-a-droite-et-au-centre_6819439_823448.html",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/08/presidentielle-2027-raphael-glucksmann-veut-instaurer-la-proportionnelle-pour-rompre-avec-la-pratique-jupiterienne-d-emmanuel-macron_6819434_823448.html",
+      "candidate_ids": [
+        "raphael-glucksmann"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Sondage Odoxa : David Lisnard donné vainqueur face à Marine Le Pen au second tour",
+      "summary": "Reuters rapporte qu’une enquête Odoxa publiée le 8 décembre place David Lisnard en tête face à Marine Le Pen dans l’hypothèse d’un second tour, avec 53 % des intentions de vote. Au premier tour, Marine Le Pen reste en tête selon les scénarios testés, tandis que Jean-Luc Mélenchon est deuxième et David Lisnard se rapproche. Odoxa souligne toutefois que la dynamique de David Lisnard demeure fragile et que sa notoriété comme celle de son programme restent limitées.",
+      "source_title": "Reuters",
+      "url": "https://www.reuters.com/world/conservative-lisnard-seen-beating-le-pen-if-he-reaches-runoff-poll-shows-2026-12-08/",
       "candidate_ids": [
         "david-lisnard",
-        "edouard-philippe",
+        "marine-le-pen",
+        "jean-luc-melenchon"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "David Lisnard réunit les parlementaires qui le soutiennent",
+      "summary": "Selon Public Sénat, David Lisnard réunit le mardi 8 décembre au soir, à l’abri des caméras, les députés et sénateurs de son « cercle des parlementaires », qui compte une trentaine d’élus au total, dont près d’une vingtaine de sénateurs, après une réunion préalable avec les seuls sénateurs intéressés par sa démarche. L’article cite des sénateurs du groupe Les Républicains qui le soutiennent, évoque des soutiens possibles au groupe Union centriste et rapporte le ralliement du député Guillaume Kasbarian. Une sénatrice ralliée y déclare : « Avoir des parlementaires, ça crédibilise aussi un candidat à la présidentielle. »",
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/avoir-des-parlementaires-ca-credibilise-aussi-un-candidat-a-la-presidentielle-david-lisnard-reunit-discretement-ses-soutiens-ce-mardi",
+      "candidate_ids": [
+        "david-lisnard"
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Gabriel Attal juge la primaire de la droite et du centre « bloquée »",
+      "summary": "Devant l’Association de la presse présidentielle, Gabriel Attal estime que l’organisation d’une primaire est très compliquée, notamment parce qu’Édouard Philippe refuse d’y participer. Attal se dit favorable à un débat entre les quatre personnalités le 12 janvier, demandé par 187 parlementaires. La tenue de la primaire reste incertaine ; le débat n’est pas une investiture.",
+      "source_title": "Le Monde — En direct : présidentielle 2027, actualité politique du 7 décembre",
+      "url": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-presidentielle-2027-quels-sont-les-principaux-enseignements-de-l-enquete-electorale-posez-vos-questions-a-blanche-leridon-directrice-des-etudes-france-de-l-institut-montaigne_6818550_823448.html",
+      "candidate_ids": [
         "gabriel-attal",
-        "bruno-retailleau"
+        "edouard-philippe",
+        "bruno-retailleau",
+        "david-lisnard"
       ]
     },
     {
@@ -10378,35 +10401,12 @@
     },
     {
       "date": "2026-12-07",
-      "title": "Gabriel Attal juge la primaire de la droite et du centre « bloquée »",
-      "summary": "Devant l’Association de la presse présidentielle, Gabriel Attal estime que l’organisation d’une primaire est très compliquée, notamment parce qu’Édouard Philippe refuse d’y participer. Attal se dit favorable à un débat entre les quatre personnalités le 12 janvier, demandé par 187 parlementaires. La tenue de la primaire reste incertaine ; le débat n’est pas une investiture.",
-      "source_title": "Le Monde — En direct : présidentielle 2027, actualité politique du 7 décembre",
-      "url": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-presidentielle-2027-quels-sont-les-principaux-enseignements-de-l-enquete-electorale-posez-vos-questions-a-blanche-leridon-directrice-des-etudes-france-de-l-institut-montaigne_6818550_823448.html",
-      "candidate_ids": [
-        "gabriel-attal",
-        "edouard-philippe",
-        "bruno-retailleau",
-        "david-lisnard"
-      ]
-    },
-    {
-      "date": "2026-12-07",
       "title": "Raphaël Glucksmann annonce vouloir faire voter la proportionnelle avant une dissolution",
       "summary": "Lors d’une séquence de campagne rapportée le 7 décembre, Raphaël Glucksmann indique qu’il ferait voter la représentation proportionnelle avant de dissoudre l’Assemblée nationale afin que sa composition reflète les choix des électeurs. Cette déclaration publique est à distinguer du programme détaillé annoncé pour janvier 2027.",
       "source_title": "La Dépêche du Midi — Direct présidentielle 2027 du 7 décembre",
       "url": "https://www.ladepeche.fr/2026/12/07/direct-election-presidentielle-2027-david-lisnard-talonne-jean-luc-melenchon-segolene-royal-sen-prend-a-raphael-glucksmann-suivez-les-dernieres-infos-13690255.php",
       "candidate_ids": [
         "raphael-glucksmann"
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "title": "David Lisnard réunit les parlementaires qui le soutiennent",
-      "summary": "Selon Public Sénat, David Lisnard réunit le mardi 8 décembre au soir, à l’abri des caméras, les députés et sénateurs de son « cercle des parlementaires », qui compte une trentaine d’élus au total, dont près d’une vingtaine de sénateurs, après une réunion préalable avec les seuls sénateurs intéressés par sa démarche. L’article cite des sénateurs du groupe Les Républicains qui le soutiennent, évoque des soutiens possibles au groupe Union centriste et rapporte le ralliement du député Guillaume Kasbarian. Une sénatrice ralliée y déclare : « Avoir des parlementaires, ça crédibilise aussi un candidat à la présidentielle. »",
-      "source_title": "Public Sénat",
-      "url": "https://www.publicsenat.fr/actualites/politique/avoir-des-parlementaires-ca-credibilise-aussi-un-candidat-a-la-presidentielle-david-lisnard-reunit-discretement-ses-soutiens-ce-mardi",
-      "candidate_ids": [
-        "david-lisnard"
       ]
     },
     {
@@ -10419,6 +10419,91 @@
         "raphael-glucksmann",
         "jean-luc-melenchon",
         "marine-le-pen"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "David Lisnard progresse dans l’enquête Ipsos publiée par Le Monde",
+      "summary": "L’enquête Ipsos BVA-CESI menée du 26 novembre au 3 décembre teste cinq configurations. David Lisnard obtient entre 13,5 % et 17 % selon les hypothèses ; Marine Le Pen reste à 29,5 % dans le scénario de référence décrit, tandis que Jean-Luc Mélenchon est à 17,5 %. Ces résultats relèvent d’une autre enquête et ne sont pas fusionnés avec la notice Toluna n°10414.",
+      "source_title": "Le Monde — Enquête électorale présidentielle 2027",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/06/enquete-electorale-presidentielle-2027-david-lisnard-confirme-sa-percee-le-socle-de-marine-le-pen-s-effrite_6818842_823448.html",
+      "candidate_ids": [
+        "david-lisnard",
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau",
+        "raphael-glucksmann"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Entre Marine Le Pen et Giorgia Meloni, un rapprochement sans effusions",
+      "summary": "Dans un article publié le 6 décembre et mis à jour le 7 décembre, Le Monde rend compte de la rencontre de Marine Le Pen et Giorgia Meloni à Rome, en marge du festival politique Atreju. Le déplacement vise notamment à afficher des possibilités de coopération sur l’orientation de l’Union européenne, mais les deux dirigeantes ont aussi souligné leurs divergences et n’ont pas mis en scène une alliance formelle. L’article replace cette rencontre dans la stratégie de Marine Le Pen pour donner une dimension internationale à sa campagne présidentielle.",
+      "source_title": "Le Monde",
+      "url": "https://www.lemonde.fr/international/article/2026/12/06/entre-marine-le-pen-et-giorgia-meloni-un-rapprochement-sans-effusions_6818859_3210.html",
+      "candidate_ids": [
+        "marine-le-pen"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Le RN étudie les voies d’un référendum sur l’immigration malgré un éventuel avis défavorable du Conseil constitutionnel",
+      "summary": "Selon des informations publiées par Le Monde le 6 décembre, l’équipe de Marine Le Pen a demandé des notes juridiques sur les suites possibles d’un avis négatif ou d’une annulation d’un référendum envisagé sur l’immigration. Le journal rapporte que plusieurs options ne sont pas arbitrées. Il s’agit d’informations attribuées au quotidien et de déclarations de responsables de campagne, non d’une décision institutionnelle ni d’un texte juridique adopté.",
+      "source_title": "Le Monde — Marine Le Pen réfléchit à un passage en force contre le Conseil constitutionnel",
+      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/06/presidentielle-2027-marine-le-pen-reflechit-a-un-passage-en-force-contre-le-conseil-constitutionnel_6818780_6205049.html",
+      "candidate_ids": [
+        "marine-le-pen"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Marine Le Pen évoque les conséquences d’une éventuelle défaite en 2027",
+      "summary": "Invitée sur LCI le samedi 5 décembre, Marine Le Pen déclare qu’en cas de défaite au printemps elle ne se représenterait pas à une présidentielle ultérieure. Cette déclaration porte sur une éventuelle candidature future et ne constitue pas un retrait de sa candidature actuelle à 2027.",
+      "source_title": "TF1 Info — entretien de Marine Le Pen sur LCI",
+      "url": "https://www.tf1info.fr/politique/elections/presidentielle/",
+      "candidate_ids": [
+        "marine-le-pen"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Présidentielle 2027 : comment les sondages influencent la sélection des candidats",
+      "summary": "Publié le 6 décembre, cet article de RTL analyse le rôle pris par les enquêtes d’intentions de vote dans la structuration de la campagne et les choix des prétendants. Il revient sur la progression de David Lisnard, les retraits à gauche de François Ruffin et Karim Bouamrane, ainsi que les critiques de Dominique de Villepin sur l’effet de mode autour des sondages. Les responsables d’instituts interrogés rappellent que les projections restent fragiles tant que la liste des candidats et les configurations de premier tour ne sont pas stabilisées : elles ne constituent pas une prévision du résultat.",
+      "source_title": "RTL",
+      "url": "https://www.rtl.fr/actu/politique/c-est-l-intention-de-vote-qui-fait-le-casting-comment-les-sondages-dictent-la-campagne-presidentielle-2027-7900704162",
+      "candidate_ids": [
+        "david-lisnard",
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "dominique-de-villepin",
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau",
+        "marine-tondelier",
+        "francois-ruffin",
+        "karim-bouamrane"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Présidentielle 2027 : libéralisme, nucléaire, immigration… quelle droite se cache derrière la candidature de David Lisnard ?",
+      "summary": "Publié le 6 décembre et mis à jour le 7 décembre, ce portrait de RTL examine les orientations défendues par David Lisnard au-delà de son positionnement libéral en matière économique. L’article décrit notamment ses positions sur l’autorité et la sécurité, l’immigration, le nucléaire et l’écologie, en les distinguant de son programme présidentiel encore en construction. Il rappelle également que le candidat n’a pas détaillé ses propositions lors de plusieurs débats thématiques récents.",
+      "source_title": "RTL",
+      "url": "https://www.rtl.fr/actu/politique/presidentielle-2027-liberalisme-nucleaire-immigration-quelle-droite-se-cache-vraiment-derriere-la-candidature-de-david-lisnard-7900703988",
+      "candidate_ids": [
+        "david-lisnard"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Raphaël Glucksmann tient son premier grand meeting de campagne",
+      "summary": "Le meeting se tient à Paris le 6 décembre. Avant la publication annoncée de son programme en janvier 2027, Glucksmann présente plusieurs priorités, notamment autour de la souveraineté européenne. Les propositions évoquées constituent une amorce de programme, pas encore un programme complet.",
+      "source_title": "TF1 Info — premier grand meeting de Raphaël Glucksmann",
+      "url": "https://www.tf1info.fr/politique/elections/presidentielle/en-bref-presidentielle-2027-ce-qu-il-faut-retenir-du-premier-grand-meeting-de-raphael-glucksmann-2480242.html",
+      "candidate_ids": [
+        "raphael-glucksmann"
       ]
     },
     {
@@ -10445,59 +10530,15 @@
       ]
     },
     {
-      "date": "2026-12-06",
-      "title": "David Lisnard progresse dans l’enquête Ipsos publiée par Le Monde",
-      "summary": "L’enquête Ipsos BVA-CESI menée du 26 novembre au 3 décembre teste cinq configurations. David Lisnard obtient entre 13,5 % et 17 % selon les hypothèses ; Marine Le Pen reste à 29,5 % dans le scénario de référence décrit, tandis que Jean-Luc Mélenchon est à 17,5 %. Ces résultats relèvent d’une autre enquête et ne sont pas fusionnés avec la notice Toluna n°10414.",
-      "source_title": "Le Monde — Enquête électorale présidentielle 2027",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/06/enquete-electorale-presidentielle-2027-david-lisnard-confirme-sa-percee-le-socle-de-marine-le-pen-s-effrite_6818842_823448.html",
+      "date": "2026-12-05",
+      "title": "Jean-Luc Mélenchon appelle à élargir sa base électorale lors d’un meeting au Havre",
+      "summary": "Lors de son meeting du 5 décembre, Mélenchon critique notamment le projet économique de David Lisnard et Marine Le Pen et se présente en défenseur des acquis sociaux, des services publics et de la retraite par répartition. Il s’agit d’un discours de campagne rapporté, à distinguer d’un nouveau document programmatique.",
+      "source_title": "Le Monde — meeting de Jean-Luc Mélenchon au Havre",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html",
       "candidate_ids": [
-        "david-lisnard",
-        "marine-le-pen",
         "jean-luc-melenchon",
-        "edouard-philippe",
-        "gabriel-attal",
-        "bruno-retailleau",
-        "raphael-glucksmann"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "title": "Raphaël Glucksmann tient son premier grand meeting de campagne",
-      "summary": "Le meeting se tient à Paris le 6 décembre. Avant la publication annoncée de son programme en janvier 2027, Glucksmann présente plusieurs priorités, notamment autour de la souveraineté européenne. Les propositions évoquées constituent une amorce de programme, pas encore un programme complet.",
-      "source_title": "TF1 Info — premier grand meeting de Raphaël Glucksmann",
-      "url": "https://www.tf1info.fr/politique/elections/presidentielle/en-bref-presidentielle-2027-ce-qu-il-faut-retenir-du-premier-grand-meeting-de-raphael-glucksmann-2480242.html",
-      "candidate_ids": [
-        "raphael-glucksmann"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "title": "Marine Le Pen évoque les conséquences d’une éventuelle défaite en 2027",
-      "summary": "Invitée sur LCI le samedi 5 décembre, Marine Le Pen déclare qu’en cas de défaite au printemps elle ne se représenterait pas à une présidentielle ultérieure. Cette déclaration porte sur une éventuelle candidature future et ne constitue pas un retrait de sa candidature actuelle à 2027.",
-      "source_title": "TF1 Info — entretien de Marine Le Pen sur LCI",
-      "url": "https://www.tf1info.fr/politique/elections/presidentielle/",
-      "candidate_ids": [
+        "david-lisnard",
         "marine-le-pen"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "title": "Le RN étudie les voies d’un référendum sur l’immigration malgré un éventuel avis défavorable du Conseil constitutionnel",
-      "summary": "Selon des informations publiées par Le Monde le 6 décembre, l’équipe de Marine Le Pen a demandé des notes juridiques sur les suites possibles d’un avis négatif ou d’une annulation d’un référendum envisagé sur l’immigration. Le journal rapporte que plusieurs options ne sont pas arbitrées. Il s’agit d’informations attribuées au quotidien et de déclarations de responsables de campagne, non d’une décision institutionnelle ni d’un texte juridique adopté.",
-      "source_title": "Le Monde — Marine Le Pen réfléchit à un passage en force contre le Conseil constitutionnel",
-      "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/06/presidentielle-2027-marine-le-pen-reflechit-a-un-passage-en-force-contre-le-conseil-constitutionnel_6818780_6205049.html",
-      "candidate_ids": [
-        "marine-le-pen"
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "title": "Présidentielle 2027 : libéralisme, nucléaire, immigration… quelle droite se cache derrière la candidature de David Lisnard ?",
-      "summary": "Publié le 6 décembre et mis à jour le 7 décembre, ce portrait de RTL examine les orientations défendues par David Lisnard au-delà de son positionnement libéral en matière économique. L’article décrit notamment ses positions sur l’autorité et la sécurité, l’immigration, le nucléaire et l’écologie, en les distinguant de son programme présidentiel encore en construction. Il rappelle également que le candidat n’a pas détaillé ses propositions lors de plusieurs débats thématiques récents.",
-      "source_title": "RTL",
-      "url": "https://www.rtl.fr/actu/politique/presidentielle-2027-liberalisme-nucleaire-immigration-quelle-droite-se-cache-vraiment-derriere-la-candidature-de-david-lisnard-7900703988",
-      "candidate_ids": [
-        "david-lisnard"
       ]
     },
     {
@@ -10514,15 +10555,18 @@
       ]
     },
     {
-      "date": "2026-12-05",
-      "title": "Jean-Luc Mélenchon appelle à élargir sa base électorale lors d’un meeting au Havre",
-      "summary": "Lors de son meeting du 5 décembre, Mélenchon critique notamment le projet économique de David Lisnard et Marine Le Pen et se présente en défenseur des acquis sociaux, des services publics et de la retraite par répartition. Il s’agit d’un discours de campagne rapporté, à distinguer d’un nouveau document programmatique.",
-      "source_title": "Le Monde — meeting de Jean-Luc Mélenchon au Havre",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html",
+      "date": "2026-12-04",
+      "title": "À droite et au centre, les discussions sur une candidature commune restent ouvertes",
+      "summary": "Un article du 4 décembre décrit les échanges et divergences entre responsables de la droite et du centre autour d'une éventuelle candidature commune. Il faut distinguer ces discussions de la désignation effective d'un candidat ; Édouard Philippe avait décliné l'invitation à la primaire évoquée.",
+      "source_title": "Fréquence Protestante",
+      "url": "https://frequenceprotestante.com/deux-salles-deux-ambiances-debut-dalliance-a-gauche-et-dialogue-de-sourds-a-droite/",
       "candidate_ids": [
-        "jean-luc-melenchon",
+        "gabriel-attal",
         "david-lisnard",
-        "marine-le-pen"
+        "edouard-philippe",
+        "bruno-retailleau",
+        "xavier-bertrand",
+        "eric-zemmour"
       ]
     },
     {
@@ -10544,21 +10588,6 @@
       "candidate_ids": [
         "marine-le-pen",
         "jean-luc-melenchon"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "title": "À droite et au centre, les discussions sur une candidature commune restent ouvertes",
-      "summary": "Un article du 4 décembre décrit les échanges et divergences entre responsables de la droite et du centre autour d'une éventuelle candidature commune. Il faut distinguer ces discussions de la désignation effective d'un candidat ; Édouard Philippe avait décliné l'invitation à la primaire évoquée.",
-      "source_title": "Fréquence Protestante",
-      "url": "https://frequenceprotestante.com/deux-salles-deux-ambiances-debut-dalliance-a-gauche-et-dialogue-de-sourds-a-droite/",
-      "candidate_ids": [
-        "gabriel-attal",
-        "david-lisnard",
-        "edouard-philippe",
-        "bruno-retailleau",
-        "xavier-bertrand",
-        "eric-zemmour"
       ]
     },
     {
