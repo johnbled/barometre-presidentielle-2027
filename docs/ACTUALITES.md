@@ -22,7 +22,7 @@ Le fil de l'onglet « Actualité » est alimenté par `data/actualites.json`. Ce
 - `date` : date de publication de l'article (pas de l'événement s'il est plus ancien).
 - `category` : `candidatures`, `programmes`, `propositions`, `alliances` ou `campagne`.
 - `candidate_ids` : identifiants de `data/referentiel.json` (les personnalités citées).
-- `topic_ids` : identifiants des 40 sujets du questionnaire concernés (ex. `retraites`, `otan`). Ils créent les liens « Sujets du questionnaire » et l'encart « Comprendre l'enjeu ». Laisser vide pour une actualité purement tactique (primaire, ralliement…).
+- `topic_ids` : identifiants des 40 sujets de `data/questionnaire.json` (ex. `retraites`, `otan`). Ils créent les liens « Sujets du questionnaire » et l'encart « Comprendre l'enjeu ». Laisser vide pour une actualité purement tactique (primaire, ralliement…).
 - `checked_at` : date à laquelle l'URL a été ouverte et le résumé relu.
 
 ## Règles éditoriales
@@ -39,7 +39,7 @@ Le fil de l'onglet « Actualité » est alimenté par `data/actualites.json`. Ce
 node scripts/check-news.mjs
 ```
 
-Le script vérifie les champs obligatoires, le format `https` des URL, l'absence de doublons, et que chaque `candidate_id` et `topic_id` existe. Il tourne sur chaque pull request qui modifie le fil (`.github/workflows/check-news.yml`) et avant chaque déploiement.
+Le script bloque seulement sur ce qui empêcherait l'affichage (titre, URL https, date). Les identifiants inconnus, doublons et catégories inconnues sont des avertissements : le site les ignore à l'affichage. `--strict` rend les avertissements bloquants. Il tourne sur chaque pull request qui modifie le fil (`.github/workflows/check-news.yml`) et avant chaque déploiement.
 
 ## Routine de mise à jour proposée
 

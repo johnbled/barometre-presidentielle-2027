@@ -1,55 +1,57 @@
 name: Publish static site to GitHub Pages
+# Publie le site à chaque modification de main.
+# - Les publications rapprochées s'annulent : seule la plus récente part (elle contient toutes les modifications).
+#   Avant, deux commits poussés à quelques secondes d'intervalle lançaient deux déploiements, et le second
+#   échouait souvent (« No artifacts named … were found »).
+# - Construction et déploiement sont deux tâches séparées (schéma recommandé par GitHub) ; le déploiement
+#   est retenté une fois en cas d'incident passager de l'API GitHub.
+# - La vérification ne bloque que sur une vraie erreur (JSON illisible, code cassé). Un identifiant de sujet
+#   inconnu dans une actualité est un avertissement : il ne doit plus empêcher la mise en ligne.
 on:
   push:
     branches: [main]
   workflow_dispatch:
 permissions:
-  actions: read
   contents: read
   pages: write
   id-token: write
 concurrency:
   group: pages
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
-  deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-      - name: Validate application and public data
-        run: |
-          node <<'NODE'
-          const fs = require("node:fs");
-          const html = fs.readFileSync("barometre_preferences_presidentielle_2027_v2_2.html", "utf8");
-          const start = html.indexOf("<script>");
-          const end = html.indexOf("</script>", start);
-          if (start < 0 || end < 0) throw new Error("No inline JavaScript found");
-          new Function(html.slice(start + 8, end));
-          const data = JSON.parse(fs.readFileSync("data/referentiel.json", "utf8"));
-          if (!Array.isArray(data.candidates)) throw new Error("candidates must be an array");
-          if (!Array.isArray(data.news)) throw new Error("news must be an array");
-          for (const c of data.candidates) {
-            if (!c.id || !c.name || !Array.isArray(c.positions)) throw new Error("Invalid candidate: " + (c.id || c.name || "unknown"));
-          }
-          console.log("Validated " + data.candidates.length + " candidate profiles and " + data.news.length + " news entries.");
-          NODE
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Validate site and data
+        run: node scripts/validate-site.mjs
+      - name: Validate news feed (warnings only)
+        run: node scripts/check-news.mjs
       - name: Validate household simulations
         run: node scripts/check-foyer.mjs
-      - name: Validate news feed
-        run: node scripts/check-news.mjs
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
+      - uses: actions/configure-pages@v5
       - name: Upload site
         uses: actions/upload-pages-artifact@v4
         with:
-          name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
           path: .
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.retry.outputs.page_url || steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
+        continue-on-error: true
         uses: actions/deploy-pages@v4
-        with:
-          artifact_name: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Wait before retry
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+      - name: Retry deployment
+        id: retry
+        if: steps.deployment.outcome == 'failure'
+        uses: actions/deploy-pages@v4

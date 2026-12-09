@@ -1,0 +1,34 @@
+# Consignes pour les mises à jour automatiques (veille, actualités, sondages)
+
+Ce fichier s'adresse aux assistants et robots qui mettent à jour le site (ChatGPT, Claude, Codex…).
+
+## Ce qu'il faut modifier
+
+Le site lit uniquement les fichiers de `data/`. **Une mise à jour d'actualité ou de sondage ne touche qu'aux fichiers JSON** :
+
+| Contenu | Fichier | Champ |
+|---|---|---|
+| Articles de presse | `data/actualites.json` | `items[]` (format : `docs/ACTUALITES.md`) |
+| Sondages 1er tour | `data/referentiel.json` | `polls[]` |
+| Sondages 2nd tour | `data/referentiel.json` | `second_round_polls[]` |
+| Statuts, positions des personnalités | `data/referentiel.json` | `candidates[]` |
+| Dates clés | `data/calendrier.json` | `events[]` |
+
+- Mettre à jour `updated_at` du fichier modifié.
+- Il n'est **plus nécessaire** de recopier les actualités dans `referentiel.json` (`news[]`) : le site lit `actualites.json` en priorité et fusionne les deux sans doublon.
+- Il n'est **plus nécessaire** d'incrémenter un numéro de version (`?v=`) ni le cache du service worker : les données sont revalidées à chaque visite.
+- Ne pas modifier `index.html`, `app/` ni `ancienne-version.html` pour une mise à jour de contenu.
+
+## Identifiants valides
+
+- Sujets (`topic_ids`) : les `id` de `data/questionnaire.json` (40 sujets : `dette`, `retraites`, `immigration`, `ue`, `defense`…). Un sujet inconnu (par ex. `institutions`, `finances-publiques`) est ignoré à l'affichage et signalé en avertissement.
+- Personnalités (`candidate_ids`, `candidate_id`) : les `id` de `data/referentiel.json` → `candidates[]`.
+
+## Avant de pousser
+
+```bash
+node scripts/validate-site.mjs   # bloquant : JSON lisible, code de l'application valide
+node scripts/check-news.mjs      # avertissements à corriger si possible
+```
+
+Regrouper une mise à jour en **un seul commit** quand c'est possible. Si plusieurs commits partent à la suite, seul le dernier déploiement est conservé (les précédents sont annulés, ce n'est pas une erreur).

@@ -1,39 +1,47 @@
-const CACHE_NAME = "barometre-presidentielle-2027-v58";
+// Service worker CIVIK : le réseau d'abord pour tout le site (pages, code, données), le cache seulement
+// hors connexion. Une mise à jour publiée sur GitHub Pages est donc visible dès la visite suivante,
+// sans numéro de version à incrémenter. Les portraits externes sont gardés en cache (ils changent rarement).
+const VERSION = "civik-v2-2026-12-09";
+const SHELL_CACHE = "barometre-presidentielle-2027-" + VERSION;
 const IMAGE_CACHE = "barometre-presidentielle-2027-images-v1";
-const APP_SHELL = [
+const SHELL = [
+  "./",
   "./index.html",
-  "./barometre_preferences_presidentielle_2027_v2_2.html",
-  "./manifest.webmanifest",
-  "./assets/marque/prisme-192.png",
-  "./assets/marque/civik-blanc.svg",
-  "./assets/marque/favicon-32.png",
+  "./app/styles.css",
+  "./app/main.js",
+  "./app/util.js",
+  "./app/store.js",
+  "./app/data.js",
+  "./app/match.js",
+  "./app/personalize.js",
+  "./app/components.js",
+  "./app/icons.js",
+  "./app/views/home.js",
+  "./app/views/news.js",
+  "./app/views/polls.js",
+  "./app/views/candidates.js",
+  "./app/views/candidate.js",
+  "./app/views/quiz.js",
+  "./app/views/results.js",
+  "./app/views/topic.js",
+  "./app/views/agenda.js",
+  "./app/views/settings.js",
+  "./data/questionnaire.json",
   "./data/referentiel.json",
   "./data/actualites.json",
-  "./news-feed.js",
-  "./news-feed.css",
-  "./js/compagnon.js",
-  "./css/compagnon.css",
   "./data/calendrier.json",
-  "./js/profil.js",
-  "./css/profil.css",
-  "./data/foyer.json",
-  "./js/transfert.js",
-  "./css/transfert.css",
-  "./js/vendor/qrcode.js",
-  "./js/parcours.js",
-  "./css/parcours.css",
-  "./js/tableau.js",
-  "./css/tableau.css",
-  "./js/dates.js",
-  "./js/mobile-tabs.js"
+  "./data/implications.json",
+  "./manifest.webmanifest",
+  "./assets/marque/civik.svg",
+  "./assets/marque/civik-blanc.svg",
+  "./assets/marque/favicon-32.png?v=3",
 ];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME)
-      // « reload » contourne le cache HTTP du navigateur (GitHub Pages sert les fichiers avec max-age=600) :
-      // sinon une mise à jour pouvait réinstaller l'ancienne version pendant dix minutes.
-      .then((cache) => cache.addAll(APP_SHELL.map((path) => new Request(path, { cache: "reload" }))))
+    caches.open(SHELL_CACHE)
+      .then((cache) => cache.addAll(SHELL.map((p) => new Request(p, { cache: "reload" }))))
+      .catch(() => {})
       .then(() => self.skipWaiting())
   );
 });
@@ -41,10 +49,7 @@ self.addEventListener("install", (event) => {
 self.addEventListener("activate", (event) => {
   event.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(
-        keys.filter((key) => key.startsWith("barometre-presidentielle-2027-") && key !== CACHE_NAME && key !== IMAGE_CACHE)
-          .map((key) => caches.delete(key))
-      ))
+      .then((keys) => Promise.all(keys.filter((k) => k.startsWith("barometre-presidentielle-2027-") && k !== SHELL_CACHE && k !== IMAGE_CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -52,29 +57,22 @@ self.addEventListener("activate", (event) => {
 self.addEventListener("fetch", (event) => {
   const request = event.request;
   if (request.method !== "GET") return;
-
   const url = new URL(request.url);
 
-  // Cache public HTTPS images already viewed, including portraits hosted off-site.
-  // This image cache survives application-shell updates.
-  const isExternalImage = request.destination === "image"
-    && url.protocol === "https:"
-    && url.origin !== self.location.origin;
-
-  if (isExternalImage) {
+  if (request.destination === "image" && url.protocol === "https:" && url.origin !== self.location.origin) {
     event.respondWith(
       caches.open(IMAGE_CACHE).then(async (cache) => {
-        const cached = await cache.match(request);
-        if (cached) return cached;
+        const hit = await cache.match(request);
+        if (hit) return hit;
         try {
-          const response = await fetch(request);
-          if (response && (response.ok || response.type === "opaque")) {
-            await cache.put(request, response.clone());
+          const res = await fetch(request);
+          if (res && (res.ok || res.type === "opaque")) {
+            cache.put(request, res.clone());
             const keys = await cache.keys();
-            if (keys.length > 120) await cache.delete(keys[0]);
+            if (keys.length > 150) cache.delete(keys[0]);
           }
-          return response;
-        } catch (error) {
+          return res;
+        } catch {
           return Response.error();
         }
       })
@@ -84,43 +82,20 @@ self.addEventListener("fetch", (event) => {
 
   if (url.origin !== self.location.origin) return;
 
-  const isReference = ["/manifest.webmanifest", "/data/referentiel.json", "/data/actualites.json", "/news-feed.js", "/news-feed.css", "/data/implications.json", "/js/implications.js", "/css/implications.css", "/data/calendrier.json", "/js/compagnon.js", "/css/compagnon.css", "/data/foyer.json", "/js/profil.js", "/css/profil.css", "/js/tableau.js", "/css/tableau.css"].some((path) => url.pathname.endsWith(path));
-  const isNavigation = request.mode === "navigate";
-
-  if (isReference || isNavigation) {
-    event.respondWith(
-      // « no-cache » : toujours revalider auprès du serveur, pour ne pas servir une page périmée du cache HTTP.
-      fetch(request, { cache: "no-cache" })
-        .then((response) => {
-          if (response && response.ok) {
-            const copy = response.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
-          }
-          return response;
-        })
-        .catch(async () => {
-          const cached = await caches.match(request);
-          if (cached) return cached;
-          if (isNavigation) {
-            return (await caches.match("./barometre_preferences_presidentielle_2027_v2_2.html"))
-              || (await caches.match("./index.html"));
-          }
-          return Response.error();
-        })
-    );
-    return;
-  }
-
   event.respondWith(
-    caches.match(request).then((cached) => {
-      if (cached) return cached;
-      return fetch(request).then((response) => {
-        if (response && response.ok) {
-          const copy = response.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(request, copy));
+    fetch(request, { cache: "no-cache" })
+      .then((res) => {
+        if (res && res.ok && !url.search.includes("nocache")) {
+          const copy = res.clone();
+          caches.open(SHELL_CACHE).then((cache) => cache.put(request, copy));
         }
-        return response;
-      });
-    })
+        return res;
+      })
+      .catch(async () => {
+        const hit = await caches.match(request, { ignoreSearch: request.mode === "navigate" });
+        if (hit) return hit;
+        if (request.mode === "navigate") return (await caches.match("./index.html")) || Response.error();
+        return Response.error();
+      })
   );
 });

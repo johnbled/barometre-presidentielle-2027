@@ -1,0 +1,69 @@
+// « Mes données » : sujets prioritaires, personnalités suivies, sauvegarde, export/import, effacement, méthode.
+import { html, raw, avatar, fmtDate } from "../util.js";
+import { icon } from "../icons.js";
+import { store } from "../store.js";
+import { priorityChip } from "./home.js";
+import { sectionHead } from "../components.js";
+
+export function view(model) {
+  const followed = store.followed().map((id) => model.byId.get(id)).filter(Boolean);
+  const answered = Object.values(store.answers).filter((a) => a?.stance).length;
+  return {
+    title: "Mes données",
+    html: html`
+    <header class="page-head"><div><p class="eyebrow">Réglages</p><h1>Mes données</h1><p class="lede">Tout ce que vous renseignez reste dans ce navigateur. Aucun compte, aucun envoi à un serveur.</p></div></header>
+    <div class="topic-grid">
+      <section class="card">
+        ${sectionHead("Mes sujets prioritaires", { sub: "Ils remontent en tête de votre veille, même sans avoir répondu au questionnaire." })}
+        ${model.domains.map((d) => html`<h3 class="dom-title">${d.short}</h3><div class="chips wrap">${d.topics.map((t) => priorityChip(model, t.id))}</div>`)}
+      </section>
+      <div>
+        <section class="card">
+          ${sectionHead("Personnalités suivies", { link: "#/candidats", linkLabel: "Ajouter" })}
+          ${followed.length ? html`<ul class="people-list">${followed.map((c) => html`<li class="person-row"><a href="#/candidat/${c.id}" class="person-main">${avatar(c, "sm")}<span><strong>${c.name}</strong><small>${c.party || ""}</small></span></a><button type="button" class="btn-text" data-action="follow" data-id="${c.id}">Ne plus suivre</button></li>`)}</ul>` : html`<p class="muted">Aucune pour l’instant.</p>`}
+        </section>
+        <section class="card">
+          ${sectionHead("Sauvegarde")}
+          <p>${answered} réponses enregistrées.</p>
+          <label class="switch"><input type="checkbox" id="persist" ${store.persistence ? "checked" : ""}><span>Conserver mes réponses sur cet appareil</span></label>
+          <div class="btn-row">
+            <button type="button" class="btn btn-ghost" id="exp">Exporter (fichier)</button>
+            <label class="btn btn-ghost">Importer<input type="file" id="imp" accept=".json,application/json" hidden></label>
+            <button type="button" class="btn btn-danger" id="clr">Tout effacer</button>
+          </div>
+          <p class="small muted" id="msg" aria-live="polite">Pour passer d’un ordinateur à un téléphone : exportez le fichier, puis importez-le sur l’autre appareil.</p>
+        </section>
+        <section class="card">
+          ${sectionHead("Méthode et sources")}
+          <p class="small">${model.notice}</p>
+          <p class="small muted">Données mises à jour le ${fmtDate(model.updatedAt, { long: true, year: true })}. Signaler une erreur : <a href="https://github.com/johnbled/barometre-presidentielle-2027/issues" target="_blank" rel="noopener">ouvrir un ticket</a>.</p>
+          <p class="small"><a href="./ancienne-version.html">Ancienne version du site</a> (simulateur « Mon foyer », transfert par QR code).</p>
+        </section>
+      </div>
+    </div>`,
+    mount(root) {
+      const msg = root.querySelector("#msg");
+      root.querySelector("#persist").addEventListener("change", (e) => store.setPersistence(e.target.checked));
+      root.querySelector("#exp").addEventListener("click", () => {
+        const blob = new Blob([JSON.stringify(store.exportPayload(), null, 2)], { type: "application/json" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = `civik-mes-donnees-${new Date().toISOString().slice(0, 10)}.json`;
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+      });
+      root.querySelector("#imp").addEventListener("change", async (e) => {
+        const file = e.target.files[0];
+        if (!file) return;
+        try {
+          store.importPayload(JSON.parse(await file.text()), new Set(model.topics.keys()));
+        } catch (err) {
+          msg.textContent = "Import impossible : " + err.message;
+        }
+      });
+      root.querySelector("#clr").addEventListener("click", () => {
+        if (confirm("Effacer toutes vos réponses, préférences et personnalités suivies sur cet appareil ?")) store.clearAll();
+      });
+    },
+  };
+}
