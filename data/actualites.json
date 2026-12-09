@@ -36,6 +36,20 @@
       "checked_at": "2026-12-09"
     },
     {
+      "id": "2026-12-09-the-guardian-priti-patel-critique-marine-le-pen-ukraine",
+      "date": "2026-12-09",
+      "category": "campagne",
+      "title": "Priti Patel accuses Marine Le Pen of spreading ‘toxic rhetoric’",
+      "summary": "Publié le 9 décembre, The Guardian rapporte les critiques de l’ancienne ministre britannique Priti Patel à l’égard des positions de Marine Le Pen sur la Russie et l’Ukraine. Patel appelle les conservateurs britanniques à se rapprocher des responsables européens qui soutiennent l’Ukraine et estime que les orientations de la dirigeante du RN pourraient diviser les alliés européens. L’article replace ces déclarations dans le contexte des relations entre Marine Le Pen et Giorgia Meloni, rencontrées lors du rassemblement Atreju ; les propos rapportés sont ceux de Priti Patel, et non une prise de position d’un responsable français.",
+      "candidate_ids": [
+        "marine-le-pen"
+      ],
+      "topic_ids": [],
+      "source_title": "The Guardian",
+      "url": "https://www.theguardian.com/politics/2026/dec/09/priti-patel-accuses-marine-le-pen-of-spreading-toxic-rhetoric",
+      "checked_at": "2026-12-09"
+    },
+    {
       "id": "2026-12-08-reuters-lisnard-battrait-le-pen-second-tour-sondage-odoxa",
       "date": "2026-12-08",
       "category": "campagne",
@@ -148,26 +162,6 @@
       "checked_at": "2026-12-08"
     },
     {
-      "id": "2026-12-08-france-divisee-centre-gauche-presidentielle-2027",
-      "date": "2026-12-08",
-      "category": "alliances",
-      "title": "Présidentielle 2027 : un centre et une gauche divisés face à la perspective du second tour",
-      "summary": "L’Associated Press décrit les divisions du centre et de la gauche à l’approche de la présidentielle. À droite et au centre, Édouard Philippe, Gabriel Attal et David Lisnard se disputent un électorat proche ; à gauche, les discussions autour d’une alliance entre les écologistes et La France insoumise suscitent des tensions. L’agence relève aussi que certains responsables modérés ne souhaitent pas nécessairement soutenir Jean-Luc Mélenchon face à Marine Le Pen dans un éventuel second tour.",
-      "candidate_ids": [
-        "edouard-philippe",
-        "gabriel-attal",
-        "david-lisnard",
-        "raphael-glucksmann",
-        "jean-luc-melenchon",
-        "marine-le-pen",
-        "marine-tondelier"
-      ],
-      "topic_ids": [],
-      "source_title": "Associated Press",
-      "url": "https://apnews.com/article/961b382a7cc6d109e013cf9f9d96ef1a",
-      "checked_at": "2026-12-08"
-    },
-    {
       "id": "2026-12-08-ap-france-centre-fracture-gauche-divisee-presidentielle-europe",
       "date": "2026-12-08",
       "category": "alliances",
@@ -185,6 +179,20 @@
       "topic_ids": [],
       "source_title": "Associated Press",
       "url": "https://apnews.com/article/paris-france-election-2027-center-far-right-961b382a7cc6d109e013cf9f9d96ef1a",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "2026-12-09-scmp-souverainete-technologique-campagne-glucksmann",
+      "date": "2026-12-08",
+      "category": "propositions",
+      "title": "Tech sovereignty a key issue in France’s 2027 election as candidates target US and China",
+      "summary": "Publié le 8 décembre à 21 h 30, le South China Morning Post décrit la place prise par la souveraineté technologique et les relations commerciales avec la Chine dans la campagne présidentielle. L’article rapporte notamment le discours de Raphaël Glucksmann lors de son meeting du 6 décembre, où il a critiqué le « capitalisme algorithmique » et cité de grandes plateformes américaines et chinoises. La date du meeting est distincte de celle de publication de l’article.",
+      "candidate_ids": [
+        "raphael-glucksmann"
+      ],
+      "topic_ids": [],
+      "source_title": "South China Morning Post",
+      "url": "https://www.scmp.com/tech/policy/article/3377290/tech-sovereignty-key-issue-frances-2027-election-candidates-target-us-and-china",
       "checked_at": "2026-12-09"
     },
     {
