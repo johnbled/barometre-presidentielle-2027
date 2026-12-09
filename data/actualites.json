@@ -18,6 +18,20 @@
   },
   "items": [
     {
+      "id": "2026-12-09-lcp-macron-nouvelles-consultations-dates-presidentielle",
+      "date": "2026-12-09",
+      "category": "campagne",
+      "title": "Dates de la présidentielle : Emmanuel Macron demande de nouvelles consultations, après la saisine de Bruno Retailleau",
+      "summary": "Publié le 9 décembre, LCP rapporte qu’Emmanuel Macron a demandé en conseil des ministres au ministre de l’Intérieur, Laurent Nuñez, d’engager « de nouvelles consultations » sur les dates de l’élection présidentielle, actuellement fixées aux 18 avril et 2 mai 2027. Le média rappelle que Bruno Retailleau, qui conteste ce calendrier, redoute des « troubles à l’ordre public » liés au 1er mai, veille du second tour. Selon LCP, seules les dates des 11 et 25 avril pourraient remplacer celles retenues si elles étaient abandonnées.",
+      "candidate_ids": [
+        "bruno-retailleau"
+      ],
+      "topic_ids": [],
+      "source_title": "LCP",
+      "url": "https://lcp.fr/actualites/emmanuel-macron-demande-de-nouvelles-consultations-sur-les-dates-de-l-election",
+      "checked_at": "2026-12-09"
+    },
+    {
       "id": "2026-12-09-le-monde-haro-couple-franco-allemand-candidats",
       "date": "2026-12-09",
       "category": "campagne",
