@@ -3,7 +3,7 @@
 import { html, raw, fmtDate, pct, daysAgo, num, avatar, safeUrl } from "../util.js";
 import { icon } from "../icons.js";
 import { profile } from "../personalize.js";
-import { sectionHead, followButton } from "../components.js";
+import { sectionHead, followButton, tabs } from "../components.js";
 
 const state = { window: 30, person: "" };
 
@@ -18,16 +18,18 @@ export function view(model) {
   if (!state.person) state.person = prof.followed.find((id) => rows.some((r) => r.c.id === id)) || rows[0]?.c.id || "";
   const latestDate = model.polls[0]?.date;
   const pm = model.pollingMethodology || {};
+  const duelsHtml = String(duelsSection(model, mine) || "").trim() ? duelsSection(model, mine) : "";
 
   return {
     title: "Sondages",
     html: html`
     <header class="page-head">
       <div><p class="eyebrow">Intentions de vote</p><h1>Sondages</h1>
-      <p class="lede">Chaque point est une enquête publiée, avec son institut, son scénario et sa notice. Aucune moyenne n’est calculée entre des hypothèses différentes. Dernière publication : ${fmtDate(latestDate, { long: true })}.</p></div>
+      <p class="lede">Chaque point est une enquête publiée, sans moyenne entre hypothèses différentes. Dernière publication : ${fmtDate(latestDate, { long: true })}.</p></div>
     </header>
 
-    <section class="card chart-card" aria-labelledby="h-pano">
+    ${tabs("polls", [
+      { key: "pano", label: "Premier tour", content: html`<section class="card chart-card" aria-labelledby="h-pano">
       <div class="section-head"><div><h2 id="h-pano">Premier tour : panorama</h2><p class="muted">Chaque point est le score d’une personnalité dans une hypothèse de sondage. Le trait relie le plus bas et le plus haut score relevés sur la période.</p></div>
         <div class="seg" role="group" aria-label="Période">${[14, 30, 60].map((d) => html`<button type="button" data-win="${d}" class="${state.window === d ? "on" : ""}">${d} j</button>`)}</div></div>
       <div class="legend"><span><i class="lg-dot latest"></i>Enquête la plus récente</span><span><i class="lg-dot"></i>Enquêtes précédentes</span>${mine.size ? html`<span><i class="lg-row"></i>Vos personnalités</span>` : ""}</div>
@@ -44,20 +46,18 @@ export function view(model) {
         </div>`)}
       </div>
       <p class="small muted">${pm.uncertainty || "Une différence de quelques points peut se situer dans la marge d’erreur."}</p>
-    </section>
-
-    <section class="card chart-card" aria-labelledby="h-evo">
+    </section>` },
+      { key: "evo", label: "Évolution", content: html`<section class="card chart-card" aria-labelledby="h-evo">
       <div class="section-head"><div><h2 id="h-evo">Évolution d’une personnalité</h2><p class="muted">Scores de premier tour dans toutes les hypothèses où elle figure, avec l’intervalle de confiance quand la notice le donne.</p></div>
         <select id="evoPerson" aria-label="Personnalité">${rows.map((r) => html`<option value="${r.c.id}" ${r.c.id === state.person ? "selected" : ""}>${r.c.name}</option>`)}</select></div>
       <div id="evoChart"></div>
-    </section>
-
-    ${duelsSection(model, mine)}
-
-    <section class="card" aria-labelledby="h-list">
+    </section>` },
+      duelsHtml && { key: "duels", label: "Second tour", content: duelsHtml },
+      { key: "list", label: "Enquêtes", count: model.polls.length, content: html`<section class="card" aria-labelledby="h-list">
       ${sectionHead("Toutes les enquêtes", { sub: `${model.polls.length} hypothèses de premier tour. Ouvrez une ligne pour voir les résultats et la notice.` })}
       <div class="poll-list">${groupByWave(model.polls).map((w) => waveItem(model, w, mine))}</div>
-    </section>
+    </section>` },
+    ], { cls: "boxed" })}
     ${pm.chart_rule ? html`<p class="small muted method">${raw(icon("info"))} ${pm.chart_rule}</p>` : ""}`,
     mount(root) {
       root.querySelectorAll("[data-win]").forEach((b) => b.addEventListener("click", () => { state.window = Number(b.dataset.win); window.dispatchEvent(new Event("app:rerender")); }));

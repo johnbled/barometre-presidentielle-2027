@@ -1,7 +1,7 @@
 // Service worker CIVIK : le réseau d'abord pour tout le site (pages, code, données), le cache seulement
 // hors connexion. Une mise à jour publiée sur GitHub Pages est donc visible dès la visite suivante,
 // sans numéro de version à incrémenter. Les portraits externes sont gardés en cache (ils changent rarement).
-const VERSION = "civik-v2-2026-12-09b";
+const VERSION = "civik-v3-2026-12-09a";
 const SHELL_CACHE = "barometre-presidentielle-2027-" + VERSION;
 const IMAGE_CACHE = "barometre-presidentielle-2027-images-v1";
 const SHELL = [

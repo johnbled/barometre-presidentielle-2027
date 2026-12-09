@@ -3,6 +3,7 @@ import { loadData } from "./data.js";
 import { store, onChange } from "./store.js";
 import { icon } from "./icons.js";
 import { esc } from "./util.js";
+import { rememberTab } from "./components.js";
 import * as home from "./views/home.js";
 import * as news from "./views/news.js";
 import * as polls from "./views/polls.js";
@@ -89,6 +90,22 @@ function render({ keepScroll = false } = {}) {
   }
   lastRouteKey = routeKey;
 }
+
+// Onglets : bascule de panneau sans recharger la vue.
+document.addEventListener("click", (e) => {
+  const tab = e.target.closest("[data-tab]");
+  if (!tab) return;
+  const set = tab.closest("[data-tabset]");
+  if (!set) return;
+  rememberTab(set.dataset.tabset, tab.dataset.tab);
+  set.querySelectorAll(":scope > .tablist [data-tab]").forEach((b) => {
+    const on = b === tab;
+    b.classList.toggle("on", on);
+    b.setAttribute("aria-selected", on);
+  });
+  set.querySelectorAll(":scope > [data-panel]").forEach((p) => (p.hidden = p.dataset.panel !== tab.dataset.tab));
+  set.dispatchEvent(new CustomEvent("tabchange", { bubbles: true, detail: tab.dataset.tab }));
+});
 
 // Actions communes à toutes les vues (suivre, garder un article, thème).
 document.addEventListener("click", (e) => {

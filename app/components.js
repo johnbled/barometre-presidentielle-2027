@@ -85,3 +85,53 @@ export function choicesNav(active) {
   const items = [["quiz", "#/questionnaire", "Questionnaire"], ["foyer", "#/foyer", "Mon foyer"], ["results", "#/resultats", "Mes résultats"]];
   return html`<nav class="choices-nav" aria-label="Mes choix">${items.map(([id, href, label]) => html`<a href="${href}" class="${id === active ? "on" : ""}" ${id === active ? 'aria-current="page"' : ""}>${label}</a>`)}</nav>`;
 }
+
+/* ---------- Actualité en ligne compacte : le résumé s'ouvre au toucher ---------- */
+export function newsRow(model, item, { reasons = null } = {}) {
+  const url = safeUrl(item.url);
+  const saved = store.isSaved(item.id);
+  const cat = model.categories[item.category] || item.category;
+  const people = item.candidate_ids.map((id) => model.byId.get(id)).filter(Boolean);
+  const why = reasons?.length ? reasonText(reasons) : "";
+  return html`<details class="nrow">
+    <summary>
+      <span class="nrow-main">
+        <span class="nrow-meta"><span class="cat">${cat}</span><span>${item.source_title}</span><span aria-hidden="true">·</span><time datetime="${item.date}">${relDate(item.date)}</time></span>
+        <span class="nrow-title">${item.title}</span>
+        ${why ? html`<span class="nrow-why">${raw(icon("spark"))}<span>${why}</span></span>` : ""}
+      </span>
+      ${people.length ? html`<span class="stack" aria-hidden="true">${people.slice(0, 3).map((c) => avatar(c, "xs"))}${people.length > 3 ? html`<span class="stack-more">+${people.length - 3}</span>` : ""}</span>` : ""}
+    </summary>
+    <div class="nrow-body">
+      <p>${item.summary}</p>
+      ${item.candidate_ids.length || item.topic_ids.length ? html`<div class="chips">${item.candidate_ids.slice(0, 6).map((id) => candidateLink(model, id))}${item.topic_ids.slice(0, 4).map((t) => topicChip(model, t))}</div>` : ""}
+      <div class="nrow-actions">
+        <a class="btn btn-sm" href="${url}" target="_blank" rel="noopener">Lire sur ${item.source_title} ${raw(icon("external"))}</a>
+        <button type="button" class="btn btn-sm btn-ghost ${saved ? "on" : ""}" data-action="save" data-id="${item.id}" aria-pressed="${saved}">${raw(icon("bookmark"))} ${saved ? "Gardé" : "Garder"}</button>
+      </div>
+    </div>
+  </details>`;
+}
+
+function reasonText(reasons) {
+  return reasons.slice(0, 2).map((r) => {
+    if (r.kind === "topic") return `${r.label}${r.priority ? " (prioritaire)" : r.foyer ? " (votre foyer)" : ""}`;
+    if (r.kind === "followed") return `vous suivez ${r.label}`;
+    if (r.kind === "foyer") return `${r.label} : ${eurSigned(r.effect?.mid)}/an pour votre foyer`;
+    return `${r.label}, proche de vos réponses`;
+  }).join(" · ");
+}
+
+/* ---------- Onglets : un seul panneau visible, le choix est gardé pendant la visite ---------- */
+const tabMemory = new Map();
+export function tabs(group, items, { initial = null, cls = "" } = {}) {
+  const list = items.filter(Boolean);
+  const active = list.some((t) => t.key === tabMemory.get(group)) ? tabMemory.get(group) : initial && list.some((t) => t.key === initial) ? initial : list[0]?.key;
+  return html`<div class="tabset ${cls}" data-tabset="${group}">
+    <div class="tablist" role="tablist">${list.map((t) => html`<button type="button" role="tab" id="tab-${group}-${t.key}" aria-controls="panel-${group}-${t.key}" aria-selected="${t.key === active}" class="${t.key === active ? "on" : ""}" data-tab="${t.key}">${t.label}${t.count !== undefined ? html` <small>${t.count}</small>` : ""}</button>`)}</div>
+    ${list.map((t) => html`<div class="tabpanel" role="tabpanel" id="panel-${group}-${t.key}" aria-labelledby="tab-${group}-${t.key}" data-panel="${t.key}" ${t.key === active ? "" : "hidden"}>${t.content}</div>`)}
+  </div>`;
+}
+export function rememberTab(group, key) {
+  tabMemory.set(group, key);
+}

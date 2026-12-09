@@ -4,7 +4,7 @@ import { html, raw, avatar, safeUrl } from "../util.js";
 import { icon } from "../icons.js";
 import { store } from "../store.js";
 import { positionValue, choiceValue } from "../data.js";
-import { newsCard, sectionHead, empty, sourceLink } from "../components.js";
+import { newsRow, sectionHead, empty, sourceLink, tabs } from "../components.js";
 import { bindTooltip } from "./polls.js";
 
 export function view(model, { args }) {
@@ -38,34 +38,29 @@ export function view(model, { args }) {
     </header>
     ${myChoice ? html`<p class="my-answer">${raw(icon("check"))} Votre réponse : <strong>${myChoice.label}</strong></p>` : ""}
 
-    <div class="topic-grid">
-      <section class="card">
+    ${tabs("topic", [
+      { key: "enjeu", label: "L’enjeu", content: html`<section class="card">
         <h2>L’enjeu en clair</h2>
         <p>${f?.en_bref || t.explanation}</p>
         ${f?.chiffres?.length ? html`<ul class="facts big">${f.chiffres.map((c) => html`<li><b>${c.valeur}</b><span>${c.libelle}${src(c.source) ? html` ${sourceLink("source", src(c.source).url)}` : ""}</span></li>`)}</ul>` : ""}
         ${f?.cout ? html`<p class="small"><strong>Ordre de grandeur :</strong> ${f.cout}</p>` : ""}
         ${f?.le_saviez_vous ? html`<p class="small muted">Le saviez-vous ? ${f.le_saviez_vous.texte}</p>` : ""}
-      </section>
-      ${f?.directions?.length ? html`<section class="card directions">
+      </section>` },
+      f?.directions?.length && { key: "dirs", label: "Arguments", content: html`${f?.directions?.length ? html`<section class="card directions">
         <h2>Deux orientations opposées</h2>
         <div class="dir-cols">${f.directions.map((x) => html`<div class="dir"><h3>${x.titre}</h3>
           <p><strong>Y gagneraient plutôt :</strong> ${x.gagnants}</p><p><strong>Y perdraient plutôt :</strong> ${x.perdants}</p>
           <h4>Atouts avancés</h4><ul>${(x.atouts || []).map((s) => html`<li>${s}</li>`)}</ul>
           <h4>Risques avancés</h4><ul>${(x.risques || []).map((s) => html`<li>${s}</li>`)}</ul></div>`)}</div>
         <p class="small muted">Arguments présentés par les partisans de chaque orientation dans le débat public ; ni avis ni recommandation.</p>
-      </section>` : ""}
-    </div>
-
-    <section class="card chart-card">
+      </section>` : ""}` },
+      { key: "pos", label: "Positions", count: placed.length, content: html`<section class="card chart-card">
       ${sectionHead("Où se situent les personnalités ?", { sub: placed.length ? `${placed.length} positions sourcées sur l’échelle de ce sujet${mine !== null ? " ; votre réponse est encadrée" : ""}.` : "" })}
       ${placed.length ? html`<div class="spectrum">${columns.map((col) => html`<div class="sp-col ${mine === col.v ? "mine" : ""}"><p class="sp-label">${col.label}</p><div class="sp-people">${col.people.map((x) => html`<a href="#/candidat/${x.c.id}" data-tip="${x.c.name} : ${x.p.stance || ""}">${avatar(x.c, "sm")}<span>${x.c.name}</span></a>`)}</div></div>`)}</div>
       <details class="table-view"><summary>Détail des positions et sources</summary><ul class="positions">${placed.map((x) => html`<li class="position"><div class="pos-head"><a href="#/candidat/${x.c.id}"><strong>${x.c.name}</strong></a></div><p>${x.p.stance || ""}</p><p class="small muted">${sourceLink(x.p.source_title, x.p.source_url, x.p.source_date)}</p></li>`)}</ul></details>` : empty("Aucune position sourcée n’est encore placée sur ce sujet.")}
-    </section>
-
-    <section>
-      ${sectionHead("Actualité liée", { link: news.length > 4 ? `#/actualite?sujet=${t.id}` : "", linkLabel: "Tout voir" })}
-      ${news.length ? html`<div class="feed-grid">${news.slice(0, 4).map((n) => newsCard(model, n))}</div>` : empty("Aucun article relié à ce sujet pour l’instant.")}
-    </section>
+    </section>` },
+      { key: "news", label: "Actualité", count: news.length, content: news.length ? html`<div class="card nlist nlist-card">${news.slice(0, 10).map((n) => newsRow(model, n))}</div>${news.length > 10 ? html`<a class="link-more" href="#/actualite?sujet=${t.id}">Tout voir ${raw(icon("arrow"))}</a>` : ""}` : empty("Aucun article relié à ce sujet pour l’instant.") },
+    ], { cls: "boxed" })}
     ${f?.sources?.length ? html`<p class="small muted">Sources de la fiche : ${f.sources.map((id, i) => html`${i ? " · " : ""}${src(id) ? sourceLink(src(id).titre, src(id).url, src(id).date) : id}`)}</p>` : ""}`,
     mount: bindTooltip,
   };

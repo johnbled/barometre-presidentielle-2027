@@ -3,7 +3,7 @@ import { html, raw, fold, debounce, daysAgo, plural } from "../util.js";
 import { icon } from "../icons.js";
 import { store } from "../store.js";
 import { profile, scoreNews } from "../personalize.js";
-import { newsCard, empty } from "../components.js";
+import { newsRow, empty } from "../components.js";
 
 const state = { q: "", candidate: "", domain: "", category: "", period: "all", sort: "perso", saved: false };
 
@@ -19,7 +19,7 @@ export function view(model, { query }) {
     html: html`
     <header class="page-head">
       <div><p class="eyebrow">Le fil de la campagne</p><h1>Actualité</h1>
-      <p class="lede">Chaque entrée résume un article d’un média identifié et renvoie vers lui. Les résumés rapportent, ils ne jugent pas.</p></div>
+      <p class="lede">Chaque entrée résume un article d’un média identifié. Touchez une ligne pour lire le résumé.</p></div>
     </header>
     <div class="toolbar sticky-tools">
       <label class="search">${raw(icon("search"))}<input id="nq" type="search" placeholder="Rechercher : retraites, primaire, OTAN…" value="${state.q}" aria-label="Rechercher dans l’actualité"></label>
@@ -40,14 +40,14 @@ export function view(model, { query }) {
       <button type="button" class="chip chip-toggle ${state.saved ? "on" : ""}" data-saved>${raw(icon("bookmark"))}<span>Gardés (${store.savedNews().length})</span></button>
     </div>
     <p class="muted small" id="ncount" aria-live="polite"></p>
-    <div id="nlist" class="feed-grid wide"></div>`,
+    <div id="nlist" class="card nlist nlist-card"></div>`,
     mount(root) {
       const list = root.querySelector("#nlist");
       const count = root.querySelector("#ncount");
       const draw = () => {
         const items = filter(model, prof);
         count.textContent = plural(items.length, "article", "articles") + (state.sort === "perso" ? " · classés selon vos sujets et personnalités" : " · du plus récent au plus ancien");
-        list.innerHTML = items.length ? items.map((x) => String(newsCard(model, x.item, { reasons: state.sort === "perso" ? x.reasons : null }))).join("") : String(empty("Aucun article ne correspond à ces filtres."));
+        list.innerHTML = items.length ? items.map((x) => String(newsRow(model, x.item, { reasons: state.sort === "perso" ? x.reasons : null }))).join("") : String(empty("Aucun article ne correspond à ces filtres."));
       };
       draw();
       root.querySelector("#nq").addEventListener("input", debounce((e) => { state.q = e.target.value; draw(); }, 150));
