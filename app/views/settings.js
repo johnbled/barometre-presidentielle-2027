@@ -4,6 +4,7 @@ import { icon } from "../icons.js";
 import { store } from "../store.js";
 import { priorityChip } from "./home.js";
 import { sectionHead } from "../components.js";
+import { foyer } from "../foyer.js";
 
 export function view(model) {
   const followed = store.followed().map((id) => model.byId.get(id)).filter(Boolean);
@@ -37,7 +38,7 @@ export function view(model) {
           ${sectionHead("Méthode et sources")}
           <p class="small">${model.notice}</p>
           <p class="small muted">Données mises à jour le ${fmtDate(model.updatedAt, { long: true, year: true })}. Signaler une erreur : <a href="https://github.com/johnbled/barometre-presidentielle-2027/issues" target="_blank" rel="noopener">ouvrir un ticket</a>.</p>
-          <p class="small"><a href="./ancienne-version.html">Ancienne version du site</a> (simulateur « Mon foyer », transfert par QR code).</p>
+          <p class="small"><a href="./ancienne-version.html">Ancienne version du site</a> (transfert par QR code).</p>
         </section>
       </div>
     </div>`,
@@ -62,7 +63,7 @@ export function view(model) {
         }
       });
       root.querySelector("#clr").addEventListener("click", () => {
-        if (confirm("Effacer toutes vos réponses, préférences et personnalités suivies sur cet appareil ?")) store.clearAll();
+        if (confirm("Effacer toutes vos réponses, votre foyer, vos préférences et personnalités suivies sur cet appareil ?")) { foyer.reset(); store.clearAll(); }
       });
     },
   };

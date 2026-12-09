@@ -8,6 +8,7 @@ const FILES = {
   actualites: "data/actualites.json",
   calendrier: "data/calendrier.json",
   implications: "data/implications.json",
+  foyer: "data/foyer.json",
 };
 
 async function getJson(path, optional = false) {
@@ -27,17 +28,18 @@ async function getJson(path, optional = false) {
 const STATUS_ORDER = { déclaré: 0, pressenti: 1, retiré: 2 };
 
 export async function loadData() {
-  const [q, ref, act, cal, imp] = await Promise.all([
+  const [q, ref, act, cal, imp, foyer] = await Promise.all([
     getJson(FILES.questionnaire),
     getJson(FILES.referentiel),
     getJson(FILES.actualites, true),
     getJson(FILES.calendrier, true),
     getJson(FILES.implications, true),
+    getJson(FILES.foyer, true),
   ]);
-  return buildModel(q, ref, act, cal, imp);
+  return buildModel(q, ref, act, cal, imp, foyer);
 }
 
-export function buildModel(q, ref, act, cal, imp) {
+export function buildModel(q, ref, act, cal, imp, foyer = null) {
   const topics = new Map(q.questions.map((t) => [t.id, t]));
   const domains = q.domains.map((d) => ({ ...d, topics: q.questions.filter((t) => t.domain_id === d.id) }));
 
@@ -123,6 +125,7 @@ export function buildModel(q, ref, act, cal, imp) {
     calendar: cal,
     fiches,
     implicationSources: imp?.sources || {},
+    foyer,
   };
 }
 

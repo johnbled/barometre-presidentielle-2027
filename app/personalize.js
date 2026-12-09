@@ -5,6 +5,7 @@
 import { store } from "./store.js";
 import { rankCandidates } from "./match.js";
 import { daysAgo } from "./util.js";
+import { foyerSignals } from "./foyer.js";
 
 export function profile(model) {
   const answers = store.answers;
@@ -17,19 +18,32 @@ export function profile(model) {
   }
   for (const id of store.prefs.priorities) if (model.topics.has(id)) topicWeight.set(id, Math.max(topicWeight.get(id) || 0, 1));
 
+  // Simulateur « Mon foyer » : les sujets qui touchent directement le foyer remontent dans la veille,
+  // ainsi que les personnalités dont les mesures chiffrées changent le plus son budget (hausse ou baisse).
+  const foyer = foyerSignals(model);
+  const foyerTopics = new Set();
+  for (const [id, w] of foyer.topics) {
+    if (!model.topics.has(id)) continue;
+    const fw = w * 0.85;
+    if (fw > (topicWeight.get(id) || 0)) foyerTopics.add(id);
+    topicWeight.set(id, Math.max(topicWeight.get(id) || 0, fw));
+  }
+
   const ranking = rankCandidates(model, answers);
   const candWeight = new Map();
   const closest = ranking.ready ? ranking.ranked.slice(0, 5).map((r) => r.candidate.id) : [];
   closest.forEach((id, i) => candWeight.set(id, 0.6 - i * 0.08));
+  const foyerEffects = new Map(foyer.effects.slice(0, 4).map((e) => [e.id, e]));
+  for (const id of foyerEffects.keys()) candWeight.set(id, Math.max(candWeight.get(id) || 0, 0.45));
   const followed = store.followed().filter((id) => model.byId.has(id));
   followed.forEach((id) => candWeight.set(id, 1));
 
   const answered = Object.values(answers).filter((a) => a?.stance).length;
   const total = model.topics.size;
-  // Indice de personnalisation : 70 % questionnaire, 15 % sujets prioritaires, 15 % personnalités suivies.
-  const strength = Math.min(1, (answered / total) * 0.7 + Math.min(store.prefs.priorities.length, 3) / 3 * 0.15 + Math.min(followed.length, 3) / 3 * 0.15);
+  // Indice de personnalisation : 60 % questionnaire, 15 % foyer, 12,5 % sujets prioritaires, 12,5 % personnalités suivies.
+  const strength = Math.min(1, (answered / total) * 0.6 + (foyer.filled ? 0.15 : 0) + Math.min(store.prefs.priorities.length, 3) / 3 * 0.125 + Math.min(followed.length, 3) / 3 * 0.125);
 
-  return { topicWeight, candWeight, followed, closest, ranking, answered, total, strength, priorities: store.prefs.priorities.filter((t) => model.topics.has(t)) };
+  return { topicWeight, candWeight, followed, closest, ranking, answered, total, strength, foyer, foyerTopics, foyerEffects, priorities: store.prefs.priorities.filter((t) => model.topics.has(t)) };
 }
 
 export function strengthLabel(s) {
@@ -49,7 +63,7 @@ export function scoreNews(model, prof, item) {
     const w = prof.topicWeight.get(t);
     if (w) {
       topicScore = Math.max(topicScore, w);
-      reasons.push({ kind: "topic", id: t, label: model.topics.get(t).title, weight: w, priority: prof.priorities.includes(t) });
+      reasons.push({ kind: "topic", id: t, label: model.topics.get(t).title, weight: w, priority: prof.priorities.includes(t), foyer: prof.foyerTopics.has(t) });
     }
   }
   let candScore = 0;
@@ -57,7 +71,8 @@ export function scoreNews(model, prof, item) {
     const w = prof.candWeight.get(id);
     if (w) {
       candScore = Math.max(candScore, w);
-      reasons.push({ kind: prof.followed.includes(id) ? "followed" : "close", id, label: model.byId.get(id).name, weight: w });
+      const kind = prof.followed.includes(id) ? "followed" : prof.closest.includes(id) ? "close" : prof.foyerEffects.has(id) ? "foyer" : "close";
+      reasons.push({ kind, id, label: model.byId.get(id).name, weight: w, effect: prof.foyerEffects.get(id) });
     }
   }
   reasons.sort((a, b) => b.weight - a.weight);

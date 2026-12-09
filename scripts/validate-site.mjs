@@ -44,7 +44,7 @@ rmSync(tmp, { recursive: true, force: true });
 // Le modèle de données de l'application se construit à partir des fichiers publiés.
 if (!errors.length) {
   const { buildModel } = await import(pathToFileURL(join(root, "app/data.js")).href);
-  const model = buildModel(q, ref, json["actualites.json"], json["calendrier.json"], json["implications.json"]);
+  const model = buildModel(q, ref, json["actualites.json"], json["calendrier.json"], json["implications.json"], json["foyer.json"]);
   console.log(`✓ ${model.candidates.length} personnalités, ${model.news.length} actualités, ${model.polls.length} hypothèses de 1er tour, ${model.duels.length} duels de 2nd tour, ${model.topics.size} sujets.`);
 }
 
