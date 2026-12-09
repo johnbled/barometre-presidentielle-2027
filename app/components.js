@@ -3,6 +3,8 @@ import { html, raw, avatar, fmtDate, relDate, safeUrl, esc } from "./util.js";
 import { icon } from "./icons.js";
 import { store } from "./store.js";
 
+const eurSigned = (n) => { const v = Math.round(Number(n) || 0); return (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toLocaleString("fr-FR") + " €"; };
+
 export const STATUS = {
   déclaré: { label: "Candidature déclarée", cls: "st-declared" },
   pressenti: { label: "Pressenti·e", cls: "st-potential" },
@@ -34,8 +36,9 @@ export function topicChip(model, id, { emphasis = false } = {}) {
 export function reasonLine(reasons) {
   if (!reasons?.length) return "";
   const parts = reasons.slice(0, 2).map((r) => {
-    if (r.kind === "topic") return `${r.label} ${r.priority ? "(sujet prioritaire)" : r.weight >= 0.8 ? "(important pour vous)" : "(sujet renseigné)"}`;
+    if (r.kind === "topic") return `${r.label} ${r.priority ? "(sujet prioritaire)" : r.foyer ? "(concerne votre foyer)" : r.weight >= 0.8 ? "(important pour vous)" : "(sujet renseigné)"}`;
     if (r.kind === "followed") return `vous suivez ${r.label}`;
+    if (r.kind === "foyer") return `les mesures de ${r.label} changeraient votre budget (${eurSigned(r.effect?.mid)}/an estimés)`;
     return `${r.label} est proche de vos réponses`;
   });
   return html`<p class="why">${raw(icon("spark"))}<span>Pour vous : ${parts.join(" · ")}</span></p>`;
@@ -75,4 +78,10 @@ export function sourceLink(title, url, date) {
   const u = safeUrl(url);
   if (!u) return html`<span class="source">${title || "Source non précisée"}</span>`;
   return html`<a class="source" href="${u}" target="_blank" rel="noopener">${title || u}${date && /^\d{4}/.test(date) ? html` · ${fmtDate(date, { year: true })}` : ""}</a>`;
+}
+
+/** Sous-navigation « Mes choix » : questionnaire, foyer, résultats (utile surtout sur mobile). */
+export function choicesNav(active) {
+  const items = [["quiz", "#/questionnaire", "Questionnaire"], ["foyer", "#/foyer", "Mon foyer"], ["results", "#/resultats", "Mes résultats"]];
+  return html`<nav class="choices-nav" aria-label="Mes choix">${items.map(([id, href, label]) => html`<a href="${href}" class="${id === active ? "on" : ""}" ${id === active ? 'aria-current="page"' : ""}>${label}</a>`)}</nav>`;
 }

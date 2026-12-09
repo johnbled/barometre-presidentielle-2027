@@ -4,7 +4,7 @@ import { html, raw, esc } from "../util.js";
 import { icon } from "../icons.js";
 import { store } from "../store.js";
 import { rankCandidates } from "../match.js";
-import { meter } from "../components.js";
+import { meter, choicesNav } from "../components.js";
 
 const IMPORTANCE = { 1: "Secondaire", 2: "Modérée", 3: "Importante", 4: "Très importante", 5: "Décisive" };
 
@@ -16,6 +16,7 @@ export function view(model, { args }) {
   return {
     title: "Questionnaire",
     html: html`
+    ${choicesNav("quiz")}
     <header class="page-head">
       <div><p class="eyebrow">Mes choix</p><h1>Questionnaire</h1>
       <p class="lede">40 sujets en 8 thèmes. Répondez dans l’ordre que vous voulez : chaque réponse affine votre veille et la comparaison avec les positions publiques. Rien n’est envoyé.</p></div>

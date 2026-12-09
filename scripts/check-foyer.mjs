@@ -1,14 +1,12 @@
-// Vérifie data/foyer.json et les calculs de js/profil.js sur des cas de référence.
+// Vérifie data/foyer.json et les calculs du simulateur (app/foyer-calc.js) sur des cas de référence.
 // Usage : node scripts/check-foyer.mjs
 import { readFileSync } from "node:fs";
-import { createRequire } from "node:module";
 import assert from "node:assert/strict";
 
-const require = createRequire(import.meta.url);
 const root = new URL("../", import.meta.url);
 const data = JSON.parse(readFileSync(new URL("data/foyer.json", root), "utf8"));
 const ref = JSON.parse(readFileSync(new URL("data/referentiel.json", root), "utf8"));
-const C = require(new URL("js/profil.js", root).pathname);
+const { Calc: C } = await import(new URL("app/foyer-calc.js", root).href);
 const P = data.parametres;
 let errors = 0;
 const check = (label, fn) => { try { fn(); console.log("ok  " + label); } catch (e) { errors++; console.error("ERR " + label + "\n    " + e.message); } };

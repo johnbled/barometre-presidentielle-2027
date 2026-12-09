@@ -13,6 +13,7 @@ import * as results from "./views/results.js";
 import * as topic from "./views/topic.js";
 import * as agenda from "./views/agenda.js";
 import * as settings from "./views/settings.js";
+import * as foyerView from "./views/foyer.js";
 
 const ROUTES = [
   { path: "", view: home, nav: "home" },
@@ -22,6 +23,7 @@ const ROUTES = [
   { path: "candidat", view: candidate, nav: "people" },
   { path: "questionnaire", view: quiz, nav: "quiz" },
   { path: "resultats", view: results, nav: "results" },
+  { path: "foyer", view: foyerView, nav: "foyer" },
   { path: "sujet", view: topic, nav: "quiz" },
   { path: "agenda", view: agenda, nav: "calendar" },
   { path: "donnees", view: settings, nav: "user" },
@@ -33,6 +35,7 @@ const NAV = [
   { id: "polls", href: "#/sondages", label: "Sondages", short: "Sondages", icon: "polls", tab: true },
   { id: "people", href: "#/candidats", label: "Personnalités", short: "Candidats", icon: "people", tab: true },
   { id: "quiz", href: "#/questionnaire", label: "Questionnaire", short: "Mes choix", icon: "quiz", tab: true },
+  { id: "foyer", href: "#/foyer", label: "Mon foyer", icon: "wallet" },
   { id: "results", href: "#/resultats", label: "Mes résultats", icon: "results" },
   { id: "calendar", href: "#/agenda", label: "Agenda de l’élection", icon: "calendar" },
   { id: "user", href: "#/donnees", label: "Mes données", icon: "user" },
@@ -53,7 +56,7 @@ function renderNav(active) {
   const side = NAV.map((n) => `<a href="${n.href}" class="nav-item ${n.id === active ? "active" : ""}" ${n.id === active ? 'aria-current="page"' : ""}>${icon(n.icon)}<span>${esc(n.label)}</span></a>`).join("");
   document.getElementById("sideNav").innerHTML = side;
   document.getElementById("tabBar").innerHTML = NAV.filter((n) => n.tab)
-    .map((n) => `<a href="${n.href}" class="tab-item ${n.id === active || (n.id === "quiz" && active === "results") ? "active" : ""}" ${n.id === active ? 'aria-current="page"' : ""}>${icon(n.icon)}<span>${esc(n.short || n.label)}</span></a>`)
+    .map((n) => `<a href="${n.href}" class="tab-item ${n.id === active || (n.id === "quiz" && (active === "results" || active === "foyer")) ? "active" : ""}" ${n.id === active ? 'aria-current="page"' : ""}>${icon(n.icon)}<span>${esc(n.short || n.label)}</span></a>`)
     .join("");
   const dark = document.documentElement.dataset.theme === "dark" || (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
   document.getElementById("sideFoot").innerHTML = `

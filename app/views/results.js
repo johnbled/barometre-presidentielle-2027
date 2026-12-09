@@ -4,7 +4,7 @@ import { icon } from "../icons.js";
 import { store } from "../store.js";
 import { rankCandidates, axisScore, SOLID_COMPARED, MIN_ANSWERS } from "../match.js";
 import { positionValue, choiceValue } from "../data.js";
-import { meter, followButton, statusBadge, empty } from "../components.js";
+import { meter, followButton, statusBadge, empty, choicesNav } from "../components.js";
 import { bindTooltip } from "./polls.js";
 
 const state = { top: 3, showAll: false };
@@ -14,7 +14,7 @@ export function view(model) {
   if (!r.ready) {
     return {
       title: "Mes résultats",
-      html: html`<header class="page-head"><div><p class="eyebrow">Mes résultats</p><h1>Qui est proche de mes idées ?</h1></div></header>
+      html: html`${choicesNav("results")}<header class="page-head"><div><p class="eyebrow">Mes résultats</p><h1>Qui est proche de mes idées ?</h1></div></header>
       ${empty(`Répondez à au moins ${MIN_ANSWERS} sujets (hors « compromis » et « sans avis ») pour voir votre Top 3 et votre Top 5. Vous en êtes à ${r.answered}.`, html`<a class="btn" href="#/questionnaire">Continuer le questionnaire ${raw(icon("arrow"))}</a>`)}`,
     };
   }
@@ -22,6 +22,7 @@ export function view(model) {
   return {
     title: "Mes résultats",
     html: html`
+    ${choicesNav("results")}
     <header class="page-head">
       <div><p class="eyebrow">Mes résultats</p><h1>Qui est proche de mes idées ?</h1>
       <p class="lede">Pourcentage d’accord entre vos ${r.answered} réponses comparables et les positions publiques sourcées, pondéré par l’importance que vous donnez à chaque sujet. Ce n’est ni une prévision ni une consigne de vote.</p></div>

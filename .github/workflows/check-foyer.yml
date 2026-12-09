@@ -4,7 +4,7 @@ on:
     paths:
       - "data/foyer.json"
       - "data/referentiel.json"
-      - "js/profil.js"
+      - "app/foyer-calc.js"
       - "scripts/check-foyer.mjs"
 permissions:
   contents: read

@@ -16,11 +16,13 @@ app/store.js            état local (réponses, sujets prioritaires, personnalit
 app/personalize.js      pertinence des actualités et mise en avant selon le profil
 app/match.js            calcul d'accord avec les positions sourcées
 app/views/*.js          une vue par page : veille, actualité, sondages, personnalités, fiche,
-                        questionnaire, résultats (Top 3 / Top 5, carte), sujet, agenda, mes données
+                        questionnaire, mon foyer, résultats (Top 3 / Top 5, carte), sujet, agenda, mes données
+app/foyer.js            profil du foyer et synthèses pour la veille
+app/foyer-calc.js       calculs du simulateur (impôt, aides, effet des mesures), vérifiés par check-foyer.mjs
 app/styles.css          thème clair/sombre, responsive mobile et ordinateur
 data/questionnaire.json les 40 sujets, leurs choix et valeurs −2…+2 (sortis de l'ancien HTML)
 service-worker.js       réseau d'abord, cache hors connexion seulement
-ancienne-version.html   version précédente (simulateur « Mon foyer », transfert QR) le temps de la transition
+ancienne-version.html   version précédente (transfert QR) le temps de la transition
 ```
 
 L'ancienne adresse `barometre_preferences_presidentielle_2027_v2_2.html` redirige vers la nouvelle page. Les réponses déjà enregistrées dans le navigateur sont reprises (mêmes clés de stockage local).
@@ -85,4 +87,10 @@ Ajouter des positions sourcées dans `positions[]` suffit à faire apparaître o
 
 ## Ancienne version
 
-`ancienne-version.html` et les fichiers `js/`, `css/`, `news-feed.*` restent publiés le temps de reprendre dans la nouvelle interface le simulateur « Mon foyer » et le transfert par QR code. Le badge, les séries et la « question du jour » de l'ancien tableau de bord ne sont pas repris : la veille se concentre sur l'information.
+`ancienne-version.html` et les fichiers `js/`, `css/`, `news-feed.*` restent publiés le temps de reprendre le transfert par QR code dans la nouvelle interface. Le badge, les séries et la « question du jour » de l'ancien tableau de bord ne sont pas repris : la veille se concentre sur l'information.
+
+## Mon foyer
+
+La page « Mon foyer » (`#/foyer`) estime l'impôt sur le revenu, les allocations familiales et l'allocation de rentrée, situe le foyer parmi les niveaux de vie (déciles Insee) et calcule, personnalité par personnalité (ordre alphabétique), l'effet des mesures chiffrables de `data/foyer.json`, comparé à quatre foyers repères de même composition. Deux autres onglets : « Où vont mes impôts » et « Ce que je reçois ».
+
+Le foyer personnalise la veille : les sujets qui le concernent (impôts, famille, retraites, logement, chômage…) remontent dans « Ma veille » et l'actualité, ainsi que les personnalités dont les mesures chiffrées changeraient le plus son budget, avec la raison affichée. Le profil reste sur l'appareil (case « Garder ces informations », cochée par défaut, décochable) ; rien n'est envoyé.

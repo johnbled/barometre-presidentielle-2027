@@ -4,6 +4,7 @@ import { icon } from "../icons.js";
 import { store } from "../store.js";
 import { profile, personalizedNews, focusCandidates, latestPollScores, strengthLabel } from "../personalize.js";
 import { newsCard, sectionHead, followButton, statusBadge, meter } from "../components.js";
+import { eur } from "../foyer.js";
 
 export function view(model) {
   const prof = profile(model);
@@ -39,6 +40,7 @@ export function view(model) {
 
       <aside class="home-side">
         ${resultsTeaser(prof)}
+        ${foyerTeaser(model, prof)}
         <section class="card" aria-labelledby="h-people">
           ${sectionHead(prof.followed.length ? "Mes personnalités" : "Personnalités à suivre", { link: "#/candidats", linkLabel: "Toutes" })}
           <ul class="people-list">${focus.map((c) => personRow(model, c, latest, prof))}</ul>
@@ -88,6 +90,20 @@ function personRow(model, c, latest, prof) {
     </span>
     ${followButton(c, { compact: true })}
   </li>`;
+}
+
+function foyerTeaser(model, prof) {
+  if (!model.foyer) return "";
+  const f = prof.foyer;
+  if (!f.filled) {
+    return html`<section class="card foyer-teaser"><h3>Et pour mon foyer ?</h3><p class="small muted">Estimez l’effet des mesures chiffrées des programmes sur votre budget. Votre veille mettra en avant ce qui touche votre foyer.</p><a class="btn btn-ghost" href="#/foyer">Décrire mon foyer ${raw(icon("arrow"))}</a></section>`;
+  }
+  const b = f.sim.b;
+  return html`<section class="card">
+    ${sectionHead("Mon foyer", { link: "#/foyer/programmes", linkLabel: "Effet des programmes" })}
+    <div class="stats3 compact"><div><small>Impôt estimé</small><b>${eur(b.ir)}</b><span>par an</span></div><div><small>Allocations</small><b>${eur(b.af / 12)}</b><span>par mois</span></div>${f.sim.pos ? html`<div><small>Niveau de vie</small><b>${f.sim.pos.pct} %</b><span>vivent avec moins</span></div>` : ""}</div>
+    ${f.effects.length ? html`<p class="small muted" style="margin:10px 0 6px">Mesures chiffrées qui changeraient le plus votre budget :</p><ul class="effects">${f.effects.slice(0, 3).map((e) => html`<li><a href="#/candidat/${e.id}">${avatar(model.byId.get(e.id), "xs")}<span>${e.name}</span></a><b class="${e.mid >= 0 ? "pos" : "neg"}">${e.lo !== e.hi ? "≈ " : e.upTo ? "≤ " : ""}${eur(e.mid, true)}/an</b></li>`)}</ul>` : ""}
+  </section>`;
 }
 
 function resultsTeaser(prof) {
