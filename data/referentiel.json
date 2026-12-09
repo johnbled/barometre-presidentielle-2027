@@ -10316,6 +10316,16 @@
       ]
     },
     {
+      "date": "2026-12-09",
+      "title": "Priti Patel accuses Marine Le Pen of spreading ‘toxic rhetoric’",
+      "summary": "Publié le 9 décembre, The Guardian rapporte les critiques de l’ancienne ministre britannique Priti Patel à l’égard des positions de Marine Le Pen sur la Russie et l’Ukraine. Patel appelle les conservateurs britanniques à se rapprocher des responsables européens qui soutiennent l’Ukraine et estime que les orientations de la dirigeante du RN pourraient diviser les alliés européens. L’article replace ces déclarations dans le contexte des relations entre Marine Le Pen et Giorgia Meloni, rencontrées lors du rassemblement Atreju ; les propos rapportés sont ceux de Priti Patel, et non une prise de position d’un responsable français.",
+      "source_title": "The Guardian",
+      "url": "https://www.theguardian.com/politics/2026/dec/09/priti-patel-accuses-marine-le-pen-of-spreading-toxic-rhetoric",
+      "candidate_ids": [
+        "marine-le-pen"
+      ]
+    },
+    {
       "date": "2026-12-08",
       "title": "Bruno Retailleau saisit le Conseil constitutionnel pour contester les dates de la présidentielle 2027",
       "summary": "Publié le 8 décembre, Public Sénat rapporte que Bruno Retailleau a saisi le Conseil constitutionnel au sujet du calendrier du scrutin. Il demande que les deux tours soient organisés les 11 et 25 avril 2027 plutôt que les 18 avril et 2 mai, estimant que les manifestations du 1er mai pourraient perturber la période de silence électoral avant le second tour. Le juriste interrogé par le média estime la saisine a priori recevable, sans préjuger de la décision des Sages ; le gouvernement exclut pour l’instant de modifier les dates.",
@@ -10433,6 +10443,16 @@
         "david-lisnard",
         "marine-le-pen",
         "jean-luc-melenchon"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Tech sovereignty a key issue in France’s 2027 election as candidates target US and China",
+      "summary": "Publié le 8 décembre à 21 h 30, le South China Morning Post décrit la place prise par la souveraineté technologique et les relations commerciales avec la Chine dans la campagne présidentielle. L’article rapporte notamment le discours de Raphaël Glucksmann lors de son meeting du 6 décembre, où il a critiqué le « capitalisme algorithmique » et cité de grandes plateformes américaines et chinoises. La date du meeting est distincte de celle de publication de l’article.",
+      "source_title": "South China Morning Post",
+      "url": "https://www.scmp.com/tech/policy/article/3377290/tech-sovereignty-key-issue-frances-2027-election-candidates-target-us-and-china",
+      "candidate_ids": [
+        "raphael-glucksmann"
       ]
     },
     {
