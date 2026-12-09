@@ -4,7 +4,7 @@ import { icon } from "../icons.js";
 import { store } from "../store.js";
 import { positionValue, choiceValue } from "../data.js";
 import { profile, latestPollScores, scoreNews } from "../personalize.js";
-import { statusBadge, followButton, newsCard, sectionHead, sourceLink, empty } from "../components.js";
+import { statusBadge, followButton, newsRow, sourceLink, empty, tabs } from "../components.js";
 import { evolution, bindTooltip } from "./polls.js";
 
 export function view(model, { args }) {
@@ -29,7 +29,6 @@ export function view(model, { args }) {
         <p class="lede">${c.party || ""}${c.family && c.family !== c.party ? html` · <span class="muted">${c.family}</span>` : ""}</p>
         <div class="ph-badges">${statusBadge(c)}${followButton(c)}</div>
       </div>
-      ${c.status_detail ? html`<p class="small muted ph-detail">${c.status_detail} ${sourceLink(c.source_title, c.source_url, c.source_date)}</p>` : ""}
       <dl class="ph-stats">
         <div><dt>Sondage</dt><dd>${latest ? (latest.min === latest.max ? pct(latest.max, latest.max % 1 ? 1 : 0) : `${String(latest.min).replace(".", ",")}–${pct(latest.max, latest.max % 1 ? 1 : 0)}`) : "—"}</dd><small>${latest ? `${latest.institute}, ${fmtDate(latest.date)}` : "aucun score publié"}</small></div>
         <div><dt>Accord</dt><dd>${match && match.compared >= 3 ? `${match.score} %` : "—"}</dd><small>${match && match.compared ? `sur ${match.compared} sujets comparés` : prof.answered ? "pas assez de sujets en commun" : "répondez au questionnaire"}</small></div>
@@ -37,36 +36,35 @@ export function view(model, { args }) {
       </dl>
     </header>
 
-    <nav class="subnav" aria-label="Sections de la fiche"><button type="button" data-scroll="s-news">Actualité <small>${news.length}</small></button><button type="button" data-scroll="s-pos">Positions</button>${hasPolls ? html`<button type="button" data-scroll="s-polls">Sondages</button>` : ""}<button type="button" data-scroll="s-bio">Parcours</button></nav>
-
-    ${c.programme ? html`<section class="card programme"><h2>Programme</h2><p><strong>${c.programme.status_label || ""}</strong>${c.programme.title ? html` · ${c.programme.title}` : ""}${c.programme.date ? html` (${fmtDate(c.programme.date, { year: true })})` : ""}</p>${c.programme.summary ? html`<p class="muted">${c.programme.summary}</p>` : ""}${safeUrl(c.programme.url) ? html`<a class="link-more" href="${safeUrl(c.programme.url)}" target="_blank" rel="noopener">Consulter ${raw(icon("external"))}</a>` : ""}</section>` : ""}
-
-    <section id="s-news" class="anchor">
-      ${sectionHead("Actualité", { sub: news.length ? `${news.length} articles citant ${c.name}` : "", link: news.length > 4 ? `#/actualite?candidat=${c.id}` : "", linkLabel: "Tout le fil" })}
-      ${news.length ? html`<div class="feed-grid">${news.slice(0, 4).map((n) => newsCard(model, n, { reasons: null }))}</div>` : empty("Aucun article recensé pour l’instant.")}
-    </section>
-
-    <section id="s-pos" class="anchor card">
-      ${sectionHead("Positions sur les sujets du questionnaire", { sub: "Seules les positions publiques sourcées sont affichées. Un sujet vide n’est pas une position neutre : il n’est pas documenté." })}
-      ${c.positions.length ? model.domains.map((d) => {
-        const items = d.topics.filter((t) => posByTopic.has(t.id));
-        if (!items.length) return "";
-        return html`<details class="dom-group" ${c.positions.length <= 6 ? "open" : ""}><summary><span>${d.name}</span><small>${items.length} sujet${items.length > 1 ? "s" : ""}</small></summary><ul class="positions">${items.map((t) => positionRow(model, t, posByTopic.get(t.id)))}</ul></details>`;
-      }) : empty("Aucune position individuelle suffisamment documentée n’est encore intégrée pour cette personnalité.")}
-    </section>
-
-    ${hasPolls ? html`<section id="s-polls" class="anchor card chart-card">${sectionHead("Sondages de premier tour", { link: "#/sondages", linkLabel: "Tous les sondages" })}${evolution(model, c.id)}</section>` : ""}
-
-    <section id="s-bio" class="anchor card">
-      ${sectionHead("Parcours")}
-      ${pres.summary ? html`<p>${pres.summary}</p>` : html`<p class="muted">Présentation non renseignée.</p>`}
-      ${pres.birth_year ? html`<p class="small muted">Né·e en ${pres.birth_year}${pres.birth_place ? ` à ${pres.birth_place}` : ""}${pres.education?.length ? ` · ${pres.education.join(", ")}` : ""}</p>` : ""}
-      ${pres.career?.length ? html`<ol class="timeline">${pres.career.map((x) => html`<li><span>${x.period || ""}</span><strong>${x.label}</strong>${x.detail ? html`<small>${x.detail}</small>` : ""}</li>`)}</ol>` : ""}
-      ${safeUrl(c.profile_url) ? html`<p class="small">${sourceLink("Fiche de référence", c.profile_url)}</p>` : ""}
-    </section>`,
+    ${tabs("cand", [
+      { key: "news", label: "Actualité", count: news.length, content: news.length ? html`<div class="card nlist nlist-card">${news.slice(0, 12).map((n) => newsRow(model, n))}</div>${news.length > 12 ? html`<a class="link-more" href="#/actualite?candidat=${c.id}">Tout le fil sur ${c.name} ${raw(icon("arrow"))}</a>` : ""}` : empty("Aucun article recensé pour l’instant.") },
+      { key: "pos", label: "Positions", count: c.positions.length, content: html`<div class="card">
+        <p class="small muted">Seules les positions publiques sourcées sont affichées. Un sujet vide n’est pas une position neutre : il n’est pas documenté.</p>
+        ${c.positions.length ? html`<div class="dom-grid">${model.domains.map((d, i) => {
+          const items = d.topics.filter((t) => posByTopic.has(t.id));
+          if (!items.length) return "";
+          return html`<details class="dom-group" ${i === 0 && c.positions.length <= 8 ? "open" : ""}><summary><span>${d.name}</span><small>${items.length}</small></summary><ul class="positions">${items.map((t) => positionRow(model, t, posByTopic.get(t.id)))}</ul></details>`;
+        })}</div>` : empty("Aucune position individuelle suffisamment documentée n’est encore intégrée pour cette personnalité.")}
+      </div>` },
+      hasPolls && { key: "polls", label: "Sondages", content: html`<div class="card chart-card">${evolution(model, c.id)}<a class="link-more" href="#/sondages">Tous les sondages ${raw(icon("arrow"))}</a></div>` },
+      { key: "bio", label: "Parcours et programme", content: html`<div class="bio-grid">
+        <div class="card">
+          <h3>Parcours</h3>
+          ${pres.summary ? html`<p>${pres.summary}</p>` : html`<p class="muted">Présentation non renseignée.</p>`}
+          ${pres.birth_year ? html`<p class="small muted">Né·e en ${pres.birth_year}${pres.birth_place ? ` à ${pres.birth_place}` : ""}${pres.education?.length ? ` · ${pres.education.join(", ")}` : ""}</p>` : ""}
+          ${pres.career?.length ? html`<ol class="timeline">${pres.career.map((x) => html`<li><span>${x.period || ""}</span><strong>${x.label}</strong>${x.detail ? html`<small>${x.detail}</small>` : ""}</li>`)}</ol>` : ""}
+        </div>
+        <div class="card">
+          ${c.programme ? html`<h3>Programme</h3><p><strong>${c.programme.status_label || ""}</strong>${c.programme.title ? html` · ${c.programme.title}` : ""}${c.programme.date ? html` (${fmtDate(c.programme.date, { year: true })})` : ""}</p>${c.programme.summary ? html`<p class="muted small">${c.programme.summary}</p>` : ""}${safeUrl(c.programme.url) ? html`<a class="link-more" href="${safeUrl(c.programme.url)}" target="_blank" rel="noopener">Consulter ${raw(icon("external"))}</a>` : ""}` : ""}
+          <h3 style="margin-top:14px">Statut</h3>
+          <p class="small">${c.status_label || c.status || ""}</p>
+          ${c.status_detail ? html`<p class="small muted">${c.status_detail}</p>` : ""}
+          <p class="small">${sourceLink(c.source_title, c.source_url, c.source_date)}${safeUrl(c.profile_url) ? html` · ${sourceLink("Fiche de référence", c.profile_url)}` : ""}</p>
+        </div>
+      </div>` },
+    ], { cls: "boxed" })}`,
     mount(root) {
       bindTooltip(root);
-      root.querySelectorAll("[data-scroll]").forEach((b) => b.addEventListener("click", () => document.getElementById(b.dataset.scroll)?.scrollIntoView({ behavior: "smooth", block: "start" })));
     },
   };
 }

@@ -4,7 +4,7 @@ import { icon } from "../icons.js";
 import { store } from "../store.js";
 import { rankCandidates, axisScore, SOLID_COMPARED, MIN_ANSWERS } from "../match.js";
 import { positionValue, choiceValue } from "../data.js";
-import { meter, followButton, statusBadge, empty, choicesNav } from "../components.js";
+import { meter, followButton, statusBadge, empty, choicesNav, tabs } from "../components.js";
 import { bindTooltip } from "./polls.js";
 
 const state = { top: 3, showAll: false };
@@ -25,20 +25,21 @@ export function view(model) {
     ${choicesNav("results")}
     <header class="page-head">
       <div><p class="eyebrow">Mes résultats</p><h1>Qui est proche de mes idées ?</h1>
-      <p class="lede">Pourcentage d’accord entre vos ${r.answered} réponses comparables et les positions publiques sourcées, pondéré par l’importance que vous donnez à chaque sujet. Ce n’est ni une prévision ni une consigne de vote.</p></div>
+      <p class="lede">Accord entre vos ${r.answered} réponses et les positions publiques sourcées, pondéré par l’importance de chaque sujet. Ni prévision, ni consigne de vote.</p></div>
       <div class="head-actions"><button type="button" class="btn btn-ghost" data-export>Télécharger mes résultats</button><button type="button" class="btn btn-ghost" onclick="window.print()">Imprimer</button></div>
     </header>
 
-    <div class="seg big" role="tablist" aria-label="Taille du classement">
-      <button type="button" role="tab" data-top="3" aria-selected="${!state.showAll && state.top === 3}" class="${!state.showAll && state.top === 3 ? "on" : ""}">Top 3</button>
-      <button type="button" role="tab" data-top="5" aria-selected="${!state.showAll && state.top === 5}" class="${!state.showAll && state.top === 5 ? "on" : ""}">Top 5</button>
-      <button type="button" role="tab" data-top="all" aria-selected="${state.showAll}" class="${state.showAll ? "on" : ""}">Tout (${r.ranked.length})</button>
+    ${tabs("results", [
+      { key: "rank", label: "Classement", content: html`<div class="seg big" role="group" aria-label="Taille du classement">
+      <button type="button" data-top="3" aria-pressed="${!state.showAll && state.top === 3}" class="${!state.showAll && state.top === 3 ? "on" : ""}">Top 3</button>
+      <button type="button" data-top="5" aria-pressed="${!state.showAll && state.top === 5}" class="${!state.showAll && state.top === 5 ? "on" : ""}">Top 5</button>
+      <button type="button" data-top="all" aria-pressed="${state.showAll}" class="${state.showAll ? "on" : ""}">Tout (${r.ranked.length})</button>
     </div>
 
     <ol class="ranking">${list.map((row, i) => rankCard(model, row, i))}</ol>
-    <p class="small muted">Une personnalité apparaît à partir de 3 sujets comparés ; en dessous de ${SOLID_COMPARED}, son score est marqué « base fragile ». Les sujets sans position documentée ne comptent ni pour ni contre.</p>
-
-    ${mapSection(model)}`,
+    <p class="small muted">Une personnalité apparaît à partir de 3 sujets comparés ; en dessous de ${SOLID_COMPARED}, son score est marqué « base fragile ». Les sujets sans position documentée ne comptent ni pour ni contre.</p>` },
+      { key: "map", label: "Carte politique", content: mapSection(model) },
+    ], { cls: "boxed" })}`,
     mount(root) {
       root.querySelectorAll("[data-top]").forEach((b) => b.addEventListener("click", () => {
         state.showAll = b.dataset.top === "all";
