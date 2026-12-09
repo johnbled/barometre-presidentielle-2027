@@ -10302,6 +10302,20 @@
   ],
   "news": [
     {
+      "date": "2026-12-09",
+      "title": "Présidentielle 2027 : haro sur le couple franco-allemand, trop « romantique » pour Marine Le Pen et Jean-Luc Mélenchon",
+      "summary": "Publié le 9 décembre, Le Monde analyse les visions opposées du couple franco-allemand portées par Marine Le Pen et Jean-Luc Mélenchon, et la stratégie d’Édouard Philippe qui doit se rendre à Berlin les 10 et 11 décembre pour défendre le renforcement des liens entre les deux pays. L’article replace aussi ces positions dans les débats sur la défense européenne, l’industrie et la politique étrangère, en évoquant les prises de position de Raphaël Glucksmann et David Lisnard. Le déplacement à Berlin est un événement annoncé pour les 10 et 11 décembre, distinct de la date de publication.",
+      "source_title": "Le Monde",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/09/presidentielle-2027-haro-sur-le-couple-franco-allemand-trop-romantique-pour-marine-le-pen-et-jean-luc-melenchon_6819743_823448.html",
+      "candidate_ids": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "edouard-philippe",
+        "raphael-glucksmann",
+        "david-lisnard"
+      ]
+    },
+    {
       "date": "2026-12-08",
       "title": "Bruno Retailleau saisit le Conseil constitutionnel pour contester les dates de la présidentielle 2027",
       "summary": "Publié le 8 décembre, Public Sénat rapporte que Bruno Retailleau a saisi le Conseil constitutionnel au sujet du calendrier du scrutin. Il demande que les deux tours soient organisés les 11 et 25 avril 2027 plutôt que les 18 avril et 2 mai, estimant que les manifestations du 1er mai pourraient perturber la période de silence électoral avant le second tour. Le juriste interrogé par le média estime la saisine a priori recevable, sans préjuger de la décision des Sages ; le gouvernement exclut pour l’instant de modifier les dates.",
@@ -10320,6 +10334,42 @@
       "url": "https://www.reuters.com/world/france-may-force-budget-through-after-pension-concession-le-pens-rn-2026-12-08/",
       "candidate_ids": [
         "marine-le-pen"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "France’s fractured center and divided left face an election that could reshape Europe",
+      "summary": "Publié le 8 décembre par l’Associated Press, ce reportage analyse comment la fragmentation du centre et les divisions de la gauche pourraient faciliter l’accès de Marine Le Pen au second tour et compliquer la constitution d’un front commun face à elle. Il examine les positions de Raphaël Glucksmann, Jean-Luc Mélenchon, Édouard Philippe, David Lisnard et Gabriel Attal, ainsi que les conséquences possibles des choix de politique étrangère sur l’Ukraine, l’OTAN et l’Union européenne. L’article rapporte notamment les déclarations de François Bayrou sur un éventuel duel Le Pen-Mélenchon.",
+      "source_title": "Associated Press",
+      "url": "https://apnews.com/article/paris-france-election-2027-center-far-right-961b382a7cc6d109e013cf9f9d96ef1a",
+      "candidate_ids": [
+        "marine-le-pen",
+        "raphael-glucksmann",
+        "jean-luc-melenchon",
+        "edouard-philippe",
+        "david-lisnard",
+        "gabriel-attal",
+        "francois-bayrou"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Odoxa publie trois hypothèses de premier tour et quatre duels de second tour pour 2027",
+      "summary": "L’enquête Odoxa réalisée les 2 et 3 décembre, publiée le 8 décembre, teste trois configurations de premier tour (Philippe et Lisnard ensemble, Philippe seul, Lisnard seul) et quatre duels de second tour. La notice n°10419 de la Commission des sondages confirme l’institut, les commanditaires, les effectifs et le terrain. Les résultats restent attachés à chaque hypothèse ; les configurations ne doivent pas être fusionnées.",
+      "source_title": "Odoxa ; Commission des sondages, notice n°10419",
+      "url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "raphael-glucksmann",
+        "edouard-philippe",
+        "david-lisnard",
+        "marine-le-pen",
+        "marine-tondelier",
+        "fabien-roussel",
+        "nathalie-arthaud",
+        "nicolas-dupont-aignan",
+        "eric-zemmour",
+        "teddy-riner"
       ]
     },
     {
@@ -10383,26 +10433,6 @@
         "david-lisnard",
         "marine-le-pen",
         "jean-luc-melenchon"
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Odoxa publie trois hypothèses de premier tour et quatre duels de second tour pour 2027",
-      "summary": "L’enquête Odoxa réalisée les 2 et 3 décembre, publiée le 8 décembre, teste trois configurations de premier tour (Philippe et Lisnard ensemble, Philippe seul, Lisnard seul) et quatre duels de second tour. La notice n°10419 de la Commission des sondages confirme l’institut, les commanditaires, les effectifs et le terrain. Les résultats restent attachés à chaque hypothèse ; les configurations ne doivent pas être fusionnées.",
-      "source_title": "Odoxa ; Commission des sondages, notice n°10419",
-      "url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
-      "candidate_ids": [
-        "jean-luc-melenchon",
-        "raphael-glucksmann",
-        "edouard-philippe",
-        "david-lisnard",
-        "marine-le-pen",
-        "marine-tondelier",
-        "fabien-roussel",
-        "nathalie-arthaud",
-        "nicolas-dupont-aignan",
-        "eric-zemmour",
-        "teddy-riner"
       ]
     },
     {
