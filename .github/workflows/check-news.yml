@@ -5,13 +5,16 @@ on:
       - "data/actualites.json"
       - "data/referentiel.json"
       - "scripts/check-news.mjs"
-      - "news-feed.js"
+      - "data/questionnaire.json"
 permissions:
   contents: read
 jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
       - name: Validate data/actualites.json
         run: node scripts/check-news.mjs

@@ -1,0 +1,78 @@
+// Composants d'interface réutilisés par plusieurs vues.
+import { html, raw, avatar, fmtDate, relDate, safeUrl, esc } from "./util.js";
+import { icon } from "./icons.js";
+import { store } from "./store.js";
+
+export const STATUS = {
+  déclaré: { label: "Candidature déclarée", cls: "st-declared" },
+  pressenti: { label: "Pressenti·e", cls: "st-potential" },
+  retiré: { label: "Retiré·e", cls: "st-withdrawn" },
+};
+
+export function statusBadge(c) {
+  const s = STATUS[c.status] || { label: c.status_label || c.status || "Statut inconnu", cls: "" };
+  return html`<span class="badge ${s.cls}">${s.label}</span>`;
+}
+
+export function followButton(c, { compact = false } = {}) {
+  const on = store.isFollowed(c.id);
+  return html`<button type="button" class="btn-follow ${on ? "on" : ""} ${compact ? "compact" : ""}" data-action="follow" data-id="${c.id}" aria-pressed="${on}" aria-label="${on ? "Ne plus suivre" : "Suivre"} ${c.name}">${raw(icon(on ? "check" : "star"))}<span>${on ? "Suivi" : "Suivre"}</span></button>`;
+}
+
+export function candidateLink(model, id) {
+  const c = model.byId.get(id);
+  if (!c) return "";
+  return html`<a class="chip chip-person" href="#/candidat/${c.id}">${avatar(c, "xs")}<span>${c.name}</span></a>`;
+}
+
+export function topicChip(model, id, { emphasis = false } = {}) {
+  const t = model.topics.get(id);
+  if (!t) return "";
+  return html`<a class="chip chip-topic ${emphasis ? "chip-em" : ""}" href="#/sujet/${t.id}">${t.title}</a>`;
+}
+
+export function reasonLine(reasons) {
+  if (!reasons?.length) return "";
+  const parts = reasons.slice(0, 2).map((r) => {
+    if (r.kind === "topic") return `${r.label} ${r.priority ? "(sujet prioritaire)" : r.weight >= 0.8 ? "(important pour vous)" : "(sujet renseigné)"}`;
+    if (r.kind === "followed") return `vous suivez ${r.label}`;
+    return `${r.label} est proche de vos réponses`;
+  });
+  return html`<p class="why">${raw(icon("spark"))}<span>Pour vous : ${parts.join(" · ")}</span></p>`;
+}
+
+export function newsCard(model, item, { reasons = null, compact = false, lead = false } = {}) {
+  const url = safeUrl(item.url);
+  const saved = store.isSaved(item.id);
+  const cat = model.categories[item.category] || item.category;
+  return html`<article class="news-card ${compact ? "compact" : ""} ${lead ? "lead" : ""}">
+    <div class="news-top"><div class="news-meta"><span class="cat cat-${item.category}">${cat}</span><span>${item.source_title}</span><span aria-hidden="true">·</span><time datetime="${item.date}" title="${fmtDate(item.date, { long: true, year: true })}">${relDate(item.date)}</time></div>
+      <div class="news-actions">
+        <button type="button" class="icon-btn sm ${saved ? "on" : ""}" data-action="save" data-id="${item.id}" aria-pressed="${saved}" aria-label="${saved ? "Retirer de ma liste" : "Garder pour plus tard"}">${raw(icon("bookmark"))}</button>
+        <a class="icon-btn sm" href="${url}" target="_blank" rel="noopener" aria-label="Lire l’article sur ${esc(item.source_title)}">${raw(icon("external"))}</a>
+      </div></div>
+    <h3 class="news-title"><a href="${url}" target="_blank" rel="noopener">${item.title}</a></h3>
+    ${compact ? "" : html`<p class="news-summary">${item.summary}</p>`}
+    ${reasons ? reasonLine(reasons) : ""}
+    ${item.candidate_ids.length || item.topic_ids.length ? html`<div class="news-foot chips">${item.candidate_ids.slice(0, compact ? 3 : 5).map((id) => candidateLink(model, id))}${compact ? "" : item.topic_ids.slice(0, 3).map((t) => topicChip(model, t))}</div>` : ""}
+  </article>`;
+}
+
+export function sectionHead(title, { sub = "", link = "", linkLabel = "Tout voir" } = {}) {
+  return html`<div class="section-head"><div><h2>${title}</h2>${sub ? html`<p class="muted">${sub}</p>` : ""}</div>${link ? html`<a class="link-more" href="${link}">${linkLabel} ${raw(icon("arrow"))}</a>` : ""}</div>`;
+}
+
+export function empty(text, action = "") {
+  return html`<div class="empty"><p>${text}</p>${action}</div>`;
+}
+
+export function meter(value, { label = "", tone = "" } = {}) {
+  const v = Math.max(0, Math.min(100, Math.round(value)));
+  return html`<span class="meter ${tone}" role="img" aria-label="${label || v + " %"}"><span style="width:${v}%"></span></span>`;
+}
+
+export function sourceLink(title, url, date) {
+  const u = safeUrl(url);
+  if (!u) return html`<span class="source">${title || "Source non précisée"}</span>`;
+  return html`<a class="source" href="${u}" target="_blank" rel="noopener">${title || u}${date && /^\d{4}/.test(date) ? html` · ${fmtDate(date, { year: true })}` : ""}</a>`;
+}

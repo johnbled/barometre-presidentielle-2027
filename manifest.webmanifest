@@ -1,19 +1,18 @@
 {
   "id": "./barometre_preferences_presidentielle_2027_v2_2.html?v=46",
-  "name": "CIVIK · Ton compagnon citoyen",
+  "name": "CIVIK · Veille présidentielle 2027",
   "short_name": "CIVIK",
-  "description": "CIVIK, ton compagnon citoyen pour la présidentielle 2027 : comprendre les enjeux, comparer les positions sourcées et te forger ton opinion.",
+  "description": "CIVIK, l'outil de veille citoyenne de la présidentielle 2027 : actualité sourcée, sondages, fiches des personnalités et questionnaire qui adapte l'information à vos priorités.",
   "lang": "fr-FR",
-  "start_url": "./barometre_preferences_presidentielle_2027_v2_2.html?v=46",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "display_override": [
     "standalone",
     "minimal-ui"
   ],
-  "orientation": "portrait-primary",
-  "background_color": "#F8FAF9",
-  "theme_color": "#0F5132",
+  "background_color": "#F5F7F6",
+  "theme_color": "#0B3B2E",
   "categories": [
     "education",
     "news"
@@ -51,14 +50,24 @@
   ],
   "shortcuts": [
     {
-      "name": "Questionnaire",
-      "short_name": "Questionnaire",
-      "url": "./barometre_preferences_presidentielle_2027_v2_2.html?v=46#quiz"
+      "name": "Ma veille",
+      "short_name": "Veille",
+      "url": "./#/"
     },
     {
-      "name": "Candidats et actualité",
-      "short_name": "Candidats",
-      "url": "./barometre_preferences_presidentielle_2027_v2_2.html?v=46#candidates"
+      "name": "Actualité",
+      "short_name": "Actualité",
+      "url": "./#/actualite"
+    },
+    {
+      "name": "Sondages",
+      "short_name": "Sondages",
+      "url": "./#/sondages"
+    },
+    {
+      "name": "Questionnaire",
+      "short_name": "Questionnaire",
+      "url": "./#/questionnaire"
     }
   ]
 }

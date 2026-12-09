@@ -1,0 +1,1845 @@
+{
+ "schema_version": "1.0",
+ "description": "Questionnaire du baromètre : 40 sujets en 8 thèmes. Chaque choix porte une valeur de −2 à +2 sur l'échelle propre au sujet (null pour « compromis » et « sans avis », qui ne sont pas comparés). Les identifiants de sujet servent aussi de topic_id dans data/referentiel.json et data/actualites.json.",
+ "domains": [
+  {
+   "id": "economie",
+   "name": "Économie, fiscalité et finances publiques",
+   "short": "Économie"
+  },
+  {
+   "id": "travail",
+   "name": "Travail, revenus et protection sociale",
+   "short": "Travail"
+  },
+  {
+   "id": "services",
+   "name": "Santé, éducation et cohésion sociale",
+   "short": "Santé & école"
+  },
+  {
+   "id": "securite",
+   "name": "Sécurité, justice et immigration",
+   "short": "Sécurité"
+  },
+  {
+   "id": "ecologie",
+   "name": "Environnement, énergie et agriculture",
+   "short": "Environnement"
+  },
+  {
+   "id": "institutions",
+   "name": "Institutions et démocratie",
+   "short": "Institutions"
+  },
+  {
+   "id": "international",
+   "name": "Europe, défense et relations internationales",
+   "short": "Europe & monde"
+  },
+  {
+   "id": "avenir",
+   "name": "Logement, numérique, recherche et territoires",
+   "short": "Logement & numérique"
+  }
+ ],
+ "default_choices": [
+  {
+   "id": "very_less",
+   "label": "Je souhaite nettement moins / une orientation plus restrictive",
+   "value": -2
+  },
+  {
+   "id": "less",
+   "label": "Je souhaite plutôt moins / une orientation plus restrictive",
+   "value": -1
+  },
+  {
+   "id": "statusquo",
+   "label": "Je préfère maintenir globalement la situation actuelle",
+   "value": 0
+  },
+  {
+   "id": "more",
+   "label": "Je souhaite plutôt plus / une orientation plus ambitieuse",
+   "value": 1
+  },
+  {
+   "id": "very_more",
+   "label": "Je souhaite nettement plus / une orientation plus ambitieuse",
+   "value": 2
+  },
+  {
+   "id": "mixed",
+   "label": "Je privilégie un compromis ou une autre approche",
+   "value": null
+  },
+  {
+   "id": "no_opinion",
+   "label": "Je n’ai pas d’avis suffisamment formé",
+   "value": null
+  }
+ ],
+ "questions": [
+  {
+   "id": "dette",
+   "domain_id": "economie",
+   "title": "Dette et dépenses publiques",
+   "question": "Quelle priorité donner à la réduction de la dette publique par rapport au financement des services et investissements ?",
+   "explanation": "La dette publique correspond aux emprunts accumulés par l’État et les administrations. La réduire peut limiter les intérêts futurs et préserver des marges de manœuvre, mais une baisse rapide des dépenses ou une hausse des recettes peut aussi peser sur les services publics, l’investissement ou l’activité. La question porte sur l’arbitrage entre soutenabilité financière et besoins collectifs.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Réduire rapidement la dette, même si cela impose des économies importantes et des baisses de dépenses",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Faire de la maîtrise des dépenses et de la réduction progressive de la dette la priorité budgétaire",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Stabiliser la dette en recherchant un équilibre entre économies, recettes et investissements",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Préserver les services publics et les investissements utiles, même si la dette baisse plus lentement",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Emprunter davantage pour financer des investissements de long terme, même si la dette augmente à court terme",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "impots_menages",
+   "domain_id": "economie",
+   "title": "Fiscalité des ménages",
+   "question": "Comment faire évoluer l’imposition des ménages et la redistribution ?",
+   "explanation": "L’impôt sur le revenu, la TVA, les prélèvements sociaux et les aides modifient la répartition des revenus. Une fiscalité plus progressive demande davantage aux revenus élevés ; des baisses d’impôts peuvent soutenir le revenu disponible mais réduisent les recettes ou nécessitent d’autres financements. Il faut distinguer impôts directs, indirects et prestations.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Baisser largement les impôts des ménages, quitte à réduire certaines dépenses publiques ou prestations",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Alléger en priorité les prélèvements sur les salaires, les classes moyennes et les familles",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Conserver globalement le niveau actuel des impôts et de la redistribution",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Rendre l’impôt plus progressif afin que les revenus les plus élevés contribuent davantage",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Accroître nettement la contribution des hauts revenus et patrimoines pour financer davantage de services et de redistribution",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "impots_entreprises",
+   "domain_id": "economie",
+   "title": "Fiscalité des entreprises",
+   "question": "Quel équilibre privilégier entre compétitivité des entreprises et contribution fiscale ?",
+   "explanation": "Les entreprises acquittent notamment impôt sur les sociétés, cotisations et taxes de production. Réduire ces prélèvements peut favoriser investissement et compétitivité ; les augmenter peut financer les services publics ou corriger certaines externalités. Les effets dépendent du type d’impôt, de sa répercussion et des contreparties.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Réduire fortement les impôts et cotisations des entreprises pour soutenir leur activité",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Alléger surtout les impôts de production et les charges des petites et moyennes entreprises",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir globalement la fiscalité actuelle des entreprises",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Faire davantage contribuer les grandes entreprises et limiter les avantages fiscaux peu efficaces",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Augmenter nettement la contribution des grandes entreprises et conditionner les aides publiques à des engagements précis",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "industrie",
+   "domain_id": "economie",
+   "title": "Industrie et relocalisations",
+   "question": "Quelle place donner à la réindustrialisation et à la protection des filières stratégiques ?",
+   "explanation": "La réindustrialisation vise à produire davantage sur le territoire, sécuriser des chaînes d’approvisionnement et créer des emplois. Les leviers possibles incluent aides publiques, commandes publiques, protection commerciale, formation et énergie compétitive. Ces choix peuvent renforcer la souveraineté mais coûtent de l’argent et peuvent modifier les prix.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Laisser principalement les entreprises et le marché décider des investissements industriels",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Soutenir ponctuellement les filières stratégiques par des aides et allègements ciblés",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Poursuivre les dispositifs actuels de soutien à l’industrie et aux relocalisations",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Développer une politique industrielle avec commandes publiques, formation et soutien à la production locale",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "L’État doit planifier les filières stratégiques, investir directement et protéger davantage les capacités de production",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "commerce",
+   "domain_id": "economie",
+   "title": "Commerce et concurrence",
+   "question": "Comment encadrer la concurrence internationale et les échanges commerciaux ?",
+   "explanation": "Le libre-échange facilite les échanges et peut réduire les prix, mais expose certains secteurs à la concurrence internationale. Des normes, droits de douane ou clauses miroirs peuvent protéger des exigences sociales et environnementales, avec un risque de représailles ou de hausse des coûts.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Privilégier le libre-échange et limiter les droits de douane et les restrictions aux importations",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Maintenir l’ouverture commerciale avec des protections ciblées pour les secteurs les plus exposés",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Conserver globalement les règles commerciales actuelles",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Imposer davantage de garanties sociales, sanitaires et environnementales aux produits importés",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Protéger fortement les productions stratégiques, y compris par des droits de douane ou des clauses de préférence",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "salaires",
+   "domain_id": "travail",
+   "title": "Salaires et revenus",
+   "question": "Quels leviers privilégier pour augmenter les revenus du travail et soutenir le pouvoir d’achat ?",
+   "explanation": "Les revenus du travail peuvent évoluer par le salaire minimum, les négociations collectives, les allègements de cotisations, la participation ou la fiscalité. Une hausse du salaire net peut soutenir la consommation ; son financement et ses effets sur les coûts d’emploi varient selon le dispositif.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Éviter les hausses de salaires imposées et privilégier la négociation au niveau des entreprises",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Augmenter surtout le revenu net par des baisses de cotisations et d’impôts sur le travail",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Conserver les mécanismes actuels de salaire minimum et de négociation collective",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Relever davantage les bas salaires et encourager les hausses négociées dans les branches",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Revaloriser fortement les rémunérations les plus basses et renforcer le partage des bénéfices",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "temps_travail",
+   "domain_id": "travail",
+   "title": "Temps de travail",
+   "question": "Comment faire évoluer la durée et l’organisation du travail ?",
+   "explanation": "La durée légale, les heures supplémentaires, l’âge de départ et les accords d’entreprise structurent le temps de travail. Réduire le temps travaillé peut améliorer l’équilibre de vie mais pose la question de la production et du financement ; l’augmenter peut accroître les revenus ou l’activité, selon les conditions.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Augmenter la durée effective du travail et faciliter largement les heures supplémentaires",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Donner davantage de souplesse aux entreprises et aux salariés pour organiser le temps de travail",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Conserver la durée légale actuelle et les principales règles d’organisation du travail",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Réduire le temps de travail dans certains secteurs ou métiers, avec des accords adaptés",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Généraliser progressivement une durée hebdomadaire plus courte sans baisse proportionnelle des salaires",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "retraites",
+   "domain_id": "travail",
+   "title": "Retraites",
+   "question": "Quel équilibre entre âge de départ, durée de cotisation, niveau des pensions et financement ?",
+   "explanation": "Le système français repose principalement sur la répartition : les actifs financent les pensions. Les paramètres incluent âge légal, durée de cotisation, taux de remplacement, emploi des seniors et recettes. Chaque réforme répartit différemment l’effort entre générations, actifs, retraités et finances publiques.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Reculer l’âge de départ et allonger la durée de cotisation pour équilibrer le système",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Maintenir un départ plus tardif, avec des aménagements ciblés pour les carrières longues et pénibles",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Conserver globalement les paramètres actuels et ajuster le financement à la marge",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Permettre un départ plus précoce pour les carrières longues ou pénibles et mieux prendre en compte les périodes difficiles",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Abaisser largement l’âge de départ et améliorer les pensions, en acceptant de nouveaux financements",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "chomage",
+   "domain_id": "travail",
+   "title": "Assurance chômage et emploi",
+   "question": "Quelles règles privilégier pour l’assurance chômage et le retour à l’emploi ?",
+   "explanation": "L’assurance chômage indemnise sous conditions les personnes privées d’emploi. Les règles d’accès, la durée et le montant des allocations influencent la protection des demandeurs d’emploi et les incitations au retour à l’emploi. La question inclut aussi l’accompagnement, la formation et la qualité des emplois disponibles.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Réduire la durée ou le montant des allocations et renforcer les obligations de recherche d’emploi",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Conditionner plus étroitement l’indemnisation à la recherche et à l’acceptation d’offres adaptées",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir les règles actuelles d’indemnisation et d’accompagnement",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Renforcer l’accompagnement personnalisé, la formation et les aides au retour durable à l’emploi",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Étendre la protection pour mieux sécuriser les périodes de chômage et les transitions professionnelles",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "formation",
+   "domain_id": "travail",
+   "title": "Formation professionnelle",
+   "question": "Quel effort consacrer à la formation, à l’apprentissage et à la reconversion ?",
+   "explanation": "La formation professionnelle et l’apprentissage visent à adapter les compétences aux transformations économiques. Le débat porte sur le financement, les publics prioritaires, la responsabilité des entreprises et l’évaluation des formations. Les effets dépendent de l’accès réel et de l’adéquation avec les emplois.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Laisser davantage les entreprises et les individus financer les formations selon leurs besoins",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Concentrer les financements publics sur les métiers en tension et les formations qualifiantes",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir les dispositifs actuels de formation professionnelle et d’apprentissage",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Renforcer l’accès à la reconversion, à l’apprentissage et à la formation pendant la vie professionnelle",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Garantir un droit renforcé à la formation tout au long de la vie, accessible à tous les actifs",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "sante",
+   "domain_id": "services",
+   "title": "Santé et accès aux soins",
+   "question": "Comment améliorer l’accès aux soins, l’hôpital et la médecine de ville ?",
+   "explanation": "L’accès aux soins dépend des professionnels disponibles, de leur répartition territoriale, de l’hôpital, de la prévention et du financement par l’Assurance maladie. Les mesures peuvent agir sur les effectifs, l’organisation, les tarifs, les complémentaires ou les obligations d’installation.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Maîtriser les dépenses publiques et développer davantage le recours aux acteurs privés",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Concentrer les moyens supplémentaires sur les urgences, les déserts médicaux et les services en difficulté",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Conserver l’organisation actuelle en améliorant progressivement la coordination des soins",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Renforcer les effectifs, les capacités hospitalières et la médecine de ville, notamment dans les territoires sous-dotés",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Investir massivement dans un service public de santé accessible partout et réduire les obstacles financiers aux soins",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "ecole",
+   "domain_id": "services",
+   "title": "École et enseignement",
+   "question": "Quelles priorités pour l’école, les enseignants et les parcours éducatifs ?",
+   "explanation": "L’école transmet les savoirs fondamentaux et contribue à réduire les inégalités. Les choix portent sur les effectifs, le recrutement et la rémunération des enseignants, les programmes, l’autonomie des établissements et l’orientation. Les réformes peuvent privilégier égalité nationale, adaptation locale ou différenciation pédagogique.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Renforcer les programmes nationaux communs, les évaluations et un cadre identique pour tous les établissements",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Prioriser les savoirs fondamentaux, la discipline et les résultats mesurables dans les apprentissages",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Conserver l’organisation actuelle de l’école en poursuivant les réformes engagées",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Donner plus de moyens aux établissements en difficulté et réduire les effectifs dans les classes prioritaires",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Accroître fortement les moyens de l’école publique et l’autonomie pédagogique pour adapter l’enseignement aux élèves",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "enseignement_superieur",
+   "domain_id": "services",
+   "title": "Enseignement supérieur",
+   "question": "Comment financer et organiser les universités et les grandes écoles ?",
+   "explanation": "Universités et grandes écoles assurent formation supérieure et recherche. Le débat concerne les budgets, les frais d’inscription, la sélection, l’autonomie, les conditions étudiantes et l’égalité d’accès. Les choix influencent les finances publiques et la capacité à former et attirer des talents.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Augmenter la part du financement privé et faire davantage contribuer les étudiants selon leur situation",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Cibler les aides publiques sur les filières prioritaires et les étudiants les plus modestes",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir les niveaux de financement et les règles d’accès actuels",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Renforcer les budgets universitaires et les aides étudiantes tout en limitant les frais d’inscription",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Garantir un enseignement supérieur largement accessible et fortement financé par l’État",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "famille",
+   "domain_id": "services",
+   "title": "Famille et petite enfance",
+   "question": "Quelle politique mener pour les familles, la petite enfance et la natalité ?",
+   "explanation": "Les politiques familiales comprennent prestations, congés, modes de garde, fiscalité et soutien à la parentalité. Elles peuvent viser l’égalité entre familles, l’emploi des parents, la lutte contre la pauvreté infantile ou la natalité. Ces objectifs ne conduisent pas toujours aux mêmes dispositifs.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Réduire les aides universelles et concentrer les prestations sur les familles les plus modestes",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Privilégier les aides liées à l’emploi des parents et au coût des modes de garde",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir globalement les prestations et les dispositifs familiaux actuels",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Développer les places en crèche, les congés parentaux et les aides aux parents de jeunes enfants",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Créer un service public de la petite enfance et renforcer largement les aides aux familles",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "egalite",
+   "domain_id": "services",
+   "title": "Égalité et discriminations",
+   "question": "Quelles politiques privilégier contre les discriminations et les inégalités ?",
+   "explanation": "Les politiques d’égalité peuvent agir sur les discriminations, les écarts de rémunération, l’accès aux droits et la représentation. Les outils incluent contrôles, sanctions, accompagnement, statistiques et mesures correctrices. Le débat porte sur l’efficacité des dispositifs et leur articulation avec l’égalité de traitement.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Privilégier les mêmes règles pour tous et limiter les dispositifs spécifiques selon les catégories",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Agir surtout contre les discriminations établies par des contrôles et sanctions ciblés",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir les dispositifs actuels de lutte contre les discriminations et les inégalités",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Renforcer les contrôles, l’accès aux droits et les mesures correctrices lorsque des écarts persistent",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Déployer des politiques volontaristes avec des objectifs mesurables et des moyens dédiés",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "securite",
+   "domain_id": "securite",
+   "title": "Sécurité et prévention",
+   "question": "Quel équilibre entre prévention, présence policière et sanctions ?",
+   "explanation": "La sécurité publique combine prévention, police, gendarmerie, justice, politiques sociales et aménagement urbain. Renforcer les moyens de contrôle ou les sanctions peut répondre à une demande de protection ; la prévention cherche à réduire les causes et la répétition des infractions. Les résultats se mesurent différemment.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Donner la priorité à la prévention, à la médiation et aux réponses sociales plutôt qu’à l’augmentation des sanctions",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Développer la police de proximité, la présence sur le terrain et les actions de prévention",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir l’équilibre actuel entre prévention, présence policière et sanctions",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Augmenter les effectifs et les moyens des forces de sécurité tout en renforçant la prévention",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Renforcer fortement les contrôles, les capacités d’intervention et la sévérité des sanctions",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "justice",
+   "domain_id": "securite",
+   "title": "Justice et prisons",
+   "question": "Quelles priorités pour les moyens, les délais et l’exécution des peines ?",
+   "explanation": "La justice pénale traite les infractions, protège les victimes et garantit les droits de la défense. Les enjeux incluent effectifs, délais, indépendance, alternatives à la prison, conditions de détention et exécution des peines. Durcir les sanctions ne produit pas automatiquement une réponse plus rapide si les moyens manquent.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Développer davantage les alternatives à l’incarcération, la prévention de la récidive et la réinsertion",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Privilégier les peines adaptées et les aménagements lorsque la situation le permet",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Conserver les grands principes actuels tout en améliorant les délais de jugement",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Augmenter les moyens des tribunaux, l’exécution des peines et les capacités pénitentiaires",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Renforcer nettement les peines et les places de prison pour assurer une exécution plus systématique des condamnations",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "immigration",
+   "domain_id": "securite",
+   "title": "Immigration et intégration",
+   "question": "Comment organiser les conditions d’entrée, de séjour, d’asile et d’intégration ?",
+   "explanation": "La politique migratoire distingue immigration de travail, familiale, asile et séjour. Elle touche au contrôle des frontières, aux titres de séjour, aux expulsions, à l’intégration et aux besoins économiques. Les obligations internationales et le droit d’asile encadrent une partie des décisions nationales.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Réduire fortement les admissions, durcir les conditions de séjour et accélérer les éloignements",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Limiter davantage l’immigration hors motifs prioritaires et renforcer les contrôles aux frontières",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir le cadre actuel en améliorant les délais et l’application des règles",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Développer les voies légales de travail et d’accueil tout en renforçant les moyens d’intégration",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Élargir les possibilités d’accueil et sécuriser davantage les parcours de séjour, de regroupement familial et d’asile",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "laicite",
+   "domain_id": "securite",
+   "title": "Laïcité et religions",
+   "question": "Comment appliquer la laïcité et garantir la liberté de conscience ?",
+   "explanation": "En France, la laïcité repose notamment sur la liberté de conscience, la neutralité de l’État et la séparation des organisations religieuses et de l’État. Les débats concernent son application dans les services publics, l’école et l’espace social, ainsi que l’équilibre entre neutralité et libertés individuelles.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Étendre les obligations de neutralité et les restrictions aux signes religieux à davantage de situations",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Appliquer strictement la neutralité dans les services publics et l’école, sans extension majeure",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir le cadre juridique actuel de la laïcité et son application",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Mettre l’accent sur la liberté de conscience et l’expression individuelle dans le respect des règles",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Limiter les restrictions aux obligations légales de neutralité des agents publics et protéger largement les libertés individuelles",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "drogues",
+   "domain_id": "securite",
+   "title": "Drogues et addictions",
+   "question": "Quelle politique privilégier entre prévention, répression et santé publique ?",
+   "explanation": "Les politiques sur les drogues combinent prévention, soins, réduction des risques et répression des trafics ou usages. Les approches varient selon les substances et les objectifs : santé publique, sécurité, protection des mineurs et lutte contre les réseaux. Dépénalisation, légalisation et tolérance ne désignent pas la même chose.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Renforcer l’interdiction, les contrôles et les sanctions liés à l’usage et à la détention",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Cibler surtout la répression des trafics tout en conservant l’interdiction des usages",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir l’équilibre actuel entre prévention, soins et répression",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Renforcer la prévention, les soins, l’accompagnement et la réduction des risques",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Étudier la dépénalisation ou la légalisation strictement encadrée de certaines substances",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "climat",
+   "domain_id": "ecologie",
+   "title": "Climat et transition",
+   "question": "Quel rythme et quels instruments pour réduire les émissions de gaz à effet de serre ?",
+   "explanation": "La transition climatique vise à réduire les émissions et adapter les territoires aux impacts déjà présents. Les instruments incluent normes, prix du carbone, investissements, rénovation, transports et accompagnement des ménages et entreprises. Le débat porte sur le rythme, le coût et la répartition de l’effort.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Ralentir les politiques climatiques lorsque leurs coûts pèsent sur le pouvoir d’achat et les entreprises",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Avancer progressivement, en privilégiant les incitations et en limitant les obligations nouvelles",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir les objectifs et le rythme actuels de transition climatique",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Accélérer la rénovation, les transports propres et la décarbonation avec des aides adaptées",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Renforcer fortement les normes et investissements pour réduire rapidement les émissions",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "nucleaire",
+   "domain_id": "ecologie",
+   "title": "Nucléaire et renouvelables",
+   "question": "Quelle place respective donner au nucléaire et aux énergies renouvelables ?",
+   "explanation": "Le nucléaire produit une électricité pilotable et faiblement carbonée en exploitation, mais soulève des enjeux de sûreté, déchets, coûts et délais. Les renouvelables se déploient de façon modulaire mais nécessitent réseaux, stockage et pilotage. Les scénarios peuvent combiner ces sources à des degrés différents.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Programmer une sortie progressive du nucléaire et investir prioritairement dans les renouvelables",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Développer surtout les renouvelables et limiter la construction de nouveaux réacteurs",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Conserver un mix combinant nucléaire et renouvelables selon les besoins du système électrique",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Construire de nouveaux réacteurs tout en poursuivant le développement des renouvelables",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Faire du nucléaire le pilier principal de la production électrique et investir massivement dans de nouveaux réacteurs",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "transports",
+   "domain_id": "ecologie",
+   "title": "Transports et mobilités",
+   "question": "Quels investissements et quelles priorités pour les mobilités du quotidien et longue distance ?",
+   "explanation": "Les politiques de transport arbitrent entre voiture, transports collectifs, train, vélo, marche et fret. Les décisions concernent infrastructures, tarifs, desserte rurale, émissions et financement. Les solutions efficaces varient selon densité urbaine, distances et alternatives disponibles.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Prioriser les routes, les déplacements en voiture et la liberté de circulation individuelle",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Améliorer d’abord les infrastructures routières et les transports collectifs là où ils sont insuffisants",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir une répartition équilibrée des investissements entre les modes de transport",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Investir davantage dans le train, les transports collectifs et les liaisons entre territoires",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Réorienter massivement les investissements vers le rail, les transports collectifs, le vélo et la marche",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "agriculture",
+   "domain_id": "ecologie",
+   "title": "Agriculture et alimentation",
+   "question": "Comment concilier revenus agricoles, souveraineté alimentaire, prix et environnement ?",
+   "explanation": "L’agriculture doit concilier revenu des exploitants, renouvellement des générations, souveraineté alimentaire, prix accessibles et protection des ressources. Les leviers comprennent aides, normes, assurances, circuits courts et commerce. Les transitions peuvent demander des investissements et un accompagnement des filières.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Réduire les contraintes environnementales pour privilégier la compétitivité, le revenu agricole et les prix",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Alléger certaines normes et soutenir prioritairement les exploitations face à leurs coûts",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir les règles actuelles en accompagnant progressivement les changements de pratiques",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Mieux rémunérer les pratiques durables et renforcer la protection des sols, de l’eau et des élevages",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Transformer fortement le modèle agricole vers l’agroécologie et la réduction des impacts environnementaux",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "biodiversite",
+   "domain_id": "ecologie",
+   "title": "Biodiversité, eau et sols",
+   "question": "Quel niveau de protection et de contraintes pour la biodiversité, l’eau et les sols ?",
+   "explanation": "La biodiversité désigne la variété du vivant et des écosystèmes. Eau, sols et habitats subissent pressions agricoles, industrielles, urbaines et climatiques. La protection peut passer par réglementation, restauration écologique, gestion de l’eau et rémunération des pratiques favorables, avec des contraintes variables pour les activités.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Limiter les nouvelles contraintes environnementales pour les activités agricoles, industrielles et de construction",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Protéger en priorité les espaces les plus sensibles avec des règles ciblées",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir le niveau actuel de protection de la biodiversité, de l’eau et des sols",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Renforcer les règles de protection et financer la restauration des milieux dégradés",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Fixer des objectifs élevés de restauration des écosystèmes et limiter davantage les activités qui les dégradent",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "constitution",
+   "domain_id": "institutions",
+   "title": "Institutions et Constitution",
+   "question": "Faut-il faire évoluer l’équilibre entre président, gouvernement et Parlement ?",
+   "explanation": "La Constitution organise les pouvoirs publics et protège les droits fondamentaux. Modifier l’équilibre entre président, gouvernement et Parlement peut renforcer le contrôle parlementaire ou la stabilité de l’exécutif. Les changements institutionnels supposent des procédures précises et peuvent avoir des effets durables.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Conserver un président disposant de pouvoirs importants pour garantir la stabilité de l’exécutif",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Maintenir la Ve République avec quelques renforcements du contrôle parlementaire",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Conserver l’équilibre institutionnel actuel entre président, gouvernement et Parlement",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Donner davantage de moyens au Parlement pour contrôler le gouvernement et proposer des textes",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Rééquilibrer profondément les institutions au profit du Parlement et réduire la concentration des pouvoirs exécutifs",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "proportionnelle",
+   "domain_id": "institutions",
+   "title": "Mode de scrutin",
+   "question": "Quelle place donner à la proportionnelle et à la représentation des courants politiques ?",
+   "explanation": "La proportionnelle attribue les sièges en fonction des voix obtenues, à la différence d’un scrutin majoritaire qui favorise souvent les grands blocs. Elle peut mieux représenter la diversité politique mais rendre les majorités plus difficiles à former. Le seuil et le mode de répartition comptent beaucoup.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Conserver le scrutin majoritaire actuel pour favoriser la constitution de majorités stables",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Introduire une part limitée de proportionnelle tout en conservant une majorité de sièges au scrutin majoritaire",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir les règles actuelles de représentation aux élections législatives",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Introduire une proportionnelle significative avec un seuil pour limiter la dispersion des groupes",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Adopter un scrutin largement proportionnel afin que les sièges reflètent davantage les voix obtenues",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "referendum",
+   "domain_id": "institutions",
+   "title": "Référendum et participation",
+   "question": "Quel rôle donner au référendum, aux conventions citoyennes et à la démocratie participative ?",
+   "explanation": "Le référendum permet aux électeurs de se prononcer directement sur une question. Les conventions citoyennes et consultations associent autrement les citoyens à la décision. Ces mécanismes peuvent renforcer la participation, mais leur portée dépend de la formulation, de l’information disponible et de la suite donnée aux résultats.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Réserver les décisions nationales aux représentants élus et limiter le recours au référendum",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Consulter les citoyens ponctuellement sur quelques grandes questions nationales",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir les dispositifs actuels de référendum et de participation citoyenne",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Développer les référendums et consultations citoyennes sur les décisions importantes",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Donner une place centrale à la décision directe des citoyens et aux conventions citoyennes",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "decentralisation",
+   "domain_id": "institutions",
+   "title": "Décentralisation",
+   "question": "Quels pouvoirs et moyens transférer aux collectivités territoriales ?",
+   "explanation": "La décentralisation transfère des compétences et des moyens de l’État vers les collectivités territoriales. Elle peut rapprocher les décisions des habitants et adapter les politiques aux territoires, mais aussi créer des inégalités locales ou rendre les responsabilités moins lisibles.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Recentrer davantage les décisions et les financements à l’échelle nationale pour garantir l’égalité des règles",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Conserver un pilotage national fort avec quelques adaptations locales",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir la répartition actuelle des compétences entre l’État et les collectivités",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Transférer davantage de compétences et de moyens aux régions, départements et communes",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Accroître fortement l’autonomie décisionnelle et financière des territoires selon leurs spécificités",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "transparence",
+   "domain_id": "institutions",
+   "title": "Transparence et probité",
+   "question": "Comment renforcer le contrôle, la transparence et la prévention des conflits d’intérêts ?",
+   "explanation": "La probité publique concerne prévention des conflits d’intérêts, contrôle des patrimoines, financement politique, lobbying et accès aux documents. Les règles peuvent renforcer la confiance mais doivent préserver les droits et éviter des procédures disproportionnées. Les autorités de contrôle et les sanctions jouent un rôle central.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Limiter les nouvelles obligations déclaratives et privilégier les règles de contrôle existantes",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Renforcer les contrôles sur les situations présentant les risques les plus élevés de conflits d’intérêts",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir les règles actuelles de transparence, de déclaration et de contrôle",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Étendre les déclarations d’intérêts, les contrôles et les sanctions en cas de manquement",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Renforcer fortement les autorités indépendantes, la publication des intérêts et le contrôle des décisions publiques",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "ue",
+   "domain_id": "international",
+   "title": "Union européenne",
+   "question": "Quelle orientation pour l’intégration européenne et le partage des compétences ?",
+   "explanation": "L’Union européenne partage certaines compétences entre États et institutions communes : marché intérieur, commerce, concurrence, monnaie pour la zone euro, environnement ou politiques communes. Plus d’intégration peut renforcer l’action collective ; davantage de contrôle national préserve des marges de décision mais peut limiter les réponses communes.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Rendre aux États davantage de compétences et limiter les décisions prises à l’échelle de l’Union européenne",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Privilégier la coopération entre États avec des transferts de compétences limités",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir globalement le niveau actuel d’intégration et de compétences européennes",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Renforcer les décisions communes dans certains domaines comme l’énergie, l’industrie ou la défense",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Approfondir fortement l’intégration européenne et le rôle des institutions communes",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "euro",
+   "domain_id": "international",
+   "title": "Euro et souveraineté",
+   "question": "Quelle place donner aux règles communes de la zone euro et aux marges de souveraineté nationale ?",
+   "explanation": "La zone euro partage une monnaie et une politique monétaire conduite par la BCE. Les règles budgétaires européennes encadrent les finances publiques, tandis que les États gardent des compétences fiscales et budgétaires importantes. Le débat porte sur discipline commune, solidarité et autonomie nationale.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Retrouver une large autonomie nationale face aux règles budgétaires et économiques de la zone euro",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Assouplir les règles communes pour préserver les choix budgétaires nationaux",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir le cadre actuel de la zone euro et ses règles de coordination",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Renforcer les outils de solidarité et de financement communs tout en conservant l’euro",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Développer une gouvernance économique et budgétaire européenne beaucoup plus intégrée",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "defense",
+   "domain_id": "international",
+   "title": "Défense et armées",
+   "question": "Quel effort consacrer à la défense et à l’autonomie stratégique ?",
+   "explanation": "La défense couvre les armées, équipements, renseignement, cyberdéfense, industrie et protection du territoire. Accroître les budgets peut renforcer les capacités et l’autonomie stratégique, mais mobilise des ressources publiques importantes. Les choix portent aussi sur les priorités opérationnelles et les coopérations.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Maintenir ou réduire l’effort de défense et privilégier d’autres dépenses publiques",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Augmenter modérément les moyens en ciblant les capacités militaires prioritaires",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir globalement l’effort actuel de défense",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Accroître les budgets et les capacités militaires pour renforcer l’autonomie stratégique",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Investir massivement dans les armées, les équipements et l’industrie de défense",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "otan",
+   "domain_id": "international",
+   "title": "OTAN et alliances",
+   "question": "Quelle orientation pour les alliances militaires et la relation transatlantique ?",
+   "explanation": "L’OTAN est une alliance de défense collective entre pays d’Amérique du Nord et d’Europe. La France y participe tout en conservant ses forces de dissuasion et ses choix nationaux. Les débats portent sur le partage des charges, la relation avec les États-Unis et l’autonomie européenne.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Prendre davantage de distance avec l’OTAN et privilégier une autonomie militaire française",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Conserver l’alliance tout en réduisant la dépendance stratégique aux États-Unis",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir la position actuelle de la France dans l’OTAN",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Renforcer la coopération avec l’OTAN et les alliés européens",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Approfondir fortement l’intégration opérationnelle et politique au sein de l’Alliance",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "diplomatie",
+   "domain_id": "international",
+   "title": "Diplomatie et coopération",
+   "question": "Quelles priorités pour la diplomatie, l’aide au développement et les relations internationales ?",
+   "explanation": "La diplomatie défend les intérêts du pays, prévient les conflits et organise les coopérations. Elle comprend relations bilatérales, institutions internationales, aide au développement, commerce et droits humains. Les priorités peuvent entrer en tension entre sécurité, intérêts économiques et valeurs.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Privilégier les intérêts nationaux et réduire les engagements extérieurs et l’aide au développement",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Concentrer l’action diplomatique sur la sécurité et les intérêts économiques de la France",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir globalement les priorités diplomatiques actuelles",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Renforcer la coopération internationale, l’aide au développement et la diplomatie climatique",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Accroître fortement l’engagement multilatéral, l’aide au développement et la défense des droits humains",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "logement",
+   "domain_id": "avenir",
+   "title": "Logement",
+   "question": "Comment agir sur l’offre de logements, les loyers et l’accès à la propriété ?",
+   "explanation": "Le logement dépend de la construction, du foncier, des taux d’intérêt, des loyers, du parc social et de la rénovation. Les politiques peuvent soutenir l’offre, encadrer les loyers, aider les ménages ou faciliter l’accession. Les effets diffèrent selon les territoires et les catégories de logement.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Libérer davantage le marché immobilier et réduire les contraintes sur les propriétaires et constructeurs",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Soutenir surtout la construction et l’accession à la propriété avec des aides ciblées",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir globalement les dispositifs actuels du logement",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Renforcer la construction de logements sociaux et l’encadrement des loyers dans les zones tendues",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Intervenir fortement sur les loyers, la construction et l’accès au logement pour développer l’offre abordable",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "numerique",
+   "domain_id": "avenir",
+   "title": "Numérique et intelligence artificielle",
+   "question": "Comment encadrer l’IA, les plateformes et les données tout en soutenant l’innovation ?",
+   "explanation": "L’intelligence artificielle et les plateformes soulèvent des enjeux de productivité, emploi, vie privée, concurrence, désinformation et souveraineté technologique. La régulation peut protéger les droits et la sécurité, mais doit tenir compte de l’innovation et des règles européennes, notamment le RGPD et l’AI Act.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Limiter les contraintes réglementaires pour accélérer l’innovation et le développement de l’IA",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Encadrer principalement les risques majeurs tout en laissant de la liberté aux entreprises",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir globalement le cadre réglementaire actuel du numérique",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Renforcer les règles sur les données, les plateformes et les usages de l’intelligence artificielle",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Imposer un encadrement strict de l’IA et des plateformes pour protéger les droits, les travailleurs et la souveraineté numérique",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "recherche",
+   "domain_id": "avenir",
+   "title": "Recherche et innovation",
+   "question": "Quel effort public consacrer à la recherche et à l’innovation ?",
+   "explanation": "La recherche publique et privée contribue aux connaissances, à l’innovation et à la compétitivité. Les politiques concernent financements, carrières scientifiques, universités, transfert technologique et indépendance de la recherche. Les résultats sont souvent de long terme et difficiles à mesurer immédiatement.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Réduire les financements publics et privilégier les investissements privés dans la recherche",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Concentrer les aides publiques sur les secteurs jugés stratégiques",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir globalement l’effort public actuel de recherche",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Augmenter les financements publics et améliorer les carrières scientifiques",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Accroître fortement et durablement les budgets publics de recherche fondamentale et appliquée",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "culture",
+   "domain_id": "avenir",
+   "title": "Culture, médias et sport",
+   "question": "Quelle place donner au financement de la culture, des médias et du sport ?",
+   "explanation": "La politique culturelle soutient création, patrimoine, médias, accès à la culture et diversité des expressions. Le sport relève aussi de la santé publique, de l’éducation et de la cohésion territoriale. Les arbitrages portent sur financement public, indépendance artistique, accès et modèle économique.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Réduire les subventions publiques et privilégier davantage le financement privé",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Cibler les aides sur le patrimoine et les équipements culturels ou sportifs prioritaires",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir les financements et dispositifs actuels",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Renforcer l’accès à la culture, aux médias indépendants et au sport pour tous",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Augmenter fortement les financements publics de la création, du patrimoine, des médias et du sport",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  },
+  {
+   "id": "outremer",
+   "domain_id": "avenir",
+   "title": "Outre-mer et égalité territoriale",
+   "question": "Quelles priorités pour les territoires ultramarins et les services publics territoriaux ?",
+   "explanation": "Les territoires ultramarins ont des réalités géographiques, économiques et institutionnelles diverses. Les enjeux incluent coût de la vie, continuité territoriale, emploi, services publics, risques naturels, autonomie et relations régionales. Les politiques doivent éviter de traiter tous les territoires comme une situation unique.",
+   "choices": [
+    {
+     "id": "very_less",
+     "label": "Appliquer principalement les règles nationales communes avec peu de dispositifs spécifiques",
+     "value": -2
+    },
+    {
+     "id": "less",
+     "label": "Cibler les aides sur le coût de la vie et les infrastructures prioritaires",
+     "value": -1
+    },
+    {
+     "id": "statusquo",
+     "label": "Maintenir les politiques actuelles en Outre-mer",
+     "value": 0
+    },
+    {
+     "id": "more",
+     "label": "Renforcer les services publics, les investissements et l’adaptation aux réalités locales",
+     "value": 1
+    },
+    {
+     "id": "very_more",
+     "label": "Accroître fortement les moyens et l’autonomie des territoires ultramarins selon leurs spécificités",
+     "value": 2
+    },
+    {
+     "id": "mixed",
+     "label": "Je préfère une combinaison de ces approches ou une solution différente",
+     "value": null
+    },
+    {
+     "id": "no_opinion",
+     "label": "Je n’ai pas encore d’avis suffisamment formé",
+     "value": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,1 +1,55 @@
-<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=./barometre_preferences_presidentielle_2027_v2_2.html?v=57"><title>CIVIK</title><link rel="icon" href="./assets/marque/favicon-32.png?v=3" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="./assets/marque/apple-touch-icon.png?v=3" sizes="180x180"></head><body><p>Ouverture de <a href="./barometre_preferences_presidentielle_2027_v2_2.html?v=57">CIVIK</a>…</p></body></html>
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CIVIK · Veille présidentielle 2027</title>
+<meta name="description" content="CIVIK, l'outil de veille citoyenne de la présidentielle 2027 : actualité sourcée, sondages, fiches des personnalités et questionnaire qui adapte l'information à vos priorités.">
+<meta name="theme-color" content="#0b3b2e" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1512" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="CIVIK">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./assets/marque/favicon-32.png?v=3" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="./assets/marque/apple-touch-icon.png?v=3" sizes="180x180">
+<link rel="preload" href="./data/referentiel.json" as="fetch" crossorigin="anonymous">
+<link rel="preload" href="./data/questionnaire.json" as="fetch" crossorigin="anonymous">
+<link rel="stylesheet" href="./app/styles.css">
+<script>
+  // Thème appliqué avant le premier affichage pour éviter un flash.
+  try { var t = JSON.parse(localStorage.getItem("barometre-presidentielle-2027.preferences.v2") || "{}").theme; if (t === "light" || t === "dark") document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+<script type="module" src="./app/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#view">Aller au contenu</a>
+<div class="shell">
+  <aside class="sidebar" aria-label="Navigation principale">
+    <a class="brand" href="#/" aria-label="CIVIK, accueil">
+      <img src="./assets/marque/civik.svg" alt="CIVIK" class="brand-logo brand-light" width="104" height="36">
+      <img src="./assets/marque/civik-blanc.svg" alt="" class="brand-logo brand-dark" width="104" height="36">
+      <span class="brand-tag">Présidentielle 2027</span>
+    </a>
+    <nav class="side-nav" id="sideNav"></nav>
+    <div class="side-foot" id="sideFoot"></div>
+  </aside>
+  <header class="topbar">
+    <a class="brand" href="#/" aria-label="CIVIK, accueil">
+      <img src="./assets/marque/civik.svg" alt="CIVIK" class="brand-logo brand-light" width="84" height="29">
+      <img src="./assets/marque/civik-blanc.svg" alt="" class="brand-logo brand-dark" width="84" height="29">
+    </a>
+    <div class="topbar-actions">
+      <a href="#/agenda" class="icon-btn" aria-label="Agenda de l’élection"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg></a>
+      <a href="#/donnees" class="icon-btn" aria-label="Mes données et réglages"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M4.5 20c1.4-3.6 4.2-5.4 7.5-5.4s6.1 1.8 7.5 5.4"/></svg></a>
+    </div>
+  </header>
+  <main id="view" class="view" tabindex="-1" aria-live="polite">
+    <div class="loading"><div class="spinner" aria-hidden="true"></div><p>Chargement des dernières données…</p></div>
+  </main>
+  <nav class="tabbar" id="tabBar" aria-label="Navigation principale"></nav>
+</div>
+<noscript><p style="padding:2rem;font:16px system-ui">CIVIK a besoin de JavaScript pour afficher l’actualité, les sondages et le questionnaire.</p></noscript>
+</body>
+</html>
