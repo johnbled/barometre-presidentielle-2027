@@ -18,6 +18,34 @@
   },
   "items": [
     {
+      "id": "2026-12-09-public-senat-lisnard-parlementaires-campagne",
+      "date": "2026-12-09",
+      "category": "campagne",
+      "title": "« On est dans une crise de croissance » : en rassemblant ses parlementaires, David Lisnard veut professionnaliser sa campagne",
+      "summary": "Publié le 9 décembre, Public Sénat rapporte que David Lisnard a réuni mardi soir à Paris, à huis clos, une trentaine de parlementaires de son parti Nouvelle Énergie, principalement des sénateurs. Selon l’article, le parti cherche à passer d’une organisation « artisanale » à une structure plus professionnelle, un sénateur évoquant un passage de 5 000 à 180 000 adhérents. Public Sénat indique que David Lisnard a redit son souhait d’une primaire, sans dévoiler d’élément de programme, avant un passage annoncé sur France 2 jeudi et un meeting à Lyon dimanche.",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/on-est-dans-une-crise-de-croissance-en-rassemblant-ses-parlementaires-david-lisnard-veut-professionnaliser-sa-campagne",
+      "checked_at": "2026-12-09"
+    },
+    {
+      "id": "2026-12-09-lcp-macron-nouvelles-consultations-dates-presidentielle",
+      "date": "2026-12-09",
+      "category": "campagne",
+      "title": "Dates de la présidentielle : Emmanuel Macron demande de nouvelles consultations, après la saisine de Bruno Retailleau",
+      "summary": "Publié le 9 décembre, LCP rapporte qu’Emmanuel Macron a demandé en conseil des ministres au ministre de l’Intérieur, Laurent Nuñez, d’engager « de nouvelles consultations » sur les dates de l’élection présidentielle, actuellement fixées aux 18 avril et 2 mai 2027. Le média rappelle que Bruno Retailleau, qui conteste ce calendrier, redoute des « troubles à l’ordre public » liés au 1er mai, veille du second tour. Selon LCP, seules les dates des 11 et 25 avril pourraient remplacer celles retenues si elles étaient abandonnées.",
+      "candidate_ids": [
+        "bruno-retailleau"
+      ],
+      "topic_ids": [],
+      "source_title": "LCP",
+      "url": "https://lcp.fr/actualites/emmanuel-macron-demande-de-nouvelles-consultations-sur-les-dates-de-l-election",
+      "checked_at": "2026-12-09"
+    },
+    {
       "id": "2026-12-09-le-monde-haro-couple-franco-allemand-candidats",
       "date": "2026-12-09",
       "category": "campagne",
