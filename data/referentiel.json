@@ -1,7 +1,7 @@
 {
   "schema_version": "1.3",
-  "updated_at": "2026-12-09",
-  "methodology": "Mise à jour du 5 décembre 2026. Répertoire de profils suivis par plusieurs observatoires indépendants, non assimilable à la liste officielle des candidats. Statut de candidature, investiture et validation institutionnelle sont distincts. Les 500 présentations et le contrôle du Conseil constitutionnel interviendront selon le calendrier légal de 2027. Les divergences entre observatoires sont signalées dans les fiches ; une annonce de candidature rapportée par une base tierce ne vaut pas validation officielle. Les positions restent vides lorsqu'aucune pièce individuelle suffisamment précise n'est associée au thème. Les propositions anciennes, de parti ou thématiques ne sont pas transformées en engagements personnels 2027. Depuis le 5 décembre 2026, dix-sept profils disposent de positions placées sur l'échelle −2 à +2 du questionnaire (champ answer_value), à partir de mesures recensées par PresiTracker2027 et de leurs sources primaires, ou de sources consultées directement (programme, presse) lorsque le champ evidence_status l'indique. Ce placement est une interprétation de la mesure citée ; il peut être contesté et corrigé. Contrôle effectué le 2026-12-06 : la notice officielle Ifop-Fiducial n°10405 du 1er décembre a été relue hypothèse par hypothèse. Les autres notices 10406, 10407 et 10408 présentes en décembre dans l'espace de la Commission ne sont pas des intentions de vote et sont exclues. Les propositions d'IA de Gabriel Attal sont reprises de son site de campagne, donc attribuées comme source auto-publiée ; aucun score de proximité n'est déduit lorsque la correspondance avec l'échelle de réponse est incertaine. Mise à jour du 7 décembre 2026 : intégration de la notice officielle Toluna Harris Interactive n°10414 (publication du 6 décembre), avec une entrée distincte par chacune des six hypothèses de premier tour et deux duels de second tour. Les bases utiles diffèrent selon les configurations ; les intervalles individuels ne sont pas ajoutés faute de relevé fiable par candidat. Actualités du 5 au 6 décembre ajoutées avec distinction entre discours, proposition partielle et document de programme. Veille du 8 décembre 2026 : contrôle de l’espace officiel de la Commission des sondages ; la notice IV la plus récente repérée reste la n°10415, publiée le 6 décembre. Les notices n°10416 (relations présidence-presse), n°10417 (alimentation) et les baromètres n°10412/n°10413 ne sont pas des intentions de vote et ne sont pas intégrés comme sondages. Actualités du 6 et 7 décembre ajoutées avec leurs statuts de preuve ; les déclarations de campagne restent distinguées des programmes publiés. Veille du 9 décembre 2026 : notice Odoxa n°10419 intégrée après contrôle de la Commission des sondages et du rapport original ; les trois hypothèses de premier tour et quatre duels de second tour restent distincts. Accord Écologistes-LFI encore soumis au vote des adhérents (10–13 décembre) : le retrait de Marine Tondelier n’est pas considéré comme acquis.",
+  "updated_at": "2026-12-10",
+  "methodology": "Mise à jour du 5 décembre 2026. Répertoire de profils suivis par plusieurs observatoires indépendants, non assimilable à la liste officielle des candidats. Statut de candidature, investiture et validation institutionnelle sont distincts. Les 500 présentations et le contrôle du Conseil constitutionnel interviendront selon le calendrier légal de 2027. Les divergences entre observatoires sont signalées dans les fiches ; une annonce de candidature rapportée par une base tierce ne vaut pas validation officielle. Les positions restent vides lorsqu'aucune pièce individuelle suffisamment précise n'est associée au thème. Les propositions anciennes, de parti ou thématiques ne sont pas transformées en engagements personnels 2027. Depuis le 5 décembre 2026, dix-sept profils disposent de positions placées sur l'échelle −2 à +2 du questionnaire (champ answer_value), à partir de mesures recensées par PresiTracker2027 et de leurs sources primaires, ou de sources consultées directement (programme, presse) lorsque le champ evidence_status l'indique. Ce placement est une interprétation de la mesure citée ; il peut être contesté et corrigé. Contrôle effectué le 2026-12-06 : la notice officielle Ifop-Fiducial n°10405 du 1er décembre a été relue hypothèse par hypothèse. Les autres notices 10406, 10407 et 10408 présentes en décembre dans l'espace de la Commission ne sont pas des intentions de vote et sont exclues. Les propositions d'IA de Gabriel Attal sont reprises de son site de campagne, donc attribuées comme source auto-publiée ; aucun score de proximité n'est déduit lorsque la correspondance avec l'échelle de réponse est incertaine. Mise à jour du 7 décembre 2026 : intégration de la notice officielle Toluna Harris Interactive n°10414 (publication du 6 décembre), avec une entrée distincte par chacune des six hypothèses de premier tour et deux duels de second tour. Les bases utiles diffèrent selon les configurations ; les intervalles individuels ne sont pas ajoutés faute de relevé fiable par candidat. Actualités du 5 au 6 décembre ajoutées avec distinction entre discours, proposition partielle et document de programme. Veille du 8 décembre 2026 : contrôle de l’espace officiel de la Commission des sondages ; la notice IV la plus récente repérée reste la n°10415, publiée le 6 décembre. Les notices n°10416 (relations présidence-presse), n°10417 (alimentation) et les baromètres n°10412/n°10413 ne sont pas des intentions de vote et ne sont pas intégrés comme sondages. Actualités du 6 et 7 décembre ajoutées avec leurs statuts de preuve ; les déclarations de campagne restent distinguées des programmes publiés. Veille du 9 décembre 2026 : notice Odoxa n°10419 intégrée après contrôle de la Commission des sondages et du rapport original ; les trois hypothèses de premier tour et quatre duels de second tour restent distincts. Accord Écologistes-LFI encore soumis au vote des adhérents (10–13 décembre) : le retrait de Marine Tondelier n’est pas considéré comme acquis. Veille du 10 décembre 2026 : l’annonce de nouvelles consultations sur les dates est distinguée d’une décision de modification du calendrier ; le compte rendu de l’Élysée indique que le décret présenté le 9 décembre ne fixe pas les dates. Les propos de Bruno Retailleau sont classés comme déclaration, non comme nouvelle mesure programmatique.",
   "sources": [
     {
       "title": "PresiTracker2027 — profils et statuts des 74 personnalités suivies, pointage du 5 décembre 2026",
@@ -533,6 +533,30 @@
       "publisher": "Odoxa",
       "checked_at": "2026-12-09",
       "role": "Rapport original : transcription des résultats des trois hypothèses de premier tour et quatre duels de second tour."
+    },
+    {
+      "title": "Reuters — nouvelles consultations sur les dates de la présidentielle",
+      "url": "https://www.reuters.com/world/france-hold-fresh-discussions-changing-dates-2027-presidential-election-2026-12-09/",
+      "date": "2026-12-09",
+      "publisher": "Reuters",
+      "checked_at": "2026-12-10",
+      "role": "Source de presse pour l’annonce gouvernementale du 9 décembre ; recoupée avec le compte rendu officiel du Conseil des ministres."
+    },
+    {
+      "title": "Élysée — compte rendu du Conseil des ministres du 9 décembre 2026",
+      "url": "https://www.elysee.fr/front/pdf/elysee-module-27851-fr.pdf",
+      "date": "2026-12-09",
+      "publisher": "Présidence de la République",
+      "checked_at": "2026-12-10",
+      "role": "Source primaire : le décret présenté ne fixe pas les dates du scrutin ; le décret de convocation sera publié ultérieurement."
+    },
+    {
+      "title": "Public Sénat — propos de Bruno Retailleau sur les propositions concrètes",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-les-francais-ont-le-droit-de-connaitre-les-propositions-concretes-pas-seulement-les-images-des-uns-et-des-autres-lance-bruno-retailleau",
+      "date": "2026-12-09",
+      "publisher": "Public Sénat",
+      "checked_at": "2026-12-10",
+      "role": "Déclaration publique ; ne constitue pas un document de programme."
     }
   ],
   "candidates": [
@@ -10326,6 +10350,24 @@
       ]
     },
     {
+      "date": "2026-12-09",
+      "title": "Dates de la présidentielle 2027 : Emmanuel Macron demande de nouvelles consultations",
+      "summary": "Le 9 décembre, le porte-parole du gouvernement a indiqué qu’Emmanuel Macron demandait au ministre de l’Intérieur Laurent Nuñez de consulter à nouveau les partis et les personnalités engagées dans la campagne afin de rechercher un consensus sur les dates du scrutin. Les dates du 18 avril et du 2 mai 2027 demeurent celles annoncées à ce stade : le compte rendu du Conseil des ministres précise que le décret présenté le 9 décembre ne fixe pas les dates du vote.",
+      "source_title": "Reuters",
+      "url": "https://www.reuters.com/world/france-hold-fresh-discussions-changing-dates-2027-presidential-election-2026-12-09/",
+      "candidate_ids": []
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Bruno Retailleau défend la nécessité d’un projet concret pour 2027",
+      "summary": "Public Sénat rapporte le 9 décembre les propos de Bruno Retailleau : selon lui, la campagne n’est pas encore réellement installée et les candidats doivent présenter des propositions concrètes plutôt que de simples images. Il s’agit d’une déclaration politique, pas de la publication d’un nouveau programme ni d’une modification formalisée de son projet.",
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-les-francais-ont-le-droit-de-connaitre-les-propositions-concretes-pas-seulement-les-images-des-uns-et-des-autres-lance-bruno-retailleau",
+      "candidate_ids": [
+        "bruno-retailleau"
+      ]
+    },
+    {
       "date": "2026-12-08",
       "title": "Bruno Retailleau saisit le Conseil constitutionnel pour contester les dates de la présidentielle 2027",
       "summary": "Publié le 8 décembre, Public Sénat rapporte que Bruno Retailleau a saisi le Conseil constitutionnel au sujet du calendrier du scrutin. Il demande que les deux tours soient organisés les 11 et 25 avril 2027 plutôt que les 18 avril et 2 mai, estimant que les manifestations du 1er mai pourraient perturber la période de silence électoral avant le second tour. Le juriste interrogé par le média estime la saisine a priori recevable, sans préjuger de la décision des Sages ; le gouvernement exclut pour l’instant de modifier les dates.",
@@ -10829,6 +10871,11 @@
   },
   "notice": "Mise à jour du 5 décembre 2026. Les statuts sont ceux rapportés par les sources à la date indiquée, non une validation du Conseil constitutionnel. Les fiches qui n'ont pas de positions détaillées affichent explicitement l'absence de données plutôt qu'une inférence. Les cartes politiques ne doivent pas être interprétées comme des évaluations.",
   "changes_since_previous": [
+    {
+      "date": "2026-12-10",
+      "type": "actualité_et_sondages",
+      "summary": "Ajout de deux actualités du 9 décembre : nouvelles consultations gouvernementales sur le calendrier électoral (recoupées avec le compte rendu de l’Élysée) et déclaration de Bruno Retailleau sur la nécessité de propositions concrètes. Contrôle de la Commission des sondages : aucune nouvelle notice d’intentions de vote après Odoxa n°10419 du 8 décembre ; historique polls et second_round_polls conservé sans nouveau point."
+    },
     {
       "date": "2026-12-09",
       "type": "statut",
@@ -16608,19 +16655,19 @@
     }
   ],
   "polling_methodology": {
-    "description": "Les données distinguent les intentions de vote du premier tour, présentées enquête par enquête, et les hypothèses de duel du second tour, présentées séparément. Chaque résultat conserve sa date, son institut, son terrain, son échantillon lorsqu’il est disponible, son scénario et sa notice. Aucune moyenne n’est calculée entre des configurations différentes. Mise à jour du 9 décembre : ajout des trois hypothèses de premier tour et des quatre duels de second tour de la notice Odoxa n°10419, publication du 8 décembre 2026.",
+    "description": "Les données distinguent les intentions de vote du premier tour, présentées enquête par enquête, et les hypothèses de duel du second tour, présentées séparément. Chaque résultat conserve sa date, son institut, son terrain, son échantillon lorsqu’il est disponible, son scénario et sa notice. Aucune moyenne n’est calculée entre des configurations différentes. Mise à jour du 9 décembre : ajout des trois hypothèses de premier tour et des quatre duels de second tour de la notice Odoxa n°10419, publication du 8 décembre 2026. Contrôle du 10 décembre 2026 : aucune nouvelle notice IV postérieure à la n°10419 n’a été identifiée dans l’espace officiel consulté.",
     "chart_rule": "Le graphique affiche des points d'enquête et leurs intervalles de confiance lorsque disponibles ; il ne relie pas les points par une courbe et ne calcule aucune moyenne. Les configurations, dates de terrain, dates de publication, effectifs utiles et notices restent consultables.",
     "uncertainty": "Les fourchettes à 95 % affichées sont celles relevées dans les notices ou leur transcription. Les chiffres sans intervalle vérifié n'en affichent pas. Une différence de score ne doit pas être interprétée comme une évolution certaine lorsque les intervalles se chevauchent ou que les hypothèses diffèrent.",
     "news_context": "Les événements d'actualité peuvent être affichés en repères chronologiques à côté des sondages, mais aucune variation ne leur est attribuée automatiquement : une chronologie ne démontre pas un lien causal.",
-    "last_checked": "2026-12-09",
+    "last_checked": "2026-12-10",
     "official_source": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026",
     "second_round_rule": "Les duels de second tour sont affichés comme des hypothèses distinctes. Les résultats d’un duel ne doivent pas être comparés à ceux d’un autre duel comme s’il s’agissait d’un classement. Les scores sont exprimés en pourcentage des suffrages exprimés.",
     "last_notice_review": {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "latest_iv_notice": "10419",
-      "latest_iv_publication_date": "2026-12-09",
+      "latest_iv_publication_date": "2026-12-08",
       "latest_iv_institute": "Odoxa",
-      "result": "Nouvelle notice officielle d’intentions de vote n°10419, publiée le 8 décembre 2026, identifiée et vérifiée. Trois hypothèses de premier tour et quatre duels de second tour sont ajoutés séparément. La notice 10419 est la plus récente notice IV visible dans l’espace officiel consulté le 9 décembre ; les notices non-IV (10416 et 10417 notamment) et baromètres sont exclus."
+      "result": "Contrôle de l’espace officiel de la Commission des sondages effectué le 10 décembre 2026 : la notice IV la plus récente repérée demeure la n°10419 d’Odoxa, publiée le 8 décembre. Aucun nouveau résultat d’intention de vote vérifié depuis la veille ; l’historique des trois hypothèses de premier tour et quatre duels de second tour de cette notice est conservé sans ajout ni modification. Les notices non-IV et baromètres sont exclus."
     }
   },
   "programme_tracking": {
@@ -16641,7 +16688,7 @@
     "coverage_note": "Contrôle du 8 décembre : les pages de suivi des programmes restent des sources secondaires de repérage. Les statistiques consolidées conservées sont celles du dataset au 3 décembre 2026 (27 profils seulement) ; elles ne sont pas extrapolées aux 74 profils du référentiel. La campagne de Bruno Retailleau publie un projet en cours d’écriture, version du 2 décembre ; les plans de Marine Le Pen sont des documents partiels, non un programme complet."
   },
   "candidate_tracking": {
-    "checked_at": "2026-12-08",
+    "checked_at": "2026-12-10",
     "repository_scope": {
       "profiles_tracked": 74,
       "status_counts": {
@@ -16695,7 +16742,8 @@
         "note": "Instantané daté du 29 octobre 2026 ; critères et périmètre propres à cet observatoire."
       }
     ],
-    "methodology_note": "Les écarts entre répertoires proviennent de différences de périmètre, de dates et de critères d’inclusion. Les annonces, candidatures déclarées, désignations partisanes, candidatures pressenties et retraits sont conservés comme statuts distincts. Les 74 profils du baromètre constituent un répertoire éditorial élargi. Aucune base indépendante ne remplace la liste officielle du Conseil constitutionnel après clôture et contrôle des parrainages."
+    "methodology_note": "Les écarts entre répertoires proviennent de différences de périmètre, de dates et de critères d’inclusion. Les annonces, candidatures déclarées, désignations partisanes, candidatures pressenties et retraits sont conservés comme statuts distincts. Les 74 profils du baromètre constituent un répertoire éditorial élargi. Aucune base indépendante ne remplace la liste officielle du Conseil constitutionnel après clôture et contrôle des parrainages.",
+    "daily_note": "Contrôle quotidien des évolutions publiques le 10 décembre 2026. La séquence de vote interne des Écologistes sur l’accord avec LFI court du 10 au 13 décembre ; aucune décision finale n’est enregistrée à cette date. Les 74 fiches ne sont pas déclarées intégralement auditées aujourd’hui ; l’enrichissement biographique détaillé se poursuit par roulement."
   },
   "second_round_polls": [
     {
