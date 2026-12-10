@@ -48,6 +48,15 @@ export async function loadData() {
 
 export function buildModel(q, ref, act, cal, imp, foyer = null, medias = null) {
   const mediaOf = (key) => medias?.items?.[key] || null;
+  // Vignettes WebP générées à la publication (dossier medias/) : plus légères que l'image d'origine.
+  const local = (u, size) => {
+    const p = u && medias?.thumbs?.[u]?.[size];
+    return typeof p === "string" && /^medias\/[\w-]+\.webp$/.test(p) ? p : "";
+  };
+  const localPortrait = (id) => {
+    const p = medias?.portraits?.[id];
+    return typeof p === "string" && /^medias\/[\w-]+\.webp$/.test(p) ? p : "";
+  };
   const topics = new Map(q.questions.map((t) => [t.id, t]));
   const domains = q.domains.map((d) => ({ ...d, topics: q.questions.filter((t) => t.domain_id === d.id) }));
 
@@ -57,6 +66,7 @@ export function buildModel(q, ref, act, cal, imp, foyer = null, medias = null) {
       ...c,
       positions: (c.positions || []).filter((p) => p && topics.has(p.topic_id)),
       statusRank: STATUS_ORDER[c.status] ?? 3,
+      portrait_thumb: localPortrait(c.id),
     }));
   const byId = new Map(candidates.map((c) => [c.id, c]));
 
@@ -69,6 +79,9 @@ export function buildModel(q, ref, act, cal, imp, foyer = null, medias = null) {
     const key = String(n.url).replace(/[?#].*$/, "").replace(/\/$/, "");
     if (seen.has(key)) return;
     seen.add(key);
+    const orig = httpsOnly(n.image_url || n.image || mediaOf(key)?.image || "");
+    let video = (n.video_url && embedOf(n.video_url)) || embedOf(n.url) || safeVideo(mediaOf(key)?.video);
+    if (video?.thumb && local(video.thumb, "lg")) video = { ...video, thumb: local(video.thumb, "lg"), thumb_sm: local(video.thumb, "sm") };
     news.push({
       id: n.id || "n-" + hash(key),
       date: n.date || "",
@@ -78,10 +91,11 @@ export function buildModel(q, ref, act, cal, imp, foyer = null, medias = null) {
       source_title: n.source_title || hostOf(n.url),
       url: n.url,
       // Illustration : fournie par le bot (image_url, video_url) ou relevée à la publication (data/medias.json).
-      image_url: httpsOnly(n.image_url || n.image || mediaOf(key)?.image || ""),
+      image_url: local(orig, "lg") || orig,
+      image_sm: local(orig, "sm") || local(orig, "lg") || orig,
       image_alt: n.image_alt || (n.image_url ? "" : mediaOf(key)?.image_alt) || "",
       image_credit: n.image_credit || "",
-      video: (n.video_url && embedOf(n.video_url)) || embedOf(n.url) || safeVideo(mediaOf(key)?.video),
+      video,
       video_page: !!(n.video_url || mediaOf(key)?.video_page),
       candidate_ids: (n.candidate_ids || []).filter((id) => byId.has(id)),
       topic_ids: (n.topic_ids || []).filter((id) => topics.has(id)),

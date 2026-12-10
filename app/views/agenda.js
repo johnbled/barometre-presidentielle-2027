@@ -16,7 +16,7 @@ export function view(model) {
     <header class="page-head"><div><p class="eyebrow">Agenda de l’élection</p><h1>Les dates clés</h1><p class="lede">${cal.notice || ""}</p></div>
     ${next ? html`<div class="card countdown"><b>${daysUntil(next.date)}</b><span>jours avant : ${next.title}</span></div>` : ""}</header>
     ${tabs("agenda", [
-      { key: "dates", label: "Dates", count: cal.events.length, content: html`<section class="card"><ol class="agenda">${cal.events.map((e) => {
+      { key: "dates", label: "Dates", count: cal.events.length, content: html`<section class="card"><h2 class="sr-only">Calendrier</h2><ol class="agenda">${cal.events.map((e) => {
         const n = daysUntil(e.date);
         const s = src(e.source);
         const act = e.action && src(e.action.source);

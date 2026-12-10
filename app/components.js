@@ -18,7 +18,7 @@ export function statusBadge(c) {
 
 export function followButton(c, { compact = false } = {}) {
   const on = store.isFollowed(c.id);
-  return html`<button type="button" class="btn-follow ${on ? "on" : ""} ${compact ? "compact" : ""}" data-action="follow" data-id="${c.id}" aria-pressed="${on}" aria-label="${on ? "Ne plus suivre" : "Suivre"} ${c.name}">${raw(icon(on ? "check" : "star"))}<span>${on ? "Suivi" : "Suivre"}</span></button>`;
+  return html`<button type="button" class="btn-follow ${on ? "on" : ""} ${compact ? "compact" : ""}" data-action="follow" data-id="${c.id}" aria-pressed="${on}" aria-label="${on ? "Suivi : ne plus suivre" : "Suivre"} ${c.name}">${raw(icon(on ? "check" : "star"))}<span>${on ? "Suivi" : "Suivre"}</span></button>`;
 }
 
 export function candidateLink(model, id) {
@@ -100,7 +100,7 @@ export function newsRow(model, item, { reasons = null } = {}) {
         <span class="nrow-title">${item.title}</span>
         ${why ? html`<span class="nrow-why">${raw(icon("spark"))}<span>${why}</span></span>` : ""}
       </span>
-      ${item.image_url || item.video?.thumb ? html`<span class="nrow-thumb ${item.video ? "is-video" : ""}" aria-hidden="true"><img src="${item.image_url || item.video.thumb}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.remove()">${item.video ? raw(icon("play")) : ""}</span>` : people.length ? html`<span class="stack" aria-hidden="true">${people.slice(0, 3).map((c) => avatar(c, "xs"))}${people.length > 3 ? html`<span class="stack-more">+${people.length - 3}</span>` : ""}</span>` : ""}
+      ${item.image_url || item.video?.thumb ? html`<span class="nrow-thumb ${item.video ? "is-video" : ""}" aria-hidden="true"><img src="${item.image_sm || item.video.thumb_sm || item.video.thumb}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.remove()">${item.video ? raw(icon("play")) : ""}</span>` : people.length ? html`<span class="stack" aria-hidden="true">${people.slice(0, 3).map((c) => avatar(c, "xs"))}${people.length > 3 ? html`<span class="stack-more">+${people.length - 3}</span>` : ""}</span>` : ""}
     </summary>
     <div class="nrow-body">
       <p>${item.summary}</p>
@@ -128,7 +128,7 @@ export function tabs(group, items, { initial = null, cls = "" } = {}) {
   const list = items.filter(Boolean);
   const active = list.some((t) => t.key === tabMemory.get(group)) ? tabMemory.get(group) : initial && list.some((t) => t.key === initial) ? initial : list[0]?.key;
   return html`<div class="tabset ${cls}" data-tabset="${group}">
-    <div class="tablist" role="tablist">${list.map((t) => html`<button type="button" role="tab" id="tab-${group}-${t.key}" aria-controls="panel-${group}-${t.key}" aria-selected="${t.key === active}" class="${t.key === active ? "on" : ""}" data-tab="${t.key}">${t.label}${t.count !== undefined ? html` <small>${t.count}</small>` : ""}</button>`)}</div>
+    <div class="tablist" role="tablist">${list.map((t) => html`<button type="button" role="tab" id="tab-${group}-${t.key}" aria-controls="panel-${group}-${t.key}" aria-selected="${t.key === active}" tabindex="${t.key === active ? "0" : "-1"}" class="${t.key === active ? "on" : ""}" data-tab="${t.key}">${t.label}${t.count !== undefined ? html` <small>${t.count}</small>` : ""}</button>`)}</div>
     ${list.map((t) => html`<div class="tabpanel" role="tabpanel" id="panel-${group}-${t.key}" aria-labelledby="tab-${group}-${t.key}" data-panel="${t.key}" ${t.key === active ? "" : "hidden"}>${t.content}</div>`)}
   </div>`;
 }
@@ -140,14 +140,15 @@ export function rememberTab(group, key) {
 // ou, à défaut, une composition avec les portraits des personnalités citées.
 export function newsVisual(model, item, { size = "md", play = true } = {}) {
   const people = item.candidate_ids.map((id) => model.byId.get(id)).filter(Boolean);
-  const img = item.image_url || item.video?.thumb || "";
+  const small = size === "sm" || size === "xs";
+  const img = (small ? item.image_sm || item.video?.thumb_sm : "") || item.image_url || item.video?.thumb || "";
   const cat = model.categories[item.category] || item.category || "";
   const fallback = html`<span class="nv-fallback nv-${String(item.category || "campagne").replace(/[^a-z]/g, "")}"><span class="nv-faces">${people.slice(0, 3).map((c) => avatar(c, size === "lg" ? "xl" : "lg"))}</span><span class="nv-cat">${cat}</span></span>`;
   const credit = item.image_credit ? html`<small class="nv-credit">${item.image_credit}</small>` : "";
   if (item.video && play) {
     return html`<div class="nv nv-${size} is-video">
       ${img ? html`<img src="${img}" alt="${item.image_alt || ""}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}${img ? "" : fallback}
-      <button type="button" class="nv-play" data-play="${item.video.embed}" data-title="${item.title}" aria-label="Lire la vidéo : ${item.title}">${raw(icon("play"))}<span>Vidéo · ${item.video.provider}</span></button>
+      <button type="button" class="nv-play" data-play="${item.video.embed}" data-title="${item.title}" aria-label="Vidéo · ${item.video.provider} : lire « ${item.title} »">${raw(icon("play"))}<span>Vidéo · ${item.video.provider}</span></button>
     </div>`;
   }
   return html`<div class="nv nv-${size} ${item.video || item.video_page ? "is-video" : ""}">

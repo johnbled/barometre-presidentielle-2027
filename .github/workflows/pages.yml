@@ -46,20 +46,30 @@ jobs:
       - name: Restore article media cache
         uses: actions/cache/restore@v4
         with:
-          path: data/medias.json
-          key: medias-${{ github.run_id }}
-          restore-keys: medias-
+          path: |
+            data/medias.json
+            medias
+          key: medias-v2-${{ github.run_id }}
+          restore-keys: medias-v2-
+      - name: Install image tool (thumbnails)
+        continue-on-error: true
+        timeout-minutes: 3
+        run: npm install --no-save --no-audit --no-fund --prefix .tools sharp@0.33.5
       - name: Collect article images and videos
         continue-on-error: true
-        timeout-minutes: 6
+        timeout-minutes: 9
         run: node scripts/fetch-medias.mjs
       - name: Save article media cache
         if: always() && hashFiles('data/medias.json') != ''
         continue-on-error: true
         uses: actions/cache/save@v4
         with:
-          path: data/medias.json
-          key: medias-${{ github.run_id }}
+          path: |
+            data/medias.json
+            medias
+          key: medias-v2-${{ github.run_id }}
+      - name: Remove build tools from the published site
+        run: rm -rf .tools
       - uses: actions/configure-pages@v5
       - name: Upload site
         uses: actions/upload-pages-artifact@v4
