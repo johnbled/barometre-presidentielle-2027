@@ -2,12 +2,10 @@
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CIVIK</title>
 <meta name="robots" content="noindex">
 <script>
-  // Ancienne adresse du site : redirection vers la nouvelle version. Les liens de transfert (#transfert=…)
-  // restent pris en charge par l'ancienne interface.
+  // Ancienne adresse du site : redirection vers la nouvelle version, qui lit aussi les liens de transfert (#transfert=…).
   (function () {
     var h = location.hash || "";
-    var target = h.indexOf("#transfert=") === 0 ? "./ancienne-version.html" + h : "./" + h;
-    location.replace(target);
+    location.replace("./" + h);
   })();
 </script>
 <link rel="canonical" href="./">

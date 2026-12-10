@@ -5,6 +5,7 @@ import { store } from "../store.js";
 import { priorityChip } from "./home.js";
 import { sectionHead } from "../components.js";
 import { foyer } from "../foyer.js";
+import { hasBackup, undoImport } from "../transfer.js";
 
 export function view(model) {
   const followed = store.followed().map((id) => model.byId.get(id)).filter(Boolean);
@@ -24,6 +25,11 @@ export function view(model) {
           ${followed.length ? html`<ul class="people-list">${followed.map((c) => html`<li class="person-row"><a href="#/candidat/${c.id}" class="person-main">${avatar(c, "sm")}<span><strong>${c.name}</strong><small>${c.party || ""}</small></span></a><button type="button" class="btn-text" data-action="follow" data-id="${c.id}">Ne plus suivre</button></li>`)}</ul>` : html`<p class="muted">Aucune pour l’instant.</p>`}
         </section>
         <section class="card">
+          ${sectionHead("Sur un autre appareil")}
+          <p class="small">Retrouvez vos réponses, vos personnalités suivies, vos priorités et votre foyer sur votre téléphone ou votre ordinateur, par QR code ou par lien. Aucun compte, aucun serveur.</p>
+          <div class="btn-row"><button type="button" class="btn" data-action="transfer">${raw(icon("external"))} Transférer vers un autre appareil</button>${hasBackup() ? html`<button type="button" class="btn btn-ghost" id="undo">Annuler le dernier transfert reçu</button>` : ""}</div>
+        </section>
+        <section class="card">
           ${sectionHead("Sauvegarde")}
           <p>${answered} réponses enregistrées.</p>
           <label class="switch"><input type="checkbox" id="persist" ${store.persistence ? "checked" : ""}><span>Conserver mes réponses sur cet appareil</span></label>
@@ -32,19 +38,20 @@ export function view(model) {
             <label class="btn btn-ghost">Importer<input type="file" id="imp" accept=".json,application/json" hidden></label>
             <button type="button" class="btn btn-danger" id="clr">Tout effacer</button>
           </div>
-          <p class="small muted" id="msg" aria-live="polite">Pour passer d’un ordinateur à un téléphone : exportez le fichier, puis importez-le sur l’autre appareil.</p>
+          <p class="small muted" id="msg" aria-live="polite">Le fichier sert de sauvegarde ; pour changer d’appareil, le transfert ci-dessus est plus simple.</p>
         </section>
         <section class="card">
           ${sectionHead("Méthode et sources")}
           <p class="small">${model.notice}</p>
           <p class="small muted">Données mises à jour le ${fmtDate(model.updatedAt, { long: true, year: true })}. Signaler une erreur : <a href="https://github.com/johnbled/barometre-presidentielle-2027/issues" target="_blank" rel="noopener">ouvrir un ticket</a>.</p>
           <p><button type="button" class="btn btn-ghost" data-action="welcome">Revoir la présentation du site</button></p>
-          <p class="small"><a href="./ancienne-version.html">Ancienne version du site</a> (transfert par QR code).</p>
+          <p class="small"><a href="./ancienne-version.html">Ancienne version du site</a></p>
         </section>
       </div>
     </div>`,
     mount(root) {
       const msg = root.querySelector("#msg");
+      root.querySelector("#undo")?.addEventListener("click", () => { if (confirm("Revenir aux données présentes avant le dernier transfert ?")) undoImport(); });
       root.querySelector("#persist").addEventListener("change", (e) => store.setPersistence(e.target.checked));
       root.querySelector("#exp").addEventListener("click", () => {
         const blob = new Blob([JSON.stringify(store.exportPayload(), null, 2)], { type: "application/json" });

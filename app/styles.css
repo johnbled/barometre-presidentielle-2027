@@ -973,3 +973,13 @@ dialog.welcome::backdrop { background: rgba(8, 20, 15, .55); backdrop-filter: bl
 .hist-list.compact .hist { padding: 6px 0; }
 .hist-list.compact .hist p.small { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
 @media (max-width: 640px) { .hist { grid-template-columns: 1fr; gap: 2px; } .wn-stats { gap: 6px 14px; } }
+
+/* ---------- Transfert entre appareils ---------- */
+.transfer .tr-grid { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 18px; align-items: start; margin-bottom: 12px; }
+.transfer .tr-qr { background: #fff; border-radius: 12px; padding: 6px; border: 1px solid var(--line); }
+.transfer .tr-qr svg { display: block; width: 100%; height: auto; }
+.transfer .tr-actions { margin: 10px 0 0; justify-content: flex-start; }
+.transfer .tr-raw { width: 100%; font: .75rem ui-monospace, monospace; margin-top: 6px; }
+.transfer .w-actions { margin-top: 14px; }
+.transfer .w-slide { min-height: 0; padding-bottom: 24px; }
+@media (max-width: 560px) { .transfer .tr-grid { grid-template-columns: 1fr; } .transfer .tr-qr { max-width: 220px; margin: 0 auto; } }
