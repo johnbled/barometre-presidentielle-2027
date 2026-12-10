@@ -3,14 +3,13 @@ import { html, raw, avatar, fmtDate, relDate, pct, daysUntil, daysAgo, plural, s
 import { icon } from "../icons.js";
 import { store } from "../store.js";
 import { profile, personalizedNews, focusCandidates, latestPollScores, strengthLabel } from "../personalize.js";
-import { followButton, meter, newsRow, newsVisual, reasonText, candidateLink, tabs } from "../components.js";
+import { followButton, meter, newsRow, newsVisual, reasonText, candidateLink, tabs, historyLine } from "../components.js";
 import { eur } from "../foyer.js";
 
 export function view(model) {
   const prof = profile(model);
   const latest = latestPollScores(model);
   const focus = focusCandidates(model, prof, 6);
-  const newSince = store.lastVisit ? model.news.filter((n) => n.date > store.lastVisit).length : 0;
   const personalized = prof.strength > 0;
   const showOnboarding = prof.answered === 0 && prof.priorities.length + prof.followed.length < 4;
   // Le journal : la « une » et trois articles, choisis dans le fil personnalisé (ou le plus récent),
@@ -37,9 +36,11 @@ export function view(model) {
       <div>
         <p class="eyebrow">${raw(icon("paper"))} ${new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" })} · ${personalized ? "édition personnalisée" : "édition du jour"}${nextDate(model)}</p>
         <h1>${greeting()}</h1>
-        <p class="dash-sub">${edition}${newSince ? html` · <strong class="new">${plural(newSince, "nouvel article", "nouveaux articles")} depuis votre visite</strong>` : ""}</p>
+        <p class="dash-sub">${edition}</p>
       </div>
     </header>
+
+    ${whatsNew(model, prof)}
 
     <div class="kpis" role="list">
       ${kpiPerso(prof)}
@@ -114,6 +115,32 @@ function kpiFoyer(model, prof) {
     <span class="kpi-value">${eur(f.sim.b.ir)}<small> d’impôt/an</small></span>
     <span class="kpi-foot">${e ? html`Plus fort effet : ${e.name.split(" ").slice(-1)[0]} ${eur(e.mid, true)}/an` : f.sim.pos ? `${f.sim.pos.pct} % vivent avec moins` : ""}</span>
   </a>`;
+}
+
+// « Depuis votre dernière visite » : nouveaux articles, sondages et changements chez vos personnalités.
+function whatsNew(model, prof) {
+  const since = store.lastVisit;
+  if (!since) return "";
+  const mine = new Set(prof.followed);
+  const news = model.news.filter((n) => n.date > since);
+  const newsMine = news.filter((n) => n.candidate_ids.some((id) => mine.has(id))).length;
+  const polls = new Set(model.polls.filter((p) => p.date > since).map((p) => p.institute + p.date)).size + new Set(model.duels.filter((d) => d.date > since).map((d) => d.poll.institute + d.date)).size;
+  const events = (model.history || []).filter((e) => e.date > since && !e.bulk);
+  const evMine = events.filter((e) => mine.has(e.candidate_id));
+  const shown = (evMine.length ? evMine : events).slice(0, 4);
+  const when = fmtDate(since, { long: true });
+  if (!news.length && !polls && !events.length) return html`<p class="whatsnew-none small muted">${raw(icon("check"))} Rien de nouveau depuis votre dernière visite (${when}).</p>`;
+  return html`<section class="card whatsnew" aria-labelledby="h-new">
+    <div class="wn-head">
+      <h2 id="h-new">Depuis votre visite du ${when}</h2>
+      <div class="wn-stats">
+        <a href="#/actualite"><b>${news.length}</b><span>${news.length > 1 ? "articles" : "article"}${newsMine ? html` <small>dont ${newsMine} sur vos personnalités</small>` : ""}</span></a>
+        <a href="#/sondages"><b>${polls}</b><span>${polls > 1 ? "sondages" : "sondage"}</span></a>
+        <span><b>${evMine.length || events.length}</b><span>${evMine.length ? "changements chez vos personnalités" : "changements de position ou de statut"}</span></span>
+      </div>
+    </div>
+    ${shown.length ? html`<ul class="hist-list compact">${shown.map((e) => historyLine(model, e))}</ul>` : ""}
+  </section>`;
 }
 
 // Prochaine date de l'agenda : une mention discrète dans l'en-tête, pas un bloc entier.

@@ -155,3 +155,21 @@ export function newsVisual(model, item, { size = "md", play = true } = {}) {
     ${item.video || item.video_page ? html`<span class="nv-badge">${raw(icon("play"))} Vidéo</span>` : ""}${credit}
   </div>`;
 }
+
+// Une ligne d'historique : changement de position, nouvelle position, statut ou programme.
+export function historyLine(model, e, { withName = true } = {}) {
+  const c = model.byId.get(e.candidate_id);
+  const t = e.topic_id ? model.topics.get(e.topic_id) : null;
+  const label = (v) => t?.choices.find((x) => x.value === v)?.label || "";
+  const who = withName && c ? html`<a href="#/candidat/${c.id}">${c.name}</a> ` : "";
+  let what;
+  if (e.kind === "changement") what = html`${who}a changé de position sur <a href="#/sujet/${t.id}">${t.title}</a> : <span class="muted">${label(e.from)}</span> → <strong>${label(e.to)}</strong>`;
+  else if (e.kind === "nouvelle-position") what = html`${who}${e.bulk ? "position recensée" : "nouvelle position"} sur <a href="#/sujet/${t.id}">${t.title}</a>${e.to !== null && e.to !== undefined ? html` : <strong>${label(e.to)}</strong>` : ""}`;
+  else if (e.kind === "statut") what = html`${who}statut : <strong>${e.to}</strong>`;
+  else if (e.kind === "programme") what = html`${who}publie un programme : <strong>${e.to}</strong>`;
+  else return "";
+  return html`<li class="hist hist-${e.kind}">
+    <time datetime="${e.date}">${fmtDate(e.date)}</time>
+    <div><p>${what}</p>${e.stance && e.kind !== "statut" ? html`<p class="small muted">« ${e.stance} »${e.source_url ? html` · ${sourceLink(e.source_title || "source", e.source_url, e.source_date)}` : ""}</p>` : e.source_url ? html`<p class="small">${sourceLink("Voir la source", e.source_url)}</p>` : ""}</div>
+  </li>`;
+}

@@ -10,6 +10,8 @@ name: Publish static site to GitHub Pages
 # - Juste avant l'envoi, scripts/fetch-medias.mjs relève l'image (et la vidéo) de chaque article sur la page
 #   source et écrit data/medias.json dans le site publié. Rien n'est commité ; les résultats sont gardés en
 #   cache d'un déploiement à l'autre. Cette étape ne peut pas faire échouer la publication.
+# - scripts/build-history.mjs parcourt l'historique git de data/referentiel.json et écrit data/historique.json
+#   (changements de position, statut, programme) : « Quoi de neuf » et onglet Historique des fiches.
 on:
   push:
     branches: [main]
@@ -26,6 +28,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0 # historique complet : sert à relever les changements de position (build-history)
       - uses: actions/setup-node@v5
         with:
           node-version: 22
@@ -35,6 +39,10 @@ jobs:
         run: node scripts/check-news.mjs
       - name: Validate household simulations
         run: node scripts/check-foyer.mjs
+      - name: Build position history
+        continue-on-error: true
+        timeout-minutes: 4
+        run: node scripts/build-history.mjs
       - name: Restore article media cache
         uses: actions/cache/restore@v4
         with:

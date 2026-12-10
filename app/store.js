@@ -62,10 +62,12 @@ function load() {
   state.prefs = { ...state.prefs, ...read(KEYS.prefs, {}) };
   if (!Array.isArray(state.prefs.priorities)) state.prefs.priorities = [];
   const seen = read(KEYS.seen, null);
-  state.lastVisit = seen?.previous || null;
+  // Dernière visite = le dernier jour de visite avant aujourd'hui.
   const today = new Date().toISOString().slice(0, 10);
-  if (!seen || seen.current !== today) write(KEYS.seen, { previous: seen?.current || null, current: today });
-  else state.lastVisit = seen.previous;
+  if (!seen || seen.current !== today) {
+    state.lastVisit = seen?.current || null;
+    write(KEYS.seen, { previous: seen?.current || null, current: today });
+  } else state.lastVisit = seen.previous || null;
 }
 load();
 
