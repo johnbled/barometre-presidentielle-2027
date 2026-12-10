@@ -3,7 +3,7 @@ import { html, raw, avatar, fmtDate, relDate, pct, daysUntil, daysAgo, plural, s
 import { icon } from "../icons.js";
 import { store } from "../store.js";
 import { profile, personalizedNews, focusCandidates, latestPollScores, strengthLabel } from "../personalize.js";
-import { followButton, meter, newsRow, newsVisual, reasonText, candidateLink, tabs, historyLine } from "../components.js";
+import { followButton, meter, newsRow, newsVisual, newsTitle, reasonText, candidateLink, tabs, historyLine } from "../components.js";
 import { eur } from "../foyer.js";
 
 export function view(model) {
@@ -57,7 +57,7 @@ export function view(model) {
 
     ${videos.length ? html`<section class="j-videos" aria-labelledby="h-vid">
       <h2 id="h-vid" class="j-rail-title">${raw(icon("play"))} Vidéos de campagne</h2>
-      <div class="rail">${videos.map((n) => html`<article class="v-card">${newsVisual(model, n, { size: "md" })}<a class="v-title" href="${safeUrl(n.url)}" target="_blank" rel="noopener">${n.title}</a><span class="v-meta">${n.source_title} · ${relDate(n.date)}</span></article>`)}</div>
+      <div class="rail">${videos.map((n) => html`<article class="v-card">${newsVisual(model, n, { size: "md" })}<a class="v-title" href="${safeUrl(n.url)}" target="_blank" rel="noopener">${newsTitle(n)}</a><span class="v-meta">${n.source_title} · ${relDate(n.date)}</span></article>`)}</div>
     </section>` : ""}
 
 
@@ -217,7 +217,7 @@ function leadStory(model, { item, reasons }) {
     ${newsVisual(model, item, { size: "lg" })}
     <div class="j-lead-body">
       ${kicker(model, item)}
-      <h2 class="j-title"><a href="${safeUrl(item.url)}" target="_blank" rel="noopener">${item.title}</a></h2>
+      <h2 class="j-title"><a href="${safeUrl(item.url)}" target="_blank" rel="noopener">${newsTitle(item)}</a></h2>
       ${reasons?.length ? html`<p class="j-why">${raw(icon("spark"))}<span>Pour vous : ${reasonText(reasons)}</span></p>` : ""}
       <p class="j-summary">${item.summary}</p>
       ${item.candidate_ids.length ? html`<div class="chips">${item.candidate_ids.slice(0, 4).map((id) => candidateLink(model, id))}</div>` : ""}
@@ -230,7 +230,7 @@ function sideStory(model, { item, reasons }) {
   return html`<article class="j-item">
     <div class="j-item-body">
       ${kicker(model, item)}
-      <h3 class="j-item-title"><a href="${safeUrl(item.url)}" target="_blank" rel="noopener">${item.title}</a></h3>
+      <h3 class="j-item-title"><a href="${safeUrl(item.url)}" target="_blank" rel="noopener">${newsTitle(item)}</a></h3>
       ${reasons?.length ? html`<p class="j-why">${raw(icon("spark"))}<span>${reasonText(reasons)}</span></p>` : ""}
     </div>
     ${newsVisual(model, item, { size: "sm", play: false })}
@@ -274,7 +274,7 @@ function personCard(model, c, latest, prof, shown) {
       <div><dt>Accord</dt><dd>${match && match.score !== null ? `${match.score} %` : "—"}</dd></div>
       <div><dt>Articles 7 j</dt><dd>${week}</dd></div>
     </dl>
-    ${last ? html`<a class="pcard-news" href="${safeUrl(last.url)}" target="_blank" rel="noopener"><small>${relDate(last.date)} · ${last.source_title}</small><span>${last.title}</span></a>` : html`<p class="pcard-news muted small">Aucun article récent.</p>`}
+    ${last ? html`<a class="pcard-news" href="${safeUrl(last.url)}" target="_blank" rel="noopener"><small>${relDate(last.date)} · ${last.source_title}</small><span>${newsTitle(last)}</span></a>` : html`<p class="pcard-news muted small">Aucun article récent.</p>`}
   </article>`;
 }
 

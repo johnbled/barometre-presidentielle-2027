@@ -7,7 +7,8 @@ import { positionValue, choiceValue } from "../data.js";
 import { profile, latestPollScores } from "../personalize.js";
 import { sourceLink, empty, followButton } from "../components.js";
 
-const state = { filter: "all" };
+// Sur petit écran, on commence par les sujets qui les distinguent : la liste complète fait 40 lignes.
+const state = { filter: typeof matchMedia === "function" && matchMedia("(max-width: 760px)").matches ? "diff" : "all" };
 const short = (c) => c.name.split(" ").slice(1).join(" ") || c.name;
 
 export function view(model, { args }) {
@@ -127,8 +128,8 @@ function row(model, r, people) {
     <summary class="cmp-row" style="--n:${people.length}">
       <span class="cmp-topic">${r.t.title}${r.spread !== null && r.spread >= 2 ? html` <em class="cmp-diff">divergent</em>` : ""}</span>
       <span class="sr-only"> : vous, ${r.mine !== null ? label(r.mine) : "pas de réponse"} ; ${r.cells.map((x) => `${x.c.name}, ${x.v !== null ? label(x.v) : "position non documentée"}`).join(" ; ")}</span>
-      <span class="cmp-col me" aria-hidden="true" title="${r.mine !== null ? label(r.mine) : "Pas de réponse"}">${dots(r.mine, "me")}</span>
-      ${r.cells.map((x, i) => html`<span class="cmp-col cmp-c${i}" aria-hidden="true" title="${x.v !== null ? label(x.v) : "Position non documentée"}">${dots(x.v)}</span>`)}
+      <span class="cmp-col me" aria-hidden="true" title="${r.mine !== null ? label(r.mine) : "Pas de réponse"}"><span class="cmp-who">Vous</span>${dots(r.mine, "me")}</span>
+      ${r.cells.map((x, i) => html`<span class="cmp-col cmp-c${i}" aria-hidden="true" title="${x.v !== null ? label(x.v) : "Position non documentée"}"><span class="cmp-who">${short(x.c)}</span>${dots(x.v)}</span>`)}
     </summary>
     <div class="cmp-detail">
       <p class="small"><strong>Vous :</strong> ${r.mine !== null ? label(r.mine) : html`<a href="#/questionnaire/${r.t.id}">répondre à ce sujet</a>`}</p>

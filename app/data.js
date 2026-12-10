@@ -96,6 +96,7 @@ export function buildModel(q, ref, act, cal, imp, foyer = null, medias = null) {
       image_alt: n.image_alt || (n.image_url ? "" : mediaOf(key)?.image_alt) || "",
       image_credit: n.image_credit || "",
       video,
+      lang: n.lang || guessLang(n.title),
       video_page: !!(n.video_url || mediaOf(key)?.video_page),
       candidate_ids: (n.candidate_ids || []).filter((id) => byId.has(id)),
       topic_ids: (n.topic_ids || []).filter((id) => topics.has(id)),
@@ -186,6 +187,16 @@ export function positionValue(model, position) {
   }
   if (position.choice) return choiceValue(model, position.topic_id, position.choice);
   return null;
+}
+
+// Titre en anglais ? Repérage simple sur les mots-outils, noms propres mis de côté.
+const EN_WORDS = /\b(the|and|of|to|in|with|for|on|says|after|over|as|is|are|its|his|her|from|could|would|will|a|an|by|at)\b/g;
+const FR_WORDS = /\b(le|la|les|des|du|une|un|et|pour|sur|dans|avec|qui|que|est|pas|au|aux|ses|son|sa|de|en|à|ce|il|elle|d|l)\b|[éèêàùç]/g;
+export function guessLang(title) {
+  const t = String(title || "").replace(/\b(Le|La) (Pen|France|Maire|Monde|Figaro|Parisien)\b/g, "N").replace(/[A-ZÀ-Ý][\wà-ÿ-]+/g, "N").toLowerCase();
+  const en = (t.match(EN_WORDS) || []).length;
+  const fr = (t.match(FR_WORDS) || []).length;
+  return (en >= 1 && fr === 0) || (en >= 2 && en > fr) ? "en" : "fr";
 }
 
 function httpsOnly(u) {

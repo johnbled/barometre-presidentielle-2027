@@ -58,7 +58,7 @@ export const fold = (s) => String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, 
 
 export const initials = (name) => String(name || "?").split(/[\s-]+/).filter(Boolean).map((p) => p[0]).slice(0, 2).join("").toUpperCase();
 
-export const pct = (n, digits = 0) => (n === null || n === undefined || Number.isNaN(n) ? "—" : `${Number(n).toFixed(digits).replace(".", ",")} %`);
+export const pct = (n, digits = 0) => (n === null || n === undefined || Number.isNaN(n) ? "—" : `${Number(n).toFixed(digits).replace(".", ",")}\u00a0%`);
 export const num = (n) => (typeof n === "number" ? n.toLocaleString("fr-FR") : n ?? "");
 
 export const plural = (n, one, many) => `${num(n)} ${n > 1 ? many : one}`;
