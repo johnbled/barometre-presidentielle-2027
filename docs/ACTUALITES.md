@@ -24,6 +24,8 @@ Le fil de l'onglet « Actualité » est alimenté par `data/actualites.json`. Ce
 - `candidate_ids` : identifiants de `data/referentiel.json` (les personnalités citées).
 - `topic_ids` : identifiants des 40 sujets de `data/questionnaire.json` (ex. `retraites`, `otan`). Ils créent les liens « Sujets du questionnaire » et l'encart « Comprendre l'enjeu ». Laisser vide pour une actualité purement tactique (primaire, ralliement…).
 - `checked_at` : date à laquelle l'URL a été ouverte et le résumé relu.
+- Facultatif, `image_url` / `image_alt` / `image_credit` : illustration de l'article (URL `https`). Inutile en général : à chaque publication, le site relève lui-même l'image Open Graph de la page source (`scripts/fetch-medias.mjs` → `data/medias.json`, généré, non versionné). À renseigner seulement pour remplacer une image inadaptée.
+- Facultatif, `video_url` : lien d'une vidéo YouTube, Dailymotion ou Vimeo liée à l'article (reportage, interview). Elle s'affiche dans le bloc « Vidéos de campagne » de « Ma veille », avec un lecteur chargé seulement au clic. Une page vidéo de ces plateformes peut aussi être l'`url` de l'actualité elle-même.
 
 ## Règles éditoriales
 

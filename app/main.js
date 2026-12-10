@@ -159,3 +159,21 @@ loadData()
 if ("serviceWorker" in navigator && location.protocol === "https:") {
   navigator.serviceWorker.register("./service-worker.js", { updateViaCache: "none" }).catch(() => {});
 }
+
+// Vidéos : le lecteur (YouTube sans cookie, Dailymotion, Vimeo) n'est chargé qu'au clic.
+document.addEventListener("click", (e) => {
+  const btn = e.target.closest("[data-play]");
+  if (!btn) return;
+  e.preventDefault();
+  const box = btn.closest(".nv");
+  const src = btn.dataset.play;
+  if (!box || !/^https:\/\/(www\.youtube-nocookie\.com\/embed\/|geo\.dailymotion\.com\/player\.html\?video=|player\.vimeo\.com\/video\/)/.test(src)) return;
+  const frame = document.createElement("iframe");
+  frame.src = src + (src.includes("?") ? "&" : "?") + "autoplay=1";
+  frame.title = btn.dataset.title || "Vidéo";
+  frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+  frame.allowFullscreen = true;
+  frame.referrerPolicy = "strict-origin-when-cross-origin";
+  box.replaceChildren(frame);
+  box.classList.add("playing");
+});

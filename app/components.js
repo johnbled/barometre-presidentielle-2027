@@ -100,7 +100,7 @@ export function newsRow(model, item, { reasons = null } = {}) {
         <span class="nrow-title">${item.title}</span>
         ${why ? html`<span class="nrow-why">${raw(icon("spark"))}<span>${why}</span></span>` : ""}
       </span>
-      ${people.length ? html`<span class="stack" aria-hidden="true">${people.slice(0, 3).map((c) => avatar(c, "xs"))}${people.length > 3 ? html`<span class="stack-more">+${people.length - 3}</span>` : ""}</span>` : ""}
+      ${item.image_url || item.video?.thumb ? html`<span class="nrow-thumb ${item.video ? "is-video" : ""}" aria-hidden="true"><img src="${item.image_url || item.video.thumb}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.remove()">${item.video ? raw(icon("play")) : ""}</span>` : people.length ? html`<span class="stack" aria-hidden="true">${people.slice(0, 3).map((c) => avatar(c, "xs"))}${people.length > 3 ? html`<span class="stack-more">+${people.length - 3}</span>` : ""}</span>` : ""}
     </summary>
     <div class="nrow-body">
       <p>${item.summary}</p>
@@ -113,7 +113,7 @@ export function newsRow(model, item, { reasons = null } = {}) {
   </details>`;
 }
 
-function reasonText(reasons) {
+export function reasonText(reasons) {
   return reasons.slice(0, 2).map((r) => {
     if (r.kind === "topic") return `${r.label}${r.priority ? " (prioritaire)" : r.foyer ? " (votre foyer)" : ""}`;
     if (r.kind === "followed") return `vous suivez ${r.label}`;
@@ -134,4 +134,24 @@ export function tabs(group, items, { initial = null, cls = "" } = {}) {
 }
 export function rememberTab(group, key) {
   tabMemory.set(group, key);
+}
+
+// Visuel d'un article : photo de la source, vignette vidéo (lecteur chargé seulement au clic),
+// ou, à défaut, une composition avec les portraits des personnalités citées.
+export function newsVisual(model, item, { size = "md", play = true } = {}) {
+  const people = item.candidate_ids.map((id) => model.byId.get(id)).filter(Boolean);
+  const img = item.image_url || item.video?.thumb || "";
+  const cat = model.categories[item.category] || item.category || "";
+  const fallback = html`<span class="nv-fallback nv-${String(item.category || "campagne").replace(/[^a-z]/g, "")}"><span class="nv-faces">${people.slice(0, 3).map((c) => avatar(c, size === "lg" ? "xl" : "lg"))}</span><span class="nv-cat">${cat}</span></span>`;
+  const credit = item.image_credit ? html`<small class="nv-credit">${item.image_credit}</small>` : "";
+  if (item.video && play) {
+    return html`<div class="nv nv-${size} is-video">
+      ${img ? html`<img src="${img}" alt="${item.image_alt || ""}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}${img ? "" : fallback}
+      <button type="button" class="nv-play" data-play="${item.video.embed}" data-title="${item.title}" aria-label="Lire la vidéo : ${item.title}">${raw(icon("play"))}<span>Vidéo · ${item.video.provider}</span></button>
+    </div>`;
+  }
+  return html`<div class="nv nv-${size} ${item.video || item.video_page ? "is-video" : ""}">
+    ${fallback}${img ? html`<img src="${img}" alt="${item.image_alt || ""}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}
+    ${item.video || item.video_page ? html`<span class="nv-badge">${raw(icon("play"))} Vidéo</span>` : ""}${credit}
+  </div>`;
 }

@@ -7,6 +7,9 @@ name: Publish static site to GitHub Pages
 #   est retenté une fois en cas d'incident passager de l'API GitHub.
 # - La vérification ne bloque que sur une vraie erreur (JSON illisible, code cassé). Un identifiant de sujet
 #   inconnu dans une actualité est un avertissement : il ne doit plus empêcher la mise en ligne.
+# - Juste avant l'envoi, scripts/fetch-medias.mjs relève l'image (et la vidéo) de chaque article sur la page
+#   source et écrit data/medias.json dans le site publié. Rien n'est commité ; les résultats sont gardés en
+#   cache d'un déploiement à l'autre. Cette étape ne peut pas faire échouer la publication.
 on:
   push:
     branches: [main]
@@ -32,6 +35,23 @@ jobs:
         run: node scripts/check-news.mjs
       - name: Validate household simulations
         run: node scripts/check-foyer.mjs
+      - name: Restore article media cache
+        uses: actions/cache/restore@v4
+        with:
+          path: data/medias.json
+          key: medias-${{ github.run_id }}
+          restore-keys: medias-
+      - name: Collect article images and videos
+        continue-on-error: true
+        timeout-minutes: 6
+        run: node scripts/fetch-medias.mjs
+      - name: Save article media cache
+        if: always() && hashFiles('data/medias.json') != ''
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: data/medias.json
+          key: medias-${{ github.run_id }}
       - uses: actions/configure-pages@v5
       - name: Upload site
         uses: actions/upload-pages-artifact@v4

@@ -1,0 +1,3 @@
+node_modules/
+# Généré à la publication par scripts/fetch-medias.mjs (images et vidéos des articles)
+data/medias.json
