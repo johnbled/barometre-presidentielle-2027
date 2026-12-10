@@ -118,7 +118,8 @@ function finish() {
 // barre d'onglets sur mobile). Une étape dont l'élément est absent est sautée.
 const TOUR = [
   { sel: [".journal-head"], title: "Votre journal du jour", text: "L’en-tête dit sur quoi votre édition est construite : réponses, personnalités suivies, priorités, foyer." },
-  { sel: [".kpis"], title: "Vos indicateurs", text: "Le niveau de personnalisation, le dernier sondage publié et l’effet estimé des programmes sur votre foyer." },
+  { sel: [".start"], title: "Pour commencer", text: "Douze questions clés suffisent pour que le tableau de bord s’adapte à vos idées. Vous pourrez compléter les 40 sujets ensuite." },
+  { sel: [".kpis"], title: "Vos indicateurs", text: "Le dernier sondage publié, l’effet estimé des programmes sur votre foyer et, dès vos premières réponses, votre niveau de personnalisation." },
   { sel: [".pstrip"], title: "Mes personnalités", text: "Pour chaque personnalité suivie : sondage, accord avec vos réponses, articles de la semaine et dernière actualité. Touchez ☆ pour suivre ou ne plus suivre." },
   { sel: [".journal"], title: "À la une, pour vous", text: "Les articles sont choisis selon vos choix ; la ligne « Pour vous » explique pourquoi. Tout article renvoie vers sa source." },
   { sel: ['.tabbar a[href="#/questionnaire"]', '.side-nav a[href="#/questionnaire"]'], title: "Le questionnaire", text: "C’est lui qui fait vivre le tableau de bord. Vous y trouverez aussi Mon foyer et Mes résultats." },

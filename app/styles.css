@@ -985,3 +985,17 @@ dialog.welcome::backdrop { background: rgba(8, 20, 15, .55); backdrop-filter: bl
 .transfer .w-actions { margin-top: 14px; }
 .transfer .w-slide { min-height: 0; padding-bottom: 24px; }
 @media (max-width: 560px) { .transfer .tr-grid { grid-template-columns: 1fr; } .transfer .tr-qr { max-width: 220px; margin: 0 auto; } }
+.rank-sep { grid-column: 1 / -1; list-style: none; padding: 10px 14px; border-radius: 12px; background: var(--surface-2); color: var(--ink-2); font-size: .86rem; }
+/* Premier passage : appel à l'action unique */
+.start { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 18px 28px; align-items: center; margin-bottom: 14px; background: linear-gradient(135deg, var(--primary-soft), var(--surface) 75%); }
+.start h2 { font-family: var(--serif); font-size: clamp(1.25rem, 1.05rem + .8vw, 1.6rem); margin-bottom: 6px; }
+.start .muted { margin: 0 0 12px; max-width: 60ch; }
+.start-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.start-steps li > a, .start-steps li:not(:has(a)) { display: flex; gap: 10px; align-items: center; padding: 8px 10px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); color: var(--ink); text-decoration: none !important; }
+.start-steps span { flex: none; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--surface-2); font-weight: 750; font-size: .82rem; color: var(--primary); }
+.start-steps li.done span { background: var(--primary); color: var(--primary-ink); }
+.start-steps strong { display: block; font-size: .9rem; }
+.start-steps small { color: var(--muted); font-size: .78rem; }
+@media (max-width: 760px) { .start { grid-template-columns: minmax(0, 1fr); } .start .btn-row .btn { width: 100%; } }
+.kpis:has(> :nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 760px) { .start-steps { grid-template-columns: 1fr 1fr; } .start-steps li:first-child { display: none; } .start-steps small { display: none; } .start-steps li > a, .start-steps li:not(:has(a)) { padding: 8px; } .start-steps strong { font-size: .82rem; } }

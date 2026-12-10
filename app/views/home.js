@@ -9,9 +9,9 @@ import { eur } from "../foyer.js";
 export function view(model) {
   const prof = profile(model);
   const latest = latestPollScores(model);
-  const focus = focusCandidates(model, prof, 6);
   const personalized = prof.strength > 0;
   const showOnboarding = prof.answered === 0 && prof.priorities.length + prof.followed.length < 4;
+  const firstVisit = prof.answered === 0 && prof.followed.length === 0;
   // Le journal : la « une » et trois articles, choisis dans le fil personnalisé (ou le plus récent),
   // en privilégiant un article illustré pour l'ouverture.
   const pool = personalized ? personalizedNews(model, prof, { limit: 40 }) : model.news.slice(0, 40).map((item) => ({ item, reasons: [] }));
@@ -23,7 +23,7 @@ export function view(model) {
   const side = [...rest.slice(0, 6).filter(hasPic), ...rest.slice(0, 6).filter((x) => !hasPic(x))].slice(0, 4);
   const shown = new Set([lead, ...side].filter(Boolean).map((x) => x.item.id));
   const forYou = pool.filter((x) => !shown.has(x.item.id)).slice(0, 8);
-  const recent = model.news.slice(0, 8);
+  const recent = model.news.filter((n) => !shown.has(n.id)).slice(0, 6);
   const saved = new Set(store.savedNews());
   const savedItems = model.news.filter((n) => saved.has(n.id));
   const videos = model.news.filter((n) => (n.video || n.video_page) && !shown.has(n.id)).slice(0, 8);
@@ -40,15 +40,15 @@ export function view(model) {
       </div>
     </header>
 
-    ${whatsNew(model, prof)}
+    ${firstVisit ? startCard(model, prof) : whatsNew(model, prof)}
 
     <div class="kpis">
-      ${kpiPerso(prof)}
+      ${firstVisit ? "" : kpiPerso(prof)}
       ${kpiPoll(model, prof)}
       ${kpiFoyer(model, prof)}
     </div>
 
-    ${peopleStrip(model, prof, latest)}
+    ${peopleStrip(model, prof, latest, shown)}
 
     ${lead ? html`<section class="journal card" aria-label="À la une de votre veille">
       ${leadStory(model, lead)}
@@ -61,7 +61,7 @@ export function view(model) {
     </section>` : ""}
 
 
-    ${showOnboarding ? onboarding(model, latest) : ""}
+    ${showOnboarding && !firstVisit ? onboarding(model, latest) : ""}
 
     <div class="dash-grid">
       <section class="card panel-feed" aria-label="Fil d’actualité">
@@ -75,7 +75,6 @@ export function view(model) {
 
       <section class="card panel-side" aria-label="Mes repères">
         ${tabs("home-side", [
-          { key: "people", label: prof.followed.length ? "Mes personnalités" : "À suivre", content: html`<ul class="people-list">${focus.map((c) => personRow(model, c, latest, prof))}</ul><a class="panel-foot" href="#/candidats">Toutes les personnalités ${raw(icon("arrow"))}</a>` },
           prof.ranking.ready && { key: "proches", label: "Proches de moi", content: resultsTeaser(prof) },
           model.foyer && { key: "foyer", label: "Mon foyer", content: foyerTeaser(model, prof) },
           { key: "sondage", label: "Sondage", content: pollsTeaser(model, latest, prof) },
@@ -83,6 +82,24 @@ export function view(model) {
       </section>
     </div>`,
   };
+}
+
+// Premier passage : un seul appel à l'action, puis deux étapes facultatives.
+function startCard(model, prof) {
+  const foyerDone = prof.foyer?.filled;
+  return html`<section class="card start" aria-labelledby="h-start">
+    <div class="start-main">
+      <p class="eyebrow">Pour commencer</p>
+      <h2 id="h-start">Composez votre tableau de bord de la présidentielle</h2>
+      <p class="muted">Répondez à quelques questions : votre veille, vos résultats et les comparaisons s’ajustent à vos idées. Aucun compte, rien ne quitte cet appareil, aucune consigne de vote.</p>
+      <div class="btn-row"><a class="btn" href="#/questionnaire/express">Commencer : 12 questions · 3 min ${raw(icon("arrow"))}</a><a class="btn btn-ghost" href="#/questionnaire">Les 40 sujets</a></div>
+    </div>
+    <ol class="start-steps">
+      <li class="${prof.answered ? "done" : ""}"><span>1</span><div><strong>Le questionnaire</strong><small>pour savoir qui est proche de vos idées</small></div></li>
+      <li class="${prof.followed.length ? "done" : ""}"><a href="#/candidats"><span>2</span><div><strong>Suivre des personnalités</strong><small>leur actualité remonte en tête</small></div></a></li>
+      ${model.foyer ? html`<li class="${foyerDone ? "done" : ""}"><a href="#/foyer"><span>3</span><div><strong>Décrire votre foyer</strong><small>l’effet des programmes sur votre budget</small></div></a></li>` : ""}
+    </ol>
+  </section>`;
 }
 
 function kpiPerso(prof) {
@@ -178,7 +195,7 @@ function editionLine(model, prof) {
   const prio = prof.priorities.map((t) => model.topics.get(t)?.title).filter(Boolean);
   if (prio.length) parts.push(prio.length <= 2 ? `vos priorités (${prio.join(", ").toLowerCase()})` : `${prio.length} sujets prioritaires`);
   if (prof.foyer?.filled) parts.push("votre foyer");
-  if (!parts.length) return "Les dernières informations de la campagne. Suivez des personnalités ou répondez au questionnaire pour composer votre propre édition.";
+  if (!parts.length) return "Les dernières informations de la campagne, avec la source de chaque article.";
   const last = parts.pop();
   return `Composée d’après ${parts.length ? parts.join(", ") + " et " : ""}${last}.`;
 }
@@ -227,7 +244,7 @@ export function priorityChip(model, t) {
 
 // « Mes personnalités » en bandeau : une carte par personnalité suivie (ou proposée), avec ses chiffres
 // et la dernière actualité qui la cite.
-function peopleStrip(model, prof, latest) {
+function peopleStrip(model, prof, latest, shown = new Set()) {
   const followed = prof.followed.map((id) => model.byId.get(id)).filter(Boolean);
   const list = followed.length ? followed : focusCandidates(model, prof, 6);
   if (!list.length) return "";
@@ -236,16 +253,18 @@ function peopleStrip(model, prof, latest) {
       <h2 id="h-pstrip">${followed.length ? "Mes personnalités" : "Personnalités à suivre"}${followed.length ? html` <small>${followed.length}</small>` : ""}</h2>
       <span class="pstrip-links">${list.length >= 2 ? html`<a class="link-more" href="#/comparer/${list.slice(0, 3).map((c) => c.id).join(",")}">Comparer</a>` : ""}<a class="link-more" href="#/candidats">${followed.length ? "Gérer" : "Toutes"} ${raw(icon("arrow"))}</a></span>
     </div>
-    <div class="pstrip-rail">${list.map((c) => personCard(model, c, latest, prof))}</div>
+    <div class="pstrip-rail">${(() => { const used = new Set(shown); return list.map((c) => personCard(model, c, latest, prof, used)); })()}</div>
   </section>`;
 }
 
-function personCard(model, c, latest, prof) {
+function personCard(model, c, latest, prof, shown) {
   const poll = latest.get(c.id);
   const match = prof.ranking.ready ? prof.ranking.byId.get(c.id) : null;
   const news = model.news.filter((n) => n.candidate_ids.includes(c.id));
   const week = news.filter((n) => daysAgo(n.date) <= 7).length;
-  const last = news[0];
+  // Dernier article qui n'est pas déjà à la une : évite de voir le même titre plusieurs fois.
+  const last = news.find((n) => !shown.has(n.id));
+  if (last) shown.add(last.id); // la carte suivante choisira un autre article
   const pollText = poll ? (poll.min === poll.max ? pct(poll.score, poll.score % 1 ? 1 : 0) : `${String(poll.min).replace(".", ",")}–${pct(poll.max, poll.max % 1 ? 1 : 0)}`) : "—";
   return html`<article class="pcard">
     <a class="pcard-id" href="#/candidat/${c.id}">${avatar(c, "lg")}<span><strong>${c.name}</strong><small>${c.party || c.family || ""}</small></span></a>
@@ -257,19 +276,6 @@ function personCard(model, c, latest, prof) {
     </dl>
     ${last ? html`<a class="pcard-news" href="${safeUrl(last.url)}" target="_blank" rel="noopener"><small>${relDate(last.date)} · ${last.source_title}</small><span>${last.title}</span></a>` : html`<p class="pcard-news muted small">Aucun article récent.</p>`}
   </article>`;
-}
-
-function personRow(model, c, latest, prof) {
-  const poll = latest.get(c.id);
-  const match = prof.ranking.ready ? prof.ranking.byId.get(c.id) : null;
-  return html`<li class="person-row">
-    <a href="#/candidat/${c.id}" class="person-main">${avatar(c, "md")}<span><strong>${c.name}</strong><small>${c.party || c.family || ""}</small></span></a>
-    <span class="person-stats">
-      ${poll ? html`<span title="Dernier sondage ${poll.institute}, ${fmtDate(poll.date)}"><b>${poll.min === poll.max ? pct(poll.score, poll.score % 1 ? 1 : 0) : `${String(poll.min).replace(".", ",")}–${pct(poll.max, poll.max % 1 ? 1 : 0)}`}</b><small>sondage</small></span>` : ""}
-      ${match && match.score !== null ? html`<span><b>${match.score} %</b><small>accord</small></span>` : ""}
-    </span>
-    ${followButton(c, { compact: true })}
-  </li>`;
 }
 
 function foyerTeaser(model, prof) {

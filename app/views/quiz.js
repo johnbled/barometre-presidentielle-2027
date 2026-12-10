@@ -8,8 +8,15 @@ import { meter, choicesNav } from "../components.js";
 
 const IMPORTANCE = { 1: "Secondaire", 2: "Modérée", 3: "Importante", 4: "Très importante", 5: "Décisive" };
 
+// Mode express : 12 sujets parmi les plus structurants, couvrant les 8 thèmes.
+export const EXPRESS = ["retraites", "salaires", "dette", "immigration", "securite", "sante", "ecole", "climat", "nucleaire", "ue", "defense", "logement"];
+
 export function view(model, { args }) {
-  const all = model.domains.flatMap((d) => d.topics);
+  const express = args[0] === "express";
+  if (express) args = args.slice(1);
+  const full = model.domains.flatMap((d) => d.topics);
+  const all = express ? EXPRESS.map((id) => model.topics.get(id)).filter(Boolean) : full;
+  const base = express ? "#/questionnaire/express/" : "#/questionnaire/";
   let current = all.find((t) => t.id === args[0]);
   if (!current) current = all.find((t) => !store.answer(t.id).stance) || all[0];
 
@@ -18,8 +25,8 @@ export function view(model, { args }) {
     html: html`
     ${choicesNav("quiz")}
     <header class="page-head">
-      <div><p class="eyebrow">Mes choix</p><h1>Questionnaire</h1>
-      <p class="lede">40 sujets en 8 thèmes. Répondez dans l’ordre que vous voulez : chaque réponse affine votre veille et la comparaison avec les positions publiques. Rien n’est envoyé.</p></div>
+      <div><p class="eyebrow">Mes choix</p><h1>${express ? "Les 12 questions clés" : "Questionnaire"}</h1>
+      <p class="lede">${express ? html`Environ 3 minutes pour un premier résultat. Vous pourrez ensuite <a href="#/questionnaire">compléter les ${full.length} sujets</a>.` : html`${full.length} sujets en 8 thèmes, dans l’ordre que vous voulez. Pressé·e ? <a href="#/questionnaire/express">Les 12 questions clés</a>.`} Rien n’est envoyé.</p></div>
     </header>
     <div class="quiz-layout" data-live-quiz>
       <div class="quiz-main"><div id="qcard"></div></div>
@@ -27,12 +34,12 @@ export function view(model, { args }) {
     </div>`,
     mount(root) {
       const draw = () => {
-        root.querySelector("#qcard").innerHTML = String(questionCard(model, current, all));
+        root.querySelector("#qcard").innerHTML = String(questionCard(model, current, all, express));
         root.querySelector("#qside").innerHTML = String(side(model, current));
       };
       const go = (t) => {
         current = t;
-        history.replaceState(null, "", "#/questionnaire/" + t.id);
+        history.replaceState(null, "", base + t.id);
         draw();
         const top = root.querySelector(".quiz-layout").getBoundingClientRect().top + window.scrollY - 80;
         if (window.scrollY > top) window.scrollTo({ top, behavior: "smooth" });
@@ -54,6 +61,7 @@ export function view(model, { args }) {
         if (b) {
           const t = all.find((x) => x.id === b.dataset.q);
           if (t) go(t);
+          else location.hash = "#/questionnaire/" + b.dataset.q; // sujet hors des questions clés
           return;
         }
         const nav = e.target.closest("[data-nav]");
@@ -76,14 +84,14 @@ export function view(model, { args }) {
   };
 }
 
-function questionCard(model, t, all) {
+function questionCard(model, t, all, express = false) {
   const a = store.answer(t.id);
   const d = model.domains.find((x) => x.id === t.domain_id);
   const i = all.indexOf(t);
   const fiche = model.fiches.get(t.id);
   const remaining = all.filter((x) => !store.answer(x.id).stance).length;
   return html`<article class="card question" aria-labelledby="qt">
-    <p class="eyebrow">${d.name} · question ${i + 1} sur ${all.length}</p>
+    <p class="eyebrow">${express ? "Questions clés" : d.name} · ${i + 1} sur ${all.length}</p>
     <h2 id="qt">${t.title}</h2>
     <p class="q-text">${t.question}</p>
     <details class="explain"><summary>${raw(icon("info"))} Comprendre l’enjeu</summary>
