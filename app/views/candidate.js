@@ -4,7 +4,7 @@ import { icon } from "../icons.js";
 import { store } from "../store.js";
 import { positionValue, choiceValue } from "../data.js";
 import { profile, latestPollScores, scoreNews } from "../personalize.js";
-import { statusBadge, followButton, newsRow, sourceLink, empty, tabs, historyLine } from "../components.js";
+import { statusBadge, followButton, newsRow, sourceLink, empty, tabs, historyLine, pager, pageOf } from "../components.js";
 import { evolution, bindTooltip } from "./polls.js";
 
 export function view(model, { args }) {
@@ -38,7 +38,10 @@ export function view(model, { args }) {
     </header>
 
     ${tabs("cand", [
-      { key: "news", label: "Actualité", count: news.length, content: news.length ? html`<div class="card nlist nlist-card">${news.slice(0, 12).map((n) => newsRow(model, n))}</div>${news.length > 12 ? html`<a class="link-more" href="#/actualite?candidat=${c.id}">Tout le fil sur ${c.name} ${raw(icon("arrow"))}</a>` : ""}` : empty("Aucun article recensé pour l’instant.") },
+      { key: "news", label: "Actualité", count: news.length, content: news.length ? (() => {
+        const pg = pageOf("cand-news-" + c.id, news.length, 6);
+        return html`<div class="card nlist nlist-card" data-paged="cand-news-${c.id}">${news.slice(pg.start, pg.end).map((n) => newsRow(model, n))}</div>${pager("cand-news-" + c.id, pg, { label: "Pages d’articles" })}<a class="link-more" href="#/actualite?candidat=${c.id}">Tout le fil sur ${c.name}, avec filtres ${raw(icon("arrow"))}</a>`;
+      })() : empty("Aucun article recensé pour l’instant.") },
       { key: "pos", label: "Positions", count: c.positions.length, content: html`<div class="card">
         <p class="small muted">Seules les positions publiques sourcées sont affichées. Un sujet vide n’est pas une position neutre : il n’est pas documenté.</p>
         ${c.positions.length ? html`<div class="dom-grid">${model.domains.map((d, i) => {

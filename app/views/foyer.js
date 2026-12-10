@@ -32,7 +32,7 @@ export function view(model, { args }) {
       <p class="lede">Décrivez votre foyer, toutes les cases sont facultatives. Le site estime vos impôts et vos aides, puis l’effet des mesures chiffrables de chaque programme. Votre veille met ensuite en avant l’actualité qui vous concerne.</p></div>
       <div class="card lock">${raw(icon("info"))}<span><strong>Rien n’est envoyé.</strong> Tout est calculé dans votre navigateur.</span></div>
     </header>
-    <nav class="seg big tabs-foyer" aria-label="Rubriques du simulateur">${TABS.map(([k, label]) => html`<a href="#/foyer${k ? "/" + k : ""}" class="${tab === k ? "on" : ""}" ${tab === k ? 'aria-current="page"' : ""}>${label}</a>`)}</nav>
+    <nav class="seg big tabs-foyer" aria-label="Rubriques du simulateur">${TABS.map(([k, label]) => html`<a href="#/foyer${k ? "/" + k : ""}" class="${tab === k ? "on" : ""}" ${tab === k ? raw('aria-current="page"') : ""}>${label}</a>`)}</nav>
     <div id="ftab" data-live-foyer></div>`,
     mount(root) {
       const box = root.querySelector("#ftab");

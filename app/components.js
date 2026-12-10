@@ -83,7 +83,7 @@ export function sourceLink(title, url, date) {
 /** Sous-navigation « Mes choix » : questionnaire, foyer, résultats (utile surtout sur mobile). */
 export function choicesNav(active) {
   const items = [["quiz", "#/questionnaire", "Questionnaire"], ["foyer", "#/foyer", "Mon foyer"], ["results", "#/resultats", "Mes résultats"]];
-  return html`<nav class="choices-nav" aria-label="Mes choix">${items.map(([id, href, label]) => html`<a href="${href}" class="${id === active ? "on" : ""}" ${id === active ? 'aria-current="page"' : ""}>${label}</a>`)}</nav>`;
+  return html`<nav class="choices-nav" aria-label="Mes choix">${items.map(([id, href, label]) => html`<a href="${href}" class="${id === active ? "on" : ""}" ${id === active ? raw('aria-current="page"') : ""}>${label}</a>`)}</nav>`;
 }
 
 /* ---------- Actualité en ligne compacte : le résumé s'ouvre au toucher ---------- */
@@ -120,6 +120,52 @@ export function reasonText(reasons) {
     if (r.kind === "foyer") return `${r.label} : ${eurSigned(r.effect?.mid)}/an pour votre foyer`;
     return `${r.label}, proche de vos réponses`;
   }).join(" · ");
+}
+
+/* ---------- Pagination : des pages qui tiennent dans l'écran plutôt qu'une longue liste ---------- */
+const pageMemory = new Map();
+export function pageOf(group, total, size) {
+  const pages = Math.max(1, Math.ceil(total / size));
+  const page = Math.min(Math.max(0, pageMemory.get(group) || 0), pages - 1);
+  return { page, pages, start: page * size, end: page * size + size };
+}
+export function setPage(group, page) {
+  pageMemory.set(group, page);
+}
+/** Barre « ‹ 1 2 3 › » ; le clic est géré une fois pour tout le site (main.js). */
+export function pager(group, { page, pages }, { label = "Pages" } = {}) {
+  if (pages <= 1) return "";
+  const nums = [];
+  for (let i = 0; i < pages; i++) {
+    if (pages <= 7 || i === 0 || i === pages - 1 || Math.abs(i - page) <= 1) nums.push(i);
+    else if (nums[nums.length - 1] !== "…") nums.push("…");
+  }
+  return html`<nav class="pager" aria-label="${label}">
+    <button type="button" class="pg-btn" data-pg="${group}" data-p="${page - 1}" ${page === 0 ? "disabled" : ""} aria-label="Page précédente">${raw(icon("back"))}</button>
+    ${nums.map((n) => (n === "…" ? html`<span class="pg-gap" aria-hidden="true">…</span>` : html`<button type="button" class="pg-num ${n === page ? "on" : ""}" data-pg="${group}" data-p="${n}" ${n === page ? raw('aria-current="page"') : ""} aria-label="Page ${n + 1}">${n + 1}</button>`))}
+    <button type="button" class="pg-btn" data-pg="${group}" data-p="${page + 1}" ${page >= pages - 1 ? "disabled" : ""} aria-label="Page suivante">${raw(icon("arrow"))}</button>
+  </nav>`;
+}
+
+/* ---------- Article en carte magazine : grande image, titre, source ---------- */
+export function storyCard(model, item, { reasons = null, feature = false } = {}) {
+  const url = safeUrl(item.url);
+  const saved = store.isSaved(item.id);
+  const cat = model.categories[item.category] || item.category;
+  const why = reasons?.length ? reasonText(reasons) : "";
+  return html`<article class="story ${feature ? "story-feature" : ""}">
+    ${newsVisual(model, item, { size: feature ? "lg" : "md", play: feature })}
+    <div class="story-body">
+      <p class="story-kicker"><span class="cat">${cat}</span><span>${item.source_title}</span><span aria-hidden="true">·</span><time datetime="${item.date}" title="${fmtDate(item.date, { long: true, year: true })}">${relDate(item.date)}</time></p>
+      <h3 class="story-title"><a href="${url}" target="_blank" rel="noopener">${newsTitle(item)}</a></h3>
+      ${why ? html`<p class="story-why">${raw(icon("spark"))}<span>${why}</span></p>` : ""}
+      ${item.summary ? html`<p class="story-summary">${item.summary}</p>` : ""}
+      <div class="story-foot">
+        ${item.candidate_ids.length ? html`<span class="stack" aria-hidden="true">${item.candidate_ids.slice(0, 3).map((id) => model.byId.get(id)).filter(Boolean).map((c) => avatar(c, "xs"))}</span>` : html`<span></span>`}
+        <button type="button" class="icon-btn sm ${saved ? "on" : ""}" data-action="save" data-id="${item.id}" aria-pressed="${saved}" aria-label="${saved ? "Retirer de ma liste" : "Garder pour plus tard"} : ${item.title}">${raw(icon("bookmark"))}</button>
+      </div>
+    </div>
+  </article>`;
 }
 
 /* ---------- Onglets : un seul panneau visible, le choix est gardé pendant la visite ---------- */
