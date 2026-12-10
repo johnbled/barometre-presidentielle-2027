@@ -5,6 +5,7 @@ import { icon } from "./icons.js";
 import { esc } from "./util.js";
 import { rememberTab } from "./components.js";
 import { maybeWelcome, openWelcome } from "./welcome.js";
+import { checkIncoming, openSend } from "./transfer.js";
 import * as home from "./views/home.js";
 import * as news from "./views/news.js";
 import * as polls from "./views/polls.js";
@@ -121,6 +122,7 @@ document.addEventListener("click", (e) => {
   else if (action === "save") store.toggleSaved(id);
   else if (action === "priority") store.togglePriority(id);
   else if (action === "welcome") openWelcome();
+  else if (action === "transfer") openSend();
   else if (action === "theme") {
     const dark = document.documentElement.dataset.theme === "dark" || (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
     const next = dark ? "light" : "dark";
@@ -156,7 +158,7 @@ loadData()
   .then((m) => {
     model = m;
     render();
-    maybeWelcome();
+    checkIncoming().then((shown) => { if (!shown) maybeWelcome(); });
   })
   .catch((err) => {
     console.error(err);
