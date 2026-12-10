@@ -4,6 +4,7 @@ import { store, onChange } from "./store.js";
 import { icon } from "./icons.js";
 import { esc } from "./util.js";
 import { rememberTab } from "./components.js";
+import { maybeWelcome, openWelcome } from "./welcome.js";
 import * as home from "./views/home.js";
 import * as news from "./views/news.js";
 import * as polls from "./views/polls.js";
@@ -61,6 +62,7 @@ function renderNav(active) {
     .join("");
   const dark = document.documentElement.dataset.theme === "dark" || (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
   document.getElementById("sideFoot").innerHTML = `
+    <button type="button" class="nav-item" data-action="welcome">${icon("info")}<span>Présentation du site</span></button>
     <button type="button" class="nav-item" data-action="theme">${icon(dark ? "sun" : "moon")}<span>${dark ? "Thème clair" : "Thème sombre"}</span></button>
     <p class="side-note">Mise à jour des données : ${esc(model?.updatedAt ? new Date(model.updatedAt).toLocaleDateString("fr-FR", { day: "numeric", month: "long" }) : "—")}</p>`;
 }
@@ -115,6 +117,7 @@ document.addEventListener("click", (e) => {
   if (action === "follow") store.toggleFollow(id);
   else if (action === "save") store.toggleSaved(id);
   else if (action === "priority") store.togglePriority(id);
+  else if (action === "welcome") openWelcome();
   else if (action === "theme") {
     const dark = document.documentElement.dataset.theme === "dark" || (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
     const next = dark ? "light" : "dark";
@@ -150,6 +153,7 @@ loadData()
   .then((m) => {
     model = m;
     render();
+    maybeWelcome();
   })
   .catch((err) => {
     console.error(err);
