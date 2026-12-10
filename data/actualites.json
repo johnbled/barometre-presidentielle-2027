@@ -18,6 +18,68 @@
   },
   "items": [
     {
+      "id": "2026-12-10-lcp-lisnard-securite-sociale",
+      "date": "2026-12-10",
+      "category": "propositions",
+      "title": "Présidentielle 2027 : David Lisnard veut-il, ou non, privatiser la Sécurité sociale ?",
+      "summary": "Publié le 10 décembre, LCP revient sur les propos de David Lisnard qui, lors de sa rentrée politique fin août, citait la mise en concurrence de la Sécurité sociale aux Pays-Bas. Selon l’article, la FAQ de son mouvement évoque « une mise en concurrence, pas une suppression », avec un panier de soins obligatoire et le libre choix de l’assureur, mais son porte-parole indique qu’il n’y a « pas de position affirmée à ce jour » et que des précisions viendront. LCP rapporte que Bruno Retailleau dit ne pas proposer de privatiser la Sécurité sociale et qu’Édouard Philippe ne veut pas la « casser ».",
+      "candidate_ids": [
+        "david-lisnard",
+        "bruno-retailleau",
+        "edouard-philippe"
+      ],
+      "topic_ids": [
+        "sante"
+      ],
+      "source_title": "LCP — Assemblée nationale",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-public-senat-melenchon-publications-facebook",
+      "date": "2026-12-10",
+      "category": "campagne",
+      "title": "Posts antisémites relayés par le compte Facebook de Jean-Luc Mélenchon : Eric Coquerel affirme qu’il s’agit « d’erreurs »",
+      "summary": "Publié le 10 décembre, Public Sénat rapporte que, selon une enquête de Mediapart, les comptes Facebook de Jean-Luc Mélenchon ont relayé au moins six messages à caractère complotiste ou antisémite, pour la plupart supprimés depuis. Selon l’article, Eric Coquerel (LFI) parle d’« erreurs » et Manuel Bompard d’« erreurs de manipulation rapidement corrigées ». Public Sénat indique que Jean-Luc Mélenchon s’est dit sur X « triste de voir Mediapart relayer la campagne d’accusation d’antisémitisme » contre lui.",
+      "candidate_ids": [
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/posts-antisemites-relayes-par-le-compte-facebook-de-jean-luc-melenchon-eric-coquerel-affirme-quil-sagit-derreurs",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-public-senat-roussel-a-l-ehpad",
+      "date": "2026-12-10",
+      "category": "campagne",
+      "title": "« À l’EHPAD ! » : « Comment peut-on être communiste aujourd’hui ? », Fabien Roussel face aux questions des résidents",
+      "summary": "Publié le 10 décembre, Public Sénat rapporte que Fabien Roussel, secrétaire national du PCF et candidat à la présidentielle, a répondu aux questions de résidents d’EHPAD dans l’émission « À l’EHPAD ! ». Selon l’article, il qualifie d’échec le communisme pratiqué en URSS, qu’il dit n’avoir jamais été un modèle pour le PCF, et met en avant l’histoire « française » de son parti. Public Sénat indique qu’il affirme n’avoir aucune relation avec Jean-Luc Mélenchon, ce qui permet selon lui aux communistes de présenter leur propre projet.",
+      "candidate_ids": [
+        "fabien-roussel",
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/a-lehpad-comment-peut-on-etre-communiste-aujourdhui-fabien-roussel-face-aux-questions-des-residents",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "2026-12-09-public-senat-retailleau-propositions-concretes",
+      "date": "2026-12-09",
+      "category": "campagne",
+      "title": "Présidentielle : « Les Français ont le droit de connaître les propositions concrètes », lance Bruno Retailleau",
+      "summary": "Publié le 9 décembre, Public Sénat rapporte que Bruno Retailleau, candidat des Républicains, devancé par David Lisnard dans les sondages, estime qu’« on est tout juste en début de campagne » et que « les sondages de l’automne ne sont pas les suffrages du printemps ». Selon l’article, il dit vouloir pousser à un débat et affirme que les Français « ont le droit de connaître les propositions concrètes ». Public Sénat indique qu’il annonce un collectif budgétaire s’il est élu et redemande d’avancer d’une semaine les deux tours de l’élection, fixés aux 18 avril et 2 mai 2027.",
+      "candidate_ids": [
+        "bruno-retailleau",
+        "david-lisnard"
+      ],
+      "topic_ids": [],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-les-francais-ont-le-droit-de-connaitre-les-propositions-concretes-pas-seulement-les-images-des-uns-et-des-autres-lance-bruno-retailleau",
+      "checked_at": "2026-12-10"
+    },
+    {
       "id": "2026-12-09-public-senat-lisnard-parlementaires-campagne",
       "date": "2026-12-09",
       "category": "campagne",
