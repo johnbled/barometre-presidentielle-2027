@@ -18,6 +18,7 @@ Le site lit uniquement les fichiers de `data/`. **Une mise à jour d'actualité 
 - Il n'est **plus nécessaire** de recopier les actualités dans `referentiel.json` (`news[]`) : le site lit `actualites.json` en priorité et fusionne les deux sans doublon.
 - Il n'est **plus nécessaire** d'incrémenter un numéro de version (`?v=`) ni le cache du service worker : les données sont revalidées à chaque visite.
 - Ne pas modifier `index.html`, `app/` ni `ancienne-version.html` pour une mise à jour de contenu.
+- Ne pas créer ni commiter `data/medias.json` : il est généré à chaque publication (images des articles). Pour une vidéo, ajouter `video_url` à l'actualité (voir `docs/ACTUALITES.md`).
 
 ## Identifiants valides
 

@@ -1,6 +1,7 @@
 // Chargement et normalisation des données publiques (dossier data/).
 // Les fichiers sont toujours revalidés auprès du serveur (cache: "no-cache") : une mise à jour publiée
 // apparaît dès la visite suivante, sans numéro de version à incrémenter.
+import { embedOf, safeVideo } from "./media.js";
 
 const FILES = {
   questionnaire: "data/questionnaire.json",
@@ -9,6 +10,7 @@ const FILES = {
   calendrier: "data/calendrier.json",
   implications: "data/implications.json",
   foyer: "data/foyer.json",
+  medias: "data/medias.json",
 };
 
 async function getJson(path, optional = false) {
@@ -28,18 +30,20 @@ async function getJson(path, optional = false) {
 const STATUS_ORDER = { déclaré: 0, pressenti: 1, retiré: 2 };
 
 export async function loadData() {
-  const [q, ref, act, cal, imp, foyer] = await Promise.all([
+  const [q, ref, act, cal, imp, foyer, medias] = await Promise.all([
     getJson(FILES.questionnaire),
     getJson(FILES.referentiel),
     getJson(FILES.actualites, true),
     getJson(FILES.calendrier, true),
     getJson(FILES.implications, true),
     getJson(FILES.foyer, true),
+    getJson(FILES.medias, true),
   ]);
-  return buildModel(q, ref, act, cal, imp, foyer);
+  return buildModel(q, ref, act, cal, imp, foyer, medias);
 }
 
-export function buildModel(q, ref, act, cal, imp, foyer = null) {
+export function buildModel(q, ref, act, cal, imp, foyer = null, medias = null) {
+  const mediaOf = (key) => medias?.items?.[key] || null;
   const topics = new Map(q.questions.map((t) => [t.id, t]));
   const domains = q.domains.map((d) => ({ ...d, topics: q.questions.filter((t) => t.domain_id === d.id) }));
 
@@ -69,7 +73,12 @@ export function buildModel(q, ref, act, cal, imp, foyer = null) {
       summary: n.summary || "",
       source_title: n.source_title || hostOf(n.url),
       url: n.url,
-      image_url: n.image_url || n.image || "",
+      // Illustration : fournie par le bot (image_url, video_url) ou relevée à la publication (data/medias.json).
+      image_url: httpsOnly(n.image_url || n.image || mediaOf(key)?.image || ""),
+      image_alt: n.image_alt || (n.image_url ? "" : mediaOf(key)?.image_alt) || "",
+      image_credit: n.image_credit || "",
+      video: (n.video_url && embedOf(n.video_url)) || embedOf(n.url) || safeVideo(mediaOf(key)?.video),
+      video_page: !!(n.video_url || mediaOf(key)?.video_page),
       candidate_ids: (n.candidate_ids || []).filter((id) => byId.has(id)),
       topic_ids: (n.topic_ids || []).filter((id) => topics.has(id)),
       origin,
@@ -159,4 +168,8 @@ export function positionValue(model, position) {
   }
   if (position.choice) return choiceValue(model, position.topic_id, position.choice);
   return null;
+}
+
+function httpsOnly(u) {
+  return /^https:\/\//i.test(String(u || "")) ? String(u) : "";
 }

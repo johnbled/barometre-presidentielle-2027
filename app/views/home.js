@@ -1,9 +1,9 @@
 // « Ma veille » : tableau de bord personnalisé. Pas de badges ni de séries : seulement de l'information utile.
-import { html, raw, avatar, fmtDate, pct, daysUntil, plural } from "../util.js";
+import { html, raw, avatar, fmtDate, relDate, pct, daysUntil, daysAgo, plural, safeUrl } from "../util.js";
 import { icon } from "../icons.js";
 import { store } from "../store.js";
 import { profile, personalizedNews, focusCandidates, latestPollScores, strengthLabel } from "../personalize.js";
-import { sectionHead, followButton, meter, newsRow, tabs } from "../components.js";
+import { followButton, meter, newsRow, newsVisual, reasonText, candidateLink, tabs } from "../components.js";
 import { eur } from "../foyer.js";
 
 export function view(model) {
@@ -13,18 +13,43 @@ export function view(model) {
   const newSince = store.lastVisit ? model.news.filter((n) => n.date > store.lastVisit).length : 0;
   const personalized = prof.strength > 0;
   const showOnboarding = prof.answered === 0 && prof.priorities.length + prof.followed.length < 4;
-  const forYou = personalizedNews(model, prof, { limit: 8 });
+  // Le journal : la « une » et trois articles, choisis dans le fil personnalisé (ou le plus récent),
+  // en privilégiant un article illustré pour l'ouverture.
+  const pool = personalized ? personalizedNews(model, prof, { limit: 40 }) : model.news.slice(0, 40).map((item) => ({ item, reasons: [] }));
+  const fresh = pool.filter((x) => daysAgo(x.item.date) <= 10);
+  const ranked = fresh.length >= 4 ? fresh : pool;
+  const hasPic = (x) => x.item.image_url || x.item.video;
+  const lead = ranked.slice(0, 5).find(hasPic) || ranked[0];
+  const rest = ranked.filter((x) => x !== lead);
+  const side = [...rest.slice(0, 6).filter(hasPic), ...rest.slice(0, 6).filter((x) => !hasPic(x))].slice(0, 4);
+  const shown = new Set([lead, ...side].filter(Boolean).map((x) => x.item.id));
+  const forYou = pool.filter((x) => !shown.has(x.item.id)).slice(0, 8);
   const recent = model.news.slice(0, 8);
   const saved = new Set(store.savedNews());
   const savedItems = model.news.filter((n) => saved.has(n.id));
+  const videos = model.news.filter((n) => (n.video || n.video_page) && !shown.has(n.id)).slice(0, 8);
+  const edition = editionLine(model, prof);
 
   return {
     title: "Ma veille",
     html: html`
-    <header class="dash-head">
-      <div><p class="eyebrow">${new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" })}</p><h1>Ma veille</h1></div>
-      <p class="dash-sub muted small">${model.news.length} articles · ${model.polls.length} hypothèses de sondage${newSince ? html` · <strong class="new">${plural(newSince, "nouveau", "nouveaux")} depuis votre visite</strong>` : ""}</p>
+    <header class="dash-head journal-head">
+      <div>
+        <p class="eyebrow">${raw(icon("paper"))} ${new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" })} · ${personalized ? "édition personnalisée" : "édition du jour"}</p>
+        <h1>${greeting()}</h1>
+        <p class="dash-sub">${edition}${newSince ? html` · <strong class="new">${plural(newSince, "nouvel article", "nouveaux articles")} depuis votre visite</strong>` : ""}</p>
+      </div>
     </header>
+
+    ${lead ? html`<section class="journal card" aria-label="À la une de votre veille">
+      ${leadStory(model, lead)}
+      <div class="j-side">${side.map((x) => sideStory(model, x))}</div>
+    </section>` : ""}
+
+    ${videos.length ? html`<section class="j-videos" aria-labelledby="h-vid">
+      <h2 id="h-vid" class="j-rail-title">${raw(icon("play"))} Vidéos de campagne</h2>
+      <div class="rail">${videos.map((n) => html`<article class="v-card">${newsVisual(model, n, { size: "md" })}<a class="v-title" href="${safeUrl(n.url)}" target="_blank" rel="noopener">${n.title}</a><span class="v-meta">${n.source_title} · ${relDate(n.date)}</span></article>`)}</div>
+    </section>` : ""}
 
     <div class="kpis" role="list">
       ${kpiPerso(prof)}
@@ -38,7 +63,7 @@ export function view(model) {
     <div class="dash-grid">
       <section class="card panel-feed" aria-label="Fil d’actualité">
         ${tabs("home-feed", [
-          personalized && { key: "pour", label: "Pour vous", content: html`<div class="nlist">${forYou.map((f) => newsRow(model, f.item, { reasons: f.reasons }))}</div>` },
+          personalized && { key: "pour", label: "Suite pour vous", content: html`<div class="nlist">${forYou.map((f) => newsRow(model, f.item, { reasons: f.reasons }))}</div>` },
           { key: "recent", label: "Récent", content: html`<div class="nlist">${recent.map((n) => newsRow(model, n))}</div>` },
           { key: "gardes", label: "Gardés", count: savedItems.length, content: savedItems.length ? html`<div class="nlist">${savedItems.map((n) => newsRow(model, n))}</div>` : html`<p class="muted small pad">Touchez un article puis « Garder » pour le retrouver ici.</p>` },
         ])}
@@ -110,6 +135,62 @@ function onboarding(model, latest) {
       <div><h3>Personnalités à suivre</h3><div class="chips wrap">${top.map((c) => html`<button type="button" class="chip chip-toggle ${store.isFollowed(c.id) ? "on" : ""}" data-action="follow" data-id="${c.id}" aria-pressed="${store.isFollowed(c.id)}">${avatar(c, "xs")}<span>${c.name}</span></button>`)}</div><a class="small link-more" href="#/candidats">Toutes les personnalités ${raw(icon("arrow"))}</a></div>
     </div>
   </section>`;
+}
+
+function greeting() {
+  const h = new Date().getHours();
+  return h >= 18 || h < 5 ? "Bonsoir, voici votre journal" : "Bonjour, voici votre journal";
+}
+
+// Phrase qui dit sur quoi l'édition est construite : c'est elle qui rend la page « à soi ».
+function editionLine(model, prof) {
+  const parts = [];
+  if (prof.answered) parts.push(plural(prof.answered, "réponse au questionnaire", "réponses au questionnaire"));
+  const names = prof.followed.map((id) => model.byId.get(id)?.name).filter(Boolean);
+  if (names.length) parts.push(names.length <= 2 ? `votre suivi de ${names.join(" et ")}` : `${names.length} personnalités suivies`);
+  const prio = prof.priorities.map((t) => model.topics.get(t)?.title).filter(Boolean);
+  if (prio.length) parts.push(prio.length <= 2 ? `vos priorités (${prio.join(", ").toLowerCase()})` : `${prio.length} sujets prioritaires`);
+  if (prof.foyer?.filled) parts.push("votre foyer");
+  if (!parts.length) return "Les dernières informations de la campagne. Suivez des personnalités ou répondez au questionnaire pour composer votre propre édition.";
+  const last = parts.pop();
+  return `Composée d’après ${parts.length ? parts.join(", ") + " et " : ""}${last}.`;
+}
+
+function storyActions(item, short = false) {
+  const saved = store.isSaved(item.id);
+  return html`<div class="j-actions">
+    <a class="btn btn-sm" href="${safeUrl(item.url)}" target="_blank" rel="noopener">${short ? "Lire l’article" : `Lire sur ${item.source_title}`} ${raw(icon("external"))}</a>
+    <button type="button" class="btn btn-sm btn-ghost ${saved ? "on" : ""}" data-action="save" data-id="${item.id}" aria-pressed="${saved}">${raw(icon("bookmark"))} ${saved ? "Gardé" : "Garder"}</button>
+  </div>`;
+}
+
+function kicker(model, item) {
+  return html`<p class="j-kicker"><span class="cat">${model.categories[item.category] || item.category}</span><span>${item.source_title}</span><span aria-hidden="true">·</span><time datetime="${item.date}">${relDate(item.date)}</time></p>`;
+}
+
+function leadStory(model, { item, reasons }) {
+  return html`<article class="j-lead">
+    ${newsVisual(model, item, { size: "lg" })}
+    <div class="j-lead-body">
+      ${kicker(model, item)}
+      <h2 class="j-title"><a href="${safeUrl(item.url)}" target="_blank" rel="noopener">${item.title}</a></h2>
+      ${reasons?.length ? html`<p class="j-why">${raw(icon("spark"))}<span>Pour vous : ${reasonText(reasons)}</span></p>` : ""}
+      <p class="j-summary">${item.summary}</p>
+      ${item.candidate_ids.length ? html`<div class="chips">${item.candidate_ids.slice(0, 4).map((id) => candidateLink(model, id))}</div>` : ""}
+      ${storyActions(item, true)}
+    </div>
+  </article>`;
+}
+
+function sideStory(model, { item, reasons }) {
+  return html`<article class="j-item">
+    <div class="j-item-body">
+      ${kicker(model, item)}
+      <h3 class="j-item-title"><a href="${safeUrl(item.url)}" target="_blank" rel="noopener">${item.title}</a></h3>
+      ${reasons?.length ? html`<p class="j-why">${raw(icon("spark"))}<span>${reasonText(reasons)}</span></p>` : ""}
+    </div>
+    ${newsVisual(model, item, { size: "sm", play: false })}
+  </article>`;
 }
 
 export function priorityChip(model, t) {
