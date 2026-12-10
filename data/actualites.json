@@ -18,6 +18,21 @@
   },
   "items": [
     {
+      "id": "2026-12-09-public-senat-retailleau-propositions-concretes",
+      "date": "2026-12-09",
+      "category": "campagne",
+      "title": "Présidentielle : « Les Français ont le droit de connaître les propositions concrètes », lance Bruno Retailleau",
+      "summary": "Publié le 9 décembre, Public Sénat rapporte que Bruno Retailleau, candidat des Républicains, devancé par David Lisnard dans les sondages, estime qu’« on est tout juste en début de campagne » et que « les sondages de l’automne ne sont pas les suffrages du printemps ». Selon l’article, il dit vouloir pousser à un débat et affirme que les Français « ont le droit de connaître les propositions concrètes ». Public Sénat indique qu’il annonce un collectif budgétaire s’il est élu et redemande d’avancer d’une semaine les deux tours de l’élection, fixés aux 18 avril et 2 mai 2027.",
+      "candidate_ids": [
+        "bruno-retailleau",
+        "david-lisnard"
+      ],
+      "topic_ids": [],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-les-francais-ont-le-droit-de-connaitre-les-propositions-concretes-pas-seulement-les-images-des-uns-et-des-autres-lance-bruno-retailleau",
+      "checked_at": "2026-12-10"
+    },
+    {
       "id": "2026-12-09-public-senat-lisnard-parlementaires-campagne",
       "date": "2026-12-09",
       "category": "campagne",
