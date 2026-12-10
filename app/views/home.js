@@ -47,6 +47,8 @@ export function view(model) {
       ${kpiFoyer(model, prof)}
     </div>
 
+    ${peopleStrip(model, prof, latest)}
+
     ${lead ? html`<section class="journal card" aria-label="À la une de votre veille">
       ${leadStory(model, lead)}
       <div class="j-side">${side.map((x) => sideStory(model, x))}</div>
@@ -194,6 +196,40 @@ function sideStory(model, { item, reasons }) {
 export function priorityChip(model, t) {
   const on = store.isPriority(t);
   return html`<button type="button" class="chip chip-toggle ${on ? "on" : ""}" data-action="priority" data-id="${t}" aria-pressed="${on}">${on ? raw(icon("check")) : ""}<span>${model.topics.get(t).title}</span></button>`;
+}
+
+// « Mes personnalités » en bandeau : une carte par personnalité suivie (ou proposée), avec ses chiffres
+// et la dernière actualité qui la cite.
+function peopleStrip(model, prof, latest) {
+  const followed = prof.followed.map((id) => model.byId.get(id)).filter(Boolean);
+  const list = followed.length ? followed : focusCandidates(model, prof, 6);
+  if (!list.length) return "";
+  return html`<section class="pstrip" aria-labelledby="h-pstrip">
+    <div class="pstrip-head">
+      <h2 id="h-pstrip">${followed.length ? "Mes personnalités" : "Personnalités à suivre"}${followed.length ? html` <small>${followed.length}</small>` : ""}</h2>
+      <a class="link-more" href="#/candidats">${followed.length ? "Gérer" : "Toutes"} ${raw(icon("arrow"))}</a>
+    </div>
+    <div class="pstrip-rail">${list.map((c) => personCard(model, c, latest, prof))}</div>
+  </section>`;
+}
+
+function personCard(model, c, latest, prof) {
+  const poll = latest.get(c.id);
+  const match = prof.ranking.ready ? prof.ranking.byId.get(c.id) : null;
+  const news = model.news.filter((n) => n.candidate_ids.includes(c.id));
+  const week = news.filter((n) => daysAgo(n.date) <= 7).length;
+  const last = news[0];
+  const pollText = poll ? (poll.min === poll.max ? pct(poll.score, poll.score % 1 ? 1 : 0) : `${String(poll.min).replace(".", ",")}–${pct(poll.max, poll.max % 1 ? 1 : 0)}`) : "—";
+  return html`<article class="pcard">
+    <a class="pcard-id" href="#/candidat/${c.id}">${avatar(c, "lg")}<span><strong>${c.name}</strong><small>${c.party || c.family || ""}</small></span></a>
+    ${followButton(c, { compact: true })}
+    <dl class="pcard-stats">
+      <div><dt>Sondage</dt><dd>${pollText}</dd></div>
+      <div><dt>Accord</dt><dd>${match && match.score !== null ? `${match.score} %` : "—"}</dd></div>
+      <div><dt>Articles 7 j</dt><dd>${week}</dd></div>
+    </dl>
+    ${last ? html`<a class="pcard-news" href="${safeUrl(last.url)}" target="_blank" rel="noopener"><small>${relDate(last.date)} · ${last.source_title}</small><span>${last.title}</span></a>` : html`<p class="pcard-news muted small">Aucun article récent.</p>`}
+  </article>`;
 }
 
 function personRow(model, c, latest, prof) {
