@@ -25,7 +25,7 @@ function snapshot() {
   const d = {};
   for (const [code, key] of Object.entries(KEYS)) { const v = get(key); if (v !== null) d[code] = v; }
   // Les préférences sont transférées sans le thème ni la présentation déjà vue, propres à chaque appareil.
-  if (d.g) { const g = parse(d.g, {}); delete g.theme; delete g.welcome_v1; d.g = JSON.stringify(g); }
+  if (d.g) { const g = parse(d.g, {}); delete g.theme; delete g.welcome_v1; delete g.notify; d.g = JSON.stringify(g); }
   return { v: 1, t: Date.now(), d };
 }
 
@@ -178,7 +178,7 @@ function applyImport() {
     const keepPrefs = parse(get(KEYS.g), {});
     for (const key of Object.values(KEYS)) localStorage.removeItem(key);
     for (const [code, value] of Object.entries(pending.d)) {
-      if (code === "g") { const g = parse(value, {}); localStorage.setItem(KEYS.g, JSON.stringify({ ...g, theme: keepPrefs.theme, welcome_v1: true })); }
+      if (code === "g") { const g = parse(value, {}); localStorage.setItem(KEYS.g, JSON.stringify({ ...g, theme: keepPrefs.theme, welcome_v1: true, notify: keepPrefs.notify })); }
       else localStorage.setItem(KEYS[code], value);
     }
     if (!pending.d.g) localStorage.setItem(KEYS.g, JSON.stringify({ theme: keepPrefs.theme, welcome_v1: true, priorities: [] }));
