@@ -26,7 +26,7 @@ export function view(model) {
     <header class="page-head">
       <div><p class="eyebrow">Mes résultats</p><h1>Qui est proche de mes idées ?</h1>
       <p class="lede">Accord entre vos ${r.answered} réponses et les positions publiques sourcées, pondéré par l’importance de chaque sujet. Ni prévision, ni consigne de vote.</p></div>
-      <div class="head-actions"><button type="button" class="btn btn-ghost" data-export>Télécharger mes résultats</button><button type="button" class="btn btn-ghost" onclick="window.print()">Imprimer</button></div>
+      <div class="head-actions"><a class="btn btn-ghost" href="#/comparer/${r.ranked.slice(0, 3).map((x) => x.candidate.id).join(",")}">Comparer mon top 3</a><button type="button" class="btn btn-ghost" data-export>Télécharger mes résultats</button><button type="button" class="btn btn-ghost" onclick="window.print()">Imprimer</button></div>
     </header>
 
     ${tabs("results", [

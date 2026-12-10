@@ -207,7 +207,7 @@ function peopleStrip(model, prof, latest) {
   return html`<section class="pstrip" aria-labelledby="h-pstrip">
     <div class="pstrip-head">
       <h2 id="h-pstrip">${followed.length ? "Mes personnalités" : "Personnalités à suivre"}${followed.length ? html` <small>${followed.length}</small>` : ""}</h2>
-      <a class="link-more" href="#/candidats">${followed.length ? "Gérer" : "Toutes"} ${raw(icon("arrow"))}</a>
+      <span class="pstrip-links">${list.length >= 2 ? html`<a class="link-more" href="#/comparer/${list.slice(0, 3).map((c) => c.id).join(",")}">Comparer</a>` : ""}<a class="link-more" href="#/candidats">${followed.length ? "Gérer" : "Toutes"} ${raw(icon("arrow"))}</a></span>
     </div>
     <div class="pstrip-rail">${list.map((c) => personCard(model, c, latest, prof))}</div>
   </section>`;

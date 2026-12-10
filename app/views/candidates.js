@@ -19,6 +19,7 @@ export function view(model) {
     <header class="page-head">
       <div><p class="eyebrow">Répertoire</p><h1>Personnalités</h1>
       <p class="lede">${model.candidates.length} profils suivis : candidatures déclarées, pressenties ou retirées. Ce n’est pas la liste officielle du Conseil constitutionnel, qui sera publiée après les parrainages.</p></div>
+      <div class="head-actions"><a class="btn btn-ghost" href="#/comparer">${raw(icon("compare"))} Comparer des personnalités</a></div>
     </header>
     <div class="toolbar sticky-tools">
       <label class="search">${raw(icon("search"))}<input id="cq" type="search" placeholder="Nom, parti, idée…" value="${state.q}" aria-label="Rechercher une personnalité"></label>

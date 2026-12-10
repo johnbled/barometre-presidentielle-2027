@@ -10,6 +10,7 @@ import * as news from "./views/news.js";
 import * as polls from "./views/polls.js";
 import * as candidates from "./views/candidates.js";
 import * as candidate from "./views/candidate.js";
+import * as compare from "./views/compare.js";
 import * as quiz from "./views/quiz.js";
 import * as results from "./views/results.js";
 import * as topic from "./views/topic.js";
@@ -23,6 +24,7 @@ const ROUTES = [
   { path: "sondages", view: polls, nav: "polls" },
   { path: "candidats", view: candidates, nav: "people" },
   { path: "candidat", view: candidate, nav: "people" },
+  { path: "comparer", view: compare, nav: "compare" },
   { path: "questionnaire", view: quiz, nav: "quiz" },
   { path: "resultats", view: results, nav: "results" },
   { path: "foyer", view: foyerView, nav: "foyer" },
@@ -36,6 +38,7 @@ const NAV = [
   { id: "news", href: "#/actualite", label: "Actualité", short: "Actu", icon: "news", tab: true },
   { id: "polls", href: "#/sondages", label: "Sondages", short: "Sondages", icon: "polls", tab: true },
   { id: "people", href: "#/candidats", label: "Personnalités", short: "Candidats", icon: "people", tab: true },
+  { id: "compare", href: "#/comparer", label: "Comparer", icon: "compare" },
   { id: "quiz", href: "#/questionnaire", label: "Questionnaire", short: "Mes choix", icon: "quiz", tab: true },
   { id: "foyer", href: "#/foyer", label: "Mon foyer", icon: "wallet" },
   { id: "results", href: "#/resultats", label: "Mes résultats", icon: "results" },

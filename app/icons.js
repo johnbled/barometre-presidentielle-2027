@@ -22,6 +22,7 @@ const P = {
   settings: '<circle cx="12" cy="12" r="3"/><path d="M12 3.5v2.2M12 18.3v2.2M3.5 12h2.2M18.3 12h2.2M6 6l1.6 1.6M16.4 16.4 18 18M6 18l1.6-1.6M16.4 7.6 18 6"/>',
   wallet: '<rect x="3.5" y="6" width="17" height="13" rx="2.5"/><path d="M3.5 9.5h17M15.5 14h2"/><path d="M6 6l9-2.5 1 2.5"/>',
   filter: '<path d="M4 6h16M7 12h10M10 18h4"/>',
+  compare: '<path d="M8 4v16M16 4v16M4 8h4M16 8h4M4 16h4M16 16h4"/>',
   play: '<path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/>',
   close: '<path d="M6 6l12 12M18 6L6 18"/>',
   paper: '<path d="M5 4h11v15a1 1 0 0 0 1 1H6a2 2 0 0 1-2-2V5a1 1 0 0 1 1-1zM16 8h3v11a1 1 0 0 1-2 0M7 8h6M7 12h6M7 16h4"/>',
