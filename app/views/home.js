@@ -35,11 +35,17 @@ export function view(model) {
     html: html`
     <header class="dash-head journal-head">
       <div>
-        <p class="eyebrow">${raw(icon("paper"))} ${new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" })} · ${personalized ? "édition personnalisée" : "édition du jour"}</p>
+        <p class="eyebrow">${raw(icon("paper"))} ${new Date().toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" })} · ${personalized ? "édition personnalisée" : "édition du jour"}${nextDate(model)}</p>
         <h1>${greeting()}</h1>
         <p class="dash-sub">${edition}${newSince ? html` · <strong class="new">${plural(newSince, "nouvel article", "nouveaux articles")} depuis votre visite</strong>` : ""}</p>
       </div>
     </header>
+
+    <div class="kpis" role="list">
+      ${kpiPerso(prof)}
+      ${kpiPoll(model, prof)}
+      ${kpiFoyer(model, prof)}
+    </div>
 
     ${lead ? html`<section class="journal card" aria-label="À la une de votre veille">
       ${leadStory(model, lead)}
@@ -51,12 +57,6 @@ export function view(model) {
       <div class="rail">${videos.map((n) => html`<article class="v-card">${newsVisual(model, n, { size: "md" })}<a class="v-title" href="${safeUrl(n.url)}" target="_blank" rel="noopener">${n.title}</a><span class="v-meta">${n.source_title} · ${relDate(n.date)}</span></article>`)}</div>
     </section>` : ""}
 
-    <div class="kpis" role="list">
-      ${kpiPerso(prof)}
-      ${kpiPoll(model, prof)}
-      ${kpiFoyer(model, prof)}
-      ${kpiAgenda(model)}
-    </div>
 
     ${showOnboarding ? onboarding(model, latest) : ""}
 
@@ -114,14 +114,12 @@ function kpiFoyer(model, prof) {
   </a>`;
 }
 
-function kpiAgenda(model) {
+// Prochaine date de l'agenda : une mention discrète dans l'en-tête, pas un bloc entier.
+function nextDate(model) {
   const next = (model.calendar?.events || []).find((e) => daysUntil(e.date) >= 0);
   if (!next) return "";
-  return html`<a class="kpi" role="listitem" href="#/agenda">
-    <span class="kpi-label">Prochaine date</span>
-    <span class="kpi-value">J−${daysUntil(next.date)}</span>
-    <span class="kpi-foot">${next.title}</span>
-  </a>`;
+  const n = daysUntil(next.date);
+  return html` · <a class="next-date" href="#/agenda" title="${next.title}">${n === 0 ? "aujourd’hui" : `J−${n}`} : ${next.title}</a>`;
 }
 
 function onboarding(model, latest) {
