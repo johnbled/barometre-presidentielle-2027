@@ -30,6 +30,11 @@ Le site lit uniquement les fichiers de `data/`. **Une mise à jour d'actualité 
 ```bash
 node scripts/validate-site.mjs   # bloquant : JSON lisible, code de l'application valide
 node scripts/check-news.mjs      # avertissements à corriger si possible
+node scripts/check-freshness.mjs # fraîcheur et cohérence des sondages (totaux, dates, notices)
 ```
 
 Regrouper une mise à jour en **un seul commit** quand c'est possible. Si plusieurs commits partent à la suite, seul le dernier déploiement est conservé (les précédents sont annulés, ce n'est pas une erreur).
+
+## Veille automatique
+
+Chaque matin, `.github/workflows/data-watch.yml` lance `scripts/check-freshness.mjs`. Si l'actualité n'a pas été mise à jour depuis plus de 2 jours, le référentiel depuis plus de 4 jours, ou si un sondage est incohérent (total au-delà des arrondis, dates, notice manquante, personnalité en double), une issue « Alerte données » est ouverte. Elle se ferme d'elle-même à la vérification suivante réussie.

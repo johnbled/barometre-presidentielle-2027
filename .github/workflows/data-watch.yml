@@ -1,0 +1,52 @@
+name: Veille sur les données
+# Chaque matin, vérifie que le bot a bien mis à jour l'actualité et les sondages, et que les sondages sont cohérents
+# (dates, totaux, notices). En cas de problème, ouvre (ou met à jour) une issue « Alerte données » : GitHub prévient
+# le propriétaire du dépôt par e-mail. Quand tout redevient normal, l'issue est fermée automatiquement.
+on:
+  schedule:
+    - cron: "30 7 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: data-watch
+  cancel-in-progress: true
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Check freshness and consistency
+        id: check
+        continue-on-error: true
+        run: node scripts/check-freshness.mjs
+      - name: Open, update or close the alert issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FAILED: ${{ steps.check.outcome == 'failure' }}
+        run: |
+          set -euo pipefail
+          TITLE="Alerte données : mise à jour en retard ou sondage incohérent"
+          NUM=$(gh api "repos/${{ github.repository }}/issues?state=open&labels=alerte-donnees&per_page=1" --jq '.[0].number // empty')
+          BODY="$(cat data-watch-report.md)
+
+          _Vérification automatique : [journal du workflow](${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}). Corrigez les données (ou relancez le bot) : cette issue se fermera d'elle-même à la prochaine vérification réussie._"
+          if [ "$FAILED" = "true" ]; then
+            gh api -X POST "repos/${{ github.repository }}/labels" -f name=alerte-donnees -f color=d93f0b -f description="Ouverte par la veille automatique sur les données" >/dev/null 2>&1 || true
+            if [ -n "$NUM" ]; then
+              gh api -X POST "repos/${{ github.repository }}/issues/$NUM/comments" -f body="$BODY" >/dev/null
+            else
+              gh api -X POST "repos/${{ github.repository }}/issues" -f title="$TITLE" -f body="$BODY" -f "labels[]=alerte-donnees" -f "assignees[]=${{ github.repository_owner }}" >/dev/null
+            fi
+            echo "::warning::$(head -1 data-watch-report.md)"
+          elif [ -n "$NUM" ]; then
+            gh api -X POST "repos/${{ github.repository }}/issues/$NUM/comments" -f body="$BODY" >/dev/null
+            gh api -X PATCH "repos/${{ github.repository }}/issues/$NUM" -f state=closed >/dev/null
+          fi
+      - name: Summary
+        if: always()
+        run: cat data-watch-report.md >> "$GITHUB_STEP_SUMMARY"
