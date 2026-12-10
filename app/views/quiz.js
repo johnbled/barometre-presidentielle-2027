@@ -102,7 +102,8 @@ function questionCard(model, t, all, express = false) {
       </div>
     </details>
     <fieldset class="choices"><legend class="sr-only">Votre position</legend>
-      ${t.choices.map((c) => html`<label class="choice ${a.stance === c.id ? "on" : ""} ${c.value === null ? "neutral" : ""}"><input type="radio" name="stance" value="${c.id}" ${a.stance === c.id ? "checked" : ""}><span>${c.label}</span></label>`)}
+      ${t.choices.filter((c) => c.value !== null).map((c) => html`<label class="choice ${a.stance === c.id ? "on" : ""}"><input type="radio" name="stance" value="${c.id}" ${a.stance === c.id ? "checked" : ""}><span>${c.label}</span></label>`)}
+      <div class="choices-alt">${t.choices.filter((c) => c.value === null).map((c) => html`<label class="choice-mini ${a.stance === c.id ? "on" : ""}"><input type="radio" name="stance" value="${c.id}" ${a.stance === c.id ? "checked" : ""}><span>${c.label}</span></label>`)}</div>
     </fieldset>
     ${a.stance ? html`<div class="q-extra">
       <fieldset class="importance"><legend>Importance pour vous</legend>
@@ -112,7 +113,7 @@ function questionCard(model, t, all, express = false) {
       <details class="note" ${a.note ? "open" : ""}><summary>Ajouter une nuance</summary><textarea name="note" rows="3" maxlength="2000" placeholder="Votre nuance, gardée sur cet appareil">${a.note || ""}</textarea></details>
     </div>` : ""}
     <div class="q-nav">
-      <button type="button" class="btn btn-ghost" data-nav="prev" ${i === 0 ? "disabled" : ""}>${raw(icon("back"))} Précédente</button>
+      <button type="button" class="btn btn-ghost" data-nav="prev" aria-label="Question précédente" ${i === 0 ? "disabled" : ""}>${raw(icon("back"))} <span class="q-prev-l">Précédente</span></button>
       ${a.stance ? html`<button type="button" class="btn-text" data-nav="clear">Effacer</button>` : ""}
       <button type="button" class="btn" data-nav="${a.stance ? "next-open" : "next"}">${a.stance ? (remaining ? "Question suivante" : "Voir mes résultats") : "Passer"} ${raw(icon("arrow"))}</button>
     </div>
