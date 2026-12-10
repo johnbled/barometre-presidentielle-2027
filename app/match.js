@@ -36,6 +36,7 @@ export function rankCandidates(model, answers) {
     return {
       candidate,
       compared: details.length,
+      fragile: details.length < SOLID_COMPARED,
       score: w ? Math.round((sum / w) * 100) : null,
       details: details.sort((x, y) => y.agreement - x.agreement || y.importance - x.importance),
       redlineConflicts: details.filter((d) => d.redline && Math.abs(d.mine - d.theirs) >= 2),
@@ -43,7 +44,9 @@ export function rankCandidates(model, answers) {
   });
   const ranked = rows
     .filter((r) => r.compared >= MIN_COMPARED)
-    .sort((a, b) => b.score - a.score || b.compared - a.compared || a.candidate.name.localeCompare(b.candidate.name, "fr"));
+    // Les scores solides (au moins SOLID_COMPARED sujets comparés) passent avant les scores fragiles :
+    // un 71 % calculé sur 5 sujets ne doit pas devancer un 65 % calculé sur 20.
+    .sort((a, b) => a.fragile - b.fragile || b.score - a.score || b.compared - a.compared || a.candidate.name.localeCompare(b.candidate.name, "fr"));
   return { answered: mine.length, ranked, ready: mine.length >= MIN_ANSWERS && ranked.length > 0, byId: new Map(rows.map((r) => [r.candidate.id, r])) };
 }
 
