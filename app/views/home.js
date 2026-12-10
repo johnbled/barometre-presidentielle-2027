@@ -3,7 +3,7 @@ import { html, raw, avatar, fmtDate, relDate, pct, daysUntil, daysAgo, plural, s
 import { icon } from "../icons.js";
 import { store } from "../store.js";
 import { profile, personalizedNews, focusCandidates, latestPollScores, strengthLabel } from "../personalize.js";
-import { followButton, meter, newsRow, newsVisual, newsTitle, reasonText, candidateLink, tabs, historyLine } from "../components.js";
+import { followButton, meter, newsRow, newsVisual, newsTitle, pager, pageOf, storyCard, reasonText, candidateLink, tabs, historyLine } from "../components.js";
 import { eur } from "../foyer.js";
 
 export function view(model) {
@@ -20,10 +20,10 @@ export function view(model) {
   const hasPic = (x) => x.item.image_url || x.item.video;
   const lead = ranked.slice(0, 5).find(hasPic) || ranked[0];
   const rest = ranked.filter((x) => x !== lead);
-  const side = [...rest.slice(0, 6).filter(hasPic), ...rest.slice(0, 6).filter((x) => !hasPic(x))].slice(0, 4);
+  const side = [...rest.slice(0, 7).filter(hasPic), ...rest.slice(0, 7).filter((x) => !hasPic(x))].slice(0, 5);
   const shown = new Set([lead, ...side].filter(Boolean).map((x) => x.item.id));
-  const forYou = pool.filter((x) => !shown.has(x.item.id)).slice(0, 8);
-  const recent = model.news.filter((n) => !shown.has(n.id)).slice(0, 6);
+  const forYou = pool.filter((x) => !shown.has(x.item.id)).slice(0, 15);
+  const recent = model.news.filter((n) => !shown.has(n.id)).slice(0, 15);
   const saved = new Set(store.savedNews());
   const savedItems = model.news.filter((n) => saved.has(n.id));
   const videos = model.news.filter((n) => (n.video || n.video_page) && !shown.has(n.id)).slice(0, 8);
@@ -55,10 +55,7 @@ export function view(model) {
       <div class="j-side">${side.map((x) => sideStory(model, x))}</div>
     </section>` : ""}
 
-    ${videos.length ? html`<section class="j-videos" aria-labelledby="h-vid">
-      <h2 id="h-vid" class="j-rail-title">${raw(icon("play"))} Vidéos de campagne</h2>
-      <div class="rail">${videos.map((n) => html`<article class="v-card">${newsVisual(model, n, { size: "md" })}<a class="v-title" href="${safeUrl(n.url)}" target="_blank" rel="noopener">${newsTitle(n)}</a><span class="v-meta">${n.source_title} · ${relDate(n.date)}</span></article>`)}</div>
-    </section>` : ""}
+    ${videosBlock(model, videos)}
 
 
     ${showOnboarding && !firstVisit ? onboarding(model, latest) : ""}
@@ -66,19 +63,17 @@ export function view(model) {
     <div class="dash-grid">
       <section class="card panel-feed" aria-label="Fil d’actualité">
         ${tabs("home-feed", [
-          personalized && { key: "pour", label: "Suite pour vous", content: html`<div class="nlist">${forYou.map((f) => newsRow(model, f.item, { reasons: f.reasons }))}</div>` },
-          { key: "recent", label: "Récent", content: html`<div class="nlist">${recent.map((n) => newsRow(model, n))}</div>` },
+          personalized && { key: "pour", label: "Suite pour vous", content: paged("feed-pour", forYou, 5, (f) => newsRow(model, f.item, { reasons: f.reasons })) },
+          { key: "recent", label: "Récent", content: paged("feed-recent", recent, 5, (n) => newsRow(model, n)) },
           { key: "gardes", label: "Gardés", count: savedItems.length, content: savedItems.length ? html`<div class="nlist">${savedItems.map((n) => newsRow(model, n))}</div>` : html`<p class="muted small pad">Touchez un article puis « Garder » pour le retrouver ici.</p>` },
         ])}
         <a class="panel-foot" href="#/actualite">Tout le fil, avec filtres ${raw(icon("arrow"))}</a>
       </section>
 
       <section class="card panel-side" aria-label="Mes repères">
-        ${tabs("home-side", [
-          prof.ranking.ready && { key: "proches", label: "Proches de moi", content: resultsTeaser(prof) },
-          model.foyer && { key: "foyer", label: "Mon foyer", content: foyerTeaser(model, prof) },
-          { key: "sondage", label: "Sondage", content: pollsTeaser(model, latest, prof) },
-        ])}
+        ${/* Deux blocs empilés plutôt que des onglets : la colonne a la même hauteur que le fil, sans vide. */ ""}
+        ${prof.ranking.ready ? html`<h2 class="side-h">Proches de vos idées</h2>${resultsTeaser(prof)}` : model.foyer ? html`<h2 class="side-h">Mon foyer</h2>${foyerTeaser(model, prof)}` : ""}
+        <h2 class="side-h">Dernier sondage</h2>${pollsTeaser(model, latest, prof)}
       </section>
     </div>`,
   };
@@ -161,6 +156,32 @@ function whatsNew(model, prof) {
 }
 
 // Prochaine date de l'agenda : une mention discrète dans l'en-tête, pas un bloc entier.
+// Vidéos : toujours une rangée pleine. Avec une ou deux vidéos, la place restante montre les prochaines dates.
+// Liste courte paginée (5 lignes) dans un panneau.
+function paged(group, items, size, row) {
+  const pg = pageOf(group, items.length, size);
+  return html`<div class="nlist" data-paged="${group}">${items.slice(pg.start, pg.end).map(row)}</div>${pager(group, pg, { label: "Pages d’articles" })}`;
+}
+
+function videosBlock(model, videos) {
+  const upcoming = (model.calendar?.events || []).filter((e) => daysUntil(e.date) >= 0).slice(0, 4);
+  if (!videos.length) return "";
+  const shown = videos.slice(0, videos.length >= 3 ? 4 : 2);
+  const filler = shown.length < 3 && upcoming.length;
+  const cols = filler ? 3 : shown.length;
+  return html`<section class="j-videos" aria-labelledby="h-vid">
+    <h2 id="h-vid" class="j-rail-title">${raw(icon("play"))} Vidéos de campagne${filler ? html` <span class="muted">et prochaines dates</span>` : ""}</h2>
+    <div class="vgrid" style="--cols:${cols}">
+      ${shown.map((n) => html`<article class="v-card">${newsVisual(model, n, { size: "md" })}<a class="v-title" href="${safeUrl(n.url)}" target="_blank" rel="noopener">${newsTitle(n)}</a><span class="v-meta">${n.source_title} · ${relDate(n.date)}</span></article>`)}
+      ${filler ? html`<aside class="card v-agenda" style="--span:${3 - shown.length}" aria-label="Prochaines dates">
+        <p class="eyebrow">${raw(icon("calendar"))} À venir</p>
+        <ol class="v-dates">${upcoming.map((e) => { const n = daysUntil(e.date); return html`<li><span class="v-j">${n === 0 ? "Auj." : `J−${n}`}</span><span><strong>${e.title}</strong><small>${fmtDate(e.date, { long: true })}</small></span></li>`; })}</ol>
+        <a class="link-more" href="#/agenda">Tout l’agenda ${raw(icon("arrow"))}</a>
+      </aside>` : ""}
+    </div>
+  </section>`;
+}
+
 function nextDate(model) {
   const next = (model.calendar?.events || []).find((e) => daysUntil(e.date) >= 0);
   if (!next) return "";
@@ -246,18 +267,31 @@ export function priorityChip(model, t) {
 // et la dernière actualité qui la cite.
 function peopleStrip(model, prof, latest, shown = new Set()) {
   const followed = prof.followed.map((id) => model.byId.get(id)).filter(Boolean);
-  const list = followed.length ? followed : focusCandidates(model, prof, 6);
+  // Une rangée pleine : autant de cartes que de colonnes ; les places libres reçoivent des suggestions,
+  // au-delà, une pagination (pas de rangée à moitié vide).
+  const wide = typeof innerWidth === "number" ? innerWidth : 1440;
+  const slots = wide > 760 && wide < 1250 ? 3 : 4;
+  let list = followed.length ? followed : focusCandidates(model, prof, 8);
+  const sugg = new Set();
+  if (followed.length && followed.length % slots) {
+    const extra = focusCandidates(model, prof, 20).filter((c) => !prof.followed.includes(c.id)).slice(0, slots - (followed.length % slots));
+    extra.forEach((c) => sugg.add(c.id));
+    list = [...list, ...extra];
+  }
   if (!list.length) return "";
+  const pg = pageOf("pstrip", list.length, slots);
+  const pageList = wide > 760 ? list.slice(pg.start, pg.end) : list;
   return html`<section class="pstrip" aria-labelledby="h-pstrip">
     <div class="pstrip-head">
       <h2 id="h-pstrip">${followed.length ? "Mes personnalités" : "Personnalités à suivre"}${followed.length ? html` <small>${followed.length}</small>` : ""}</h2>
       <span class="pstrip-links">${list.length >= 2 ? html`<a class="link-more" href="#/comparer/${list.slice(0, 3).map((c) => c.id).join(",")}">Comparer</a>` : ""}<a class="link-more" href="#/candidats">${followed.length ? "Gérer" : "Toutes"} ${raw(icon("arrow"))}</a></span>
     </div>
-    <div class="pstrip-rail">${(() => { const used = new Set(shown); return list.map((c) => personCard(model, c, latest, prof, used)); })()}</div>
+    <div class="pstrip-rail" data-paged="pstrip">${(() => { const used = new Set(shown); return pageList.map((c) => personCard(model, c, latest, prof, used, sugg.has(c.id))); })()}</div>
+    ${wide > 760 ? pager("pstrip", pg, { label: "Pages de personnalités" }) : ""}
   </section>`;
 }
 
-function personCard(model, c, latest, prof, shown) {
+function personCard(model, c, latest, prof, shown, suggestion = false) {
   const poll = latest.get(c.id);
   const match = prof.ranking.ready ? prof.ranking.byId.get(c.id) : null;
   const news = model.news.filter((n) => n.candidate_ids.includes(c.id));
@@ -266,7 +300,7 @@ function personCard(model, c, latest, prof, shown) {
   const last = news.find((n) => !shown.has(n.id));
   if (last) shown.add(last.id); // la carte suivante choisira un autre article
   const pollText = poll ? (poll.min === poll.max ? pct(poll.score, poll.score % 1 ? 1 : 0) : `${String(poll.min).replace(".", ",")}–${pct(poll.max, poll.max % 1 ? 1 : 0)}`) : "—";
-  return html`<article class="pcard">
+  return html`<article class="pcard ${suggestion ? "pcard-sugg" : ""}">${suggestion ? html`<span class="pcard-tag">Suggestion</span>` : ""}
     <a class="pcard-id" href="#/candidat/${c.id}">${avatar(c, "lg")}<span><strong>${c.name}</strong><small>${c.party || c.family || ""}</small></span></a>
     ${followButton(c, { compact: true })}
     <dl class="pcard-stats">

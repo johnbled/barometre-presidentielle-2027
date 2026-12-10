@@ -156,7 +156,7 @@ export async function makeThumbs(images, portraits) {
   await mkdir(THUMB_DIR, { recursive: true });
   const jobs = [
     ...images.map((url) => ({ url, name: createHash("sha1").update(url).digest("hex").slice(0, 16), out: (n) => (thumbs[url] = n), kinds: ["lg", "sm"] })),
-    ...portraits.map(([id, url]) => ({ url, name: "p-" + createHash("sha1").update(url).digest("hex").slice(0, 12), out: (n) => (portraitThumbs[id] = n.sm), kinds: ["sm"], square: true })),
+    ...portraits.map(([id, url]) => ({ url, name: "p384-" + createHash("sha1").update(url).digest("hex").slice(0, 12), out: (n) => (portraitThumbs[id] = n.sm), kinds: ["sm"], square: true })),
   ];
   let made = 0, kept = 0, failed = 0;
   const queue = [...jobs];
@@ -171,7 +171,7 @@ export async function makeThumbs(images, portraits) {
       if (!buf) { failed++; continue; }
       try {
         for (const k of j.kinds) {
-          const w = j.square ? 192 : sizes[k];
+          const w = j.square ? 384 : sizes[k];
           let img = sharp(buf, { failOn: "none" }).rotate();
           img = j.square ? img.resize(w, w, { fit: "cover", position: "attention" }) : img.resize({ width: w, height: Math.round(w * (k === "sm" ? 0.75 : 0.5625)), fit: "cover", position: "attention", withoutEnlargement: false });
           await img.webp({ quality: k === "sm" || j.square ? 70 : 74 }).toFile(paths[k]);

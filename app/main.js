@@ -3,7 +3,7 @@ import { loadData } from "./data.js";
 import { store, onChange } from "./store.js";
 import { icon } from "./icons.js";
 import { esc } from "./util.js";
-import { rememberTab } from "./components.js";
+import { rememberTab, setPage } from "./components.js";
 import { maybeWelcome, openWelcome } from "./welcome.js";
 import { initNotify } from "./notify.js";
 import { checkIncoming, openSend } from "./transfer.js";
@@ -167,6 +167,18 @@ document.addEventListener("keydown", (e) => {
   e.preventDefault();
   all[next].focus();
   all[next].click();
+});
+
+// Pagination : change de page sans recharger, puis remonte au début du bloc paginé.
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("[data-pg]");
+  if (!b || b.disabled) return;
+  const group = b.dataset.pg;
+  setPage(group, Number(b.dataset.p));
+  window.dispatchEvent(new Event("app:rerender"));
+  const top = document.querySelector(`[data-paged="${CSS.escape(group)}"]`);
+  if (top && top.getBoundingClientRect().top < 60) top.scrollIntoView({ block: "start" });
+  document.querySelector(`[data-pg="${CSS.escape(group)}"][aria-current="page"]`)?.focus({ preventScroll: true });
 });
 
 // Actions communes à toutes les vues (suivre, garder un article, thème).

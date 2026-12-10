@@ -5,7 +5,7 @@ import { icon } from "../icons.js";
 import { store } from "../store.js";
 import { positionValue, choiceValue } from "../data.js";
 import { profile, latestPollScores } from "../personalize.js";
-import { sourceLink, empty, followButton } from "../components.js";
+import { sourceLink, empty, followButton, pager, pageOf, setPage } from "../components.js";
 
 // Sur petit écran, on commence par les sujets qui les distinguent : la liste complète fait 40 lignes.
 const state = { filter: typeof matchMedia === "function" && matchMedia("(max-width: 760px)").matches ? "diff" : "all" };
@@ -40,6 +40,8 @@ export function view(model, { args }) {
     }
   }
   const shown = rows.filter((r) => (state.filter === "diff" ? r.spread !== null && r.spread >= 2 : state.filter === "mine" ? r.mine !== null : true));
+  // Dix sujets par page : le tableau tient dans l’écran, la pagination remplace le long défilement.
+  const pgC = pageOf("cmp", shown.length, 10);
   const diffCount = rows.filter((r) => r.spread !== null && r.spread >= 2).length;
   const mineCount = rows.filter((r) => r.mine !== null).length;
 
@@ -90,14 +92,15 @@ export function view(model, { args }) {
       <p class="small muted cmp-legend"><span class="scale-mini legend" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span> De gauche à droite : la première réponse proposée par le questionnaire jusqu’à la dernière. Touchez un sujet pour lire les positions et leurs sources.</p>
     </div>
 
-    <div class="card cmp-table" role="region" aria-label="Positions par sujet">
+    <div class="card cmp-table" data-paged="cmp" role="region" aria-label="Positions par sujet">
       <div class="cmp-row cmp-headrow" aria-hidden="true" style="--n:${people.length}">
         <span class="cmp-topic">Sujet</span>
         <span class="cmp-col me">Vous</span>
         ${people.map((c, i) => html`<span class="cmp-col cmp-c${i}">${avatar(c, "xs")}<span>${short(c)}</span></span>`)}
       </div>
-      ${shown.length ? groupByDomain(shown).map(([d, list]) => html`<div class="cmp-domain" role="group" aria-label="${d.name}"><p class="cmp-dname" aria-hidden="true">${d.name}</p>${list.map((r) => row(model, r, people))}</div>`) : html`<p class="muted pad">Aucun sujet pour ce filtre.</p>`}
+      ${shown.length ? groupByDomain(shown.slice(pgC.start, pgC.end)).map(([d, list]) => html`<div class="cmp-domain" role="group" aria-label="${d.name}"><p class="cmp-dname" aria-hidden="true">${d.name}</p>${list.map((r) => row(model, r, people))}</div>`) : html`<p class="muted pad">Aucun sujet pour ce filtre.</p>`}
     </div>
+    ${pager("cmp", pgC, { label: "Pages de sujets" })}
     <p class="small muted">Un sujet sans position sourcée apparaît vide : ce n’est pas une position neutre, seulement une absence de source. L’accord entre deux personnalités utilise la même règle que le questionnaire (<a href="#/methode#accord">comment c’est calculé</a>).</p>`}`,
     mount(root) {
       root.querySelectorAll("[data-slot]").forEach((sel) => sel.addEventListener("change", () => {
@@ -106,7 +109,7 @@ export function view(model, { args }) {
         if (sel.value) next[k] = sel.value; else next.splice(k, 1);
         location.hash = "#/comparer/" + [...new Set(next.filter(Boolean))].join(",");
       }));
-      root.querySelectorAll("[data-filter]").forEach((b) => b.addEventListener("click", () => { state.filter = b.dataset.filter; window.dispatchEvent(new Event("app:rerender")); }));
+      root.querySelectorAll("[data-filter]").forEach((b) => b.addEventListener("click", () => { state.filter = b.dataset.filter; setPage("cmp", 0); window.dispatchEvent(new Event("app:rerender")); }));
     },
   };
 }

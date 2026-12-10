@@ -1,8 +1,8 @@
 // « Personnalités » : répertoire filtrable, trié selon le profil (suivies, proximité, sondages).
-import { html, raw, avatar, fold, debounce, pct, plural } from "../util.js";
+import { html, raw, fold, debounce, pct, safeUrl, initials } from "../util.js";
 import { icon } from "../icons.js";
 import { profile, latestPollScores } from "../personalize.js";
-import { statusBadge, followButton, empty } from "../components.js";
+import { statusBadge, followButton, empty, pager, pageOf, setPage } from "../components.js";
 
 const state = { q: "", status: "actifs", family: "", sort: "" };
 
@@ -35,21 +35,31 @@ export function view(model) {
     <div class="chips wrap filter-chips" role="group" aria-label="Statut">
       ${[["actifs", "En lice"], ["déclaré", "Déclarées"], ["pressenti", "Pressenties"], ["retiré", "Retirées"], ["suivies", "Suivies"]].map(([k, v]) => html`<button type="button" class="chip chip-toggle ${state.status === k ? "on" : ""}" data-st="${k}">${v}${counts[k] !== undefined ? html` <small>${counts[k]}</small>` : html` <small>${prof.followed.length}</small>`}</button>`)}
     </div>
-    <h2 class="sr-only">Liste des personnalités</h2><div id="clist" class="people-grid"></div>`,
+    <h2 class="sr-only">Liste des personnalités</h2><p class="muted small" id="ccount" aria-live="polite"></p><div id="clist" class="portrait-grid" data-paged="people"></div><div id="cpager"></div>`,
     mount(root) {
       const list = root.querySelector("#clist");
-      const draw = () => {
+      // Deux rangées pleines par page (trois rangées de deux sur mobile) : pas de longue liste à faire défiler.
+      const perPage = () => {
+        if (matchMedia("(max-width: 760px)").matches) return 6;
+        const cols = Math.max(2, Math.floor((list.clientWidth + 14) / (210 + 14)));
+        return cols * 2;
+      };
+      const draw = (reset = false) => {
+        if (reset) setPage("people", 0);
         const items = filter(model, prof, latest);
-        list.innerHTML = items.length ? items.map((c) => String(card(model, c, latest, prof))).join("") : String(empty("Aucune personnalité ne correspond."));
+        const pg = pageOf("people", items.length, perPage());
+        root.querySelector("#ccount").textContent = `${items.length} personnalité${items.length > 1 ? "s" : ""}` + (pg.pages > 1 ? ` · page ${pg.page + 1} sur ${pg.pages}` : "");
+        list.innerHTML = items.length ? items.slice(pg.start, pg.end).map((c) => String(card(model, c, latest, prof))).join("") : String(empty("Aucune personnalité ne correspond."));
+        root.querySelector("#cpager").innerHTML = String(pager("people", pg, { label: "Pages de personnalités" }));
       };
       draw();
-      root.querySelector("#cq").addEventListener("input", debounce((e) => { state.q = e.target.value; draw(); }, 120));
-      root.querySelector("#cfam").addEventListener("change", (e) => { state.family = e.target.value; draw(); });
-      root.querySelector("#csort").addEventListener("change", (e) => { state.sort = e.target.value; draw(); });
+      root.querySelector("#cq").addEventListener("input", debounce((e) => { state.q = e.target.value; draw(true); }, 120));
+      root.querySelector("#cfam").addEventListener("change", (e) => { state.family = e.target.value; draw(true); });
+      root.querySelector("#csort").addEventListener("change", (e) => { state.sort = e.target.value; draw(true); });
       root.querySelectorAll("[data-st]").forEach((b) => b.addEventListener("click", () => {
         state.status = b.dataset.st;
         root.querySelectorAll("[data-st]").forEach((x) => x.classList.toggle("on", x === b));
-        draw();
+        draw(true);
       }));
     },
   };
@@ -86,14 +96,19 @@ function card(model, c, latest, prof) {
   const p = latest.get(c.id);
   const m = prof.ranking.ready ? prof.ranking.byId.get(c.id) : null;
   const documented = c.positions.filter((x) => x.source_url).length;
-  return html`<article class="person-card">
-    <a href="#/candidat/${c.id}" class="pc-link" aria-label="Fiche de ${c.name}"></a>
-    <div class="pc-head">${avatar(c, "lg")}<div><h3>${c.name}</h3><p class="muted small">${c.party || ""}${c.party && c.family && c.family !== c.party ? " · " + c.family : ""}</p>${statusBadge(c)}</div></div>
-    <dl class="pc-stats">
-      <div><dt>Sondage</dt><dd>${p ? (p.min === p.max ? pct(p.max, p.max % 1 ? 1 : 0) : `${String(p.min).replace(".", ",")}–${pct(p.max, p.max % 1 ? 1 : 0)}`) : "—"}</dd></div>
-      <div><dt>Accord</dt><dd>${m && m.score !== null ? `${m.score} %` : "—"}</dd></div>
-      <div><dt>Positions</dt><dd>${documented}/${model.topics.size}</dd></div>
-    </dl>
+  const url = (c.portrait_thumb && /^medias\/[\w-]+\.webp$/.test(c.portrait_thumb) ? c.portrait_thumb : "") || safeUrl(c.portrait_url);
+  return html`<article class="pcard2">
+    <a href="#/candidat/${c.id}" class="pc2-photo" tabindex="-1" aria-hidden="true" data-initials="${initials(c.name)}">${url ? html`<img src="${url}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}<span>${initials(c.name)}</span></a>
     ${followButton(c, { compact: true })}
+    <div class="pc2-body">
+      <h3><a href="#/candidat/${c.id}">${c.name}</a></h3>
+      <p class="pc2-party" title="${c.party || ""}${c.family && c.family !== c.party ? " · " + c.family : ""}">${c.party || c.family || ""}</p>
+      ${statusBadge(c)}
+      <dl class="pc2-stats">
+        <div><dt>Sondage</dt><dd>${p ? (p.min === p.max ? pct(p.max, p.max % 1 ? 1 : 0) : `${String(p.min).replace(".", ",")}–${pct(p.max, p.max % 1 ? 1 : 0)}`) : "—"}</dd></div>
+        <div><dt>Accord</dt><dd>${m && m.score !== null ? `${m.score} %` : "—"}</dd></div>
+        <div><dt>Positions</dt><dd>${documented}</dd></div>
+      </dl>
+    </div>
   </article>`;
 }
