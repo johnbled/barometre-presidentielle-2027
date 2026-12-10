@@ -19,6 +19,8 @@ Le site lit uniquement les fichiers de `data/`. **Une mise à jour d'actualité 
 - Il n'est **plus nécessaire** d'incrémenter un numéro de version (`?v=`) ni le cache du service worker : les données sont revalidées à chaque visite.
 - Ne pas modifier `index.html`, `app/` ni `ancienne-version.html` pour une mise à jour de contenu.
 - Ne pas créer ni commiter `data/medias.json` : il est généré à chaque publication (images des articles). Pour une vidéo, ajouter `video_url` à l'actualité (voir `docs/ACTUALITES.md`).
+- Ne pas commiter le dossier `medias/` : la publication y crée des vignettes WebP (articles en 960 et 240 px, portraits en 192 px) avec `sharp`, installé seulement pendant la publication. Sans `sharp`, le site garde les images d’origine.
+- Accessibilité : avant de publier une nouvelle vue, la passer à axe-core (0 violation attendue). Les attributs `aria-*` booléens s’écrivent `aria-x="${bool}"` : le gabarit `html` rend alors `"false"` au lieu d’effacer la valeur.
 
 ## Identifiants valides
 

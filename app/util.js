@@ -7,7 +7,9 @@ export const esc = (value) => String(value ?? "").replace(/[&<>"']/g, (c) => ESC
 export function html(strings, ...values) {
   let out = strings[0];
   values.forEach((v, i) => {
-    out += render(v) + strings[i + 1];
+    // Attribut ARIA booléen (aria-selected="${x}") : false doit s'écrire "false", pas disparaître.
+    const aria = typeof v === "boolean" && /aria-[a-z]+="$/.test(strings[i]);
+    out += (aria ? String(v) : render(v)) + strings[i + 1];
   });
   return { __html: out, toString() { return out; } };
 }
@@ -72,6 +74,6 @@ export function debounce(fn, ms = 200) {
 /** Avatar : portrait si disponible, initiales sinon (et en repli si l'image ne charge pas). */
 export function avatar(c, size = "md") {
   const ini = initials(c?.name);
-  const url = safeUrl(c?.portrait_url);
+  const url = (c?.portrait_thumb && /^medias\/[\w-]+\.webp$/.test(c.portrait_thumb) ? c.portrait_thumb : "") || safeUrl(c?.portrait_url);
   return html`<span class="avatar avatar-${size}" aria-hidden="true" data-initials="${ini}">${url ? html`<img src="${url}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.remove()">` : ""}<span>${ini}</span></span>`;
 }

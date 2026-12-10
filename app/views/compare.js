@@ -89,13 +89,13 @@ export function view(model, { args }) {
       <p class="small muted cmp-legend"><span class="scale-mini legend" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span> De gauche à droite : la première réponse proposée par le questionnaire jusqu’à la dernière. Touchez un sujet pour lire les positions et leurs sources.</p>
     </div>
 
-    <div class="card cmp-table" role="table" aria-label="Positions par sujet">
-      <div class="cmp-row cmp-headrow" role="row" style="--n:${people.length}">
-        <span role="columnheader" class="cmp-topic">Sujet</span>
-        <span role="columnheader" class="cmp-col me">Vous</span>
-        ${people.map((c, i) => html`<span role="columnheader" class="cmp-col cmp-c${i}">${avatar(c, "xs")}<span>${short(c)}</span></span>`)}
+    <div class="card cmp-table" role="region" aria-label="Positions par sujet">
+      <div class="cmp-row cmp-headrow" aria-hidden="true" style="--n:${people.length}">
+        <span class="cmp-topic">Sujet</span>
+        <span class="cmp-col me">Vous</span>
+        ${people.map((c, i) => html`<span class="cmp-col cmp-c${i}">${avatar(c, "xs")}<span>${short(c)}</span></span>`)}
       </div>
-      ${shown.length ? groupByDomain(shown).map(([d, list]) => html`<div class="cmp-domain" role="rowgroup"><p class="cmp-dname">${d.name}</p>${list.map((r) => row(model, r, people))}</div>`) : html`<p class="muted pad">Aucun sujet pour ce filtre.</p>`}
+      ${shown.length ? groupByDomain(shown).map(([d, list]) => html`<div class="cmp-domain" role="group" aria-label="${d.name}"><p class="cmp-dname" aria-hidden="true">${d.name}</p>${list.map((r) => row(model, r, people))}</div>`) : html`<p class="muted pad">Aucun sujet pour ce filtre.</p>`}
     </div>
     <p class="small muted">Un sujet sans position sourcée apparaît vide : ce n’est pas une position neutre, seulement une absence de source. L’accord entre deux personnalités utilise la même règle que le questionnaire.</p>`}`,
     mount(root) {
@@ -117,17 +117,18 @@ function groupByDomain(rows) {
 }
 
 function dots(v, cls = "") {
-  if (v === null) return html`<span class="scale-mini none ${cls}" aria-label="non documenté">—</span>`;
+  if (v === null) return html`<span class="scale-mini none ${cls}" aria-hidden="true">—</span>`;
   return html`<span class="scale-mini ${cls}" aria-hidden="true">${[-2, -1, 0, 1, 2].map((k) => html`<i class="${k === v ? "on" : ""}"></i>`)}</span>`;
 }
 
 function row(model, r, people) {
   const label = (v) => r.t.choices.find((c) => c.value === v)?.label || "";
-  return html`<details class="cmp-item" role="row">
+  return html`<details class="cmp-item">
     <summary class="cmp-row" style="--n:${people.length}">
-      <span class="cmp-topic" role="rowheader">${r.t.title}${r.spread !== null && r.spread >= 2 ? html` <em class="cmp-diff">divergent</em>` : ""}</span>
-      <span class="cmp-col me" role="cell" title="${r.mine !== null ? label(r.mine) : "Pas de réponse"}">${dots(r.mine, "me")}</span>
-      ${r.cells.map((x, i) => html`<span class="cmp-col cmp-c${i}" role="cell" title="${x.v !== null ? label(x.v) : "Position non documentée"}">${dots(x.v)}</span>`)}
+      <span class="cmp-topic">${r.t.title}${r.spread !== null && r.spread >= 2 ? html` <em class="cmp-diff">divergent</em>` : ""}</span>
+      <span class="sr-only"> : vous, ${r.mine !== null ? label(r.mine) : "pas de réponse"} ; ${r.cells.map((x) => `${x.c.name}, ${x.v !== null ? label(x.v) : "position non documentée"}`).join(" ; ")}</span>
+      <span class="cmp-col me" aria-hidden="true" title="${r.mine !== null ? label(r.mine) : "Pas de réponse"}">${dots(r.mine, "me")}</span>
+      ${r.cells.map((x, i) => html`<span class="cmp-col cmp-c${i}" aria-hidden="true" title="${x.v !== null ? label(x.v) : "Position non documentée"}">${dots(x.v)}</span>`)}
     </summary>
     <div class="cmp-detail">
       <p class="small"><strong>Vous :</strong> ${r.mine !== null ? label(r.mine) : html`<a href="#/questionnaire/${r.t.id}">répondre à ce sujet</a>`}</p>

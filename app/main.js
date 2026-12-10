@@ -108,9 +108,22 @@ document.addEventListener("click", (e) => {
     const on = b === tab;
     b.classList.toggle("on", on);
     b.setAttribute("aria-selected", on);
+    b.tabIndex = on ? 0 : -1;
   });
   set.querySelectorAll(":scope > [data-panel]").forEach((p) => (p.hidden = p.dataset.panel !== tab.dataset.tab));
   set.dispatchEvent(new CustomEvent("tabchange", { bubbles: true, detail: tab.dataset.tab }));
+});
+
+// Clavier dans une barre d'onglets : flèches, Début et Fin (motif ARIA « tabs »).
+document.addEventListener("keydown", (e) => {
+  const tab = e.target.closest?.('[role="tablist"] [role="tab"]');
+  if (!tab || !["ArrowLeft", "ArrowRight", "Home", "End"].includes(e.key)) return;
+  const all = [...tab.parentNode.querySelectorAll('[role="tab"]')];
+  const i = all.indexOf(tab);
+  const next = e.key === "Home" ? 0 : e.key === "End" ? all.length - 1 : (i + (e.key === "ArrowRight" ? 1 : -1) + all.length) % all.length;
+  e.preventDefault();
+  all[next].focus();
+  all[next].click();
 });
 
 // Actions communes à toutes les vues (suivre, garder un article, thème).

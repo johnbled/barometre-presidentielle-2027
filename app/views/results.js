@@ -36,7 +36,7 @@ export function view(model) {
       <button type="button" data-top="all" aria-pressed="${state.showAll}" class="${state.showAll ? "on" : ""}">Tout (${r.ranked.length})</button>
     </div>
 
-    <ol class="ranking">${list.map((row, i) => rankCard(model, row, i))}</ol>
+    <h2 class="sr-only">Classement</h2><ol class="ranking">${list.map((row, i) => rankCard(model, row, i))}</ol>
     <p class="small muted">Une personnalité apparaît à partir de 3 sujets comparés ; en dessous de ${SOLID_COMPARED}, son score est marqué « base fragile ». Les sujets sans position documentée ne comptent ni pour ni contre.</p>` },
       { key: "map", label: "Carte politique", content: mapSection(model) },
     ], { cls: "boxed" })}`,

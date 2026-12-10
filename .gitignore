@@ -3,3 +3,6 @@ node_modules/
 data/medias.json
 data-watch-report.md
 data/historique.json
+# Vignettes WebP générées à la publication et outil d'images (non publié)
+medias/
+.tools/

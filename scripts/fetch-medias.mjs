@@ -6,7 +6,9 @@
 // - Ne bloque jamais la publication : une page injoignable est simplement ignorée (sortie 0 dans tous les cas).
 // - Les URL déjà connues dans data/medias.json (restauré depuis le cache du workflow) ne sont pas refaites.
 // - Seules les vidéos YouTube, Dailymotion et Vimeo sont gardées en lecteur intégré ; les autres restent un lien.
-import { readFile, writeFile } from "node:fs/promises";
+import { readFile, writeFile, mkdir, access, readdir, unlink } from "node:fs/promises";
+import { createHash } from "node:crypto";
+import { createRequire } from "node:module";
 import { embedOf } from "../app/media.js";
 
 const OUT = "data/medias.json";
@@ -109,9 +111,85 @@ async function main() {
       console.log(`${r.image || r.video ? "✓" : "·"} ${r.status || r.error || ""} ${u}`);
     }
   }));
-  await writeFile(OUT, JSON.stringify({ schema_version: 1, updated_at: new Date().toISOString(), note: "Fichier généré à la publication par scripts/fetch-medias.mjs. Ne pas modifier à la main.", items }, null, 1) + "\n");
+  // Vignettes locales (WebP) : plus légères que les images d'origine et servies par le site lui-même.
+  const images = new Set();
+  for (const x of Object.values(items)) { if (x.image) images.add(x.image); if (x.video?.thumb) images.add(x.video.thumb); }
+  for (const n of act?.items || []) if (/^https:\/\//.test(n.image_url || "")) images.add(n.image_url);
+  const portraits = (ref?.candidates || []).filter((c) => /^https:\/\//.test(c.portrait_url || "")).map((c) => [c.id, c.portrait_url]);
+  const { thumbs, portraitThumbs } = await makeThumbs([...images], portraits);
+  await writeFile(OUT, JSON.stringify({ schema_version: 2, updated_at: new Date().toISOString(), note: "Fichier généré à la publication par scripts/fetch-medias.mjs. Ne pas modifier à la main.", items, thumbs, portraits: portraitThumbs }, null, 1) + "\n");
   const withMedia = Object.values(items).filter((x) => x.image || x.video).length;
   console.log(`Médias : ${withMedia}/${urls.length} articles illustrés (${todo.length} pages consultées, ${found} nouvelles illustrations).`);
+}
+
+// ---------- Vignettes ----------
+const THUMB_DIR = "medias";
+const sizes = { lg: 960, sm: 240 };
+
+async function loadSharp() {
+  const tries = [process.env.SHARP_PATH, `${process.cwd()}/.tools/node_modules/sharp`, "sharp"].filter(Boolean);
+  for (const t of tries) { try { return createRequire(import.meta.url)(t); } catch { /* suivant */ } }
+  return null;
+}
+
+async function exists(p) { try { await access(p); return true; } catch { return false; } }
+
+async function download(url) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), TIMEOUT);
+  try {
+    const res = await fetch(url, { headers: { "user-agent": UA, accept: "image/avif,image/webp,image/*" }, redirect: "follow", signal: ctrl.signal });
+    if (!res.ok || !/^image\//i.test(res.headers.get("content-type") || "")) return null;
+    const buf = Buffer.from(await res.arrayBuffer());
+    return buf.length > 12_000_000 ? null : buf;
+  } catch { return null; } finally { clearTimeout(timer); }
+}
+
+export async function makeThumbs(images, portraits) {
+  const thumbs = {};
+  const portraitThumbs = {};
+  const sharp = await loadSharp();
+  if (!sharp) {
+    console.log("Vignettes : sharp indisponible, images d'origine conservées.");
+    return { thumbs, portraitThumbs };
+  }
+  await mkdir(THUMB_DIR, { recursive: true });
+  const jobs = [
+    ...images.map((url) => ({ url, name: createHash("sha1").update(url).digest("hex").slice(0, 16), out: (n) => (thumbs[url] = n), kinds: ["lg", "sm"] })),
+    ...portraits.map(([id, url]) => ({ url, name: "p-" + createHash("sha1").update(url).digest("hex").slice(0, 12), out: (n) => (portraitThumbs[id] = n.sm), kinds: ["sm"], square: true })),
+  ];
+  let made = 0, kept = 0, failed = 0;
+  const queue = [...jobs];
+  const deadline = Date.now() + 150_000; // au-delà, on publie avec les images d'origine pour le reste
+  await Promise.all(Array.from({ length: CONCURRENCY }, async () => {
+    while (queue.length) {
+      const j = queue.shift();
+      const paths = Object.fromEntries(j.kinds.map((k) => [k, `${THUMB_DIR}/${j.name}-${k}.webp`]));
+      if ((await Promise.all(Object.values(paths).map(exists))).every(Boolean)) { j.out(paths); kept++; continue; }
+      if (Date.now() > deadline) { failed++; continue; }
+      const buf = await download(j.url);
+      if (!buf) { failed++; continue; }
+      try {
+        for (const k of j.kinds) {
+          const w = j.square ? 192 : sizes[k];
+          let img = sharp(buf, { failOn: "none" }).rotate();
+          img = j.square ? img.resize(w, w, { fit: "cover", position: "attention" }) : img.resize({ width: w, height: Math.round(w * (k === "sm" ? 0.75 : 0.5625)), fit: "cover", position: "attention", withoutEnlargement: false });
+          await img.webp({ quality: k === "sm" || j.square ? 70 : 74 }).toFile(paths[k]);
+        }
+        j.out(paths);
+        made++;
+      } catch { failed++; }
+    }
+  }));
+  // Ménage : on retire les vignettes qui ne servent plus (le dossier est conservé d'une publication à l'autre).
+  const used = new Set([...Object.values(thumbs).flatMap((t) => Object.values(t)), ...Object.values(portraitThumbs)]);
+  let removed = 0;
+  for (const f of await readdir(THUMB_DIR).catch(() => [])) {
+    if (!used.has(`${THUMB_DIR}/${f}`)) { await unlink(`${THUMB_DIR}/${f}`).catch(() => {}); removed++; }
+  }
+  console.log(`Vignettes : ${removed} retirées.`);
+  console.log(`Vignettes : ${made} créées, ${kept} déjà prêtes, ${failed} impossibles (image d'origine gardée).`);
+  return { thumbs, portraitThumbs };
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) main().catch((err) => { console.warn("fetch-medias : ignoré après erreur", err); });

@@ -36,7 +36,7 @@ export function view(model) {
       <div class="strip-chart" role="table" aria-label="Scores par personnalité">
         <div class="strip-axis" aria-hidden="true"><span></span><div class="strip-ticks">${ticks(axisMax).map((t) => html`<span style="left:${(t / axisMax) * 100}%">${t} %</span>`)}</div><span></span></div>
         ${rows.map((r) => html`<div class="strip-row ${mine.has(r.c.id) ? "mine" : ""}" role="row">
-          <a class="strip-label" role="rowheader" href="#/candidat/${r.c.id}">${avatar(r.c, "xs")}<span>${r.c.name}</span></a>
+          <span class="strip-label" role="rowheader"><a href="#/candidat/${r.c.id}">${avatar(r.c, "xs")}<span>${r.c.name}</span></a></span>
           <div class="strip-track" role="cell">
             ${ticks(axisMax).map((t) => html`<i class="grid" style="left:${(t / axisMax) * 100}%"></i>`)}
             <span class="range" style="left:${(r.min / axisMax) * 100}%;width:${((r.max - r.min) / axisMax) * 100}%"></span>
@@ -170,7 +170,7 @@ export function bindTooltip(root) {
   if (!tip) {
     tip = document.createElement("div");
     tip.id = "tooltip";
-    tip.setAttribute("role", "tooltip");
+    tip.setAttribute("aria-hidden", "true"); // doublon visuel : le texte est déjà dans l'aria-label du point
     document.body.appendChild(tip);
   }
   const show = (el) => {

@@ -34,7 +34,7 @@ export function view(model) {
     <div class="chips wrap filter-chips" role="group" aria-label="Statut">
       ${[["actifs", "En lice"], ["déclaré", "Déclarées"], ["pressenti", "Pressenties"], ["retiré", "Retirées"], ["suivies", "Suivies"]].map(([k, v]) => html`<button type="button" class="chip chip-toggle ${state.status === k ? "on" : ""}" data-st="${k}">${v}${counts[k] !== undefined ? html` <small>${counts[k]}</small>` : html` <small>${prof.followed.length}</small>`}</button>`)}
     </div>
-    <div id="clist" class="people-grid"></div>`,
+    <h2 class="sr-only">Liste des personnalités</h2><div id="clist" class="people-grid"></div>`,
     mount(root) {
       const list = root.querySelector("#clist");
       const draw = () => {

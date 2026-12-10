@@ -42,7 +42,7 @@ export function view(model) {
 
     ${whatsNew(model, prof)}
 
-    <div class="kpis" role="list">
+    <div class="kpis">
       ${kpiPerso(prof)}
       ${kpiPoll(model, prof)}
       ${kpiFoyer(model, prof)}
@@ -86,7 +86,7 @@ export function view(model) {
 }
 
 function kpiPerso(prof) {
-  return html`<a class="kpi" role="listitem" href="#/questionnaire">
+  return html`<a class="kpi" href="#/questionnaire">
     <span class="kpi-label">Personnalisation</span>
     <span class="kpi-value">${Math.round(prof.strength * 100)} %</span>
     ${meter(prof.strength * 100, { label: "Niveau de personnalisation" })}
@@ -98,7 +98,7 @@ function kpiPoll(model, prof) {
   const poll = model.polls[0];
   if (!poll) return "";
   const top = [...poll.results].filter((r) => typeof r.score === "number").sort((a, b) => b.score - a.score).slice(0, 3);
-  return html`<a class="kpi" role="listitem" href="#/sondages">
+  return html`<a class="kpi" href="#/sondages">
     <span class="kpi-label">Dernier sondage · ${poll.institute}</span>
     <ol class="kpi-list">${top.map((r) => html`<li><span>${model.byId.get(r.candidate_id)?.name || r.candidate_name}</span><b>${r.score_label || pct(r.score)}</b></li>`)}</ol>
     <span class="kpi-foot">publié ${fmtDate(poll.date)}</span>
@@ -108,9 +108,9 @@ function kpiPoll(model, prof) {
 function kpiFoyer(model, prof) {
   if (!model.foyer) return "";
   const f = prof.foyer;
-  if (!f.filled) return html`<a class="kpi kpi-cta" role="listitem" href="#/foyer"><span class="kpi-label">Mon foyer</span><span class="kpi-text">Estimez l’effet des programmes sur votre budget</span><span class="kpi-foot">Décrire mon foyer ${raw(icon("arrow"))}</span></a>`;
+  if (!f.filled) return html`<a class="kpi kpi-cta" href="#/foyer"><span class="kpi-label">Mon foyer</span><span class="kpi-text">Estimez l’effet des programmes sur votre budget</span><span class="kpi-foot">Décrire mon foyer ${raw(icon("arrow"))}</span></a>`;
   const e = f.effects[0];
-  return html`<a class="kpi" role="listitem" href="#/foyer/programmes">
+  return html`<a class="kpi" href="#/foyer/programmes">
     <span class="kpi-label">Mon foyer</span>
     <span class="kpi-value">${eur(f.sim.b.ir)}<small> d’impôt/an</small></span>
     <span class="kpi-foot">${e ? html`Plus fort effet : ${e.name.split(" ").slice(-1)[0]} ${eur(e.mid, true)}/an` : f.sim.pos ? `${f.sim.pos.pct} % vivent avec moins` : ""}</span>

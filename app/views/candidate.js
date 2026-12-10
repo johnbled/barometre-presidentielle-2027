@@ -30,11 +30,11 @@ export function view(model, { args }) {
         <p class="lede">${c.party || ""}${c.family && c.family !== c.party ? html` · <span class="muted">${c.family}</span>` : ""}</p>
         <div class="ph-badges">${statusBadge(c)}${followButton(c)}<a class="btn btn-sm btn-ghost" href="#/comparer/${[c.id, ...store.followed().filter((x) => x !== c.id)].slice(0, 2).join(",")}">${raw(icon("compare"))} Comparer</a></div>
       </div>
-      <dl class="ph-stats">
-        <div><dt>Sondage</dt><dd>${latest ? (latest.min === latest.max ? pct(latest.max, latest.max % 1 ? 1 : 0) : `${String(latest.min).replace(".", ",")}–${pct(latest.max, latest.max % 1 ? 1 : 0)}`) : "—"}</dd><small>${latest ? `${latest.institute}, ${fmtDate(latest.date)}` : "aucun score publié"}</small></div>
-        <div><dt>Accord</dt><dd>${match && match.compared >= 3 ? `${match.score} %` : "—"}</dd><small>${match && match.compared ? `sur ${match.compared} sujets comparés` : prof.answered ? "pas assez de sujets en commun" : "répondez au questionnaire"}</small></div>
-        <div><dt>Positions</dt><dd>${c.positions.filter((p) => p.source_url).length}</dd><small>sourcées sur ${model.topics.size} sujets</small></div>
-      </dl>
+      <div class="ph-stats">
+        <div><span class="ph-k">Sondage</span><strong class="ph-v">${latest ? (latest.min === latest.max ? pct(latest.max, latest.max % 1 ? 1 : 0) : `${String(latest.min).replace(".", ",")}–${pct(latest.max, latest.max % 1 ? 1 : 0)}`) : "—"}</strong><small>${latest ? `${latest.institute}, ${fmtDate(latest.date)}` : "aucun score publié"}</small></div>
+        <div><span class="ph-k">Accord</span><strong class="ph-v">${match && match.compared >= 3 ? `${match.score} %` : "—"}</strong><small>${match && match.compared ? `sur ${match.compared} sujets comparés` : prof.answered ? "pas assez de sujets en commun" : "répondez au questionnaire"}</small></div>
+        <div><span class="ph-k">Positions</span><strong class="ph-v">${c.positions.filter((p) => p.source_url).length}</strong><small>sourcées sur ${model.topics.size} sujets</small></div>
+      </div>
     </header>
 
     ${tabs("cand", [
