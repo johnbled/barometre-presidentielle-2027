@@ -6,6 +6,7 @@ import { priorityChip } from "./home.js";
 import { sectionHead } from "../components.js";
 import { foyer } from "../foyer.js";
 import { hasBackup, undoImport } from "../transfer.js";
+import * as notify from "../notify.js";
 
 export function view(model) {
   const followed = store.followed().map((id) => model.byId.get(id)).filter(Boolean);
@@ -30,6 +31,14 @@ export function view(model) {
           <div class="btn-row"><button type="button" class="btn" data-action="transfer">${raw(icon("external"))} Transférer vers un autre appareil</button>${hasBackup() ? html`<button type="button" class="btn btn-ghost" id="undo">Annuler le dernier transfert reçu</button>` : ""}</div>
         </section>
         <section class="card">
+          ${sectionHead("Notifications")}
+          ${notify.supported() ? html`
+          <p class="small">Recevez une alerte quand un nouveau sondage paraît ou qu’un article cite une personnalité que vous suivez${followed.length ? "" : " (sans personnalité suivie : tous les nouveaux articles)"}. Facultatif, sans compte : c’est votre navigateur qui vérifie les données publiques.</p>
+          <label class="switch"><input type="checkbox" id="notif" ${notify.enabled() ? "checked" : ""}><span>Me prévenir des nouveautés</span></label>
+          <div class="btn-row" id="notif-test" ${notify.enabled() ? "" : "hidden"}><button type="button" class="btn btn-ghost btn-sm" id="notif-try">Envoyer une notification d’essai</button></div>
+          <p class="small muted" id="notif-msg" aria-live="polite"></p>` : html`<p class="small muted">Ce navigateur ne permet pas les notifications de sites. Le bloc « Depuis votre visite » de votre veille résume les nouveautés à chaque ouverture.</p>`}
+        </section>
+        <section class="card">
           ${sectionHead("Sauvegarde")}
           <p>${answered} réponses enregistrées.</p>
           <label class="switch"><input type="checkbox" id="persist" ${store.persistence ? "checked" : ""}><span>Conserver mes réponses sur cet appareil</span></label>
@@ -52,6 +61,27 @@ export function view(model) {
     mount(root) {
       const msg = root.querySelector("#msg");
       root.querySelector("#undo")?.addEventListener("click", () => { if (confirm("Revenir aux données présentes avant le dernier transfert ?")) undoImport(); });
+      const nbox = root.querySelector("#notif");
+      if (nbox) {
+        const nmsg = root.querySelector("#notif-msg");
+        const explain = async () => {
+          if (!notify.enabled()) { nmsg.textContent = Notification.permission === "denied" ? "Les notifications sont bloquées pour ce site dans les réglages du navigateur." : ""; return; }
+          const cap = await notify.capability();
+          nmsg.textContent = cap === "background"
+            ? "Activé. Votre navigateur vérifie les nouveautés environ une fois par jour, même Civik fermé."
+            : "Activé. Sur cet appareil, les alertes arrivent tant qu’un onglet Civik reste ouvert (vérification toutes les deux heures). Pour les recevoir Civik fermé, installez le site comme application dans Chrome ou Edge.";
+        };
+        explain();
+        nbox.addEventListener("change", async () => {
+          if (nbox.checked) {
+            const r = await notify.enable(model);
+            if (!r.ok) nbox.checked = false;
+          } else await notify.disable(model);
+          root.querySelector("#notif-test").hidden = !notify.enabled();
+          explain();
+        });
+        root.querySelector("#notif-try").addEventListener("click", () => notify.test().catch(() => { nmsg.textContent = "La notification d’essai n’a pas pu s’afficher."; }));
+      }
       root.querySelector("#persist").addEventListener("change", (e) => store.setPersistence(e.target.checked));
       root.querySelector("#exp").addEventListener("click", () => {
         const blob = new Blob([JSON.stringify(store.exportPayload(), null, 2)], { type: "application/json" });

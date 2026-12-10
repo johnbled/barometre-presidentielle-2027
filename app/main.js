@@ -5,6 +5,7 @@ import { icon } from "./icons.js";
 import { esc } from "./util.js";
 import { rememberTab } from "./components.js";
 import { maybeWelcome, openWelcome } from "./welcome.js";
+import { initNotify } from "./notify.js";
 import { checkIncoming, openSend } from "./transfer.js";
 import * as home from "./views/home.js";
 import * as news from "./views/news.js";
@@ -172,13 +173,14 @@ loadData()
     model = m;
     render();
     checkIncoming().then((shown) => { if (!shown) maybeWelcome(); });
+    initNotify(m);
   })
   .catch((err) => {
     console.error(err);
     viewEl.innerHTML = `<div class="empty"><h2>Données indisponibles</h2><p>Le chargement a échoué (${esc(err.message)}). Vérifiez votre connexion puis rechargez la page.</p><button class="btn" onclick="location.reload()">Recharger</button></div>`;
   });
 
-if ("serviceWorker" in navigator && location.protocol === "https:") {
+if ("serviceWorker" in navigator && window.isSecureContext) {
   navigator.serviceWorker.register("./service-worker.js", { updateViaCache: "none" }).catch(() => {});
 }
 

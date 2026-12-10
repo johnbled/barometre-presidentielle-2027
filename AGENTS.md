@@ -37,6 +37,10 @@ node scripts/check-freshness.mjs # fraîcheur et cohérence des sondages (totaux
 
 Regrouper une mise à jour en **un seul commit** quand c'est possible. Si plusieurs commits partent à la suite, seul le dernier déploiement est conservé (les précédents sont annulés, ce n'est pas une erreur).
 
+## Notifications facultatives
+
+Dans « Mes données », la personne peut activer des alertes (nouveaux sondages, articles sur ses personnalités suivies). Pas de serveur d'envoi : `app/notify.js` garde dans le cache `civik-veille-etat` ce qui a déjà été vu, et `service-worker.js` compare avec les fichiers de `data/` (synchronisation périodique si le site est installé dans Chrome ou Edge, sinon toutes les deux heures tant qu'un onglet est ouvert). Rien à faire côté données : un nouvel article ou sondage publié suffit.
+
 ## Veille automatique
 
 Chaque matin, `.github/workflows/data-watch.yml` lance `scripts/check-freshness.mjs`. Si l'actualité n'a pas été mise à jour depuis plus de 2 jours, le référentiel depuis plus de 4 jours, ou si un sondage est incohérent (total au-delà des arrondis, dates, notice manquante, personnalité en double), une issue « Alerte données » est ouverte. Elle se ferme d'elle-même à la vérification suivante réussie.
