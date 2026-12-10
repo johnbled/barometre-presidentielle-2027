@@ -999,3 +999,20 @@ dialog.welcome::backdrop { background: rgba(8, 20, 15, .55); backdrop-filter: bl
 @media (max-width: 760px) { .start { grid-template-columns: minmax(0, 1fr); } .start .btn-row .btn { width: 100%; } }
 .kpis:has(> :nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (max-width: 760px) { .start-steps { grid-template-columns: 1fr 1fr; } .start-steps li:first-child { display: none; } .start-steps small { display: none; } .start-steps li > a, .start-steps li:not(:has(a)) { padding: 8px; } .start-steps strong { font-size: .82rem; } }
+/* Questionnaire : réponses « compromis » et « sans avis » en second plan, navigation toujours à portée */
+.choices-alt { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 2px; }
+.choice-mini { display: inline-flex; gap: 8px; align-items: center; padding: 6px 12px; border-radius: 999px; border: 1px dashed var(--line); color: var(--ink-2); font-size: .86rem; cursor: pointer; }
+.choice-mini input { accent-color: var(--primary); width: 16px; height: 16px; margin: 0; }
+.choice-mini:hover { border-color: var(--primary); }
+.choice-mini.on { border-style: solid; border-color: var(--primary); background: var(--primary-soft); color: var(--ink); }
+@media (max-width: 760px) {
+  .question h2 { font-size: 1.25rem; }
+  .question .q-text { font-size: .98rem; }
+  .choice { padding: 10px 12px; font-size: .94rem; line-height: 1.35; }
+  .q-nav { position: sticky; z-index: 5; bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom) + 8px); margin: 0 -8px -8px; padding: 8px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; box-shadow: 0 6px 20px rgba(0, 0, 0, .12); flex-wrap: nowrap; }
+  .q-nav .btn { min-height: 40px; padding: 8px 14px; white-space: nowrap; }
+  .q-nav .q-prev-l { display: none; }
+  .q-nav .btn-text { padding: 8px 6px; }
+  .q-nav .btn-ghost { border-color: transparent; }
+}
+@media (max-width: 360px) { .q-nav .btn { padding: 8px 10px; font-size: .84rem; gap: 4px; } .q-nav .btn-text { font-size: .84rem; } }
