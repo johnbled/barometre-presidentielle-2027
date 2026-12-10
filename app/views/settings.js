@@ -53,7 +53,7 @@ export function view(model) {
           ${sectionHead("Méthode et sources")}
           <p class="small">${model.notice}</p>
           <p class="small muted">Données mises à jour le ${fmtDate(model.updatedAt, { long: true, year: true })}. Signaler une erreur : <a href="https://github.com/johnbled/barometre-presidentielle-2027/issues" target="_blank" rel="noopener">ouvrir un ticket</a>.</p>
-          <p><button type="button" class="btn btn-ghost" data-action="welcome">Revoir la présentation du site</button></p>
+          <p class="btn-row"><a class="btn btn-ghost" href="#/methode">Méthode et charte de neutralité</a><button type="button" class="btn btn-ghost" data-action="welcome">Revoir la présentation du site</button></p>
           <p class="small"><a href="./ancienne-version.html">Ancienne version du site</a></p>
         </section>
       </div>

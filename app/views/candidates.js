@@ -9,7 +9,8 @@ const state = { q: "", status: "actifs", family: "", sort: "" };
 export function view(model) {
   const prof = profile(model);
   const latest = latestPollScores(model);
-  if (!state.sort) state.sort = prof.ranking.ready || prof.followed.length ? "perso" : "polls";
+  // Par défaut : ordre alphabétique (neutre). « Pour moi » dès qu'on a répondu ou suivi quelqu'un.
+  if (!state.sort) state.sort = prof.ranking.ready || prof.followed.length ? "perso" : "az";
   const families = [...new Set(model.candidates.map((c) => c.family).filter(Boolean))].sort((a, b) => a.localeCompare(b, "fr"));
   const counts = { actifs: model.candidates.filter((c) => c.status !== "retiré").length, déclaré: model.candidates.filter((c) => c.status === "déclaré").length, pressenti: model.candidates.filter((c) => c.status === "pressenti").length, retiré: model.candidates.filter((c) => c.status === "retiré").length };
 

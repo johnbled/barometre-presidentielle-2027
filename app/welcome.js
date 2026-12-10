@@ -123,8 +123,9 @@ const TOUR = [
   { sel: [".pstrip"], title: "Mes personnalités", text: "Pour chaque personnalité suivie : sondage, accord avec vos réponses, articles de la semaine et dernière actualité. Touchez ☆ pour suivre ou ne plus suivre." },
   { sel: [".journal"], title: "À la une, pour vous", text: "Les articles sont choisis selon vos choix ; la ligne « Pour vous » explique pourquoi. Tout article renvoie vers sa source." },
   { sel: ['.tabbar a[href="#/questionnaire"]', '.side-nav a[href="#/questionnaire"]'], title: "Le questionnaire", text: "C’est lui qui fait vivre le tableau de bord. Vous y trouverez aussi Mon foyer et Mes résultats." },
-  { sel: ['.tabbar a[href="#/sondages"]', '.side-nav a[href="#/sondages"]'], title: "Actualité, sondages, personnalités", text: "Le fil complet avec filtres, tous les sondages et une fiche par personnalité, avec les sources." },
-  { sel: ['.topbar a[href="#/donnees"]', '.side-nav a[href="#/donnees"]'], title: "Mes données", text: "Vos réponses restent sur cet appareil. Vous pouvez les sauvegarder, les effacer, et revoir cette présentation ici." },
+  { sel: ['.tabbar a[href="#/sondages"]', '.side-nav a[href="#/sondages"]'], title: "Les sondages", text: "La dernière enquête hypothèse par hypothèse, le panorama et le second tour, avec la notice de chaque sondage." },
+  { sel: ['.tabbar [data-action="more"]'], title: "Toutes les pages", text: "Le fil complet, le comparateur, l’agenda, Mon foyer et Mes données sont dans « Plus »." },
+  { sel: ['.side-nav a[href="#/donnees"]'], title: "Mes données", text: "Vos réponses restent sur cet appareil. Vous pouvez les sauvegarder, les effacer, et revoir cette présentation ici." },
 ];
 
 let tour = null;
