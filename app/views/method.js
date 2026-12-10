@@ -2,7 +2,7 @@
 import { html, raw, fmtDate } from "../util.js";
 import { icon } from "../icons.js";
 import { tabs, rememberTab } from "../components.js";
-import { SOLID_COMPARED, MIN_COMPARED, MIN_ANSWERS } from "../match.js";
+import { SOLID_COMPARED, MIN_COMPARED, MIN_ANSWERS, PRIOR_TOPICS } from "../match.js";
 
 export function view(model) {
   // #/methode#accord ouvre directement l'onglet « Calcul de l'accord ».
@@ -23,7 +23,7 @@ export function view(model) {
           <li><strong>Des sources pour chaque affirmation.</strong> Chaque position, article et sondage renvoie au document d’origine. Une position sans source n’est pas affichée.</li>
           <li><strong>Pas de moyenne de sondages.</strong> Chaque enquête est montrée telle qu’elle a été publiée, avec sa notice ; les hypothèses différentes ne sont pas mélangées dans un chiffre unique.</li>
           <li><strong>Un ordre neutre par défaut.</strong> L’annuaire des personnalités est trié par ordre alphabétique tant que vous n’avez rien renseigné.</li>
-          <li><strong>Une absence n’est pas une position.</strong> Un sujet sans position documentée reste vide ; il ne compte ni pour ni contre dans les calculs.</li>
+          <li><strong>Une absence n’est pas une position.</strong> Un sujet sans position documentée reste vide ; il ne compte ni pour ni contre, mais un score calculé sur peu de sujets est ramené vers 50 % (voir « Calcul de l’accord »).</li>
           <li><strong>Vos données restent chez vous.</strong> Pas de compte, pas de publicité, pas de mesure d’audience nominative : vos réponses ne quittent pas cet appareil.</li>
         </ul>
       </section>` },
@@ -33,8 +33,9 @@ export function view(model) {
           <li>Chaque réponse du questionnaire est placée sur une échelle de cinq crans, de la première à la dernière option proposée. « Compromis » et « sans avis » ne sont pas comptés.</li>
           <li>Chaque position publique sourcée d’une personnalité est placée sur la même échelle.</li>
           <li>Sur un sujet, l’accord vaut 100 % si vous êtes au même cran, 75 % à un cran d’écart, et ainsi de suite jusqu’à 0 % aux deux extrémités.</li>
-          <li>Le score global est la moyenne de ces accords, pondérée par l’importance que vous donnez à chaque sujet (de « secondaire » à « décisive »).</li>
-          <li>Un score apparaît à partir de ${MIN_COMPARED} sujets en commun et de ${MIN_ANSWERS} réponses. En dessous de ${SOLID_COMPARED} sujets en commun, il est marqué « base fragile » et classé après les scores solides.</li>
+          <li>On fait la moyenne de ces accords sur les sujets où la position de la personnalité est connue, pondérée par l’importance que vous donnez à chaque sujet (de « secondaire » à « décisive »). C’est l’accord « brut ».</li>
+          <li>Pour que le nombre de positions connues compte, on ajoute à ce calcul l’équivalent de ${PRIOR_TOPICS} sujets fictifs à 50 % (ni d’accord, ni en désaccord). Plus il y a de sujets comparés, moins ils pèsent : sur 8 sujets comparés, ils comptent pour moitié ; sur 30, pour un cinquième environ. Exemple : 86 % sur 10 sujets donne 70 %, alors que 81 % sur 26 sujets donne 74 %. C’est ce score ajusté qui est affiché et qui sert au classement partout sur le site.</li>
+          <li>Un score apparaît à partir de ${MIN_COMPARED} sujets en commun et de ${MIN_ANSWERS} réponses. En dessous de ${SOLID_COMPARED} sujets en commun, il est en plus marqué « base fragile ».</li>
         </ol>
         <p class="small muted">C’est une mesure de proximité avec des positions publiques, pas une prévision ni un jugement sur la sincérité des engagements.</p>
       </section>` },

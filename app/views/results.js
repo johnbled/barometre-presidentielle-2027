@@ -2,7 +2,7 @@
 import { html, raw, avatar, plural } from "../util.js";
 import { icon } from "../icons.js";
 import { store } from "../store.js";
-import { rankCandidates, axisScore, SOLID_COMPARED, MIN_ANSWERS } from "../match.js";
+import { rankCandidates, axisScore, SOLID_COMPARED, MIN_COMPARED, MIN_ANSWERS } from "../match.js";
 import { positionValue, choiceValue } from "../data.js";
 import { meter, followButton, statusBadge, empty, choicesNav, tabs } from "../components.js";
 import { bindTooltip } from "./polls.js";
@@ -36,8 +36,8 @@ export function view(model) {
       <button type="button" data-top="all" aria-pressed="${state.showAll}" class="${state.showAll ? "on" : ""}">Tout (${r.ranked.length})</button>
     </div>
 
-    <h2 class="sr-only">Classement</h2><ol class="ranking">${list.map((row, i) => html`${row.fragile && (i === 0 || !list[i - 1].fragile) ? html`<li class="rank-sep"><strong>Base fragile</strong> · moins de ${SOLID_COMPARED} sujets en commun : classées après les autres, quel que soit leur score.</li>` : ""}${rankCard(model, row, i)}`)}</ol>
-    <p class="small muted">Une personnalité apparaît à partir de 3 sujets comparés ; en dessous de ${SOLID_COMPARED}, son score est marqué « base fragile ». Les sujets sans position documentée ne comptent ni pour ni contre.</p>` },
+    <h2 class="sr-only">Classement</h2><ol class="ranking">${list.map((row, i) => rankCard(model, row, i, r.answered))}</ol>
+    <p class="small muted">Le score tient compte du nombre de sujets comparés : moins une personnalité a de positions documentées sur vos réponses, plus son score est ramené vers 50 %. Une personnalité apparaît à partir de ${MIN_COMPARED} sujets comparés ; en dessous de ${SOLID_COMPARED}, elle est marquée « base fragile ». <a href="#/methode#accord">Détail du calcul</a></p>` },
       { key: "map", label: "Carte politique", content: mapSection(model) },
     ], { cls: "boxed" })}`,
     mount(root) {
@@ -47,7 +47,7 @@ export function view(model) {
         window.dispatchEvent(new Event("app:rerender"));
       }));
       root.querySelector("[data-export]")?.addEventListener("click", () => {
-        const payload = { ...store.exportPayload(), ranking: r.ranked.map((x, i) => ({ rank: i + 1, id: x.candidate.id, name: x.candidate.name, score: x.score, compared: x.compared })) };
+        const payload = { ...store.exportPayload(), ranking: r.ranked.map((x, i) => ({ rank: i + 1, id: x.candidate.id, name: x.candidate.name, score: x.score, raw: x.raw, compared: x.compared })) };
         const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
         const a = document.createElement("a");
         a.href = URL.createObjectURL(blob);
@@ -60,7 +60,7 @@ export function view(model) {
   };
 }
 
-function rankCard(model, row, i) {
+function rankCard(model, row, i, answered) {
   const c = row.candidate;
   const best = row.details.slice(0, 3);
   const worst = [...row.details].sort((a, b) => a.agreement - b.agreement).slice(0, 3).filter((d) => d.agreement < 0.75);
@@ -69,9 +69,10 @@ function rankCard(model, row, i) {
       <span class="rank-num">${i + 1}</span>
       ${avatar(c, "lg")}
       <div class="rc-id"><a href="#/candidat/${c.id}"><h3>${c.name}</h3></a><p class="muted small">${c.party || c.family || ""}</p>${statusBadge(c)}</div>
-      <div class="rc-score"><b>${row.score} %</b><small>${plural(row.compared, "sujet comparé", "sujets comparés")}</small></div>
+      <div class="rc-score"><b>${row.score} %</b><small>${row.compared} sur ${answered} sujets comparés</small></div>
     </div>
     ${meter(row.score, { label: `${row.score} % d’accord` })}
+    ${row.raw !== row.score ? html`<p class="small muted rc-raw">${row.raw} % d’accord sur les ${row.compared} sujets où sa position est connue, ajusté à ${row.score} % car sa position n’est connue que sur ${row.compared} de vos ${answered} réponses.</p>` : ""}
     ${row.compared < SOLID_COMPARED ? html`<p class="flag">Base fragile : peu de positions documentées en commun avec vos réponses.</p>` : ""}
     ${row.redlineConflicts.length ? html`<p class="flag warn">Ligne rouge franchie : ${row.redlineConflicts.map((d) => d.topic.title).join(", ")}.</p>` : ""}
     <details class="rc-detail"><summary>Pourquoi ce score ?</summary>

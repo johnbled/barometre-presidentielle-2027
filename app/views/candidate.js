@@ -32,7 +32,7 @@ export function view(model, { args }) {
       </div>
       <div class="ph-stats">
         <div><span class="ph-k">Sondage</span><strong class="ph-v">${latest ? (latest.min === latest.max ? pct(latest.max, latest.max % 1 ? 1 : 0) : `${String(latest.min).replace(".", ",")}–${pct(latest.max, latest.max % 1 ? 1 : 0)}`) : "—"}</strong><small>${latest ? `${latest.institute}, ${fmtDate(latest.date)}` : "aucun score publié"}</small></div>
-        <div><span class="ph-k">Accord</span><strong class="ph-v">${match && match.compared >= 3 ? `${match.score} %` : "—"}</strong><small>${match && match.compared ? `sur ${match.compared} sujets comparés` : prof.answered ? "pas assez de sujets en commun" : "répondez au questionnaire"} · <a href="#/methode#accord">calcul</a></small></div>
+        <div><span class="ph-k">Accord</span><strong class="ph-v">${match && match.compared >= 3 ? `${match.score} %` : "—"}</strong><small>${match && match.compared ? `sur ${match.compared} sujets comparés${match.compared >= 3 && match.raw !== match.score ? ` (${match.raw} % brut)` : ""}` : prof.answered ? "pas assez de sujets en commun" : "répondez au questionnaire"} · <a href="#/methode#accord">calcul</a></small></div>
         <div><span class="ph-k">Positions</span><strong class="ph-v">${c.positions.filter((p) => p.source_url).length}</strong><small>sourcées sur ${model.topics.size} sujets</small></div>
       </div>
     </header>
