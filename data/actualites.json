@@ -18,6 +18,36 @@
   },
   "items": [
     {
+      "id": "2026-12-10-lcp-ecologistes-vote-accord-lfi",
+      "date": "2026-12-10",
+      "category": "alliances",
+      "title": "Présidentielle 2027 : Les Écologistes votent jusqu’à dimanche pour valider l’accord avec La France insoumise",
+      "summary": "Publié le 10 décembre, LCP rapporte que les adhérents des Écologistes votent du jeudi 10 décembre jusqu’à dimanche matin sur l’accord conclu avec La France insoumise en vue de la présidentielle. Selon l’article, Marine Tondelier appelle à soutenir cette « coalition » autour de la candidature de Jean-Luc Mélenchon, sur un programme commun de onze priorités, tout en promettant une campagne propre aux écologistes. LCP indique que l’accord a provoqué des départs, dont celui de Yannick Jadot, tandis que Sandrine Rousseau le soutient.",
+      "candidate_ids": [
+        "marine-tondelier",
+        "jean-luc-melenchon",
+        "sandrine-rousseau"
+      ],
+      "topic_ids": [],
+      "source_title": "LCP — Assemblée nationale (avec AFP)",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-votent-jusqu-a-dimanche-pour-valider-l-accord-avec",
+      "checked_at": "2026-12-10"
+    },
+    {
+      "id": "2026-12-10-afp-glucksmann-censure-budget",
+      "date": "2026-12-10",
+      "category": "campagne",
+      "title": "Budget : « en tant que candidat à la présidentielle », Glucksmann pas favorable à la censure",
+      "summary": "Selon une dépêche AFP publiée le 10 décembre, Raphaël Glucksmann a déclaré, lors d’un déplacement dans le Loiret en marge d’une visite de l’usine Duralex, qu’« en tant que candidat à la présidentielle » il n’aurait pas voté la censure du gouvernement sur le budget, en invoquant le besoin de stabilité avant l’élection. L’AFP rapporte qu’il dit comprendre la motion déposée par une majorité de députés socialistes, qu’il juge « libres », et qu’il présente l’élection présidentielle comme la véritable « censure ».",
+      "candidate_ids": [
+        "raphael-glucksmann"
+      ],
+      "topic_ids": [],
+      "source_title": "AFP, repris par La Gazette France",
+      "url": "https://www.lagazettefrance.fr/article/budget-en-tant-que-candidat-a-la-presidentielle-glucksmann-pas-favorable-a-la-censure",
+      "checked_at": "2026-12-10"
+    },
+    {
       "id": "2026-12-10-lcp-lisnard-securite-sociale",
       "date": "2026-12-10",
       "category": "propositions",
