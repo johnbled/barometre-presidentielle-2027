@@ -41,6 +41,13 @@ export function view(model) {
       </div>
     </header>
 
+    <div class="kpis" role="list">
+      ${kpiPerso(prof)}
+      ${kpiPoll(model, prof)}
+      ${kpiFoyer(model, prof)}
+      ${kpiAgenda(model)}
+    </div>
+
     ${lead ? html`<section class="journal card" aria-label="À la une de votre veille">
       ${leadStory(model, lead)}
       <div class="j-side">${side.map((x) => sideStory(model, x))}</div>
@@ -51,12 +58,6 @@ export function view(model) {
       <div class="rail">${videos.map((n) => html`<article class="v-card">${newsVisual(model, n, { size: "md" })}<a class="v-title" href="${safeUrl(n.url)}" target="_blank" rel="noopener">${n.title}</a><span class="v-meta">${n.source_title} · ${relDate(n.date)}</span></article>`)}</div>
     </section>` : ""}
 
-    <div class="kpis" role="list">
-      ${kpiPerso(prof)}
-      ${kpiPoll(model, prof)}
-      ${kpiFoyer(model, prof)}
-      ${kpiAgenda(model)}
-    </div>
 
     ${showOnboarding ? onboarding(model, latest) : ""}
 
