@@ -97,7 +97,7 @@ export function view(model, { args }) {
       </div>
       ${shown.length ? groupByDomain(shown).map(([d, list]) => html`<div class="cmp-domain" role="group" aria-label="${d.name}"><p class="cmp-dname" aria-hidden="true">${d.name}</p>${list.map((r) => row(model, r, people))}</div>`) : html`<p class="muted pad">Aucun sujet pour ce filtre.</p>`}
     </div>
-    <p class="small muted">Un sujet sans position sourcée apparaît vide : ce n’est pas une position neutre, seulement une absence de source. L’accord entre deux personnalités utilise la même règle que le questionnaire.</p>`}`,
+    <p class="small muted">Un sujet sans position sourcée apparaît vide : ce n’est pas une position neutre, seulement une absence de source. L’accord entre deux personnalités utilise la même règle que le questionnaire (<a href="#/methode#accord">comment c’est calculé</a>).</p>`}`,
     mount(root) {
       root.querySelectorAll("[data-slot]").forEach((sel) => sel.addEventListener("change", () => {
         const next = [...ids];

@@ -19,6 +19,7 @@ import * as topic from "./views/topic.js";
 import * as agenda from "./views/agenda.js";
 import * as settings from "./views/settings.js";
 import * as foyerView from "./views/foyer.js";
+import * as method from "./views/method.js";
 
 const ROUTES = [
   { path: "", view: home, nav: "home" },
@@ -33,11 +34,12 @@ const ROUTES = [
   { path: "sujet", view: topic, nav: "quiz" },
   { path: "agenda", view: agenda, nav: "calendar" },
   { path: "donnees", view: settings, nav: "user" },
+  { path: "methode", view: method, nav: "method" },
 ];
 
 const NAV = [
   { id: "home", href: "#/", label: "Ma veille", short: "Veille", icon: "home", tab: true },
-  { id: "news", href: "#/actualite", label: "Actualité", short: "Actu", icon: "news", tab: true },
+  { id: "news", href: "#/actualite", label: "Actualité", short: "Actu", icon: "news" },
   { id: "polls", href: "#/sondages", label: "Sondages", short: "Sondages", icon: "polls", tab: true },
   { id: "people", href: "#/candidats", label: "Personnalités", short: "Candidats", icon: "people", tab: true },
   { id: "compare", href: "#/comparer", label: "Comparer", icon: "compare" },
@@ -46,6 +48,7 @@ const NAV = [
   { id: "results", href: "#/resultats", label: "Mes résultats", icon: "results" },
   { id: "calendar", href: "#/agenda", label: "Agenda de l’élection", icon: "calendar" },
   { id: "user", href: "#/donnees", label: "Mes données", icon: "user" },
+  { id: "method", href: "#/methode", label: "Méthode et neutralité", icon: "info" },
 ];
 
 let model = null;
@@ -62,9 +65,11 @@ function parseHash() {
 function renderNav(active) {
   const side = NAV.map((n) => `<a href="${n.href}" class="nav-item ${n.id === active ? "active" : ""}" ${n.id === active ? 'aria-current="page"' : ""}>${icon(n.icon)}<span>${esc(n.label)}</span></a>`).join("");
   document.getElementById("sideNav").innerHTML = side;
+  // Barre du bas (mobile) : quatre destinations principales + « Plus » pour tout le reste.
+  const inMore = !NAV.some((n) => n.tab && (n.id === active || (n.id === "quiz" && (active === "results" || active === "foyer"))));
   document.getElementById("tabBar").innerHTML = NAV.filter((n) => n.tab)
     .map((n) => `<a href="${n.href}" class="tab-item ${n.id === active || (n.id === "quiz" && (active === "results" || active === "foyer")) ? "active" : ""}" ${n.id === active ? 'aria-current="page"' : ""}>${icon(n.icon)}<span>${esc(n.short || n.label)}</span></a>`)
-    .join("");
+    .join("") + `<button type="button" class="tab-item ${inMore ? "active" : ""}" data-action="more" aria-haspopup="dialog">${icon("more")}<span>Plus</span></button>`;
   const dark = document.documentElement.dataset.theme === "dark" || (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
   document.getElementById("sideFoot").innerHTML = `
     <button type="button" class="nav-item" data-action="welcome">${icon("info")}<span>Présentation du site</span></button>
@@ -90,7 +95,11 @@ function render({ keepScroll = false } = {}) {
   viewEl.innerHTML = String(out.html);
   document.title = (out.title ? out.title + " · " : "") + "CIVIK · Présidentielle 2027";
   out.mount?.(viewEl);
-  if (keepScroll && routeKey === lastRouteKey) window.scrollTo(0, y);
+  markOverflow(viewEl);
+  const anchor = decodeURIComponent(location.hash).split("#")[2];
+  const target = anchor && /^[\w-]+$/.test(anchor) ? document.getElementById(anchor) : null;
+  if (target) target.scrollIntoView();
+  else if (keepScroll && routeKey === lastRouteKey) window.scrollTo(0, y);
   else {
     window.scrollTo(0, 0);
     if (lastRouteKey) viewEl.focus({ preventScroll: true });
@@ -115,6 +124,39 @@ document.addEventListener("click", (e) => {
   set.dispatchEvent(new CustomEvent("tabchange", { bubbles: true, detail: tab.dataset.tab }));
 });
 
+// Menu « Plus » (mobile) : toutes les pages, la présentation et le thème.
+function openMore() {
+  document.getElementById("moreSheet")?.remove();
+  const active = (ROUTES.find((r) => r.path === parseHash().route) || ROUTES[0]).nav;
+  const dark = document.documentElement.dataset.theme === "dark" || (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
+  const dlg = document.createElement("dialog");
+  dlg.id = "moreSheet";
+  dlg.className = "sheet";
+  dlg.setAttribute("aria-label", "Toutes les pages");
+  dlg.innerHTML = `<div class="sheet-head"><strong>Toutes les pages</strong><button type="button" class="icon-btn" data-close aria-label="Fermer">${icon("close")}</button></div>
+    <nav class="sheet-nav">${NAV.map((n) => `<a href="${n.href}" class="nav-item ${n.id === active ? "active" : ""}" ${n.id === active ? 'aria-current="page"' : ""}>${icon(n.icon)}<span>${esc(n.label)}</span></a>`).join("")}</nav>
+    <div class="sheet-foot"><button type="button" class="nav-item" data-action="welcome">${icon("info")}<span>Présentation du site</span></button><button type="button" class="nav-item" data-action="theme">${icon(dark ? "sun" : "moon")}<span>${dark ? "Thème clair" : "Thème sombre"}</span></button></div>`;
+  document.body.appendChild(dlg);
+  const close = () => { dlg.close(); dlg.remove(); };
+  dlg.addEventListener("click", (e) => { if (e.target === dlg || e.target.closest("[data-close], a, [data-action]")) setTimeout(close); });
+  dlg.addEventListener("cancel", (e) => { e.preventDefault(); close(); });
+  dlg.showModal();
+}
+
+// Onglets qui débordent : un fondu sur le bord indique qu'on peut faire défiler, l'onglet actif reste visible.
+function markOverflow(root) {
+  root.querySelectorAll(".tablist, .choices-nav").forEach((el) => {
+    const update = () => {
+      el.classList.toggle("fade-end", el.scrollLeft + el.clientWidth < el.scrollWidth - 4);
+      el.classList.toggle("fade-start", el.scrollLeft > 4);
+    };
+    update();
+    el.addEventListener("scroll", update, { passive: true });
+    const on = el.querySelector('[aria-selected="true"], .on');
+    if (on && el.scrollWidth > el.clientWidth) el.scrollLeft = Math.max(0, on.offsetLeft - 24);
+  });
+}
+
 // Clavier dans une barre d'onglets : flèches, Début et Fin (motif ARIA « tabs »).
 document.addEventListener("keydown", (e) => {
   const tab = e.target.closest?.('[role="tablist"] [role="tab"]');
@@ -137,6 +179,7 @@ document.addEventListener("click", (e) => {
   else if (action === "priority") store.togglePriority(id);
   else if (action === "welcome") openWelcome();
   else if (action === "transfer") openSend();
+  else if (action === "more") openMore();
   else if (action === "theme") {
     const dark = document.documentElement.dataset.theme === "dark" || (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
     const next = dark ? "light" : "dark";

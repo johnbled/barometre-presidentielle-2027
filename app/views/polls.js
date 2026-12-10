@@ -5,7 +5,7 @@ import { icon } from "../icons.js";
 import { profile } from "../personalize.js";
 import { sectionHead, followButton, tabs } from "../components.js";
 
-const state = { window: 30, person: "" };
+const state = { window: 30, person: "", hyp: 0 };
 
 const scoreText = (s) => pct(s, s % 1 ? 1 : 0);
 
@@ -25,11 +25,12 @@ export function view(model) {
     html: html`
     <header class="page-head">
       <div><p class="eyebrow">Intentions de vote</p><h1>Sondages</h1>
-      <p class="lede">Chaque point est une enquête publiée, sans moyenne entre hypothèses différentes. Dernière publication : ${fmtDate(latestDate, { long: true })}.</p></div>
+      <p class="lede">Les intentions de vote publiées, telles quelles, avec leur notice et sans moyenne. Dernière publication : ${fmtDate(latestDate, { long: true })}. <a href="#/methode#sondages">Notre méthode</a></p></div>
     </header>
 
     ${tabs("polls", [
-      { key: "pano", label: "Premier tour", content: html`<section class="card chart-card" aria-labelledby="h-pano">
+      { key: "last", label: "Dernière enquête", content: latestSection(model, mine) },
+      { key: "pano", label: "Panorama", content: html`<section class="card chart-card" aria-labelledby="h-pano">
       <div class="section-head"><div><h2 id="h-pano">Premier tour : panorama</h2><p class="muted">Chaque point est le score d’une personnalité dans une hypothèse de sondage. Le trait relie le plus bas et le plus haut score relevés sur la période.</p></div>
         <div class="seg" role="group" aria-label="Période">${[14, 30, 60].map((d) => html`<button type="button" data-win="${d}" class="${state.window === d ? "on" : ""}">${d} j</button>`)}</div></div>
       <div class="legend"><span><i class="lg-dot latest"></i>Enquête la plus récente</span><span><i class="lg-dot"></i>Enquêtes précédentes</span>${mine.size ? html`<span><i class="lg-row"></i>Vos personnalités</span>` : ""}</div>
@@ -58,8 +59,9 @@ export function view(model) {
       <div class="poll-list">${groupByWave(model.polls).map((w) => waveItem(model, w, mine))}</div>
     </section>` },
     ], { cls: "boxed" })}
-    ${pm.chart_rule ? html`<p class="small muted method">${raw(icon("info"))} ${pm.chart_rule}</p>` : ""}`,
+    ${pm.chart_rule ? html`<details class="method-box"><summary>${raw(icon("info"))} Méthode : comment lire ces sondages</summary><p class="small">${pm.chart_rule}</p><p class="small">Un sondage teste souvent plusieurs <strong>hypothèses</strong>, c’est-à-dire plusieurs listes de candidats. Le score d’une personnalité change selon les concurrents testés : il ne faut pas comparer deux chiffres issus d’hypothèses différentes comme une évolution.</p></details>` : ""}`,
     mount(root) {
+      root.querySelectorAll("[data-hyp]").forEach((b) => b.addEventListener("click", () => { state.hyp = Number(b.dataset.hyp); window.dispatchEvent(new Event("app:rerender")); }));
       root.querySelectorAll("[data-win]").forEach((b) => b.addEventListener("click", () => { state.window = Number(b.dataset.win); window.dispatchEvent(new Event("app:rerender")); }));
       const sel = root.querySelector("#evoPerson");
       const drawEvo = () => (root.querySelector("#evoChart").innerHTML = String(evolution(model, sel.value)));
@@ -140,6 +142,29 @@ function duelsSection(model, mine) {
         <p class="small muted">${last.poll.institute} · ${fmtDate(last.date)}${history.length > 1 ? html` · ${history.length} enquêtes` : ""}</p>
       </article>`;
     })}</div>
+  </section>`;
+}
+
+// La dernière enquête publiée, une hypothèse à la fois : la lecture la plus simple pour un non-spécialiste.
+function latestSection(model, mine) {
+  const wave = groupByWave(model.polls)[0];
+  if (!wave) return html`<p class="muted pad">Aucune enquête publiée.</p>`;
+  const p = wave[0];
+  const h = wave[Math.min(state.hyp, wave.length - 1)];
+  const notice = safeUrl(p.notice_url || p.source_url);
+  const res = [...h.results].filter((r) => typeof r.score === "number").sort((a, b) => b.score - a.score);
+  const max = Math.max(...res.map((r) => r.score), 10);
+  return html`<section class="card chart-card" aria-labelledby="h-last">
+    <div class="section-head"><div><h2 id="h-last">${p.institute}${p.sponsor ? html` <small class="muted">pour ${p.sponsor}</small>` : ""}</h2>
+      <p class="muted">Publié le ${fmtDate(p.date, { long: true })} · terrain du ${fmtDate(p.fieldwork_start)} au ${fmtDate(p.fieldwork_end)}${p.sample_size ? ` · ${num(p.sample_size)} personnes` : ""}${notice ? html` · <a href="${notice}" target="_blank" rel="noopener">notice ${p.notice_number || ""} ${raw(icon("external"))}</a>` : ""}</p></div></div>
+    ${wave.length > 1 ? html`<p class="small hyp-help">Cette enquête teste ${wave.length} hypothèses (listes de candidats différentes). Choisissez-en une :</p>
+    <div class="hyp-pick" role="group" aria-label="Hypothèse">${wave.map((x, i) => html`<button type="button" class="chip chip-toggle ${x === h ? "on" : ""}" aria-pressed="${x === h}" data-hyp="${i}">${x.hypothesis_label || `Hypothèse ${i + 1}`}</button>`)}</div>` : ""}
+    <ul class="bars last-bars">${res.map((r) => {
+      const c = model.byId.get(r.candidate_id);
+      const ci = r.ci_low != null && r.ci_high != null ? ` (entre ${String(r.ci_low).replace(".", ",")} et ${scoreText(r.ci_high)})` : "";
+      return html`<li class="${mine.has(r.candidate_id) ? "mine" : ""}"><span class="bar-label">${c ? html`<a href="#/candidat/${c.id}">${c.name}</a>` : r.candidate_name}</span><span class="bar-track" aria-hidden="true"><span style="width:${(r.score / max) * 100}%"></span></span><b title="${ci ? "Intervalle de confiance" + ci : ""}">${r.score_label || scoreText(r.score)}</b></li>`;
+    })}</ul>
+    <p class="small muted">${model.pollingMethodology?.uncertainty || "Une différence de quelques points peut se situer dans la marge d’erreur."}</p>
   </section>`;
 }
 

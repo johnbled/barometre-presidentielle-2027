@@ -24,6 +24,7 @@ const P = {
   filter: '<path d="M4 6h16M7 12h10M10 18h4"/>',
   compare: '<path d="M8 4v16M16 4v16M4 8h4M16 8h4M4 16h4M16 16h4"/>',
   play: '<path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/>',
+  more: '<circle cx="5.5" cy="12" r="1.4" fill="currentColor"/><circle cx="12" cy="12" r="1.4" fill="currentColor"/><circle cx="18.5" cy="12" r="1.4" fill="currentColor"/>',
   close: '<path d="M6 6l12 12M18 6L6 18"/>',
   paper: '<path d="M5 4h11v15a1 1 0 0 0 1 1H6a2 2 0 0 1-2-2V5a1 1 0 0 1 1-1zM16 8h3v11a1 1 0 0 1-2 0M7 8h6M7 12h6M7 16h4"/>',
 };
