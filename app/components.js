@@ -54,7 +54,7 @@ export function newsCard(model, item, { reasons = null, compact = false, lead = 
         <button type="button" class="icon-btn sm ${saved ? "on" : ""}" data-action="save" data-id="${item.id}" aria-pressed="${saved}" aria-label="${saved ? "Retirer de ma liste" : "Garder pour plus tard"}">${raw(icon("bookmark"))}</button>
         <a class="icon-btn sm" href="${url}" target="_blank" rel="noopener" aria-label="Lire l’article sur ${esc(item.source_title)}">${raw(icon("external"))}</a>
       </div></div>
-    <h3 class="news-title"><a href="${url}" target="_blank" rel="noopener">${item.title}</a></h3>
+    <h3 class="news-title"><a href="${url}" target="_blank" rel="noopener">${newsTitle(item)}</a></h3>
     ${compact ? "" : html`<p class="news-summary">${item.summary}</p>`}
     ${reasons ? reasonLine(reasons) : ""}
     ${item.candidate_ids.length || item.topic_ids.length ? html`<div class="news-foot chips">${item.candidate_ids.slice(0, compact ? 3 : 5).map((id) => candidateLink(model, id))}${compact ? "" : item.topic_ids.slice(0, 3).map((t) => topicChip(model, t))}</div>` : ""}
@@ -97,7 +97,7 @@ export function newsRow(model, item, { reasons = null } = {}) {
     <summary>
       <span class="nrow-main">
         <span class="nrow-meta"><span class="cat">${cat}</span><span>${item.source_title}</span><span aria-hidden="true">·</span><time datetime="${item.date}">${relDate(item.date)}</time></span>
-        <span class="nrow-title">${item.title}</span>
+        <span class="nrow-title">${newsTitle(item)}</span>
         ${why ? html`<span class="nrow-why">${raw(icon("spark"))}<span>${why}</span></span>` : ""}
       </span>
       ${item.image_url || item.video?.thumb ? html`<span class="nrow-thumb ${item.video ? "is-video" : ""}" aria-hidden="true"><img src="${item.image_sm || item.video.thumb_sm || item.video.thumb}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.remove()">${item.video ? raw(icon("play")) : ""}</span>` : people.length ? html`<span class="stack" aria-hidden="true">${people.slice(0, 3).map((c) => avatar(c, "xs"))}${people.length > 3 ? html`<span class="stack-more">+${people.length - 3}</span>` : ""}</span>` : ""}
@@ -138,6 +138,11 @@ export function rememberTab(group, key) {
 
 // Visuel d'un article : photo de la source, vignette vidéo (lecteur chargé seulement au clic),
 // ou, à défaut, une composition avec les portraits des personnalités citées.
+/** Titre d'article, avec la mention « EN » et la langue déclarée pour les lecteurs d'écran s'il est en anglais. */
+export function newsTitle(item) {
+  return item.lang === "en" ? html`<abbr class="lang-badge" title="Article en anglais">EN</abbr><span lang="en">${item.title}</span>` : html`${item.title}`;
+}
+
 export function newsVisual(model, item, { size = "md", play = true } = {}) {
   const people = item.candidate_ids.map((id) => model.byId.get(id)).filter(Boolean);
   const small = size === "sm" || size === "xs";

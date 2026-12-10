@@ -176,7 +176,7 @@ select { min-height: 44px; border: 1px solid var(--line); border-radius: 999px; 
 .seg .on { background: var(--surface); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,.1); }
 .seg input { position: absolute; opacity: 0; pointer-events: none; }
 .seg.big { margin-bottom: 16px; }
-.seg.big button { padding: 9px 20px; font-size: .95rem; }
+.seg.big button { padding: 7px 16px; font-size: .88rem; }
 
 /* ---------- Ma veille ---------- */
 .home-head { align-items: stretch; }
@@ -1049,3 +1049,25 @@ dialog.welcome::backdrop { background: rgba(8, 20, 15, .55); backdrop-filter: bl
 .charter, .steps-list { margin: 0; padding-left: 1.2em; display: grid; gap: 10px; }
 .charter li::marker { color: var(--primary); }
 .steps-list li::marker { color: var(--primary); font-weight: 750; }
+/* Cohérence graphique : titres de page avec la même typographie que le journal ; deux formes de sélecteurs seulement
+   (onglets soulignés pour changer de contenu, sélecteur segmenté pour filtrer ou changer de vue). */
+h1 { font-family: var(--serif); font-weight: 700; letter-spacing: -.01em; }
+.choices-nav a, .seg button, .seg label { padding: 7px 14px; font-size: .88rem; font-weight: 600; }
+.choices-nav { padding: 3px; background: var(--surface-2); }
+.choices-nav a.on, .seg .on { background: var(--surface); color: var(--ink); box-shadow: 0 1px 3px rgba(0, 0, 0, .1); }
+/* Valeurs : un nombre et son unité ne se séparent jamais */
+.ph-v, .pcard-stats dd, .strip-val, .kpi-list b, .rc-score b, .bars b { white-space: nowrap; }
+/* Titres en anglais */
+.lang-badge { display: inline-block; margin-right: 6px; padding: 0 5px; border-radius: 4px; border: 1px solid var(--line); font-size: .66rem; font-weight: 750; letter-spacing: .04em; color: var(--muted); vertical-align: .15em; font-family: var(--font); }
+/* Comparateur : une carte par sujet sur mobile, une ligne par personne avec son nom */
+.cmp-who { display: none; }
+@media (max-width: 760px) {
+  .cmp-headrow { display: none; }
+  .cmp-row { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 16px; padding: 10px 14px; }
+  .cmp-row .cmp-topic { grid-column: 1 / -1; }
+  .cmp-row .cmp-col { justify-content: space-between; align-items: center; gap: 10px; font-size: .82rem; }
+  .cmp-who { display: block; color: var(--ink-2); font-weight: 600; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; border-left: 3px solid var(--cmp, var(--accent)); padding-left: 7px; }
+  .cmp-row .cmp-topic { margin-bottom: 3px; }
+  .scale-mini { grid-template-columns: repeat(5, 12px); gap: 3px; }
+  .scale-mini i { width: 12px; height: 12px; }
+}
