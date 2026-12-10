@@ -27,7 +27,7 @@ export function view(model, { args }) {
       <div class="ph-main">
         <h1>${c.name}</h1>
         <p class="lede">${c.party || ""}${c.family && c.family !== c.party ? html` · <span class="muted">${c.family}</span>` : ""}</p>
-        <div class="ph-badges">${statusBadge(c)}${followButton(c)}</div>
+        <div class="ph-badges">${statusBadge(c)}${followButton(c)}<a class="btn btn-sm btn-ghost" href="#/comparer/${[c.id, ...store.followed().filter((x) => x !== c.id)].slice(0, 2).join(",")}">${raw(icon("compare"))} Comparer</a></div>
       </div>
       <dl class="ph-stats">
         <div><dt>Sondage</dt><dd>${latest ? (latest.min === latest.max ? pct(latest.max, latest.max % 1 ? 1 : 0) : `${String(latest.min).replace(".", ",")}–${pct(latest.max, latest.max % 1 ? 1 : 0)}`) : "—"}</dd><small>${latest ? `${latest.institute}, ${fmtDate(latest.date)}` : "aucun score publié"}</small></div>
