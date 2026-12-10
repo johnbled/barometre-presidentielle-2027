@@ -4,7 +4,7 @@ import { icon } from "../icons.js";
 import { store } from "../store.js";
 import { positionValue, choiceValue } from "../data.js";
 import { profile, latestPollScores, scoreNews } from "../personalize.js";
-import { statusBadge, followButton, newsRow, sourceLink, empty, tabs } from "../components.js";
+import { statusBadge, followButton, newsRow, sourceLink, empty, tabs, historyLine } from "../components.js";
 import { evolution, bindTooltip } from "./polls.js";
 
 export function view(model, { args }) {
@@ -17,6 +17,7 @@ export function view(model, { args }) {
   const hasPolls = model.polls.some((p) => p.results.some((r) => r.candidate_id === c.id));
   const pres = c.presentation || {};
   const posByTopic = new Map(c.positions.map((p) => [p.topic_id, p]));
+  const hist = (model.history || []).filter((e) => e.candidate_id === c.id);
 
   return {
     title: c.name,
@@ -47,6 +48,10 @@ export function view(model, { args }) {
         })}</div>` : empty("Aucune position individuelle suffisamment documentée n’est encore intégrée pour cette personnalité.")}
       </div>` },
       hasPolls && { key: "polls", label: "Sondages", content: html`<div class="card chart-card">${evolution(model, c.id)}<a class="link-more" href="#/sondages">Tous les sondages ${raw(icon("arrow"))}</a></div>` },
+      { key: "hist", label: "Historique", count: hist.filter((e) => !e.bulk).length || undefined, content: html`<div class="card">
+        <p class="small muted">Ce que le site a enregistré, date par date : changements de position, nouvelles positions sourcées, statut et programme. Les positions recensées lors de la constitution de la base sont regroupées en fin de liste.</p>
+        ${hist.length ? html`<ul class="hist-list">${[...hist.filter((e) => !e.bulk), ...hist.filter((e) => e.bulk)].slice(0, 80).map((e) => historyLine(model, e, { withName: false }))}</ul>` : empty("Aucun changement enregistré pour l’instant.")}
+      </div>` },
       { key: "bio", label: "Parcours et programme", content: html`<div class="bio-grid">
         <div class="card">
           <h3>Parcours</h3>

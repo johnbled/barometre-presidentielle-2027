@@ -952,3 +952,24 @@ dialog.welcome::backdrop { background: rgba(8, 20, 15, .55); backdrop-filter: bl
   .scale-mini i { width: 10px; height: 10px; }
   .cmp-headrow { top: var(--topbar-h); }
 }
+
+/* ---------- Quoi de neuf et historique ---------- */
+.whatsnew { padding: 14px 16px !important; margin-bottom: 14px; border-left: 4px solid var(--accent) !important; }
+.wn-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; }
+.wn-head h2 { margin: 0; font-size: 1rem; }
+.wn-stats { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.wn-stats > * { display: flex; align-items: baseline; gap: 6px; color: var(--ink); text-decoration: none; font-size: .86rem; }
+.wn-stats b { font-size: 1.25rem; font-variant-numeric: tabular-nums; color: var(--accent); }
+.wn-stats small { color: var(--muted); }
+.whatsnew-none { display: flex; gap: 6px; align-items: center; margin: -4px 0 12px; }
+.whatsnew-none .ic { width: 15px; height: 15px; color: var(--primary); }
+.hist-list { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 0; }
+.hist { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 10px; padding: 9px 0; border-top: 1px solid var(--line); }
+.hist:first-child { border-top: 0; }
+.hist time { font-size: .76rem; color: var(--muted); font-weight: 600; padding-top: 2px; }
+.hist p { margin: 0; font-size: .9rem; }
+.hist p + p { margin-top: 2px; }
+.hist-changement { background: linear-gradient(90deg, var(--warn-soft), transparent 60%); border-radius: 8px; padding-left: 6px; }
+.hist-list.compact .hist { padding: 6px 0; }
+.hist-list.compact .hist p.small { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+@media (max-width: 640px) { .hist { grid-template-columns: 1fr; gap: 2px; } .wn-stats { gap: 6px 14px; } }

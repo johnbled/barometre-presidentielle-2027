@@ -11,6 +11,7 @@ const FILES = {
   implications: "data/implications.json",
   foyer: "data/foyer.json",
   medias: "data/medias.json",
+  historique: "data/historique.json",
 };
 
 async function getJson(path, optional = false) {
@@ -30,7 +31,7 @@ async function getJson(path, optional = false) {
 const STATUS_ORDER = { déclaré: 0, pressenti: 1, retiré: 2 };
 
 export async function loadData() {
-  const [q, ref, act, cal, imp, foyer, medias] = await Promise.all([
+  const [q, ref, act, cal, imp, foyer, medias, hist] = await Promise.all([
     getJson(FILES.questionnaire),
     getJson(FILES.referentiel),
     getJson(FILES.actualites, true),
@@ -38,8 +39,11 @@ export async function loadData() {
     getJson(FILES.implications, true),
     getJson(FILES.foyer, true),
     getJson(FILES.medias, true),
+    getJson(FILES.historique, true),
   ]);
-  return buildModel(q, ref, act, cal, imp, foyer, medias);
+  const model = buildModel(q, ref, act, cal, imp, foyer, medias);
+  model.history = buildHistory(model, hist);
+  return model;
 }
 
 export function buildModel(q, ref, act, cal, imp, foyer = null, medias = null) {
@@ -172,4 +176,12 @@ export function positionValue(model, position) {
 
 function httpsOnly(u) {
   return /^https:\/\//i.test(String(u || "")) ? String(u) : "";
+}
+
+/** Historique des positions et statuts (data/historique.json, généré à la publication), du plus récent au plus ancien. */
+export function buildHistory(model, hist) {
+  return (hist?.events || [])
+    .filter((e) => e && model.byId.has(e.candidate_id) && (!e.topic_id || model.topics.has(e.topic_id)))
+    .map((e) => ({ ...e, source_url: httpsOnly(e.source_url) }))
+    .sort((a, b) => (b.date || "").localeCompare(a.date || ""));
 }
