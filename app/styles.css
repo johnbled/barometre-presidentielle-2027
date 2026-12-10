@@ -831,3 +831,34 @@ select { min-height: 44px; border: 1px solid var(--line); border-radius: 999px; 
 .journal-head .eyebrow { flex-wrap: wrap; }
 .next-date { color: inherit; text-decoration: none; border-bottom: 1px dotted currentColor; }
 .next-date:hover { color: var(--accent); }
+
+/* Ma veille : bandeau « Mes personnalités » */
+.pstrip { margin-bottom: 14px; }
+.pstrip-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin-bottom: 8px; }
+.pstrip-head h2 { margin: 0; font-size: 1.05rem; }
+.pstrip-head h2 small { font-size: .78rem; color: var(--muted); font-weight: 600; margin-left: 4px; }
+.pstrip-head .link-more { margin: 0; font-size: .85rem; }
+.pstrip-rail { display: grid; gap: 12px; grid-auto-flow: column; grid-auto-columns: calc((100% - 36px) / 4); overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; scrollbar-width: thin; }
+.pstrip-rail > .pcard { scroll-snap-align: start; }
+@media (max-width: 1250px) { .pstrip-rail { grid-auto-columns: calc((100% - 24px) / 3); } }
+.pcard { position: relative; display: flex; flex-direction: column; gap: 10px; padding: 14px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); min-width: 0; transition: border-color .15s; }
+.pcard:hover { border-color: var(--primary); }
+.pcard-id { display: flex; gap: 10px; align-items: center; min-width: 0; padding-right: 44px; color: var(--ink); text-decoration: none; }
+.pcard-id > span:not(.avatar) { display: flex; flex-direction: column; min-width: 0; }
+.pcard-id strong { font-size: 1rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pcard-id small { color: var(--muted); font-size: .78rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pcard .btn-follow { position: absolute; top: 12px; right: 12px; }
+.pcard .btn-follow.compact span { display: none; }
+.pcard-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 0; padding: 8px; background: var(--surface-2); border-radius: 12px; }
+.pcard-stats div { text-align: center; min-width: 0; }
+.pcard-stats dt { font-size: .62rem; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; font-weight: 650; white-space: nowrap; }
+.pcard-stats dd { margin: 0; font-weight: 750; font-variant-numeric: tabular-nums; font-size: .95rem; white-space: nowrap; }
+.pcard-news { display: flex; flex-direction: column; gap: 2px; margin: 0; color: var(--ink); text-decoration: none; font-size: .84rem; line-height: 1.3; }
+.pcard-news small { color: var(--muted); font-size: .7rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pcard-news span { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-weight: 560; }
+.pcard-news:hover span { color: var(--primary); }
+@media (max-width: 900px) {
+  .pstrip-rail { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0 -16px; padding: 2px 16px 4px; gap: 10px; }
+  .pstrip-rail::-webkit-scrollbar { display: none; }
+  .pcard { flex: 0 0 78%; max-width: 300px; scroll-snap-align: start; }
+}
