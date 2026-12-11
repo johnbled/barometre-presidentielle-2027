@@ -55,7 +55,12 @@ for (const p of [...ref.polls, ...ref.second_round_polls]) {
   if (!isUrl(p.notice_url)) errors.push(`sondage ${p.id} : notice de la Commission des sondages manquante`);
   else if (host(p.notice_url) !== "commission-des-sondages.fr") warnings.push(`sondage ${p.id} : la notice ne pointe pas vers la Commission des sondages`);
   count("sondages", p.source_url);
-  for (const r of p.results || []) if (typeof r.score !== "number") errors.push(`sondage ${p.id} : score manquant pour ${r.candidate_id}`);
+  for (const r of p.results || []) {
+    if (typeof r.score === "number") continue;
+    // Score vide autorisé seulement s'il est explicitement marqué « - » (non publié par la notice).
+    if (r.score === null && r.score_label === "-") warnings.push(`sondage ${p.id} : score vide (« - ») pour ${r.candidate_id}`);
+    else errors.push(`sondage ${p.id} : score manquant pour ${r.candidate_id}`);
+  }
   const sum = (p.results || []).reduce((s, r) => s + (r.score || 0), 0);
   if (p.results && (sum < 98.5 || sum > 102)) warnings.push(`sondage ${p.id} : total ${sum} %`);
   for (const m of p.matchups || []) if (Math.abs(m.score_a + m.score_b - 100) > 1) errors.push(`duel ${p.id} / ${m.id} : total ${m.score_a + m.score_b} %`);
