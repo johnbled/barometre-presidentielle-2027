@@ -565,6 +565,14 @@
       "publisher": "Commission des sondages / Ifop-Fiducial",
       "checked_at": "2026-12-11",
       "role": "Source primaire pour les neuf configurations d'intentions de vote intégrées."
+    },
+    {
+      "title": "OpinionWay — notice n°10424, Présitrack vague 5 (Les Echos et Radio Classique)",
+      "url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2455",
+      "date": "2026-12-10",
+      "publisher": "Commission des sondages / OpinionWay",
+      "checked_at": "2026-12-11",
+      "role": "Source primaire pour les trois hypothèses de premier tour intégrées."
     }
   ],
   "candidates": [
@@ -11279,7 +11287,7 @@
     "341": "s",
     "342": ".",
     "last_checked": "2026-12-11",
-    "latest_intention_vote_notice": "10423"
+    "latest_intention_vote_notice": "10424"
   },
   "changes_since_previous": [
     {
@@ -11349,6 +11357,11 @@
         "marine-le-pen"
       ],
       "summary": "Mise à jour de la fiche programme de Marine Le Pen : le suivi Swipe Your President recense un 12e plan thématique publié le 8 décembre sur les frais bancaires. Ajout d’une idée et d’une entrée d’historique, avec attribution explicite à une source de presse secondaire ; le programme reste classé comme partiel."
+    },
+    {
+      "date": "2026-12-11",
+      "type": "sondages",
+      "summary": "Ajout de la notice OpinionWay n°10424 (Présitrack vague 5, Les Echos et Radio Classique, terrain 8–9 décembre, publication 10 décembre) : trois hypothèses de premier tour, colonne « publié », sans hypothèse de second tour. Fourchettes calculées sur l’effectif exprimant un vote (614 ou 598)."
     }
   ],
   "unknown_topics": [
@@ -17755,6 +17768,376 @@
         }
       ],
       "note": "Base utile : inscrits ayant l’intention de voter et ayant exprimé une intention. La notice donne 929/881/889 personnes selon l’hypothèse. Le rapport indique des marges variables d’environ ±2,5 points sur les scores principaux ; aucun intervalle individuel complet n’est ajouté ici. Les configurations ne sont pas comparables comme une série temporelle."
+    },
+    {
+      "id": "opinionway-10424-1t-h1",
+      "publication_date": "2026-12-10",
+      "fieldwork_start": "2026-12-08",
+      "fieldwork_end": "2026-12-09",
+      "institute": "OpinionWay",
+      "sponsor": "Les Echos et Radio Classique",
+      "notice_number": "10424",
+      "round": "Premier tour",
+      "hypothesis_id": "opinionway-10424-h1",
+      "hypothesis_label": "Hypothèse 1 : Gabriel Attal et Édouard Philippe candidats",
+      "sample_size": 1014,
+      "registered_sample": 944,
+      "effective_sample_size": 614,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "source_title": "OpinionWay — Présitrack vague 5, notice n°10424 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2455",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2455",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": 0.2,
+          "ci_high": 1.8
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 18,
+          "score_label": "18 %",
+          "ci_low": 15.0,
+          "ci_high": 21.0
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": 0.2,
+          "ci_high": 1.8
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": 0.2,
+          "ci_high": 1.8
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 12,
+          "score_label": "12 %",
+          "ci_low": 9.4,
+          "ci_high": 14.6
+        },
+        {
+          "candidate_id": "dominique-de-villepin",
+          "candidate_name": "Dominique de Villepin",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": 0.2,
+          "ci_high": 1.8
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": 0.9,
+          "ci_high": 3.1
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 7,
+          "score_label": "7 %",
+          "ci_low": 5.0,
+          "ci_high": 9.0
+        },
+        {
+          "candidate_id": "teddy-riner",
+          "candidate_name": "Teddy Riner",
+          "score": 0,
+          "score_label": "0 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": 1.7,
+          "ci_high": 4.3
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 16,
+          "score_label": "16 %",
+          "ci_low": 13.1,
+          "ci_high": 18.9
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": 0.2,
+          "ci_high": 1.8
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": 1.7,
+          "ci_high": 4.3
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 34,
+          "score_label": "34 %",
+          "ci_low": 30.3,
+          "ci_high": 37.7
+        }
+      ],
+      "checked_at": "2026-12-11"
+    },
+    {
+      "id": "opinionway-10424-1t-h2",
+      "publication_date": "2026-12-10",
+      "fieldwork_start": "2026-12-08",
+      "fieldwork_end": "2026-12-09",
+      "institute": "OpinionWay",
+      "sponsor": "Les Echos et Radio Classique",
+      "notice_number": "10424",
+      "round": "Premier tour",
+      "hypothesis_id": "opinionway-10424-h2",
+      "hypothesis_label": "Hypothèse 2 : Édouard Philippe candidat du centre, sans Gabriel Attal",
+      "sample_size": 1014,
+      "registered_sample": 944,
+      "effective_sample_size": 598,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "source_title": "OpinionWay — Présitrack vague 5, notice n°10424 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2455",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2455",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": 0.2,
+          "ci_high": 1.8
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 17,
+          "score_label": "17 %",
+          "ci_low": 14.0,
+          "ci_high": 20.0
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": 0.2,
+          "ci_high": 1.8
+        },
+        {
+          "candidate_id": "marine-tondelier",
+          "candidate_name": "Marine Tondelier",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": 0.2,
+          "ci_high": 1.8
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 12,
+          "score_label": "12 %",
+          "ci_low": 9.4,
+          "ci_high": 14.6
+        },
+        {
+          "candidate_id": "dominique-de-villepin",
+          "candidate_name": "Dominique de Villepin",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": 0.9,
+          "ci_high": 3.1
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 9,
+          "score_label": "9 %",
+          "ci_low": 6.7,
+          "ci_high": 11.3
+        },
+        {
+          "candidate_id": "teddy-riner",
+          "candidate_name": "Teddy Riner",
+          "score": 0,
+          "score_label": "0 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": 1.6,
+          "ci_high": 4.4
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 16,
+          "score_label": "16 %",
+          "ci_low": 13.1,
+          "ci_high": 18.9
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": 0.2,
+          "ci_high": 1.8
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": 1.6,
+          "ci_high": 4.4
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 34,
+          "score_label": "34 %",
+          "ci_low": 30.2,
+          "ci_high": 37.8
+        }
+      ],
+      "checked_at": "2026-12-11"
+    },
+    {
+      "id": "opinionway-10424-1t-h3",
+      "publication_date": "2026-12-10",
+      "fieldwork_start": "2026-12-08",
+      "fieldwork_end": "2026-12-09",
+      "institute": "OpinionWay",
+      "sponsor": "Les Echos et Radio Classique",
+      "notice_number": "10424",
+      "round": "Premier tour",
+      "hypothesis_id": "opinionway-10424-h3",
+      "hypothesis_label": "Hypothèse 3 : Édouard Philippe et David Lisnard, sans Gabriel Attal, Bruno Retailleau ni Marine Tondelier",
+      "sample_size": 1014,
+      "registered_sample": 944,
+      "effective_sample_size": 614,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas",
+      "source_title": "OpinionWay — Présitrack vague 5, notice n°10424 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2455",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2455",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": 0.2,
+          "ci_high": 1.8
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 18,
+          "score_label": "18 %",
+          "ci_low": 15.0,
+          "ci_high": 21.0
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": 0.9,
+          "ci_high": 3.1
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 12,
+          "score_label": "12 %",
+          "ci_low": 9.4,
+          "ci_high": 14.6
+        },
+        {
+          "candidate_id": "dominique-de-villepin",
+          "candidate_name": "Dominique de Villepin",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": 0.9,
+          "ci_high": 3.1
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 8,
+          "score_label": "8 %",
+          "ci_low": 5.9,
+          "ci_high": 10.1
+        },
+        {
+          "candidate_id": "teddy-riner",
+          "candidate_name": "Teddy Riner",
+          "score": 0,
+          "score_label": "0 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 18,
+          "score_label": "18 %",
+          "ci_low": 15.0,
+          "ci_high": 21.0
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": 0.2,
+          "ci_high": 1.8
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": 1.7,
+          "ci_high": 4.3
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 35,
+          "score_label": "35 %",
+          "ci_low": 31.2,
+          "ci_high": 38.8
+        }
+      ],
+      "checked_at": "2026-12-11"
     }
   ],
   "polling_methodology": {
@@ -17767,10 +18150,10 @@
     "second_round_rule": "Les duels de second tour sont affichés comme des hypothèses distinctes. Les résultats d’un duel ne doivent pas être comparés à ceux d’un autre duel comme s’il s’agissait d’un classement. Les scores sont exprimés en pourcentage des suffrages exprimés.",
     "last_notice_review": {
       "date": "2026-12-11",
-      "latest_iv_notice": "10423",
+      "latest_iv_notice": "10424",
       "latest_iv_publication_date": "2026-12-10",
-      "latest_iv_institute": "Ifop-Fiducial",
-      "result": "La Commission des sondages recense la notice IV n°10423, publiée le 10 décembre pour LCI et Sud Radio. Les cinq hypothèses de premier tour et quatre duels de second tour ont été relevés dans le PDF original ; les scénarios sont conservés séparément. Les notices n°10420 (potentiel électoral), 10421 (crèches), 10422 (rapports de force de second tour) et 10418 (défense) ne sont pas des notices d'intentions de vote et sont exclues."
+      "latest_iv_institute": "OpinionWay",
+      "result": "La Commission des sondages recense la notice IV n°10424 (OpinionWay, Présitrack vague 5, pour Les Echos et Radio Classique), publiée le 10 décembre : trois hypothèses de premier tour relevées dans la colonne « publié » de la notice, aucune hypothèse de second tour. Les notices n°10425 (stature présidentielle, Verian) et 10426 (baromètre des personnalités, Cluster17) ne sont pas des intentions de vote et sont exclues."
     }
   },
   "programme_tracking": {
