@@ -11375,14 +11375,6 @@
       "effective_sample_size": 1197,
       "results": [
         {
-          "candidate_id": "nathalie-arthaud",
-          "candidate_name": "Nathalie Arthaud",
-          "score": null,
-          "score_label": "-",
-          "ci_low": null,
-          "ci_high": null
-        },
-        {
           "candidate_id": "jean-luc-melenchon",
           "candidate_name": "Jean-Luc Mélenchon",
           "score": 18,
@@ -11494,7 +11486,8 @@
           "ci_low": 0.8,
           "ci_high": 2.2
         }
-      ]
+      ],
+      "note": "Nathalie Arthaud figure dans cette hypothèse avec « - » (aucun score chiffré) : non reprise."
     },
     {
       "publication_date": "2026-12-10",

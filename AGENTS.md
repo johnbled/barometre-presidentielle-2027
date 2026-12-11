@@ -32,10 +32,17 @@ Le site lit uniquement les fichiers de `data/`. **Une mise à jour d'actualité 
 ```bash
 node scripts/validate-site.mjs   # bloquant : JSON lisible, code de l'application valide
 node scripts/check-news.mjs      # avertissements à corriger si possible
+node scripts/check-sources.mjs   # bloquant : chaque chiffre a une source datée (un score « - » ou null fait échouer)
 node scripts/check-freshness.mjs # fraîcheur et cohérence des sondages (totaux, dates, notices)
 ```
 
 Regrouper une mise à jour en **un seul commit** quand c'est possible. Si plusieurs commits partent à la suite, seul le dernier déploiement est conservé (les précédents sont annulés, ce n'est pas une erreur).
+
+**Ne jamais pousser sur `main` une donnée qui fait échouer `check-sources`** : la vérification planifiée toutes les 3 h ne publie plus rien tant qu'un script échoue sur `main` (c'est ce qui a bloqué l'actualité le 11 décembre 2026). Dans un sondage, une personnalité notée « - » sans score chiffré n'est pas reprise.
+
+## Publication des vérifications planifiées
+
+La vérification planifiée ouvre une PR `claude/verification-AAAA-MM-JJ-HHhMM`. `.github/workflows/merge-veille.yml` la fusionne automatiquement (à l'ouverture, puis en rattrapage toutes les heures) si elle ne touche qu'à `data/*.json` et `docs/SOURCES.md`, n'a pas de conflit et passe `validate-site`, `check-news`, `check-sources` et `check-foyer` ; il relance ensuite la publication. Une PR en conflit ou en échec reste ouverte et sera reprise au passage suivant.
 
 ## Notifications facultatives
 

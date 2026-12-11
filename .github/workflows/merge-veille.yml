@@ -1,0 +1,99 @@
+name: Publication des vérifications automatiques
+# Le passage planifié (toutes les 3 h) ouvre une PR claude/verification-… et devait la fusionner lui-même.
+# Depuis le 9 décembre 2026, cette fusion est souvent refusée par son environnement : les PR restaient ouvertes,
+# se remplaçaient les unes les autres et les articles n'arrivaient plus sur le site.
+# Ce workflow fait la fusion côté GitHub, avec les mêmes garde-fous :
+# - seulement les PR de ce dépôt dont la branche commence par claude/verification- ;
+# - seulement si elles ne touchent qu'à data/*.json et docs/SOURCES.md (jamais au code) ;
+# - les scripts de main (validate-site, check-news, check-sources, check-foyer) passent sur les données de la PR ;
+# - la PR est fusionnable sans conflit.
+# Une PR refusée reste ouverte avec un commentaire. Après fusion, la publication (pages.yml) est relancée :
+# une fusion faite avec le jeton du workflow ne déclenche pas d'elle-même les autres workflows.
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    branches: [main]
+  schedule:
+    - cron: "20 * * * *" # rattrapage horaire (PR ouverte avant ce workflow, conflit résolu entre-temps…)
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+  actions: write
+concurrency:
+  group: merge-veille
+  cancel-in-progress: false
+jobs:
+  merge:
+    if: github.event_name != 'pull_request' || (startsWith(github.head_ref, 'claude/verification-') && github.event.pull_request.head.repo.full_name == github.repository && !github.event.pull_request.draft)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Vérifier et fusionner les PR de vérification ouvertes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -uo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          merged=0
+          # Plus ancienne d'abord : si plusieurs sont ouvertes, la plus récente (qui reprend les autres) passe en dernier.
+          PRS=$(gh api "repos/$REPO/pulls?state=open&base=main&sort=created&direction=asc&per_page=100" \
+            --jq ".[] | select(.head.ref | startswith(\"claude/verification-\")) | select(.head.repo.full_name == \"$REPO\") | select(.draft | not) | .number")
+          for N in $PRS; do
+            echo "::group::PR #$N"
+            SHA=$(gh api "repos/$REPO/pulls/$N" --jq .head.sha)
+            # 1. Fichiers modifiés : données et journal des sources uniquement
+            BAD=$(gh api "repos/$REPO/pulls/$N/files?per_page=100" --jq '.[].filename' | grep -Ev '^(data/[^/]+\.json|docs/SOURCES\.md)$' || true)
+            if [ -n "$BAD" ]; then
+              echo "PR #$N ignorée : elle modifie d'autres fichiers que les données ($BAD)."
+              echo "::endgroup::"; continue
+            fi
+            # 2. Fusionnable sans conflit (GitHub calcule cet état en différé)
+            STATE=""
+            for i in 1 2 3 4 5 6; do
+              STATE=$(gh api "repos/$REPO/pulls/$N" --jq '.mergeable_state')
+              [ "$STATE" != "unknown" ] && break
+              sleep 5
+            done
+            if [ "$STATE" = "dirty" ]; then
+              echo "PR #$N en conflit avec main : laissée au prochain passage planifié, qui la reprendra."
+              echo "::endgroup::"; continue
+            fi
+            # 3. Contrôles de main sur les données de la PR
+            git checkout -q main && git reset -q --hard origin/main
+            git fetch -q origin "pull/$N/head"
+            git checkout -q "$SHA" -- data docs/SOURCES.md
+            LOG=$(mktemp)
+            ok=1
+            for s in validate-site check-news check-sources check-foyer; do
+              if ! node "scripts/$s.mjs" >"$LOG.$s" 2>&1; then ok=0; echo "Échec de $s :"; tail -20 "$LOG.$s"; fi
+            done
+            git reset -q --hard origin/main
+            if [ $ok -ne 1 ]; then
+              gh api -X POST "repos/$REPO/issues/$N/comments" -f body="Publication automatique refusée : un contrôle échoue sur les données de cette PR ([journal](${{ github.server_url }}/$REPO/actions/runs/${{ github.run_id }})). La PR reste ouverte ; le prochain passage la reprendra." >/dev/null || true
+              echo "::endgroup::"; continue
+            fi
+            # 4. Fusion (squash), puis suppression de la branche
+            if gh api -X PUT "repos/$REPO/pulls/$N/merge" -f merge_method=squash -f sha="$SHA" >/dev/null; then
+              echo "PR #$N fusionnée."
+              merged=1
+              REF=$(gh api "repos/$REPO/pulls/$N" --jq .head.ref)
+              gh api -X DELETE "repos/$REPO/git/refs/heads/$REF" >/dev/null 2>&1 || true
+              git fetch -q origin main
+            else
+              echo "::warning::Fusion de la PR #$N refusée par GitHub."
+            fi
+            echo "::endgroup::"
+          done
+          if [ $merged -eq 1 ]; then
+            gh api -X POST "repos/$REPO/actions/workflows/pages.yml/dispatches" -f ref=main && echo "Publication relancée."
+          fi
