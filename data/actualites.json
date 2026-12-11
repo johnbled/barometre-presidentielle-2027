@@ -18,6 +18,53 @@
   },
   "items": [
     {
+      "id": "2026-12-11-philippe-votations-annuelles-lcp",
+      "date": "2026-12-11",
+      "category": "propositions",
+      "title": "Présidentielle 2027 : Édouard Philippe veut des « votations annuelles » pour consulter les Français",
+      "summary": "Selon LCP, Édouard Philippe propose, s’il est élu, de réviser la Constitution en y ajoutant un article 11 bis permettant aux Français de « s’exprimer à intervalles réguliers par votation » sur de grandes orientations, sur le modèle suisse. Il a présenté cette idée dans son livre « Le Pari de la vérité » et lors d’un entretien sur BFMTV ; le Parlement serait, selon lui, obligé d’en tenir compte. L’article rappelle que d’autres candidats, dont David Lisnard, Gabriel Attal et Bruno Retailleau, évoquent aussi le référendum.",
+      "candidate_ids": [
+        "edouard-philippe"
+      ],
+      "topic_ids": [
+        "referendum",
+        "constitution"
+      ],
+      "source_title": "LCP — Assemblée nationale",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-le-pen-pourvoi-cassation-calendrier-lcp",
+      "date": "2026-12-11",
+      "category": "candidatures",
+      "title": "Procès du RN : Marine Le Pen pourrait être fixée sur son pourvoi début avril, selon la Cour de cassation",
+      "summary": "LCP rapporte que la Cour de cassation a indiqué le 10 décembre que l’examen du pourvoi de Marine Le Pen dans l’affaire des assistants parlementaires pourrait avoir lieu le 4 mars 2027, si les questions prioritaires de constitutionnalité examinées le 16 décembre ne sont pas transmises. La décision serait alors attendue début avril, quelques semaines avant le premier tour. En cas de transmission au Conseil constitutionnel, l’audience pourrait être fixée début juin 2027, après l’élection.",
+      "candidate_ids": [
+        "marine-le-pen"
+      ],
+      "topic_ids": [],
+      "source_title": "LCP — Assemblée nationale",
+      "url": "https://lcp.fr/actualites/proces-du-rn-marine-le-pen-pourrait-etre-fixee-sur-son-pourvoi-debut-avril-selon-la-cour",
+      "checked_at": "2026-12-11"
+    },
+    {
+      "id": "2026-12-11-glucksmann-proportionnelle-mise-en-oeuvre-lcp",
+      "date": "2026-12-11",
+      "category": "propositions",
+      "title": "Proportionnelle pour les législatives : comment la proposition de Raphaël Glucksmann pourrait-elle être mise en œuvre ?",
+      "summary": "LCP revient sur l’engagement pris par Raphaël Glucksmann, lors de son meeting parisien du 6 décembre, d’instaurer la proportionnelle aux législatives dès son arrivée, avant une éventuelle dissolution. Le mode de scrutin retenu n’est pas encore précisé ; selon le député Emmanuel Maurel, cité par LCP, la position du candidat sera clarifiée en janvier. L’article rappelle que le mode de scrutin relève de la loi ordinaire (article 34 de la Constitution).",
+      "candidate_ids": [
+        "raphael-glucksmann"
+      ],
+      "topic_ids": [
+        "constitution"
+      ],
+      "source_title": "LCP — Assemblée nationale",
+      "url": "https://lcp.fr/actualites/proportionnelle-pour-les-legislatives-comment-la-proposition-de-raphael-glucksmann",
+      "checked_at": "2026-12-11"
+    },
+    {
       "id": "2026-12-10-afp-sondages-opinionway-ifop-lisnard-melenchon",
       "date": "2026-12-10",
       "category": "campagne",
