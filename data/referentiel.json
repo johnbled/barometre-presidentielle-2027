@@ -3053,12 +3053,23 @@
       "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
       "programme": {
         "status_label": "Propositions partielles repérées",
-        "title": "Proposition sur les retraites",
-        "date": "2026-11-17",
-        "url": "https://presitracker2027.fr/candidats",
-        "summary": ""
+        "title": "Plans thématiques de campagne — dont les frais bancaires",
+        "date": "2026-12-08",
+        "url": "https://www.ladepeche.fr/2026/12/08/direct-presidentielle-2027-lisnard-vainqueur-au-second-tour-face-a-le-pen-philippe-depasse-le-budget-de-la-secu-de-retour-a-lassemblee-suivez-les-13691996.php",
+        "summary": "Au 11 décembre 2026, aucun programme présidentiel complet n'est identifié dans les sources consultées. Swipe Your President recense 12 plans thématiques publiés par la campagne, le dernier daté du 8 décembre sur les frais bancaires. Ces documents constituent des propositions partielles, et non un programme complet."
       },
-      "key_ideas": [],
+      "key_ideas": [
+        {
+          "title": "Services bancaires essentiels et rémunération des comptes",
+          "summary": "Marine Le Pen propose d’imposer la gratuité de services bancaires essentiels et la rémunération des comptes courants. Proposition thématique rapportée à partir d’une vidéo publiée par la candidate ; le détail juridique et les modalités ne sont pas établis par la source consultée.",
+          "topic_id": "pouvoir_achat",
+          "scope": "National — secteur bancaire",
+          "source_title": "La Dépêche — déclaration de Marine Le Pen sur les frais bancaires",
+          "source_url": "https://www.ladepeche.fr/2026/12/08/direct-presidentielle-2027-lisnard-vainqueur-au-second-tour-face-a-le-pen-philippe-depasse-le-budget-de-la-secu-de-retour-a-lassemblee-suivez-les-13691996.php",
+          "source_date": "2026-12-08",
+          "evidence_status": "Déclaration de campagne rapportée par la presse ; vidéo originale signalée, mais source primaire non récupérée dans cette vérification."
+        }
+      ],
       "positions": [
         {
           "topic_id": "dette",
@@ -3313,7 +3324,22 @@
         "coverage_note": "La source institutionnelle atteste les mandats parlementaires ; les responsabilités partisanes et le parcours antérieur nécessitent des sources complémentaires.",
         "checked_at": "2026-12-05"
       },
-      "programme_history": []
+      "programme_history": [
+        {
+          "date": "2026-12-08",
+          "title": "Plan thématique de campagne sur les frais bancaires",
+          "document_type": "Proposition thématique partielle",
+          "status": "Propositions partielles repérées — aucun programme complet identifié dans les sources consultées",
+          "url": "https://www.ladepeche.fr/2026/12/08/direct-presidentielle-2027-lisnard-vainqueur-au-second-tour-face-a-le-pen-philippe-depasse-le-budget-de-la-secu-de-retour-a-lassemblee-suivez-les-13691996.php",
+          "source_title": "La Dépêche — déclaration de Marine Le Pen sur les frais bancaires",
+          "source_url": "https://www.ladepeche.fr/2026/12/08/direct-presidentielle-2027-lisnard-vainqueur-au-second-tour-face-a-le-pen-philippe-depasse-le-budget-de-la-secu-de-retour-a-lassemblee-suivez-les-13691996.php",
+          "source_date": "2026-12-08",
+          "summary": "La candidate a évoqué la gratuité de services bancaires essentiels et la rémunération des comptes courants. Source secondaire rapportant une vidéo de campagne ; les modalités détaillées restent à vérifier dans la publication originale.",
+          "changes": [
+            "Ajout d’une proposition thématique rapportée le 8 décembre ; ce nouvel élément ne constitue pas la publication d’un programme présidentiel complet."
+          ]
+        }
+      ]
     },
     {
       "id": "jean-francois-legendre",
@@ -11315,6 +11341,14 @@
       "date": "2026-12-11",
       "type": "actualite",
       "summary": "Ajout des actualités vérifiées du 8 au 10 décembre : consultations sur les dates du scrutin (sans décision à ce stade), impasse des discussions sur une primaire droite-centre, débat demandé entre quatre personnalités et propositions bancaires de Marine Le Pen."
+    },
+    {
+      "date": "2026-12-11",
+      "type": "programme",
+      "candidate_ids": [
+        "marine-le-pen"
+      ],
+      "summary": "Mise à jour de la fiche programme de Marine Le Pen : le suivi Swipe Your President recense un 12e plan thématique publié le 8 décembre sur les frais bancaires. Ajout d’une idée et d’une entrée d’historique, avec attribution explicite à une source de presse secondaire ; le programme reste classé comme partiel."
     }
   ],
   "unknown_topics": [
@@ -17747,9 +17781,9 @@
     }
   },
   "programme_tracking": {
-    "checked_at": "2026-12-06",
+    "checked_at": "2026-12-11",
     "source_date": "2026-12-03",
-    "source_title": "Swipe Your President — Programmes présidentielle 2027",
+    "source_title": "Swipe Your President — suivi des programmes présidentielle 2027, page consultée le 11 décembre 2026 ; statistiques du dataset conservées au 3 décembre",
     "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
     "detail_url": "https://swipeyourpresident.com/programmes",
     "candidate_scope": 27,
@@ -17760,8 +17794,8 @@
     "measures_coverage_note": "1 771 mesures relevées dans 9 programmes analysés selon la notice du jeu de données au 3 décembre 2026. Le suivi porte sur 27 profils et ne couvre donc pas les 74 personnalités du répertoire.",
     "classification_note": "Distinguer programme complet, premières propositions, document en cours d’écriture et absence de document identifié. Un programme de parti n’est pas automatiquement un programme personnel de candidature.",
     "scope_note": "Le dataset public décrit 27 profils ; les 1 771 mesures ne sont pas extrapolées aux 74 profils du baromètre. Le relevé du 3 décembre indique 6 programmes publiés, 9 candidats avec premières propositions et 12 sans programme identifié dans ce périmètre.",
-    "last_checked": "2026-12-08",
-    "coverage_note": "Contrôle du 8 décembre : les pages de suivi des programmes restent des sources secondaires de repérage. Les statistiques consolidées conservées sont celles du dataset au 3 décembre 2026 (27 profils seulement) ; elles ne sont pas extrapolées aux 74 profils du référentiel. La campagne de Bruno Retailleau publie un projet en cours d’écriture, version du 2 décembre ; les plans de Marine Le Pen sont des documents partiels, non un programme complet."
+    "last_checked": "2026-12-11",
+    "coverage_note": "Contrôle du 11 décembre : la page de suivi présente toujours six programmes complets (Juan Branco, Dominique de Villepin, Clara Egger, David Lisnard, Jean-Luc Mélenchon, Marine Tondelier), trois programmes en cours d’écriture (Gabriel Attal, Édouard Philippe, Bruno Retailleau) et des plans thématiques partiels pour Marine Le Pen, dont un nouveau plan sur les frais bancaires daté du 8 décembre. Les statistiques agrégées du jeu de données restent celles publiées au 3 décembre 2026 : périmètre de 27 profils, 6 programmes complets, 9 profils avec premières propositions, 12 sans programme identifié et 1 771 mesures analysées dans 9 programmes. Ces chiffres ne sont pas extrapolés aux 74 profils du référentiel."
   },
   "candidate_tracking": {
     "checked_at": "2026-12-10",
