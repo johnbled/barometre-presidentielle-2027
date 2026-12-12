@@ -18,6 +18,23 @@
   },
   "items": [
     {
+      "id": "2026-12-12-le-pen-mayotte-mtsamboro-comores-afp",
+      "date": "2026-12-12",
+      "category": "campagne",
+      "title": "À Mayotte, Marine Le Pen dénonce un « accaparement par le nombre » lié à l'immigration comorienne",
+      "summary": "Selon une dépêche AFP du 12 décembre, Marine Le Pen, candidate du Rassemblement national, s'est rendue à Mtsamboro, face à l'île comorienne d'Anjouan, où elle a qualifié l'immigration vers Mayotte d'« une forme d'accaparement du territoire par le nombre ». Elle a appelé à « élever la voix à l'égard des Comores », qu'elle accuse d'organiser l'immigration clandestine, et a réclamé les radars promis ainsi que davantage de moyens navals. Elle a aussi visité un ponton de la police aux frontières en construction.",
+      "candidate_ids": [
+        "marine-le-pen"
+      ],
+      "topic_ids": [
+        "immigration",
+        "outremer"
+      ],
+      "source_title": "AFP, repris par La Libre Belgique",
+      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/12/a-mayotte-le-pen-denonce-un-accaparemment-par-le-nombre-des-migrants-comoriens-XV2VLV6TAZBSBCA46BNO7RKYCE/",
+      "checked_at": "2026-12-12"
+    },
+    {
       "id": "2026-12-12-le-pen-arrivee-mayotte-immigration-afp",
       "date": "2026-12-12",
       "category": "campagne",
@@ -48,6 +65,22 @@
       ],
       "source_title": "AFP, repris par La DH",
       "url": "https://www.dhnet.be/dernieres-depeches/2026/12/12/presidentielle-melenchon-est-arrive-en-martinique-pour-lancer-son-etape-antillaise-QRTFOI5RRJCBFBWNPBDPKIU3KA/",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "2026-12-11-riner-relance-campagne-sud-radio",
+      "date": "2026-12-11",
+      "category": "campagne",
+      "title": "Teddy Riner relance sa campagne après le départ de plusieurs membres de son équipe",
+      "summary": "Selon Sud Radio, Teddy Riner, après deux semaines de discrétion, est revenu sur le terrain et a remanié son équipe, cinq personnes clés ayant quitté ou pris leurs distances avec son projet fin novembre et début décembre. Il a déclaré vouloir aller « jusqu'au bout de cette campagne ». Après avoir qualifié la guerre en Ukraine de « pas notre guerre », il a ensuite appelé à une paix juste et durable et présenté la protection de la paix et la désescalade comme sa priorité. Un déplacement à Épernay était prévu le 12 décembre.",
+      "candidate_ids": [
+        "teddy-riner"
+      ],
+      "topic_ids": [
+        "defense"
+      ],
+      "source_title": "Sud Radio",
+      "url": "https://www.sudradio.fr/sud-radio/presidentielle-2027-apres-le-brouillon-teddy-riner-entre-dans-lacte-2-de-sa-candidature",
       "checked_at": "2026-12-12"
     },
     {
