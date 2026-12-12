@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,20 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2026-12-11-le-pen-calendrier-judiciaire-conseil-constitutionnel-public-senat",
+      "date": "2026-12-11",
+      "category": "candidatures",
+      "title": "Présidentielle 2027 : le calendrier judiciaire de Marine Le Pen laisse au Conseil constitutionnel le soin de trancher la question de son inéligibilité",
+      "summary": "Public Sénat rapporte que l’examen du pourvoi de Marine Le Pen par la Cour de cassation, envisagé le 4 mars 2027, dépend du sort de ses questions prioritaires de constitutionnalité, examinées le 16 décembre ; en cas de transmission au Conseil constitutionnel, l’audience glisserait à juin. Des juristes cités divergent sur la portée de l’inéligibilité prononcée en première instance pendant le pourvoi. Selon le professeur Olivier Cahn, il reviendrait au Conseil constitutionnel de trancher la question en publiant la liste des candidats, prévue le 26 mars 2027.",
+      "candidate_ids": [
+        "marine-le-pen"
+      ],
+      "topic_ids": [],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-calendrier-judiciaire-de-marine-le-pen-laisse-au-conseil-constitutionnel-le-soin-de-trancher-la-question-de-son-ineligibilite",
+      "checked_at": "2026-12-12"
+    },
     {
       "id": "2026-12-11-philippe-votations-annuelles-lcp",
       "date": "2026-12-11",
@@ -838,5 +852,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-11"
+  "checked_at": "2026-12-12"
 }
