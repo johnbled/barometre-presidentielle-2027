@@ -1,7 +1,7 @@
 {
   "schema_version": "1.3",
-  "updated_at": "2026-12-11",
-  "methodology": "Mise à jour du 5 décembre 2026. Répertoire de profils suivis par plusieurs observatoires indépendants, non assimilable à la liste officielle des candidats. Statut de candidature, investiture et validation institutionnelle sont distincts. Les 500 présentations et le contrôle du Conseil constitutionnel interviendront selon le calendrier légal de 2027. Les divergences entre observatoires sont signalées dans les fiches ; une annonce de candidature rapportée par une base tierce ne vaut pas validation officielle. Les positions restent vides lorsqu'aucune pièce individuelle suffisamment précise n'est associée au thème. Les propositions anciennes, de parti ou thématiques ne sont pas transformées en engagements personnels 2027. Depuis le 5 décembre 2026, dix-sept profils disposent de positions placées sur l'échelle −2 à +2 du questionnaire (champ answer_value), à partir de mesures recensées par PresiTracker2027 et de leurs sources primaires, ou de sources consultées directement (programme, presse) lorsque le champ evidence_status l'indique. Ce placement est une interprétation de la mesure citée ; il peut être contesté et corrigé. Contrôle effectué le 2026-12-06 : la notice officielle Ifop-Fiducial n°10405 du 1er décembre a été relue hypothèse par hypothèse. Les autres notices 10406, 10407 et 10408 présentes en décembre dans l'espace de la Commission ne sont pas des intentions de vote et sont exclues. Les propositions d'IA de Gabriel Attal sont reprises de son site de campagne, donc attribuées comme source auto-publiée ; aucun score de proximité n'est déduit lorsque la correspondance avec l'échelle de réponse est incertaine. Mise à jour du 7 décembre 2026 : intégration de la notice officielle Toluna Harris Interactive n°10414 (publication du 6 décembre), avec une entrée distincte par chacune des six hypothèses de premier tour et deux duels de second tour. Les bases utiles diffèrent selon les configurations ; les intervalles individuels ne sont pas ajoutés faute de relevé fiable par candidat. Actualités du 5 au 6 décembre ajoutées avec distinction entre discours, proposition partielle et document de programme. Veille du 8 décembre 2026 : contrôle de l’espace officiel de la Commission des sondages ; la notice IV la plus récente repérée reste la n°10415, publiée le 6 décembre. Les notices n°10416 (relations présidence-presse), n°10417 (alimentation) et les baromètres n°10412/n°10413 ne sont pas des intentions de vote et ne sont pas intégrés comme sondages. Actualités du 6 et 7 décembre ajoutées avec leurs statuts de preuve ; les déclarations de campagne restent distinguées des programmes publiés. Veille du 9 décembre 2026 : notice Odoxa n°10419 intégrée après contrôle de la Commission des sondages et du rapport original ; les trois hypothèses de premier tour et quatre duels de second tour restent distincts. Accord Écologistes-LFI encore soumis au vote des adhérents (10–13 décembre) : le retrait de Marine Tondelier n’est pas considéré comme acquis. Veille du 10 décembre 2026 : l’annonce de nouvelles consultations sur les dates est distinguée d’une décision de modification du calendrier ; le compte rendu de l’Élysée indique que le décret présenté le 9 décembre ne fixe pas les dates. Les propos de Bruno Retailleau sont classés comme déclaration, non comme nouvelle mesure programmatique. Veille du 11 décembre 2026 : notice Ifop-Fiducial n°10423 intégrée après lecture du document primaire. La notice n°10422 (« rapports de force 2nd tour ») n'est pas une notice d'intentions de vote et n'est pas intégrée. Les annonces sur le calendrier électoral sont présentées comme consultations, non comme modification décidée.",
+  "updated_at": "2026-12-12",
+  "methodology": "Mise à jour du 5 décembre 2026. Répertoire de profils suivis par plusieurs observatoires indépendants, non assimilable à la liste officielle des candidats. Statut de candidature, investiture et validation institutionnelle sont distincts. Les 500 présentations et le contrôle du Conseil constitutionnel interviendront selon le calendrier légal de 2027. Les divergences entre observatoires sont signalées dans les fiches ; une annonce de candidature rapportée par une base tierce ne vaut pas validation officielle. Les positions restent vides lorsqu'aucune pièce individuelle suffisamment précise n'est associée au thème. Les propositions anciennes, de parti ou thématiques ne sont pas transformées en engagements personnels 2027. Depuis le 5 décembre 2026, dix-sept profils disposent de positions placées sur l'échelle −2 à +2 du questionnaire (champ answer_value), à partir de mesures recensées par PresiTracker2027 et de leurs sources primaires, ou de sources consultées directement (programme, presse) lorsque le champ evidence_status l'indique. Ce placement est une interprétation de la mesure citée ; il peut être contesté et corrigé. Contrôle effectué le 2026-12-06 : la notice officielle Ifop-Fiducial n°10405 du 1er décembre a été relue hypothèse par hypothèse. Les autres notices 10406, 10407 et 10408 présentes en décembre dans l'espace de la Commission ne sont pas des intentions de vote et sont exclues. Les propositions d'IA de Gabriel Attal sont reprises de son site de campagne, donc attribuées comme source auto-publiée ; aucun score de proximité n'est déduit lorsque la correspondance avec l'échelle de réponse est incertaine. Mise à jour du 7 décembre 2026 : intégration de la notice officielle Toluna Harris Interactive n°10414 (publication du 6 décembre), avec une entrée distincte par chacune des six hypothèses de premier tour et deux duels de second tour. Les bases utiles diffèrent selon les configurations ; les intervalles individuels ne sont pas ajoutés faute de relevé fiable par candidat. Actualités du 5 au 6 décembre ajoutées avec distinction entre discours, proposition partielle et document de programme. Veille du 8 décembre 2026 : contrôle de l’espace officiel de la Commission des sondages ; la notice IV la plus récente repérée reste la n°10415, publiée le 6 décembre. Les notices n°10416 (relations présidence-presse), n°10417 (alimentation) et les baromètres n°10412/n°10413 ne sont pas des intentions de vote et ne sont pas intégrés comme sondages. Actualités du 6 et 7 décembre ajoutées avec leurs statuts de preuve ; les déclarations de campagne restent distinguées des programmes publiés. Veille du 9 décembre 2026 : notice Odoxa n°10419 intégrée après contrôle de la Commission des sondages et du rapport original ; les trois hypothèses de premier tour et quatre duels de second tour restent distincts. Accord Écologistes-LFI encore soumis au vote des adhérents (10–13 décembre) : le retrait de Marine Tondelier n’est pas considéré comme acquis. Veille du 10 décembre 2026 : l’annonce de nouvelles consultations sur les dates est distinguée d’une décision de modification du calendrier ; le compte rendu de l’Élysée indique que le décret présenté le 9 décembre ne fixe pas les dates. Les propos de Bruno Retailleau sont classés comme déclaration, non comme nouvelle mesure programmatique. Veille du 11 décembre 2026 : notice Ifop-Fiducial n°10423 intégrée après lecture du document primaire. La notice n°10422 (« rapports de force 2nd tour ») n'est pas une notice d'intentions de vote et n'est pas intégrée. Les annonces sur le calendrier électoral sont présentées comme consultations, non comme modification décidée. Veille du 12 décembre 2026 : aucun nouveau sondage d’intentions de vote vérifié depuis la notice Ifop-Fiducial n°10423 du 10 décembre. La notice OpinionWay n°10424 est une enquête mixte avec module IV, déjà conservée séparément en trois hypothèses. Les notices de stature et de popularité 10425 et 10426 sont exclues.",
   "sources": [
     {
       "title": "PresiTracker2027 — profils et statuts des 74 personnalités suivies, pointage du 5 décembre 2026",
@@ -573,6 +573,46 @@
       "publisher": "Commission des sondages / OpinionWay",
       "checked_at": "2026-12-11",
       "role": "Source primaire pour les trois hypothèses de premier tour intégrées."
+    },
+    {
+      "title": "Commission des sondages — notice OpinionWay n°10424, Présitrack vague 5",
+      "url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
+      "publisher": "Commission des sondages / OpinionWay",
+      "date": "2026-12-10",
+      "checked_at": "2026-12-12",
+      "role": "Enquête omnibus contenant un module d’intentions de vote en trois hypothèses, conservé séparément ; notice non titrée IV dans le registre."
+    },
+    {
+      "title": "TF1 Info / AFP — consultation des adhérents écologistes sur l’accord avec LFI",
+      "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-les-ecologistes-souhaitent-ils-rallier-la-campagne-de-jean-luc-melenchon-ils-votent-jusqu-a-dimanche-2481093.html",
+      "publisher": "TF1 Info / AFP",
+      "date": "2026-12-10",
+      "checked_at": "2026-12-12",
+      "role": "Source journalistique secondaire sur une consultation interne en cours ; résultat non acquis."
+    },
+    {
+      "title": "Reuters — propositions économiques de David Lisnard rapportées le 10 décembre",
+      "url": "https://www.reuters.com/world/free-marketeer-lisnards-plans-reshape-frances-economy-2026-12-10/",
+      "publisher": "Reuters",
+      "date": "2026-12-10",
+      "checked_at": "2026-12-12",
+      "role": "Source journalistique secondaire rapportant des propositions de campagne et signalant l’absence de chiffrage détaillé publié."
+    },
+    {
+      "title": "Reuters — entretien télévisé de David Lisnard, publié le 11 décembre",
+      "url": "https://www.reuters.com/business/media-telecom/interview-with-french-presidential-hopeful-lisnard-draws-record-viewership-2026-12-11/",
+      "publisher": "Reuters",
+      "date": "2026-12-11",
+      "checked_at": "2026-12-12",
+      "role": "Source journalistique secondaire sur les déclarations de l’entretien du 10 décembre."
+    },
+    {
+      "title": "Swipe Your President — suivi des programmes 2027, état au 10 décembre",
+      "url": "https://swipeyourpresident.com/programmes",
+      "publisher": "Swipe Your President",
+      "date": "2026-12-10",
+      "checked_at": "2026-12-12",
+      "role": "Index secondaire de découverte et de classification des documents ; les mesures doivent être vérifiées sur les sources originales."
     }
   ],
   "candidates": [
@@ -9954,8 +9994,8 @@
       "party": "Les Écologistes",
       "family": "Gauche et écologistes",
       "status": "pressenti",
-      "status_label": "Candidature sous réserve du vote des adhérents (10–13 décembre) ; accord de soutien à Mélenchon annoncé",
-      "status_detail": "Le 30 novembre, la direction des Écologistes a annoncé un accord de coalition avec LFI : le parti soutiendrait Jean-Luc Mélenchon et Marine Tondelier ferait campagne à ses côtés. La validation par les adhérents est prévue du 10 au 13 décembre 2026 ; au 9 décembre, le vote n’a pas encore eu lieu et le retrait personnel de sa candidature n’est donc pas acté.",
+      "status_label": "Candidature sous réserve du vote interne",
+      "status_detail": "Accord politique annoncé le 30 novembre 2026 entre Les Écologistes et LFI prévoyant le retrait de Marine Tondelier au profit de Jean-Luc Mélenchon. Consultation électronique des adhérents du 10 décembre 9 h au 13 décembre 9 h ; au 12 décembre 2026, résultat non publié et retrait non acté. Source de suivi : TF1 Info/AFP, 10 décembre 2026. La qualification institutionnelle des candidats relève ultérieurement du Conseil constitutionnel.",
       "source_title": "Les Écologistes — protocole d’accord de coalition avec La France insoumise",
       "source_url": "https://lesecologistes.fr/document/5aaH2VyUySaU3GsMOg2Yvl/accord-coalition-v2.pdf",
       "source_date": "2026-12-01",
@@ -10368,6 +10408,57 @@
   ],
   "news": [
     {
+      "date": "2026-12-11",
+      "title": "David Lisnard écarte une alliance avec le RN et l’envoi de soldats français combattre en Ukraine",
+      "summary": "Lors de son entretien télévisé du jeudi 10 décembre, David Lisnard s’est présenté comme un antidote aux extrêmes, a exclu une alliance avec le Rassemblement national et s’est opposé au déploiement de soldats français combattants en Ukraine. Reuters rapporte le 11 décembre que l’émission a réuni environ 2,5 millions de téléspectateurs. Il s’agit de déclarations faites en entretien, pas d’un document programmatique nouveau.",
+      "source_title": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/interview-with-french-presidential-hopeful-lisnard-draws-record-viewership-2026-12-11/",
+      "candidate_ids": [
+        "david-lisnard"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "David Lisnard détaille des pistes de réduction des dépenses publiques et de réforme économique",
+      "summary": "Reuters rapporte le 10 décembre plusieurs propositions présentées par David Lisnard : économies publiques annoncées de 80 milliards d’euros la première année puis 200 milliards par an en fin de mandat, réduction du nombre d’agences, non-remplacement de 500 000 départs à la retraite, relèvement de l’âge de la retraite à 65 ans, épargne retraite privée obligatoire, baisse de cotisations et d’impôts de production, et réorientation de moyens vers le nucléaire. Reuters précise que la campagne n’a pas publié de chiffrage détaillé expliquant les économies annoncées. Ces éléments sont des propositions de campagne rapportées par la presse, à distinguer du programme écrit du parti.",
+      "source_title": "Reuters",
+      "url": "https://www.reuters.com/world/free-marketeer-lisnards-plans-reshape-frances-economy-2026-12-10/",
+      "candidate_ids": [
+        "david-lisnard"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Marine Tondelier : le vote des adhérents écologistes sur l’accord avec LFI est en cours",
+      "summary": "Publié le 10 décembre, TF1 Info indique que la consultation électronique des adhérents des Écologistes se déroule du 10 décembre à 9 h au 13 décembre à 9 h. L’accord proposé prévoit le retrait de Marine Tondelier au profit de Jean-Luc Mélenchon, une coalition programmatique et législative ainsi que 95 circonscriptions pour les Écologistes. Au 12 décembre, le vote n’est pas achevé : son retrait ne doit donc pas être enregistré comme acquis.",
+      "source_title": "TF1 Info avec AFP",
+      "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-les-ecologistes-souhaitent-ils-rallier-la-campagne-de-jean-luc-melenchon-ils-votent-jusqu-a-dimanche-2481093.html",
+      "candidate_ids": [
+        "marine-tondelier",
+        "jean-luc-melenchon"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Raphaël Glucksmann se prononce contre une censure du gouvernement sur le budget",
+      "summary": "Dans son direct de campagne du 11 décembre, La Dépêche rapporte que Raphaël Glucksmann a déclaré ne pas être favorable à la censure du gouvernement sur le budget, en tant que candidat à la présidentielle, et a plaidé pour une stabilité permettant la tenue du scrutin. Il s’agit d’une déclaration politique rapportée, pas d’une mesure de programme.",
+      "source_title": "La Dépêche du Midi",
+      "url": "https://www.ladepeche.fr/2026/12/11/direct-presidentielle-2027-david-lisnard-cest-javier-milei-en-personne-avec-lui-ce-sera-la-fin-de-lecole-publique-declare-jean-luc-melenchon-13697782.php",
+      "candidate_ids": [
+        "raphael-glucksmann"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Dominique de Villepin critique la pratique de la présidence d’Emmanuel Macron",
+      "summary": "Le 11 décembre sur BFMTV, Dominique de Villepin a qualifié Emmanuel Macron de « président fantôme » et dénoncé une dérive de la fonction présidentielle depuis Jacques Chirac. Cette déclaration porte sur l’exercice de la fonction et ne constitue pas, à elle seule, une proposition institutionnelle détaillée.",
+      "source_title": "La Dépêche du Midi, reprenant BFMTV",
+      "url": "https://www.ladepeche.fr/2026/12/11/direct-presidentielle-2027-david-lisnard-cest-javier-milei-en-personne-avec-lui-ce-sera-la-fin-de-lecole-publique-declare-jean-luc-melenchon-13697782.php",
+      "candidate_ids": [
+        "dominique-de-villepin"
+      ]
+    },
+    {
       "date": "2026-12-10",
       "title": "Emmanuel Macron demande de nouvelles consultations sur les dates de la présidentielle",
       "summary": "Le 9 décembre, le président a demandé au ministre de l’Intérieur de consulter les partis et personnalités sur le calendrier. Au 11 décembre, il s’agit d’une consultation, pas d’une décision de modification des dates ; le compte rendu du Conseil des ministres précise que le décret présenté le 9 décembre ne fixe pas les dates du scrutin.",
@@ -10738,90 +10829,6 @@
         "nathalie-arthaud",
         "nicolas-dupont-aignan",
         "teddy-riner"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "title": "Jean-Luc Mélenchon appelle à élargir sa base électorale lors d’un meeting au Havre",
-      "summary": "Lors de son meeting du 5 décembre, Mélenchon critique notamment le projet économique de David Lisnard et Marine Le Pen et se présente en défenseur des acquis sociaux, des services publics et de la retraite par répartition. Il s’agit d’un discours de campagne rapporté, à distinguer d’un nouveau document programmatique.",
-      "source_title": "Le Monde — meeting de Jean-Luc Mélenchon au Havre",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/05/presidentielle-2027-au-havre-jean-luc-melenchon-s-attaque-a-l-ultraliberalisme-du-duo-david-lisnard-marine-le-pen_6818596_823448.html",
-      "candidate_ids": [
-        "jean-luc-melenchon",
-        "david-lisnard",
-        "marine-le-pen"
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "title": "Jean-Luc Mélenchon et Raphaël Glucksmann tiennent des rassemblements concurrents à gauche",
-      "summary": "Le Monde décrit les réunions prévues les 5 et 6 décembre au Havre, à Paris et à Avion. Pour Glucksmann, l'équipe met notamment en avant une proposition de hausse du salaire net par baisse de la CSG compensée par une taxation accrue des héritages. Il s'agit d'une proposition rapportée, pas d'un programme complet.",
-      "source_title": "Le Monde",
-      "url": "https://www.lemonde.fr/politique/article/2026/12/05/deux-meetings-deux-dynamiques-le-match-a-distance-entre-jean-luc-melenchon-et-raphael-glucksmann_6818514_823448.html",
-      "candidate_ids": [
-        "jean-luc-melenchon",
-        "raphael-glucksmann",
-        "fabien-roussel",
-        "karim-bouamrane"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "title": "À droite et au centre, les discussions sur une candidature commune restent ouvertes",
-      "summary": "Un article du 4 décembre décrit les échanges et divergences entre responsables de la droite et du centre autour d'une éventuelle candidature commune. Il faut distinguer ces discussions de la désignation effective d'un candidat ; Édouard Philippe avait décliné l'invitation à la primaire évoquée.",
-      "source_title": "Fréquence Protestante",
-      "url": "https://frequenceprotestante.com/deux-salles-deux-ambiances-debut-dalliance-a-gauche-et-dialogue-de-sourds-a-droite/",
-      "candidate_ids": [
-        "gabriel-attal",
-        "david-lisnard",
-        "edouard-philippe",
-        "bruno-retailleau",
-        "xavier-bertrand",
-        "eric-zemmour"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Gabriel Attal présente ses propositions sur l’intelligence artificielle après le sommet Adopt AI",
-      "summary": "Publication par son site officiel de campagne d’une synthèse du débat du sommet Adopt AI. Il y défend notamment la formation de 20 millions d’actifs à l’IA en trois ans, des assistants médical et éducatif, ainsi que des solutions technologiques françaises et européennes. Source auto-publiée par la campagne ; le qualificatif « grand gagnant » dans le titre est une appréciation de la campagne, non un fait indépendant.",
-      "source_title": "Gabriel Attal — site officiel de campagne",
-      "url": "https://attalpresident.fr/actualites/gabriel-attal-grand-gagnant-debat-ia",
-      "candidate_ids": [
-        "gabriel-attal"
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "title": "Les positions de Marine Le Pen et Jean-Luc Mélenchon sur l'OTAN précisées",
-      "summary": "Marine Le Pen dit souhaiter quitter le commandement militaire intégré de l'OTAN après la fin de la guerre en Ukraine, tout en restant dans l'Alliance. Jean-Luc Mélenchon maintient un objectif de retrait par étapes, avec une sortie immédiate du commandement intégré. Ce sont deux propositions distinctes, rapportées à partir de déclarations récentes.",
-      "source_title": "Le Monde",
-      "url": "https://www.lemonde.fr/international/article/2026/12/04/presidentielle-2027-les-declarations-sur-l-otan-de-marine-le-pen-et-de-jean-luc-melenchon-inquietent-les-allies-de-la-france_6818202_3210.html",
-      "candidate_ids": [
-        "marine-le-pen",
-        "jean-luc-melenchon"
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Karim Bouamrane retire sa candidature et soutient Raphaël Glucksmann",
-      "summary": "Le maire de Saint-Ouen a annoncé le 3 décembre sur BFMTV qu’il se retirait de la course à l’Élysée au profit de Raphaël Glucksmann. Il a également appelé François Hollande, Bernard Cazeneuve et Christiane Taubira à rejoindre cette campagne.",
-      "source_title": "LCP — Assemblée nationale",
-      "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
-      "candidate_ids": [
-        "karim-bouamrane",
-        "raphael-glucksmann",
-        "francois-hollande",
-        "bernard-cazeneuve"
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "title": "Gabriel Attal présente un livret de 74 engagements",
-      "summary": "Le 2 décembre, Gabriel Attal a présenté un livret programmatique de 70 pages intitulé « Prenons un temps d'avance », comprenant 74 engagements. Le suivi des propositions le classe comme projet évolutif plutôt que programme définitif.",
-      "source_title": "LCP — Assemblée nationale",
-      "url": "https://www.lcp.fr/actualites/presidentielle-2027-gabriel-attal-devoile-74-engagements-pour-la-france",
-      "candidate_ids": [
-        "gabriel-attal"
       ]
     }
   ],
@@ -11290,6 +11297,11 @@
     "latest_intention_vote_notice": "10424"
   },
   "changes_since_previous": [
+    {
+      "date": "2026-12-12",
+      "type": "veille_statuts_programmes_actualite_sondages",
+      "summary": "Mise à jour du suivi de Marine Tondelier : le vote des adhérents écologistes sur l’accord avec LFI est en cours du 10 au 13 décembre ; retrait non acté au 12 décembre. Ajout de l’actualité des 11 décembre sur les déclarations et propositions de David Lisnard, la position de Raphaël Glucksmann sur la censure et les propos institutionnels de Dominique de Villepin. Actualisation du suivi des programmes Swipe Your President (27 profils : 6 programmes complets, 14 avec premières propositions, 7 sans document identifié). Contrôle de la Commission des sondages : aucun nouveau sondage IV vérifié depuis le 10 décembre ; les notices 10425 et 10426 sont exclues."
+    },
     {
       "date": "2026-12-10",
       "type": "actualité_et_sondages",
@@ -17801,8 +17813,8 @@
           "candidate_name": "Jean-Luc Mélenchon",
           "score": 18,
           "score_label": "18 %",
-          "ci_low": 15.0,
-          "ci_high": 21.0
+          "ci_low": 15,
+          "ci_high": 21
         },
         {
           "candidate_id": "fabien-roussel",
@@ -17849,8 +17861,8 @@
           "candidate_name": "Édouard Philippe",
           "score": 7,
           "score_label": "7 %",
-          "ci_low": 5.0,
-          "ci_high": 9.0
+          "ci_low": 5,
+          "ci_high": 9
         },
         {
           "candidate_id": "teddy-riner",
@@ -17935,8 +17947,8 @@
           "candidate_name": "Jean-Luc Mélenchon",
           "score": 17,
           "score_label": "17 %",
-          "ci_low": 14.0,
-          "ci_high": 20.0
+          "ci_low": 14,
+          "ci_high": 20
         },
         {
           "candidate_id": "fabien-roussel",
@@ -18061,8 +18073,8 @@
           "candidate_name": "Jean-Luc Mélenchon",
           "score": 18,
           "score_label": "18 %",
-          "ci_low": 15.0,
-          "ci_high": 21.0
+          "ci_low": 15,
+          "ci_high": 21
         },
         {
           "candidate_id": "fabien-roussel",
@@ -18109,8 +18121,8 @@
           "candidate_name": "David Lisnard",
           "score": 18,
           "score_label": "18 %",
-          "ci_low": 15.0,
-          "ci_high": 21.0
+          "ci_low": 15,
+          "ci_high": 21
         },
         {
           "candidate_id": "nicolas-dupont-aignan",
@@ -18141,37 +18153,37 @@
     }
   ],
   "polling_methodology": {
-    "description": "Les données distinguent les intentions de vote du premier tour, présentées enquête par enquête, et les hypothèses de duel du second tour, présentées séparément. Chaque résultat conserve sa date, son institut, son terrain, son échantillon lorsqu’il est disponible, son scénario et sa notice. Aucune moyenne n’est calculée entre des configurations différentes. Mise à jour du 9 décembre : ajout des trois hypothèses de premier tour et des quatre duels de second tour de la notice Odoxa n°10419, publication du 8 décembre 2026. Contrôle du 10 décembre 2026 : aucune nouvelle notice IV postérieure à la n°10419 n’a été identifiée dans l’espace officiel consulté. Mise à jour du 11 décembre 2026 : intégration de la notice Ifop-Fiducial n°10423, publiée le 10 décembre, avec cinq hypothèses de premier tour et quatre duels de second tour, chaque configuration enregistrée séparément.",
+    "description": "Les données distinguent les intentions de vote du premier tour, présentées enquête par enquête, et les hypothèses de duel du second tour, présentées séparément. Chaque résultat conserve sa date, son institut, son terrain, son échantillon lorsqu’il est disponible, son scénario et sa notice. Aucune moyenne n’est calculée entre des configurations différentes. Mise à jour du 9 décembre : ajout des trois hypothèses de premier tour et des quatre duels de second tour de la notice Odoxa n°10419, publication du 8 décembre 2026. Contrôle du 10 décembre 2026 : aucune nouvelle notice IV postérieure à la n°10419 n’a été identifiée dans l’espace officiel consulté. Mise à jour du 11 décembre 2026 : intégration de la notice Ifop-Fiducial n°10423, publiée le 10 décembre, avec cinq hypothèses de premier tour et quatre duels de second tour, chaque configuration enregistrée séparément. Contrôle du 12 décembre 2026 : aucune nouvelle notice dédiée « intentions de vote » postérieure à la n°10423 n’a été publiée. La notice mixte OpinionWay n°10424, publiée le 10 décembre, contient un module d’intentions de vote déjà intégré dans trois scénarios distincts ; les notices de stature et de popularité n°10425 et 10426 sont exclues.",
     "chart_rule": "Le graphique affiche des points d'enquête et leurs intervalles de confiance lorsque disponibles ; il ne relie pas les points par une courbe et ne calcule aucune moyenne. Les configurations, dates de terrain, dates de publication, effectifs utiles et notices restent consultables.",
     "uncertainty": "Les fourchettes à 95 % affichées sont celles relevées dans les notices ou leur transcription. Les chiffres sans intervalle vérifié n'en affichent pas. Une différence de score ne doit pas être interprétée comme une évolution certaine lorsque les intervalles se chevauchent ou que les hypothèses diffèrent.",
     "news_context": "Les événements d'actualité peuvent être affichés en repères chronologiques à côté des sondages, mais aucune variation ne leur est attribuée automatiquement : une chronologie ne démontre pas un lien causal.",
-    "last_checked": "2026-12-11",
+    "last_checked": "2026-12-12",
     "official_source": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026",
     "second_round_rule": "Les duels de second tour sont affichés comme des hypothèses distinctes. Les résultats d’un duel ne doivent pas être comparés à ceux d’un autre duel comme s’il s’agissait d’un classement. Les scores sont exprimés en pourcentage des suffrages exprimés.",
     "last_notice_review": {
-      "date": "2026-12-11",
-      "latest_iv_notice": "10424",
+      "date": "2026-12-12",
+      "latest_iv_notice": "10423",
       "latest_iv_publication_date": "2026-12-10",
-      "latest_iv_institute": "OpinionWay",
-      "result": "La Commission des sondages recense la notice IV n°10424 (OpinionWay, Présitrack vague 5, pour Les Echos et Radio Classique), publiée le 10 décembre : trois hypothèses de premier tour relevées dans la colonne « publié » de la notice, aucune hypothèse de second tour. Les notices n°10425 (stature présidentielle, Verian) et 10426 (baromètre des personnalités, Cluster17) ne sont pas des intentions de vote et sont exclues."
+      "latest_iv_institute": "Ifop-Fiducial",
+      "result": "Contrôle de l’espace officiel de la Commission des sondages le 12 décembre 2026 : aucune nouvelle notice explicitement intitulée « IV / intentions de vote » n’est publiée après la notice Ifop-Fiducial n°10423 du 10 décembre. La notice n°10424 (OpinionWay, Présitrack vague 5, publiée le 10 décembre) est une enquête omnibus qui comporte un module distinct d’intentions de vote, déjà conservé dans polls en trois hypothèses de premier tour ; elle n’est pas intitulée « IV » dans le registre. Les notices n°10425 (stature présidentielle, Verian) et n°10426 (baromètre des personnalités, Cluster17) ne sont pas des intentions de vote et sont exclues. Aucun nouveau point n’est ajouté ; l’historique est conservé."
     }
   },
   "programme_tracking": {
-    "checked_at": "2026-12-11",
-    "source_date": "2026-12-03",
-    "source_title": "Swipe Your President — suivi des programmes présidentielle 2027, page consultée le 11 décembre 2026 ; statistiques du dataset conservées au 3 décembre",
+    "checked_at": "2026-12-12",
+    "source_date": "2026-12-10",
+    "source_title": "Swipe Your President — suivi des programmes présidentielle 2027, dataset consulté le 12 décembre 2026",
     "source_url": "https://www.data.gouv.fr/datasets/programmes-presidentielle-2027-qui-a-publie-son-programme-quand-et-les-mesures-par-theme-swipe-your-president",
     "detail_url": "https://swipeyourpresident.com/programmes",
     "candidate_scope": 27,
     "published_programmes": 6,
-    "first_proposals": 9,
-    "without_programme": 12,
-    "measures_analysed": 1771,
-    "measures_coverage_note": "1 771 mesures relevées dans 9 programmes analysés selon la notice du jeu de données au 3 décembre 2026. Le suivi porte sur 27 profils et ne couvre donc pas les 74 personnalités du répertoire.",
+    "first_proposals": 14,
+    "without_programme": 7,
+    "measures_analysed": null,
+    "measures_coverage_note": "Le pointage public du 10 décembre 2026 confirme 6 programmes complets, 14 profils avec premières propositions et 7 sans programme dans le périmètre de 27 profils. La page indique 10 programmes analysés mais le total de mesures n’est pas explicitement donné dans les métadonnées consultées ; le nombre antérieur de 1 771 mesures n’est donc pas reconduit comme chiffre actualisé.",
     "classification_note": "Distinguer programme complet, premières propositions, document en cours d’écriture et absence de document identifié. Un programme de parti n’est pas automatiquement un programme personnel de candidature.",
-    "scope_note": "Le dataset public décrit 27 profils ; les 1 771 mesures ne sont pas extrapolées aux 74 profils du baromètre. Le relevé du 3 décembre indique 6 programmes publiés, 9 candidats avec premières propositions et 12 sans programme identifié dans ce périmètre.",
-    "last_checked": "2026-12-11",
-    "coverage_note": "Contrôle du 11 décembre : la page de suivi présente toujours six programmes complets (Juan Branco, Dominique de Villepin, Clara Egger, David Lisnard, Jean-Luc Mélenchon, Marine Tondelier), trois programmes en cours d’écriture (Gabriel Attal, Édouard Philippe, Bruno Retailleau) et des plans thématiques partiels pour Marine Le Pen, dont un nouveau plan sur les frais bancaires daté du 8 décembre. Les statistiques agrégées du jeu de données restent celles publiées au 3 décembre 2026 : périmètre de 27 profils, 6 programmes complets, 9 profils avec premières propositions, 12 sans programme identifié et 1 771 mesures analysées dans 9 programmes. Ces chiffres ne sont pas extrapolés aux 74 profils du référentiel."
+    "scope_note": "Statistiques limitées aux 27 profils du dataset, non extrapolées aux 74 profils du référentiel.",
+    "last_checked": "2026-12-12",
+    "coverage_note": "Au 10 décembre, Swipe Your President recense six programmes complets (Clara Egger, David Lisnard, Dominique de Villepin, Jean-Luc Mélenchon, Juan Branco, Marine Tondelier), des premières propositions pour 14 profils et aucun programme identifié pour 7 profils sur son périmètre de 27. Gabriel Attal, Édouard Philippe et Bruno Retailleau sont indiqués en cours d’écriture ; Marine Le Pen dispose de 12 plans thématiques publiés jusqu’au 8 décembre, sans programme complet. Les nombres de mesures sont ceux affichés individuellement sur les pages de programme et ne sont pas agrégés ici."
   },
   "candidate_tracking": {
     "checked_at": "2026-12-10",
@@ -18878,6 +18890,13 @@
         }
       ],
       "note": "Base utile : inscrits comptant voter au second tour et ayant exprimé une intention ; effectif distinct par duel. Les duels restent séparés du graphique de premier tour. La notice indique des marges de ±1,4 à 3,3 points selon le score."
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-12",
+      "type": "veille_statuts_programmes_actualite_sondages",
+      "summary": "Mise à jour du suivi de Marine Tondelier : le vote des adhérents écologistes sur l’accord avec LFI est en cours du 10 au 13 décembre ; retrait non acté au 12 décembre. Ajout de l’actualité des 11 décembre sur les déclarations et propositions de David Lisnard, la position de Raphaël Glucksmann sur la censure et les propos institutionnels de Dominique de Villepin. Actualisation du suivi des programmes Swipe Your President (27 profils : 6 programmes complets, 14 avec premières propositions, 7 sans document identifié). Contrôle de la Commission des sondages : aucun nouveau sondage IV vérifié depuis le 10 décembre ; les notices 10425 et 10426 sont exclues."
     }
   ]
 }
