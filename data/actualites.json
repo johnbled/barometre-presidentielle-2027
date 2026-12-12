@@ -18,6 +18,39 @@
   },
   "items": [
     {
+      "id": "2026-12-12-le-pen-arrivee-mayotte-immigration-afp",
+      "date": "2026-12-12",
+      "category": "campagne",
+      "title": "Marine Le Pen arrive à Mayotte et remet l'immigration en première ligne",
+      "summary": "Selon une dépêche AFP du 12 décembre, Marine Le Pen, candidate du Rassemblement national, est arrivée à Mayotte samedi avec environ quatre heures de retard, accueillie par une cinquantaine de soutiens et une quinzaine d’opposants. Son principal rendez-vous du jour portait sur l’immigration à Mtsamboro ; selon son entourage, elle devait plaider pour la fin du droit du sol, menacer de couper l’aide au développement aux Comores et défendre « zéro régularisation ». Une réunion publique, consacrée notamment à la santé et aux services publics après le cyclone Chido, était prévue le dimanche.",
+      "candidate_ids": [
+        "marine-le-pen"
+      ],
+      "topic_ids": [
+        "immigration",
+        "outremer"
+      ],
+      "source_title": "AFP, repris par Sud Radio",
+      "url": "https://www.sudradio.fr/societe/marine-le-pen-arrive-a-mayotte-et-remet-limmigration-en-premiere-ligne",
+      "checked_at": "2026-12-12"
+    },
+    {
+      "id": "2026-12-12-melenchon-arrivee-martinique-etape-antillaise-afp",
+      "date": "2026-12-12",
+      "category": "campagne",
+      "title": "Présidentielle : Mélenchon est arrivé en Martinique pour lancer son étape antillaise",
+      "summary": "Selon une dépêche AFP, Jean-Luc Mélenchon, candidat de La France insoumise, est arrivé vendredi 11 décembre en Martinique pour une semaine de campagne aux Antilles, avec un meeting prévu dimanche au Robert puis une réunion publique jeudi à Capesterre-Belle-Eau, en Guadeloupe. Il doit y aborder l’accès à l’eau, la vie chère, l’agriculture et la santé, LFI réclamant aussi l’indemnisation de toutes les victimes du chlordécone. L’AFP indique que le déplacement doit aussi servir à recueillir des parrainages et à affiner le programme de LFI pour l’outre-mer.",
+      "candidate_ids": [
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [
+        "outremer"
+      ],
+      "source_title": "AFP, repris par La DH",
+      "url": "https://www.dhnet.be/dernieres-depeches/2026/12/12/presidentielle-melenchon-est-arrive-en-martinique-pour-lancer-son-etape-antillaise-QRTFOI5RRJCBFBWNPBDPKIU3KA/",
+      "checked_at": "2026-12-12"
+    },
+    {
       "id": "2026-12-11-le-pen-calendrier-judiciaire-conseil-constitutionnel-public-senat",
       "date": "2026-12-11",
       "category": "candidatures",
