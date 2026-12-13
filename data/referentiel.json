@@ -1,7 +1,7 @@
 {
   "schema_version": "1.3",
-  "updated_at": "2026-12-12",
-  "methodology": "Mise à jour du 5 décembre 2026. Répertoire de profils suivis par plusieurs observatoires indépendants, non assimilable à la liste officielle des candidats. Statut de candidature, investiture et validation institutionnelle sont distincts. Les 500 présentations et le contrôle du Conseil constitutionnel interviendront selon le calendrier légal de 2027. Les divergences entre observatoires sont signalées dans les fiches ; une annonce de candidature rapportée par une base tierce ne vaut pas validation officielle. Les positions restent vides lorsqu'aucune pièce individuelle suffisamment précise n'est associée au thème. Les propositions anciennes, de parti ou thématiques ne sont pas transformées en engagements personnels 2027. Depuis le 5 décembre 2026, dix-sept profils disposent de positions placées sur l'échelle −2 à +2 du questionnaire (champ answer_value), à partir de mesures recensées par PresiTracker2027 et de leurs sources primaires, ou de sources consultées directement (programme, presse) lorsque le champ evidence_status l'indique. Ce placement est une interprétation de la mesure citée ; il peut être contesté et corrigé. Contrôle effectué le 2026-12-06 : la notice officielle Ifop-Fiducial n°10405 du 1er décembre a été relue hypothèse par hypothèse. Les autres notices 10406, 10407 et 10408 présentes en décembre dans l'espace de la Commission ne sont pas des intentions de vote et sont exclues. Les propositions d'IA de Gabriel Attal sont reprises de son site de campagne, donc attribuées comme source auto-publiée ; aucun score de proximité n'est déduit lorsque la correspondance avec l'échelle de réponse est incertaine. Mise à jour du 7 décembre 2026 : intégration de la notice officielle Toluna Harris Interactive n°10414 (publication du 6 décembre), avec une entrée distincte par chacune des six hypothèses de premier tour et deux duels de second tour. Les bases utiles diffèrent selon les configurations ; les intervalles individuels ne sont pas ajoutés faute de relevé fiable par candidat. Actualités du 5 au 6 décembre ajoutées avec distinction entre discours, proposition partielle et document de programme. Veille du 8 décembre 2026 : contrôle de l’espace officiel de la Commission des sondages ; la notice IV la plus récente repérée reste la n°10415, publiée le 6 décembre. Les notices n°10416 (relations présidence-presse), n°10417 (alimentation) et les baromètres n°10412/n°10413 ne sont pas des intentions de vote et ne sont pas intégrés comme sondages. Actualités du 6 et 7 décembre ajoutées avec leurs statuts de preuve ; les déclarations de campagne restent distinguées des programmes publiés. Veille du 9 décembre 2026 : notice Odoxa n°10419 intégrée après contrôle de la Commission des sondages et du rapport original ; les trois hypothèses de premier tour et quatre duels de second tour restent distincts. Accord Écologistes-LFI encore soumis au vote des adhérents (10–13 décembre) : le retrait de Marine Tondelier n’est pas considéré comme acquis. Veille du 10 décembre 2026 : l’annonce de nouvelles consultations sur les dates est distinguée d’une décision de modification du calendrier ; le compte rendu de l’Élysée indique que le décret présenté le 9 décembre ne fixe pas les dates. Les propos de Bruno Retailleau sont classés comme déclaration, non comme nouvelle mesure programmatique. Veille du 11 décembre 2026 : notice Ifop-Fiducial n°10423 intégrée après lecture du document primaire. La notice n°10422 (« rapports de force 2nd tour ») n'est pas une notice d'intentions de vote et n'est pas intégrée. Les annonces sur le calendrier électoral sont présentées comme consultations, non comme modification décidée. Veille du 12 décembre 2026 : aucun nouveau sondage d’intentions de vote vérifié depuis la notice Ifop-Fiducial n°10423 du 10 décembre. La notice OpinionWay n°10424 est une enquête mixte avec module IV, déjà conservée séparément en trois hypothèses. Les notices de stature et de popularité 10425 et 10426 sont exclues.",
+  "updated_at": "2026-12-13",
+  "methodology": "Mise à jour du 5 décembre 2026. Répertoire de profils suivis par plusieurs observatoires indépendants, non assimilable à la liste officielle des candidats. Statut de candidature, investiture et validation institutionnelle sont distincts. Les 500 présentations et le contrôle du Conseil constitutionnel interviendront selon le calendrier légal de 2027. Les divergences entre observatoires sont signalées dans les fiches ; une annonce de candidature rapportée par une base tierce ne vaut pas validation officielle. Les positions restent vides lorsqu'aucune pièce individuelle suffisamment précise n'est associée au thème. Les propositions anciennes, de parti ou thématiques ne sont pas transformées en engagements personnels 2027. Depuis le 5 décembre 2026, dix-sept profils disposent de positions placées sur l'échelle −2 à +2 du questionnaire (champ answer_value), à partir de mesures recensées par PresiTracker2027 et de leurs sources primaires, ou de sources consultées directement (programme, presse) lorsque le champ evidence_status l'indique. Ce placement est une interprétation de la mesure citée ; il peut être contesté et corrigé. Contrôle effectué le 2026-12-06 : la notice officielle Ifop-Fiducial n°10405 du 1er décembre a été relue hypothèse par hypothèse. Les autres notices 10406, 10407 et 10408 présentes en décembre dans l'espace de la Commission ne sont pas des intentions de vote et sont exclues. Les propositions d'IA de Gabriel Attal sont reprises de son site de campagne, donc attribuées comme source auto-publiée ; aucun score de proximité n'est déduit lorsque la correspondance avec l'échelle de réponse est incertaine. Mise à jour du 7 décembre 2026 : intégration de la notice officielle Toluna Harris Interactive n°10414 (publication du 6 décembre), avec une entrée distincte par chacune des six hypothèses de premier tour et deux duels de second tour. Les bases utiles diffèrent selon les configurations ; les intervalles individuels ne sont pas ajoutés faute de relevé fiable par candidat. Actualités du 5 au 6 décembre ajoutées avec distinction entre discours, proposition partielle et document de programme. Veille du 8 décembre 2026 : contrôle de l’espace officiel de la Commission des sondages ; la notice IV la plus récente repérée reste la n°10415, publiée le 6 décembre. Les notices n°10416 (relations présidence-presse), n°10417 (alimentation) et les baromètres n°10412/n°10413 ne sont pas des intentions de vote et ne sont pas intégrés comme sondages. Actualités du 6 et 7 décembre ajoutées avec leurs statuts de preuve ; les déclarations de campagne restent distinguées des programmes publiés. Veille du 9 décembre 2026 : notice Odoxa n°10419 intégrée après contrôle de la Commission des sondages et du rapport original ; les trois hypothèses de premier tour et quatre duels de second tour restent distincts. Accord Écologistes-LFI encore soumis au vote des adhérents (10–13 décembre) : le retrait de Marine Tondelier n’est pas considéré comme acquis. Veille du 10 décembre 2026 : l’annonce de nouvelles consultations sur les dates est distinguée d’une décision de modification du calendrier ; le compte rendu de l’Élysée indique que le décret présenté le 9 décembre ne fixe pas les dates. Les propos de Bruno Retailleau sont classés comme déclaration, non comme nouvelle mesure programmatique. Veille du 11 décembre 2026 : notice Ifop-Fiducial n°10423 intégrée après lecture du document primaire. La notice n°10422 (« rapports de force 2nd tour ») n'est pas une notice d'intentions de vote et n'est pas intégrée. Les annonces sur le calendrier électoral sont présentées comme consultations, non comme modification décidée. Veille du 12 décembre 2026 : aucun nouveau sondage d’intentions de vote vérifié depuis la notice Ifop-Fiducial n°10423 du 10 décembre. La notice OpinionWay n°10424 est une enquête mixte avec module IV, déjà conservée séparément en trois hypothèses. Les notices de stature et de popularité 10425 et 10426 sont exclues. Veille du 13 décembre 2026 : le vote interne des Écologistes sur l’accord avec LFI est toujours en cours au moment du contrôle (clôture annoncée le 13 décembre à 9 h, résultats attendus à 10 h) ; Marine Tondelier reste donc sous réserve et n’est pas enregistrée comme retirée. Le registre de la Commission des sondages a été revérifié : la notice n°10428 du 11 décembre ne porte pas sur les intentions de vote ; aucune nouvelle notice IV n’est ajoutée.",
   "sources": [
     {
       "title": "PresiTracker2027 — profils et statuts des 74 personnalités suivies, pointage du 5 décembre 2026",
@@ -613,6 +613,22 @@
       "date": "2026-12-10",
       "checked_at": "2026-12-12",
       "role": "Index secondaire de découverte et de classification des documents ; les mesures doivent être vérifiées sur les sources originales."
+    },
+    {
+      "title": "TV5MONDE — Pour ou contre un ralliement à Mélenchon ? Les Écologistes dans l’attente (dépêche AFP)",
+      "url": "https://information.tv5monde.com/international/pour-ou-contre-un-ralliement-melenchon-les-ecologistes-dans-lattente-2848823",
+      "date": "2026-12-12",
+      "publisher": "TV5MONDE / AFP",
+      "checked_at": "2026-12-13",
+      "role": "État du vote interne au 12 décembre ; source secondaire de presse, résultat non encore connu lors du contrôle."
+    },
+    {
+      "title": "BFMTV — Édouard Philippe répond à David Lisnard au sujet d’un débat entre candidats",
+      "url": "https://www.youtube.com/watch?v=FfNDiOFAaKk",
+      "date": "2026-12-11",
+      "publisher": "BFMTV",
+      "checked_at": "2026-12-13",
+      "role": "Déclaration audiovisuelle du 11 décembre ; ne vaut pas investiture ni accord de primaire."
     }
   ],
   "candidates": [
@@ -10408,6 +10424,30 @@
   ],
   "news": [
     {
+      "date": "2026-12-12",
+      "title": "Les adhérents écologistes achèvent leur vote sur l’accord de coalition avec LFI",
+      "summary": "Selon l’AFP, le vote électronique des adhérents des Écologistes sur l’accord conclu avec La France insoumise est ouvert jusqu’au dimanche 13 décembre à 9 h ; le résultat est annoncé pour une conférence de presse à 10 h. L’accord prévoit le soutien à Jean-Luc Mélenchon et, s’il est approuvé, le retrait de Marine Tondelier. À l’heure de cette vérification, le scrutin n’est pas encore clos : le retrait de Tondelier n’est donc pas acté.",
+      "source_title": "TV5MONDE — dépêche AFP",
+      "url": "https://information.tv5monde.com/international/pour-ou-contre-un-ralliement-melenchon-les-ecologistes-dans-lattente-2848823",
+      "candidate_ids": [
+        "marine-tondelier",
+        "jean-luc-melenchon"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Édouard Philippe réagit à la proposition de débat entre personnalités de la droite et du centre",
+      "summary": "Dans une interview diffusée par BFMTV le 11 décembre, Édouard Philippe dit être prêt à participer « avec plaisir » à un débat entre personnalités de la droite et du centre. Le débat avait été demandé par 187 parlementaires et concernerait notamment David Lisnard, Bruno Retailleau, Gabriel Attal et Édouard Philippe. Cette disponibilité ne constitue ni une investiture ni l’acceptation d’une primaire.",
+      "source_title": "BFMTV — interview d’Édouard Philippe",
+      "url": "https://www.youtube.com/watch?v=FfNDiOFAaKk",
+      "candidate_ids": [
+        "edouard-philippe",
+        "david-lisnard",
+        "bruno-retailleau",
+        "gabriel-attal"
+      ]
+    },
+    {
       "date": "2026-12-11",
       "title": "David Lisnard écarte une alliance avec le RN et l’envoi de soldats français combattre en Ukraine",
       "summary": "Lors de son entretien télévisé du jeudi 10 décembre, David Lisnard s’est présenté comme un antidote aux extrêmes, a exclu une alliance avec le Rassemblement national et s’est opposé au déploiement de soldats français combattants en Ukraine. Reuters rapporte le 11 décembre que l’émission a réuni environ 2,5 millions de téléspectateurs. Il s’agit de déclarations faites en entretien, pas d’un document programmatique nouveau.",
@@ -11293,8 +11333,9 @@
     "340": "n",
     "341": "s",
     "342": ".",
-    "last_checked": "2026-12-11",
-    "latest_intention_vote_notice": "10424"
+    "last_checked": "2026-12-13",
+    "latest_intention_vote_notice": "10424",
+    "result": "Registre revérifié le 13 décembre 2026 ; notice 10428 hors périmètre IV, aucune nouvelle intention de vote vérifiée depuis la notice 10423."
   },
   "changes_since_previous": [
     {
@@ -11374,6 +11415,19 @@
       "date": "2026-12-11",
       "type": "sondages",
       "summary": "Ajout de la notice OpinionWay n°10424 (Présitrack vague 5, Les Echos et Radio Classique, terrain 8–9 décembre, publication 10 décembre) : trois hypothèses de premier tour, colonne « publié », sans hypothèse de second tour. Fourchettes calculées sur l’effectif exprimant un vote (614 ou 598)."
+    },
+    {
+      "date": "2026-12-13",
+      "type": "veille_statuts_actualite_sondages",
+      "candidate_ids": [
+        "marine-tondelier",
+        "jean-luc-melenchon",
+        "edouard-philippe",
+        "david-lisnard",
+        "bruno-retailleau",
+        "gabriel-attal"
+      ],
+      "summary": "Ajout de la dépêche AFP du 12 décembre sur le vote interne écologiste : consultation encore ouverte jusqu’au 13 décembre à 9 h, résultat annoncé à 10 h ; aucun retrait de Marine Tondelier n’est enregistré avant le résultat. Ajout de la déclaration d’Édouard Philippe du 11 décembre, favorable à participer à un débat proposé par 187 parlementaires, sans que cela constitue une primaire ou une investiture. Contrôle du registre de la Commission des sondages : la notice 10428 (Ifop / Midi Libre, 11 décembre) n’est pas une IV ; la dernière notice explicitement IV reste la 10423. Aucun nouveau sondage ajouté."
     }
   ],
   "unknown_topics": [
@@ -18153,19 +18207,19 @@
     }
   ],
   "polling_methodology": {
-    "description": "Les données distinguent les intentions de vote du premier tour, présentées enquête par enquête, et les hypothèses de duel du second tour, présentées séparément. Chaque résultat conserve sa date, son institut, son terrain, son échantillon lorsqu’il est disponible, son scénario et sa notice. Aucune moyenne n’est calculée entre des configurations différentes. Mise à jour du 9 décembre : ajout des trois hypothèses de premier tour et des quatre duels de second tour de la notice Odoxa n°10419, publication du 8 décembre 2026. Contrôle du 10 décembre 2026 : aucune nouvelle notice IV postérieure à la n°10419 n’a été identifiée dans l’espace officiel consulté. Mise à jour du 11 décembre 2026 : intégration de la notice Ifop-Fiducial n°10423, publiée le 10 décembre, avec cinq hypothèses de premier tour et quatre duels de second tour, chaque configuration enregistrée séparément. Contrôle du 12 décembre 2026 : aucune nouvelle notice dédiée « intentions de vote » postérieure à la n°10423 n’a été publiée. La notice mixte OpinionWay n°10424, publiée le 10 décembre, contient un module d’intentions de vote déjà intégré dans trois scénarios distincts ; les notices de stature et de popularité n°10425 et 10426 sont exclues.",
+    "description": "Les données distinguent les intentions de vote du premier tour, présentées enquête par enquête, et les hypothèses de duel du second tour, présentées séparément. Chaque résultat conserve sa date, son institut, son terrain, son échantillon lorsqu’il est disponible, son scénario et sa notice. Aucune moyenne n’est calculée entre des configurations différentes. Mise à jour du 9 décembre : ajout des trois hypothèses de premier tour et des quatre duels de second tour de la notice Odoxa n°10419, publication du 8 décembre 2026. Contrôle du 10 décembre 2026 : aucune nouvelle notice IV postérieure à la n°10419 n’a été identifiée dans l’espace officiel consulté. Mise à jour du 11 décembre 2026 : intégration de la notice Ifop-Fiducial n°10423, publiée le 10 décembre, avec cinq hypothèses de premier tour et quatre duels de second tour, chaque configuration enregistrée séparément. Contrôle du 12 décembre 2026 : aucune nouvelle notice dédiée « intentions de vote » postérieure à la n°10423 n’a été publiée. La notice mixte OpinionWay n°10424, publiée le 10 décembre, contient un module d’intentions de vote déjà intégré dans trois scénarios distincts ; les notices de stature et de popularité n°10425 et 10426 sont exclues. Contrôle du 13 décembre 2026 : le registre officiel comporte une nouvelle notice n°10428 (Ifop / Midi Libre, 11 décembre) qui ne concerne pas les intentions de vote ; la dernière notice explicitement IV demeure la n°10423. Aucun résultat n’est ajouté. Le module IV de l’enquête OpinionWay n°10424 demeure conservé dans ses scénarios séparés.",
     "chart_rule": "Le graphique affiche des points d'enquête et leurs intervalles de confiance lorsque disponibles ; il ne relie pas les points par une courbe et ne calcule aucune moyenne. Les configurations, dates de terrain, dates de publication, effectifs utiles et notices restent consultables.",
     "uncertainty": "Les fourchettes à 95 % affichées sont celles relevées dans les notices ou leur transcription. Les chiffres sans intervalle vérifié n'en affichent pas. Une différence de score ne doit pas être interprétée comme une évolution certaine lorsque les intervalles se chevauchent ou que les hypothèses diffèrent.",
     "news_context": "Les événements d'actualité peuvent être affichés en repères chronologiques à côté des sondages, mais aucune variation ne leur est attribuée automatiquement : une chronologie ne démontre pas un lien causal.",
-    "last_checked": "2026-12-12",
+    "last_checked": "2026-12-13",
     "official_source": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026",
     "second_round_rule": "Les duels de second tour sont affichés comme des hypothèses distinctes. Les résultats d’un duel ne doivent pas être comparés à ceux d’un autre duel comme s’il s’agissait d’un classement. Les scores sont exprimés en pourcentage des suffrages exprimés.",
     "last_notice_review": {
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "latest_iv_notice": "10423",
       "latest_iv_publication_date": "2026-12-10",
       "latest_iv_institute": "Ifop-Fiducial",
-      "result": "Contrôle de l’espace officiel de la Commission des sondages le 12 décembre 2026 : aucune nouvelle notice explicitement intitulée « IV / intentions de vote » n’est publiée après la notice Ifop-Fiducial n°10423 du 10 décembre. La notice n°10424 (OpinionWay, Présitrack vague 5, publiée le 10 décembre) est une enquête omnibus qui comporte un module distinct d’intentions de vote, déjà conservé dans polls en trois hypothèses de premier tour ; elle n’est pas intitulée « IV » dans le registre. Les notices n°10425 (stature présidentielle, Verian) et n°10426 (baromètre des personnalités, Cluster17) ne sont pas des intentions de vote et sont exclues. Aucun nouveau point n’est ajouté ; l’historique est conservé."
+      "result": "Contrôle du registre officiel de la Commission des sondages le 13 décembre 2026. La dernière notice explicitement intitulée IV / intentions de vote reste l’Ifop-Fiducial n°10423, publiée le 10 décembre. La notice n°10428, publiée le 11 décembre, porte sur les Occitans et la laïcité (Ifop / Midi Libre) et n’est pas une intention de vote. La notice n°10424 (OpinionWay / Présitrack, 10 décembre) comporte un module d’intentions de vote déjà conservé dans polls en scénarios distincts ; les notices n°10425 et 10426 portent sur la stature et la popularité et sont exclues. Aucun nouveau point de sondage n’est ajouté ; l’historique est conservé."
     }
   },
   "programme_tracking": {
