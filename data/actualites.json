@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,24 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2026-12-13-lisnard-meeting-lyon-afp",
+      "date": "2026-12-13",
+      "category": "campagne",
+      "title": "Avant son premier grand meeting à Lyon, David Lisnard veut « se compter »",
+      "summary": "Selon une dépêche AFP du 13 décembre, David Lisnard, candidat de Nouvelle Énergie, tient ce dimanche à Lyon son premier grand meeting, où plus de 12 000 personnes sont attendues. Son soutien Geoffroy Boulard affirme qu'« on va se compter », tandis que le parti revendique près de 200 000 adhérents et plus de 1 000 maires et parlementaires. David Lisnard y défend une baisse de 200 milliards d'euros de la dépense publique sur le quinquennat et affirme que « soit on redresse les comptes publics, soit on ne versera plus les retraites ». La dépêche rapporte aussi les critiques de Raphaël Glucksmann sur sa proposition de « période d'essai » pour les binationaux naturalisés.",
+      "candidate_ids": [
+        "david-lisnard",
+        "raphael-glucksmann"
+      ],
+      "topic_ids": [
+        "dette",
+        "retraites"
+      ],
+      "source_title": "AFP, repris par La DH",
+      "url": "https://www.dhnet.be/dernieres-depeches/2026/12/13/presidentielle-apres-lheure-de-verite-lisnard-compte-ses-troupes-a-lyon-Y5EA5Y5CGNF6JK2Y6PAHTPIBC4/",
+      "checked_at": "2026-12-13"
+    },
     {
       "id": "2026-12-12-le-pen-mayotte-mtsamboro-comores-afp",
       "date": "2026-12-12",
@@ -918,5 +936,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-12"
+  "checked_at": "2026-12-13"
 }
