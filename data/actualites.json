@@ -18,6 +18,21 @@
   },
   "items": [
     {
+      "id": "2026-12-13-ecologistes-approuvent-accord-lfi",
+      "date": "2026-12-13",
+      "category": "alliances",
+      "title": "Les adhérents écologistes approuvent à 67 % la coalition avec LFI et le soutien à Jean-Luc Mélenchon",
+      "summary": "Selon Public Sénat, les adhérents des Écologistes ont approuvé dimanche 13 décembre, à 67 % contre 33 % et avec une participation de 75 %, l’accord de coalition avec La France insoumise, au terme d’un vote électronique ouvert du 10 au 13 décembre. L’accord prévoit que Marine Tondelier renonce à se présenter en 2027 au profit de Jean-Luc Mélenchon. En échange, les Écologistes obtiendraient 95 circonscriptions aux législatives et, en cas de victoire, des ministres au sein d’un gouvernement dont le Premier ministre serait issu de LFI.",
+      "candidate_ids": [
+        "marine-tondelier",
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+      "checked_at": "2026-12-13"
+    },
+    {
       "id": "2026-12-13-lisnard-meeting-lyon-afp",
       "date": "2026-12-13",
       "category": "campagne",
