@@ -18,6 +18,55 @@
   },
   "items": [
     {
+      "id": "2026-12-13-le-pen-budget-ue-legitimite-macron",
+      "date": "2026-12-13",
+      "category": "propositions",
+      "title": "Budget européen : Marine Le Pen estime qu'Emmanuel Macron « n'a plus la légitimité » pour signer un accord",
+      "summary": "Selon une dépêche AFP du 13 décembre, Marine Le Pen, candidate du RN, a déclaré depuis Bouéni (Mayotte) qu'Emmanuel Macron « n'a plus la légitimité » pour signer un accord sur le budget pluriannuel de l'Union européenne lors du sommet prévu en janvier à Bruxelles. Elle demande qu'il laisse cette décision à son successeur, élu en mai, et indique qu'elle remettrait en cause au Conseil européen un accord qu'elle jugerait mauvais.",
+      "candidate_ids": [
+        "marine-le-pen"
+      ],
+      "topic_ids": [
+        "ue"
+      ],
+      "source_title": "AFP, repris par La Libre Belgique",
+      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/budget-ue-le-pen-reaffirme-que-macron-na-plus-la-legitimite-pour-signer-un-accord-2AYJNE6IAFEOZJ2WNSJ6R6AWUE/",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "2026-12-13-lisnard-meeting-lyon-compte-rendu",
+      "date": "2026-12-13",
+      "category": "campagne",
+      "title": "À Lyon, David Lisnard dénonce « la violence politique portée par l'extrême gauche »",
+      "summary": "Selon une dépêche AFP du 13 décembre, David Lisnard a tenu dimanche à Lyon son premier grand meeting, où il a dénoncé la « violence politique portée par l'extrême gauche » et le « meurtre atroce » de Quentin Deranque, militant d'extrême droite radicale tué dans cette ville. Il a désigné LFI comme « le premier vecteur » de la violence et du désordre. Le candidat a revendiqué 15 000 participants, un chiffre contesté par Manuel Bompard (LFI), qui a évoqué sur X « 3.000 à 4.000 chaises occupées ».",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [
+        "securite"
+      ],
+      "source_title": "AFP, repris par La Libre Belgique",
+      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/a-lyon-lisnard-denonce-la-violence-portee-par-lextreme-gauche-et-le-meurtre-atroce-de-quentin-deranque-7TU2AG2BMBEINOXCANKYA6W7LI/",
+      "checked_at": "2026-12-13"
+    },
+    {
+      "id": "2026-12-13-le-pen-mayotte-hopital-pediatrique-port-peche",
+      "date": "2026-12-13",
+      "category": "propositions",
+      "title": "À Mayotte, Marine Le Pen plaide pour un hôpital pédiatrique et un port de pêche",
+      "summary": "Selon une dépêche AFP du 13 décembre, Marine Le Pen a visité au second jour de son déplacement à Mayotte le centre hospitalier de Mamoudzou puis des pêcheurs de M'tsapéré. Elle y a plaidé pour « un hôpital pédiatrique » doté d'urgences pédiatriques et pour « un port de pêche » avec quais de débarquement, installations frigorifiques et usines de transformation, estimant que le coût relève de « la volonté politique ». Interpellée par une médecin au sujet de sa condamnation, elle a déclaré que « le problème numéro un de tous les services publics c'est l'immigration ».",
+      "candidate_ids": [
+        "marine-le-pen"
+      ],
+      "topic_ids": [
+        "sante",
+        "outremer"
+      ],
+      "source_title": "AFP, repris par La Libre Belgique",
+      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/13/hopital-pediatrique-port-de-peche-a-mayotte-le-pen-multiplie-les-promesses-TZFDI7ZS4JCLLKXM5MTZL7BUAE/",
+      "checked_at": "2026-12-13"
+    },
+    {
       "id": "2026-12-13-ecologistes-approuvent-accord-lfi",
       "date": "2026-12-13",
       "category": "alliances",
