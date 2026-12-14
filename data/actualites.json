@@ -18,6 +18,21 @@
   },
   "items": [
     {
+      "id": "2026-12-14-tondelier-premier-meeting-lfi-lille-afp",
+      "date": "2026-12-14",
+      "category": "campagne",
+      "title": "Campagne Mélenchon : Marine Tondelier attendue au premier meeting commun avec LFI à Lille",
+      "summary": "Selon une dépêche AFP publiée le 14 décembre, Marine Tondelier, qui a retiré sa candidature après le vote des adhérents écologistes en faveur d'un ralliement à la campagne de Jean-Luc Mélenchon, participera mardi 15 décembre à Lille à un meeting régional de La France insoumise, aux côtés de la députée Clémence Guetté. Jean-Luc Mélenchon, en déplacement aux Antilles, n'y sera pas ; son prochain meeting dans l'Hexagone est prévu le 9 janvier à Montpellier. La cheffe des Écologistes annonce « un temps de discussion » politique avec lui, probablement en janvier, et assure que son parti gardera sa « liberté de ton, de parole ».",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "marine-tondelier"
+      ],
+      "topic_ids": [],
+      "source_title": "AFP, repris par La Libre Belgique",
+      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/14/marine-tondelier-en-premier-meeting-avec-les-insoumis-mardi-a-lille-Z3SFDPJZT5HIBCGZ5JCE7O3DWE/",
+      "checked_at": "2026-12-14"
+    },
+    {
       "id": "2026-12-14-melenchon-meeting-le-robert-repond-lisnard-afp",
       "date": "2026-12-14",
       "category": "campagne",
