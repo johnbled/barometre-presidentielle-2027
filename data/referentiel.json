@@ -1,7 +1,7 @@
 {
   "schema_version": "1.3",
-  "updated_at": "2026-12-13",
-  "methodology": "Mise à jour du 5 décembre 2026. Répertoire de profils suivis par plusieurs observatoires indépendants, non assimilable à la liste officielle des candidats. Statut de candidature, investiture et validation institutionnelle sont distincts. Les 500 présentations et le contrôle du Conseil constitutionnel interviendront selon le calendrier légal de 2027. Les divergences entre observatoires sont signalées dans les fiches ; une annonce de candidature rapportée par une base tierce ne vaut pas validation officielle. Les positions restent vides lorsqu'aucune pièce individuelle suffisamment précise n'est associée au thème. Les propositions anciennes, de parti ou thématiques ne sont pas transformées en engagements personnels 2027. Depuis le 5 décembre 2026, dix-sept profils disposent de positions placées sur l'échelle −2 à +2 du questionnaire (champ answer_value), à partir de mesures recensées par PresiTracker2027 et de leurs sources primaires, ou de sources consultées directement (programme, presse) lorsque le champ evidence_status l'indique. Ce placement est une interprétation de la mesure citée ; il peut être contesté et corrigé. Contrôle effectué le 2026-12-06 : la notice officielle Ifop-Fiducial n°10405 du 1er décembre a été relue hypothèse par hypothèse. Les autres notices 10406, 10407 et 10408 présentes en décembre dans l'espace de la Commission ne sont pas des intentions de vote et sont exclues. Les propositions d'IA de Gabriel Attal sont reprises de son site de campagne, donc attribuées comme source auto-publiée ; aucun score de proximité n'est déduit lorsque la correspondance avec l'échelle de réponse est incertaine. Mise à jour du 7 décembre 2026 : intégration de la notice officielle Toluna Harris Interactive n°10414 (publication du 6 décembre), avec une entrée distincte par chacune des six hypothèses de premier tour et deux duels de second tour. Les bases utiles diffèrent selon les configurations ; les intervalles individuels ne sont pas ajoutés faute de relevé fiable par candidat. Actualités du 5 au 6 décembre ajoutées avec distinction entre discours, proposition partielle et document de programme. Veille du 8 décembre 2026 : contrôle de l’espace officiel de la Commission des sondages ; la notice IV la plus récente repérée reste la n°10415, publiée le 6 décembre. Les notices n°10416 (relations présidence-presse), n°10417 (alimentation) et les baromètres n°10412/n°10413 ne sont pas des intentions de vote et ne sont pas intégrés comme sondages. Actualités du 6 et 7 décembre ajoutées avec leurs statuts de preuve ; les déclarations de campagne restent distinguées des programmes publiés. Veille du 9 décembre 2026 : notice Odoxa n°10419 intégrée après contrôle de la Commission des sondages et du rapport original ; les trois hypothèses de premier tour et quatre duels de second tour restent distincts. Accord Écologistes-LFI encore soumis au vote des adhérents (10–13 décembre) : le retrait de Marine Tondelier n’est pas considéré comme acquis. Veille du 10 décembre 2026 : l’annonce de nouvelles consultations sur les dates est distinguée d’une décision de modification du calendrier ; le compte rendu de l’Élysée indique que le décret présenté le 9 décembre ne fixe pas les dates. Les propos de Bruno Retailleau sont classés comme déclaration, non comme nouvelle mesure programmatique. Veille du 11 décembre 2026 : notice Ifop-Fiducial n°10423 intégrée après lecture du document primaire. La notice n°10422 (« rapports de force 2nd tour ») n'est pas une notice d'intentions de vote et n'est pas intégrée. Les annonces sur le calendrier électoral sont présentées comme consultations, non comme modification décidée. Veille du 12 décembre 2026 : aucun nouveau sondage d’intentions de vote vérifié depuis la notice Ifop-Fiducial n°10423 du 10 décembre. La notice OpinionWay n°10424 est une enquête mixte avec module IV, déjà conservée séparément en trois hypothèses. Les notices de stature et de popularité 10425 et 10426 sont exclues. Veille du 13 décembre 2026 : le vote interne des Écologistes sur l’accord avec LFI est toujours en cours au moment du contrôle (clôture annoncée le 13 décembre à 9 h, résultats attendus à 10 h) ; Marine Tondelier reste donc sous réserve et n’est pas enregistrée comme retirée. Le registre de la Commission des sondages a été revérifié : la notice n°10428 du 11 décembre ne porte pas sur les intentions de vote ; aucune nouvelle notice IV n’est ajoutée.",
+  "updated_at": "2026-12-14",
+  "methodology": "Mise à jour du 5 décembre 2026. Répertoire de profils suivis par plusieurs observatoires indépendants, non assimilable à la liste officielle des candidats. Statut de candidature, investiture et validation institutionnelle sont distincts. Les 500 présentations et le contrôle du Conseil constitutionnel interviendront selon le calendrier légal de 2027. Les divergences entre observatoires sont signalées dans les fiches ; une annonce de candidature rapportée par une base tierce ne vaut pas validation officielle. Les positions restent vides lorsqu'aucune pièce individuelle suffisamment précise n'est associée au thème. Les propositions anciennes, de parti ou thématiques ne sont pas transformées en engagements personnels 2027. Depuis le 5 décembre 2026, dix-sept profils disposent de positions placées sur l'échelle −2 à +2 du questionnaire (champ answer_value), à partir de mesures recensées par PresiTracker2027 et de leurs sources primaires, ou de sources consultées directement (programme, presse) lorsque le champ evidence_status l'indique. Ce placement est une interprétation de la mesure citée ; il peut être contesté et corrigé. Contrôle effectué le 2026-12-06 : la notice officielle Ifop-Fiducial n°10405 du 1er décembre a été relue hypothèse par hypothèse. Les autres notices 10406, 10407 et 10408 présentes en décembre dans l'espace de la Commission ne sont pas des intentions de vote et sont exclues. Les propositions d'IA de Gabriel Attal sont reprises de son site de campagne, donc attribuées comme source auto-publiée ; aucun score de proximité n'est déduit lorsque la correspondance avec l'échelle de réponse est incertaine. Mise à jour du 7 décembre 2026 : intégration de la notice officielle Toluna Harris Interactive n°10414 (publication du 6 décembre), avec une entrée distincte par chacune des six hypothèses de premier tour et deux duels de second tour. Les bases utiles diffèrent selon les configurations ; les intervalles individuels ne sont pas ajoutés faute de relevé fiable par candidat. Actualités du 5 au 6 décembre ajoutées avec distinction entre discours, proposition partielle et document de programme. Veille du 8 décembre 2026 : contrôle de l’espace officiel de la Commission des sondages ; la notice IV la plus récente repérée reste la n°10415, publiée le 6 décembre. Les notices n°10416 (relations présidence-presse), n°10417 (alimentation) et les baromètres n°10412/n°10413 ne sont pas des intentions de vote et ne sont pas intégrés comme sondages. Actualités du 6 et 7 décembre ajoutées avec leurs statuts de preuve ; les déclarations de campagne restent distinguées des programmes publiés. Veille du 9 décembre 2026 : notice Odoxa n°10419 intégrée après contrôle de la Commission des sondages et du rapport original ; les trois hypothèses de premier tour et quatre duels de second tour restent distincts. Accord Écologistes-LFI encore soumis au vote des adhérents (10–13 décembre) : le retrait de Marine Tondelier n’est pas considéré comme acquis. Veille du 10 décembre 2026 : l’annonce de nouvelles consultations sur les dates est distinguée d’une décision de modification du calendrier ; le compte rendu de l’Élysée indique que le décret présenté le 9 décembre ne fixe pas les dates. Les propos de Bruno Retailleau sont classés comme déclaration, non comme nouvelle mesure programmatique. Veille du 11 décembre 2026 : notice Ifop-Fiducial n°10423 intégrée après lecture du document primaire. La notice n°10422 (« rapports de force 2nd tour ») n'est pas une notice d'intentions de vote et n'est pas intégrée. Les annonces sur le calendrier électoral sont présentées comme consultations, non comme modification décidée. Veille du 12 décembre 2026 : aucun nouveau sondage d’intentions de vote vérifié depuis la notice Ifop-Fiducial n°10423 du 10 décembre. La notice OpinionWay n°10424 est une enquête mixte avec module IV, déjà conservée séparément en trois hypothèses. Les notices de stature et de popularité 10425 et 10426 sont exclues. Veille du 13 décembre 2026 : le vote interne des Écologistes sur l’accord avec LFI est toujours en cours au moment du contrôle (clôture annoncée le 13 décembre à 9 h, résultats attendus à 10 h) ; Marine Tondelier reste donc sous réserve et n’est pas enregistrée comme retirée. Le registre de la Commission des sondages a été revérifié : la notice n°10428 du 11 décembre ne porte pas sur les intentions de vote ; aucune nouvelle notice IV n’est ajoutée. Veille du 14 décembre 2026 : le retrait de Marine Tondelier est confirmé par le communiqué officiel des Écologistes du 13 décembre (approbation de l’accord avec LFI à 67 % des suffrages exprimés). Les priorités de l’accord sont attribuées à la coalition et non converties en programme personnel de Tondelier. Les propositions prononcées par David Lisnard au meeting du 13 décembre sont décrites comme déclarations de campagne ; Le Monde annonce que les séquences programmatiques détaillées commenceront en janvier. La notice Elabe n°10430 (12 décembre) a été vérifiée et ses neuf scénarios sont déjà conservés.",
   "sources": [
     {
       "title": "PresiTracker2027 — profils et statuts des 74 personnalités suivies, pointage du 5 décembre 2026",
@@ -629,6 +629,30 @@
       "publisher": "BFMTV",
       "checked_at": "2026-12-13",
       "role": "Déclaration audiovisuelle du 11 décembre ; ne vaut pas investiture ni accord de primaire."
+    },
+    {
+      "title": "Les Écologistes — approbation de l’accord de coalition avec La France insoumise",
+      "url": "https://www.lesecologistes.fr/posts/548xK1CZVif6lgjPDXeTBP/les-ecologistes-approuvent-l-accord-avec-la-france-insoumise",
+      "date": "2026-12-13",
+      "publisher": "Les Écologistes (source primaire)",
+      "checked_at": "2026-12-14",
+      "role": "Résultat officiel du vote interne et contenu des priorités collectives de l’accord."
+    },
+    {
+      "title": "Le Monde — meeting de David Lisnard à Lyon",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/14/presidentielle-2027-a-lyon-la-vague-david-lisnard-a-deferle-avec-un-discours-de-droite-affirme_6821502_823448.html",
+      "date": "2026-12-14",
+      "publisher": "Le Monde",
+      "checked_at": "2026-12-14",
+      "role": "Compte rendu journalistique des propositions orales tenues au meeting du 13 décembre."
+    },
+    {
+      "title": "Reuters — propositions présentées par David Lisnard à Lyon",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/en-meeting-a-lyon-lisnard-entend-liberer-la-france-reelle-c55d0f71821de3619fe7d6e9a4b87e54",
+      "date": "2026-12-13",
+      "publisher": "Reuters (repris par Boursorama)",
+      "checked_at": "2026-12-14",
+      "role": "Recoupement des annonces de meeting ; source secondaire de presse."
     }
   ],
   "candidates": [
@@ -10011,9 +10035,9 @@
       "family": "Gauche et écologistes",
       "status": "retiré",
       "status_label": "Candidature retirée — soutien à Jean-Luc Mélenchon",
-      "status_detail": "Le 13 décembre 2026, les adhérents des Écologistes ont approuvé à 67 % (participation de 75 %) l’accord de coalition avec La France insoumise, qui prévoit que Marine Tondelier renonce à se présenter en 2027 au profit de Jean-Luc Mélenchon. Source : Public Sénat, 13 décembre 2026. La qualification institutionnelle des candidats relève du Conseil constitutionnel.",
-      "source_title": "Public Sénat — « Présidentielle : 67 % des adhérents écologistes approuvent la coalition avec LFI et Jean-Luc Mélenchon »",
-      "source_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+      "status_detail": "Le 13 décembre 2026, les adhérents des Écologistes ont approuvé à 67 % des suffrages exprimés (participation annoncée par le parti : 75 %) l’accord de coalition avec La France insoumise. Le communiqué officiel précise que cet accord porte la candidature de Jean-Luc Mélenchon. Marine Tondelier a déclaré quitter la course à l’Élysée. Ce statut public de retrait ne vaut pas qualification institutionnelle ; celle-ci relève du Conseil constitutionnel.",
+      "source_title": "Les Écologistes — « Les Écologistes approuvent l’accord de coalition avec La France insoumise »",
+      "source_url": "https://www.lesecologistes.fr/posts/548xK1CZVif6lgjPDXeTBP/les-ecologistes-approuvent-l-accord-avec-la-france-insoumise",
       "source_date": "2026-12-13",
       "profile_url": "https://presitracker2027.fr/candidats",
       "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-95ba3294bcde6952.jpg",
@@ -10424,6 +10448,27 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-14",
+      "title": "David Lisnard détaille plusieurs propositions lors de son meeting à Lyon",
+      "summary": "Publié le 14 décembre, Le Monde rend compte du meeting tenu le 13 décembre à Lyon. David Lisnard y a défendu une réduction de la bureaucratie et de la dépense publique. Parmi les propositions concrètes rapportées : baisse de trois points de CSG pour les actifs, exonération de cotisations pendant douze mois pour les entreprises nouvellement créées et mise en place d’un étage obligatoire et individuel de capitalisation pour les retraites. Le détail du programme est annoncé pour janvier ; ces éléments sont des propositions orales rapportées, non un programme présidentiel complet publié.",
+      "source_title": "Le Monde — « À Lyon, la “vague” David Lisnard a déferlé avec un discours de droite affirmé »",
+      "url": "https://www.lemonde.fr/politique/article/2026/12/14/presidentielle-2027-a-lyon-la-vague-david-lisnard-a-deferle-avec-un-discours-de-droite-affirme_6821502_823448.html",
+      "candidate_ids": [
+        "david-lisnard"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Les Écologistes approuvent l’accord de coalition avec La France insoumise",
+      "summary": "Le communiqué officiel publié le 13 décembre annonce l’approbation de l’accord par 67 % des suffrages exprimés et une participation de 75 %. L’accord porte la candidature de Jean-Luc Mélenchon et énonce des priorités communes : SMIC à 1 700 euros net, blocage des prix de l’énergie, du carburant et de produits de première nécessité, gel des loyers, abrogation de la réforme des retraites, mesures de santé publique et de transition écologique. Ces engagements sont ceux de l’accord collectif de coalition ; ils ne doivent pas être présentés comme un programme personnel distinct de Marine Tondelier. Celle-ci a annoncé quitter la course à l’Élysée.",
+      "source_title": "Les Écologistes — communiqué officiel",
+      "url": "https://www.lesecologistes.fr/posts/548xK1CZVif6lgjPDXeTBP/les-ecologistes-approuvent-l-accord-avec-la-france-insoumise",
+      "candidate_ids": [
+        "marine-tondelier",
+        "jean-luc-melenchon"
+      ]
+    },
     {
       "date": "2026-12-12",
       "title": "Les adhérents écologistes achèvent leur vote sur l’accord de coalition avec LFI",
@@ -11438,6 +11483,16 @@
         "jean-luc-melenchon"
       ],
       "summary": "Marine Tondelier passe au statut « retiré » après l’approbation à 67 % (participation 75 %) de l’accord Écologistes–LFI par les adhérents, le 13 décembre (Public Sénat). Ajout de la notice Elabe n°10430 (BFMTV et La Tribune Dimanche, terrain 10–11 décembre, publication 12 décembre) : cinq hypothèses de premier tour et quatre duels de second tour, repris à l’identique."
+    },
+    {
+      "date": "2026-12-14",
+      "type": "veille_statuts_programmes_actualite_sondages",
+      "candidate_ids": [
+        "marine-tondelier",
+        "jean-luc-melenchon",
+        "david-lisnard"
+      ],
+      "summary": "Confirmation primaire du retrait de Marine Tondelier après le vote des Écologistes du 13 décembre (67 % des suffrages exprimés ; participation annoncée par le parti : 75 %) et intégration du communiqué officiel de coalition. Ajout du compte rendu du meeting de David Lisnard à Lyon du 13 décembre, publié le 14 décembre : baisse de trois points de CSG pour les actifs, exonération de cotisations pendant douze mois pour les entreprises nouvellement créées et étage individuel obligatoire de capitalisation des retraites, présentés comme propositions orales et non comme programme complet. Contrôle du registre de la Commission des sondages : la dernière enquête contenant des intentions de vote est Elabe n°10430 (12 décembre), déjà enregistrée en cinq hypothèses de premier tour et quatre duels ; aucun doublon ni nouveau point ajouté."
     }
   ],
   "unknown_topics": [
@@ -18724,19 +18779,19 @@
     }
   ],
   "polling_methodology": {
-    "description": "Les données distinguent les intentions de vote du premier tour, présentées enquête par enquête, et les hypothèses de duel du second tour, présentées séparément. Chaque résultat conserve sa date, son institut, son terrain, son échantillon lorsqu’il est disponible, son scénario et sa notice. Aucune moyenne n’est calculée entre des configurations différentes. Mise à jour du 9 décembre : ajout des trois hypothèses de premier tour et des quatre duels de second tour de la notice Odoxa n°10419, publication du 8 décembre 2026. Contrôle du 10 décembre 2026 : aucune nouvelle notice IV postérieure à la n°10419 n’a été identifiée dans l’espace officiel consulté. Mise à jour du 11 décembre 2026 : intégration de la notice Ifop-Fiducial n°10423, publiée le 10 décembre, avec cinq hypothèses de premier tour et quatre duels de second tour, chaque configuration enregistrée séparément. Contrôle du 12 décembre 2026 : aucune nouvelle notice dédiée « intentions de vote » postérieure à la n°10423 n’a été publiée. La notice mixte OpinionWay n°10424, publiée le 10 décembre, contient un module d’intentions de vote déjà intégré dans trois scénarios distincts ; les notices de stature et de popularité n°10425 et 10426 sont exclues. Contrôle du 13 décembre 2026 : le registre officiel comporte une nouvelle notice n°10428 (Ifop / Midi Libre, 11 décembre) qui ne concerne pas les intentions de vote ; la dernière notice explicitement IV demeure la n°10423. Aucun résultat n’est ajouté. Le module IV de l’enquête OpinionWay n°10424 demeure conservé dans ses scénarios séparés.",
+    "description": "Les données distinguent les intentions de vote du premier tour, présentées enquête par enquête, et les hypothèses de duel du second tour, présentées séparément. Chaque résultat conserve sa date, son institut, son terrain, son échantillon lorsqu’il est disponible, son scénario et sa notice. Aucune moyenne n’est calculée entre des configurations différentes. Mise à jour du 9 décembre : ajout des trois hypothèses de premier tour et des quatre duels de second tour de la notice Odoxa n°10419, publication du 8 décembre 2026. Contrôle du 10 décembre 2026 : aucune nouvelle notice IV postérieure à la n°10419 n’a été identifiée dans l’espace officiel consulté. Mise à jour du 11 décembre 2026 : intégration de la notice Ifop-Fiducial n°10423, publiée le 10 décembre, avec cinq hypothèses de premier tour et quatre duels de second tour, chaque configuration enregistrée séparément. Contrôle du 12 décembre 2026 : aucune nouvelle notice dédiée « intentions de vote » postérieure à la n°10423 n’a été publiée. La notice mixte OpinionWay n°10424, publiée le 10 décembre, contient un module d’intentions de vote déjà intégré dans trois scénarios distincts ; les notices de stature et de popularité n°10425 et 10426 sont exclues. Contrôle du 13 décembre 2026 : le registre officiel comporte une nouvelle notice n°10428 (Ifop / Midi Libre, 11 décembre) qui ne concerne pas les intentions de vote ; la dernière notice explicitement IV demeure la n°10423. Aucun résultat n’est ajouté. Le module IV de l’enquête OpinionWay n°10424 demeure conservé dans ses scénarios séparés. Contrôle du 14 décembre 2026 : la notice Elabe n°10430, publiée le 12 décembre, constitue la dernière enquête contenant des intentions de vote repérée dans le registre. Ses cinq configurations de premier tour et quatre duels de second tour figurent déjà séparément dans polls ; aucun doublon n’a été créé. Aucune notice ultérieure pertinente n’a été repérée.",
     "chart_rule": "Le graphique affiche des points d'enquête et leurs intervalles de confiance lorsque disponibles ; il ne relie pas les points par une courbe et ne calcule aucune moyenne. Les configurations, dates de terrain, dates de publication, effectifs utiles et notices restent consultables.",
     "uncertainty": "Les fourchettes à 95 % affichées sont celles relevées dans les notices ou leur transcription. Les chiffres sans intervalle vérifié n'en affichent pas. Une différence de score ne doit pas être interprétée comme une évolution certaine lorsque les intervalles se chevauchent ou que les hypothèses diffèrent.",
     "news_context": "Les événements d'actualité peuvent être affichés en repères chronologiques à côté des sondages, mais aucune variation ne leur est attribuée automatiquement : une chronologie ne démontre pas un lien causal.",
-    "last_checked": "2026-12-13",
+    "last_checked": "2026-12-14",
     "official_source": "https://www.commission-des-sondages.fr/medias/dossiers/view/2026",
     "second_round_rule": "Les duels de second tour sont affichés comme des hypothèses distinctes. Les résultats d’un duel ne doivent pas être comparés à ceux d’un autre duel comme s’il s’agissait d’un classement. Les scores sont exprimés en pourcentage des suffrages exprimés.",
     "last_notice_review": {
-      "date": "2026-12-13",
-      "latest_iv_notice": "10423",
-      "latest_iv_publication_date": "2026-12-10",
-      "latest_iv_institute": "Ifop-Fiducial",
-      "result": "Contrôle du registre officiel de la Commission des sondages le 13 décembre 2026. La dernière notice explicitement intitulée IV / intentions de vote reste l’Ifop-Fiducial n°10423, publiée le 10 décembre. La notice n°10428, publiée le 11 décembre, porte sur les Occitans et la laïcité (Ifop / Midi Libre) et n’est pas une intention de vote. La notice n°10424 (OpinionWay / Présitrack, 10 décembre) comporte un module d’intentions de vote déjà conservé dans polls en scénarios distincts ; les notices n°10425 et 10426 portent sur la stature et la popularité et sont exclues. Aucun nouveau point de sondage n’est ajouté ; l’historique est conservé."
+      "date": "2026-12-14",
+      "latest_iv_notice": "10430",
+      "latest_iv_publication_date": "2026-12-12",
+      "latest_iv_institute": "Elabe",
+      "result": "Contrôle de l’espace officiel de la Commission des sondages le 14 décembre 2026. La notice n°10430 (Elabe, BFMTV et La Tribune Dimanche), publiée le 12 décembre, contient cinq configurations distinctes de premier tour (Q3 à Q7) et quatre duels de second tour (Q8 à Q11). Les neuf enregistrements sont déjà présents dans polls : aucun doublon ajouté. Les notices n°10428 (laïcité), n°10425 (stature), n°10426 (baromètre de personnalités) et n°10424 (enquête mixte dont les scénarios IV sont déjà conservés) ne constituent pas une nouvelle vague IV à ajouter. Aucune notice IV postérieure à la n°10430 n’est visible dans le registre consulté."
     }
   },
   "programme_tracking": {
@@ -19523,6 +19578,16 @@
       "date": "2026-12-12",
       "type": "veille_statuts_programmes_actualite_sondages",
       "summary": "Mise à jour du suivi de Marine Tondelier : le vote des adhérents écologistes sur l’accord avec LFI est en cours du 10 au 13 décembre ; retrait non acté au 12 décembre. Ajout de l’actualité des 11 décembre sur les déclarations et propositions de David Lisnard, la position de Raphaël Glucksmann sur la censure et les propos institutionnels de Dominique de Villepin. Actualisation du suivi des programmes Swipe Your President (27 profils : 6 programmes complets, 14 avec premières propositions, 7 sans document identifié). Contrôle de la Commission des sondages : aucun nouveau sondage IV vérifié depuis le 10 décembre ; les notices 10425 et 10426 sont exclues."
+    },
+    {
+      "date": "2026-12-14",
+      "type": "veille_statuts_programmes_actualite_sondages",
+      "candidate_ids": [
+        "marine-tondelier",
+        "jean-luc-melenchon",
+        "david-lisnard"
+      ],
+      "summary": "Confirmation primaire du retrait de Marine Tondelier après le vote des Écologistes du 13 décembre (67 % des suffrages exprimés ; participation annoncée par le parti : 75 %) et intégration du communiqué officiel de coalition. Ajout du compte rendu du meeting de David Lisnard à Lyon du 13 décembre, publié le 14 décembre : baisse de trois points de CSG pour les actifs, exonération de cotisations pendant douze mois pour les entreprises nouvellement créées et étage individuel obligatoire de capitalisation des retraites, présentés comme propositions orales et non comme programme complet. Contrôle du registre de la Commission des sondages : la dernière enquête contenant des intentions de vote est Elabe n°10430 (12 décembre), déjà enregistrée en cinq hypothèses de premier tour et quatre duels ; aucun doublon ni nouveau point ajouté."
     }
   ]
 }
