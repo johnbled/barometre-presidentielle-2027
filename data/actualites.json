@@ -18,6 +18,23 @@
   },
   "items": [
     {
+      "id": "2026-12-14-lcp-scrutin-avance-consultations-nunez",
+      "date": "2026-12-14",
+      "category": "campagne",
+      "title": "Dates de la présidentielle : le gouvernement relance les consultations sur un scrutin avancé d'une semaine",
+      "summary": "Publié le 14 décembre, LCP rapporte que le ministre de l'Intérieur, Laurent Nuñez, réunit les formations politiques mardi en fin d'après-midi pour une nouvelle consultation sur les dates du scrutin, fixées aux 18 avril et 2 mai 2027 ; la seule autre option serait les 11 et 25 avril, et la décision est attendue « fin janvier ou tout début février ». Selon LCP, Bruno Retailleau, Édouard Philippe et Raphaël Glucksmann ont appelé à avancer le calendrier d'une semaine. Marine Le Pen a estimé, dans le podcast de Jean-Jacques Bourdin, qu'« il y a un risque parce qu'on voit bien qu'il y a une montée en puissance de la violence ».",
+      "candidate_ids": [
+        "bruno-retailleau",
+        "edouard-philippe",
+        "raphael-glucksmann",
+        "marine-le-pen"
+      ],
+      "topic_ids": [],
+      "source_title": "LCP",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-vers-un-scrutin-avance-d-une-semaine-le-gouvernement-relance-les",
+      "checked_at": "2026-12-14"
+    },
+    {
       "id": "2026-12-13-tondelier-grand-jury-alliance-melenchon",
       "date": "2026-12-13",
       "category": "alliances",
