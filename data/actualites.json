@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,21 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2026-12-13-tondelier-grand-jury-alliance-melenchon",
+      "date": "2026-12-13",
+      "category": "alliances",
+      "title": "Au Grand Jury, Marine Tondelier défend l'alliance avec LFI et la candidature de Jean-Luc Mélenchon",
+      "summary": "Invitée du Grand Jury RTL-Public Sénat-Ouest-France le 13 décembre, jour de l'approbation de l'accord de coalition par les adhérents écologistes, Marine Tondelier a déclaré : « Je ne pense pas que Jean-Luc Mélenchon soit antisémite, sinon je ne ferais pas une alliance électorale avec lui. » Interrogée sur des publications relayées par les comptes Facebook du leader insoumis révélées par Mediapart, elle a dit qu'elle aurait aimé qu'il présente des excuses. Selon Public Sénat, elle a estimé qu'« aujourd'hui, le seul qui peut être au deuxième tour, c'est Jean-Luc Mélenchon ».",
+      "candidate_ids": [
+        "marine-tondelier",
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/je-ne-pense-pas-que-jean-luc-melenchon-soit-antisemite-marine-tondelier-defend-son-alliance-avec-lfi",
+      "checked_at": "2026-12-14"
+    },
     {
       "id": "2026-12-13-le-pen-budget-ue-legitimite-macron",
       "date": "2026-12-13",
@@ -1000,5 +1015,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-13"
+  "checked_at": "2026-12-14"
 }
