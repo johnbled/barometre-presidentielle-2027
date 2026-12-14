@@ -18,6 +18,21 @@
   },
   "items": [
     {
+      "id": "2026-12-14-melenchon-meeting-le-robert-repond-lisnard-afp",
+      "date": "2026-12-14",
+      "category": "campagne",
+      "title": "En meeting en Martinique, Jean-Luc Mélenchon répond à David Lisnard",
+      "summary": "Selon une dépêche AFP publiée le 14 décembre, Jean-Luc Mélenchon a répondu dimanche soir, depuis un meeting au Robert (Martinique) réunissant 3 000 personnes selon LFI, aux attaques lancées quelques heures plus tôt à Lyon par David Lisnard. À propos de la liberté par la propriété privée défendue par son rival, il a lancé : « 0/20 ! C'est par le savoir, l'intelligence, la compréhension qu'on est libre. » L'AFP rapporte qu'il a aussi proposé un référendum national puis en Nouvelle-Calédonie pour rouvrir la question de l'indépendance, et reproché à David Lisnard de vouloir retirer le principe de précaution de la Constitution, en citant le chlordécone.",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "david-lisnard"
+      ],
+      "topic_ids": [],
+      "source_title": "AFP, repris par Arab News en français",
+      "url": "https://www.arabnews.fr/france/en-meeting-depuis-la-martinique-m%C3%A9lenchon-adresse-un-020-%C3%A0-lisnard-3000888",
+      "checked_at": "2026-12-14"
+    },
+    {
       "id": "2026-12-14-lcp-scrutin-avance-consultations-nunez",
       "date": "2026-12-14",
       "category": "campagne",
