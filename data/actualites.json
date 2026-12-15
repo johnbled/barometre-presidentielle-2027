@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,37 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2026-12-15-philippe-ehpad-primaire-public-senat",
+      "date": "2026-12-15",
+      "category": "alliances",
+      "title": "« À l'EHPAD ! » : Édouard Philippe redit son refus de participer à une primaire",
+      "summary": "Publié le 15 décembre, Public Sénat rapporte qu'Édouard Philippe, candidat à la présidentielle, a répondu aux questions de résidents dans l'émission « À l'EHPAD ! ». Il y qualifie la primaire de « mauvaise idée », faute selon lui de permettre de « se rassembler », et dit ne pas avoir « changé d'avis ». Selon l'article, il se dit opposé à l'idée de « casser la Sécurité sociale » et estime qu'il « pourrait travailler » avec David Lisnard.",
+      "candidate_ids": [
+        "edouard-philippe",
+        "david-lisnard"
+      ],
+      "topic_ids": [],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/a-lehpad-pourquoi-refusez-vous-de-participer-a-une-primaire-edouard-philippe-face-aux-questions-des-residents",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "2026-12-15-odoxa-popularite-lisnard-philippe-public-senat",
+      "date": "2026-12-15",
+      "category": "campagne",
+      "title": "Baromètre Odoxa : la cote de David Lisnard progresse, celle d'Édouard Philippe recule",
+      "summary": "Public Sénat présente le 15 décembre le baromètre Odoxa-Mascaret réalisé les 9 et 10 décembre auprès de 1 005 personnes. David Lisnard y recueille 29 % d'opinions favorables, contre 14 % en septembre, tandis qu'Édouard Philippe recule d'un point à 22 %. Marine Le Pen reste en tête avec 35 %, devant Jordan Bardella (32 %) ; il s'agit d'une cote de popularité, pas d'intentions de vote.",
+      "candidate_ids": [
+        "david-lisnard",
+        "edouard-philippe",
+        "marine-le-pen"
+      ],
+      "topic_ids": [],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/politique/sondage-la-cote-de-popularite-de-david-lisnard-continue-de-progresser-edouard-philippe-fait-le-chemin-inverse",
+      "checked_at": "2026-12-15"
+    },
     {
       "id": "2026-12-14-tondelier-premier-meeting-lfi-lille-afp",
       "date": "2026-12-14",
@@ -1062,5 +1093,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-14"
+  "checked_at": "2026-12-15"
 }
