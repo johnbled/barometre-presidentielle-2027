@@ -18,6 +18,22 @@
   },
   "items": [
     {
+      "id": "2026-12-15-le-pen-reunion-monde-economique-afp",
+      "date": "2026-12-15",
+      "category": "campagne",
+      "title": "À La Réunion, Marine Le Pen présente son programme aux acteurs économiques",
+      "summary": "Selon une dépêche AFP reprise par La Gazette France le 15 décembre, Marine Le Pen, candidate du Rassemblement national, est arrivée à La Réunion après son étape à Mayotte, où elle a reçu un accueil contrasté, entre militants venus la saluer et opposants regroupés près de l'aéroport. Elle doit y réunir jusqu'à mercredi chambres consulaires et organisations patronales autour de son programme. Selon l'article, les échanges portent notamment sur la taxation de l'embauche de salariés étrangers et sur la suppression de l'octroi de mer pour les biens français et européens ; elle y met en avant la suppression de normes et la création d'un fonds souverain mobilisant l'épargne.",
+      "candidate_ids": [
+        "marine-le-pen"
+      ],
+      "topic_ids": [
+        "outremer"
+      ],
+      "source_title": "AFP, repris par La Gazette France",
+      "url": "https://www.lagazettefrance.fr/article/a-la-reunion-le-pen-en-approche-du-monde-economique",
+      "checked_at": "2026-12-15"
+    },
+    {
       "id": "2026-12-15-philippe-ehpad-primaire-public-senat",
       "date": "2026-12-15",
       "category": "alliances",
