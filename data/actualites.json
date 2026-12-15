@@ -49,6 +49,36 @@
       "checked_at": "2026-12-15"
     },
     {
+      "id": "2026-12-14-attal-primaire-maintient-candidature-lcp",
+      "date": "2026-12-14",
+      "category": "alliances",
+      "title": "Gabriel Attal prend acte que la primaire n'aura pas lieu et maintient sa candidature",
+      "summary": "Selon LCP, qui cite un entretien au Figaro publié le 14 décembre au soir, Gabriel Attal estime que la primaire de la droite et du centre n'aura pas lieu et maintient sa candidature. Il juge que « chaque jour qui passe rend la perspective de la primaire moins crédible » et que, sans elle, « il n'y a plus d'outil de sélection des candidatures avant le premier tour ». D'après l'article, il en impute la responsabilité à Édouard Philippe et ne se considère plus engagé par leur accord de soutenir en février le mieux placé des deux.",
+      "candidate_ids": [
+        "gabriel-attal",
+        "edouard-philippe"
+      ],
+      "topic_ids": [],
+      "source_title": "LCP",
+      "url": "https://lcp.fr/actualites/presidentielle-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa",
+      "checked_at": "2026-12-15"
+    },
+    {
+      "id": "2026-12-14-tondelier-melenchon-antisemitisme-lcp",
+      "date": "2026-12-14",
+      "category": "campagne",
+      "title": "Antisémitisme : Marine Tondelier appelle Jean-Luc Mélenchon à des « mots forts, justes et sincères »",
+      "summary": "Selon LCP, avec l'AFP, Marine Tondelier a déclaré le 14 décembre que Jean-Luc Mélenchon devait avoir des « mots forts, justes et sincères » sur l'antisémitisme, après l'enquête de Mediapart sur des messages relayés par son compte Facebook. Elle dit ne pas penser que lui ou LFI soient « foncièrement antisémites », mais juge cette clarification un « passage obligé » de la campagne, faute de quoi « l'extrême droite finira à l'Elysée en 2027 ». En déplacement en Martinique, Jean-Luc Mélenchon a déclaré le même jour à la presse : « L'erreur est humaine. »",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "marine-tondelier"
+      ],
+      "topic_ids": [],
+      "source_title": "LCP, avec l'AFP",
+      "url": "https://lcp.fr/actualites/antisemitisme-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-justes",
+      "checked_at": "2026-12-15"
+    },
+    {
       "id": "2026-12-14-tondelier-premier-meeting-lfi-lille-afp",
       "date": "2026-12-14",
       "category": "campagne",
