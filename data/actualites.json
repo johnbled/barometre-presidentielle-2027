@@ -49,6 +49,22 @@
       "checked_at": "2026-12-16"
     },
     {
+      "id": "2026-12-15-lisnard-contrat-de-travail-unique-public-senat",
+      "date": "2026-12-15",
+      "category": "propositions",
+      "title": "David Lisnard propose un contrat de travail unique pour remplacer CDD et CDI",
+      "summary": "Lors de son meeting de Lyon le 13 décembre, David Lisnard a proposé de fusionner le CDD et le CDI en un contrat de travail unique, aux droits progressifs avec l'ancienneté, afin de simplifier le Code du travail, d'encourager l'embauche et de faciliter le premier emploi des jeunes, selon Public Sénat. Interrogé par le média, l'économiste Bruno Coquet juge la mesure peu précise et son diagnostic peu clair, rappelant que le CDI est déjà la norme dans le secteur privé et que l'intérim et le statut de micro-entrepreneur devraient aussi être traités.",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [
+        "chomage"
+      ],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/economie/david-lisnard-ressort-le-vieux-debat-du-contrat-de-travail-unique-une-mesure-imprecise-et-un-diagnostic-du-marche-du-travail-peu-clai",
+      "checked_at": "2026-12-16"
+    },
+    {
       "id": "2026-12-15-medef-formation-emploi-representants-candidats",
       "date": "2026-12-15",
       "category": "propositions",
