@@ -18,6 +18,42 @@
   },
   "items": [
     {
+      "id": "2026-12-16-medef-hauts-de-france-representants-candidats",
+      "date": "2026-12-16",
+      "category": "propositions",
+      "title": "Au Medef Hauts-de-France, les représentants des candidats présentent leurs propositions aux entrepreneurs",
+      "summary": "La Gazette France rend compte du Grand Forum régional du Medef Hauts-de-France, le 16 décembre à Marcq-en-Barœul, où huit représentants de candidats se sont exprimés. Celui de Bruno Retailleau propose de supprimer trois impôts de production, celui de David Lisnard le retour d'un impôt résidentiel et la suppression de la C3S, celle de Gabriel Attal une loi de programmation fiscale sur dix ans, et celui d'Édouard Philippe de « sortir des 35 heures ». Celui de Marine Le Pen veut supprimer les EPCI, celui de Jean-Luc Mélenchon promet un million de logements sociaux, celui de Raphaël Glucksmann un stage à 1 000 euros pour les jeunes sans formation, et Fabien Roussel vise 2 millions d'emplois industriels.",
+      "candidate_ids": [
+        "bruno-retailleau",
+        "david-lisnard",
+        "gabriel-attal",
+        "edouard-philippe",
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "raphael-glucksmann",
+        "fabien-roussel"
+      ],
+      "topic_ids": [],
+      "source_title": "La Gazette France",
+      "url": "https://www.lagazettefrance.fr/article/l-inquietude-des-entrepreneurs-face-a-l-avenir-de-la-france",
+      "checked_at": "2026-12-16"
+    },
+    {
+      "id": "2026-12-16-philippe-code-du-travail-blanquefort-afp",
+      "date": "2026-12-16",
+      "category": "campagne",
+      "title": "Code du travail : Édouard Philippe appelle à « ne pas jeter le bébé avec l'eau du bain »",
+      "summary": "Selon une dépêche AFP reprise par La Gazette France, Édouard Philippe a réagi le 16 décembre, lors de la visite d'un centre de formation d'apprentis à Blanquefort, près de Bordeaux, au projet de David Lisnard de passer le Code du travail « à la broyeuse ». Il a estimé que certaines règles du droit du travail sont trop lourdes mais que d'autres garantissent le bon fonctionnement des entreprises, appelant à « ne pas jeter le bébé avec l'eau du bain » et à un droit clair, simple et accessible. Il a également cité sa réforme de l'apprentissage de 2018 en exemple.",
+      "candidate_ids": [
+        "edouard-philippe",
+        "david-lisnard"
+      ],
+      "topic_ids": [],
+      "source_title": "AFP, repris par La Gazette France",
+      "url": "https://www.lagazettefrance.fr/article/code-du-travail-a-la-broyeuse-philippe-appelle-a-ne-pas-jeter-le-bebe-avec-l-eau-du-bain",
+      "checked_at": "2026-12-16"
+    },
+    {
       "id": "2026-12-16-riner-toulouse-industrie-afp",
       "date": "2026-12-16",
       "category": "campagne",
