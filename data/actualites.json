@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,58 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2026-12-16-le-pen-qpc-cour-de-cassation-afp",
+      "date": "2026-12-16",
+      "category": "candidatures",
+      "title": "Procès du RN : première audience devant la Cour de cassation sur la QPC de Marine Le Pen",
+      "summary": "Selon une dépêche AFP reprise par La Gazette France, la Cour de cassation examine mercredi 16 décembre la question prioritaire de constitutionnalité posée par Marine Le Pen dans l'affaire des assistants d'eurodéputés FN-RN, avec une décision attendue en fin d'après-midi. La candidate soutient que la qualification de « personne chargée d'une mission de service public » ne s'applique pas aux eurodéputés ; l'avocat général estime la question non « sérieuse ». Si elle est écartée, l'audience sur le pourvoi est fixée au 4 mars, avec une décision environ un mois plus tard. Marine Le Pen affirme que « rien ne peut (l')empêcher d'être candidate ».",
+      "candidate_ids": [
+        "marine-le-pen"
+      ],
+      "topic_ids": [
+        "justice"
+      ],
+      "source_title": "AFP, repris par La Gazette France",
+      "url": "https://www.lagazettefrance.fr/article/premiere-audience-mercredi-pour-marine-le-pen-devant-la-cour-de-cassation",
+      "checked_at": "2026-12-16"
+    },
+    {
+      "id": "2026-12-16-lfi-reponse-tondelier-antisemitisme-lille-afp",
+      "date": "2026-12-16",
+      "category": "alliances",
+      "title": "Après le meeting de Lille, LFI accueille fraîchement la mise en garde de Marine Tondelier sur l'antisémitisme",
+      "summary": "Selon une dépêche AFP reprise par La Gazette France, Marine Tondelier a participé mardi soir à Lille à un meeting de La France insoumise, où elle a déclaré « qu'ensemble, nous pouvons gagner ». Elle avait auparavant appelé à un « moment de clarification, de réparation, de réconciliation » après la publication par Mediapart de messages antisémites ou complotistes sur des comptes Facebook de Jean-Luc Mélenchon, que LFI attribue à des « erreurs de manipulation ». Jean-Luc Mélenchon a répondu en Martinique que « l'erreur est humaine », et la députée LFI Clémence Guetté a affirmé que le mouvement n'avait pas à recevoir d'injonction sur l'antisémitisme ; l'eurodéputée Manon Aubry a promis un plan d'action antiraciste doté d'un milliard d'euros.",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "marine-tondelier"
+      ],
+      "topic_ids": [],
+      "source_title": "AFP, repris par La Gazette France",
+      "url": "https://www.lagazettefrance.fr/article/lfi-accueille-fraichement-la-mise-en-garde-de-tondelier-sur-l-antisemitisme",
+      "checked_at": "2026-12-16"
+    },
+    {
+      "id": "2026-12-15-medef-formation-emploi-representants-candidats",
+      "date": "2026-12-15",
+      "category": "propositions",
+      "title": "Formation et emploi : les propositions des équipes de campagne présentées au Medef",
+      "summary": "La Gazette France rend compte d'une table ronde organisée par le Medef le 8 décembre sur la formation et l'emploi. Bruno Retailleau propose des objectifs annuels de formation votés par le Parlement et mis en œuvre par des « universités des métiers » régionales ; le représentant de David Lisnard propose de supprimer France compétences, et le candidat 500 foyers de formation d'excellence avec internat. Le représentant de Marine Le Pen propose d'évaluer les formations selon l'insertion des diplômés et de limiter l'apprentissage aux formations jusqu'à bac+3, celui de Gabriel Attal de consacrer un quart du temps scolaire au collège à l'orientation, et le député LFI Paul Vannier d'ouvrir 8 000 classes en lycée professionnel ; Horizons, le parti d'Édouard Philippe, propose notamment de rétablir les prépas apprentissage.",
+      "candidate_ids": [
+        "bruno-retailleau",
+        "david-lisnard",
+        "marine-le-pen",
+        "gabriel-attal",
+        "jean-luc-melenchon",
+        "edouard-philippe"
+      ],
+      "topic_ids": [
+        "formation"
+      ],
+      "source_title": "La Gazette France",
+      "url": "https://www.lagazettefrance.fr/article/presidentielle-2027-au-medef-six-visions-de-la-formation-et-de-l-emploi",
+      "checked_at": "2026-12-16"
+    },
     {
       "id": "2026-12-15-le-pen-reunion-monde-economique-afp",
       "date": "2026-12-15",
@@ -1139,5 +1191,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-15"
+  "checked_at": "2026-12-16"
 }
