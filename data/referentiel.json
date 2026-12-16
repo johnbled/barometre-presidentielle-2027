@@ -11521,6 +11521,17 @@
         "teddy-riner"
       ],
       "summary": "Ajout de cinq actualités du 15 décembre. Bruno Retailleau annonce un plan de protection de l’enfance et des mesures contre les fonctionnalités addictives des réseaux sociaux ; enregistré comme déclaration, sans stance_score. L’AMF confirme la mise en réserve de David Lisnard à partir du 15 janvier 2027. Gabriel Attal maintient sa candidature après avoir acté l’échec de la primaire et dit ne plus être lié à l’accord envisagé avec Édouard Philippe. Marine Le Pen critique les propositions de David Lisnard. Teddy Riner publie une lettre de priorités générales, sans mesures suffisamment précises pour le calcul de proximité. Le pointage Swipe Your President du 14 décembre est actualisé à 26 profils, 5 programmes publiés, 14 premières propositions, 7 sans document identifié, 10 programmes analysés et 1 886 mesures. La Commission des sondages ne publie aucune nouvelle notice IV depuis Elabe n°10430 du 12 décembre."
+    },
+    {
+      "date": "2026-12-16",
+      "type": "sondages",
+      "candidate_ids": [
+        "marine-le-pen",
+        "jean-luc-melenchon",
+        "david-lisnard",
+        "raphael-glucksmann"
+      ],
+      "summary": "Ajout de la notice OpinionWay n°10433 pour CNews (terrain 14-15 décembre, diffusée le 15 décembre) : une question de premier tour et trois duels face à Marine Le Pen, colonne publiée, repris à l'identique depuis la Commission des sondages."
     }
   ],
   "unknown_topics": [
@@ -18804,6 +18815,133 @@
       ],
       "note": "Base : 1057 inscrits exprimant une intention de vote. Fourchettes calculées à 95 % sur cette base ; la notice indique des marges de 1,1 à 3,4 points.",
       "checked_at": "2026-12-13"
+    },
+    {
+      "id": "opinionway-10433-1t",
+      "publication_date": "2026-12-15",
+      "fieldwork_start": "2026-12-14",
+      "fieldwork_end": "2026-12-15",
+      "institute": "OpinionWay",
+      "sponsor": "CNews",
+      "notice_number": "10433",
+      "round": "Premier tour",
+      "hypothesis_id": "opinionway-10433-h1",
+      "hypothesis_label": "Question unique de premier tour (13 candidats testés)",
+      "sample_size": 1032,
+      "registered_sample": 1001,
+      "effective_sample_size": 703,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas ; redressement sociodémographique et sur les votes au premier tour de la présidentielle 2022 et des législatives 2024",
+      "source_title": "OpinionWay — notice n°10433 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2462",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2462",
+      "note": "Base : 703 inscrits certains d'aller voter exprimant une intention de vote. Nathalie Arthaud est publiée à « < 1 % » : repris tel quel et compté 0,5 point dans les graphiques.",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 0.5,
+          "score_label": "< 1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 19,
+          "score_label": "19 %",
+          "ci_low": 16.1,
+          "ci_high": 21.9
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": 0.3,
+          "ci_high": 1.7
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 12,
+          "score_label": "12 %",
+          "ci_low": 9.6,
+          "ci_high": 14.4
+        },
+        {
+          "candidate_id": "dominique-de-villepin",
+          "candidate_name": "Dominique de Villepin",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": 1,
+          "ci_high": 3
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": 1,
+          "ci_high": 3
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 7,
+          "score_label": "7 %",
+          "ci_low": 5.1,
+          "ci_high": 8.9
+        },
+        {
+          "candidate_id": "teddy-riner",
+          "candidate_name": "Teddy Riner",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": 0.3,
+          "ci_high": 1.7
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": 1.7,
+          "ci_high": 4.3
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 18,
+          "score_label": "18 %",
+          "ci_low": 15.2,
+          "ci_high": 20.8
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": 0.3,
+          "ci_high": 1.7
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": 1,
+          "ci_high": 3
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 32,
+          "score_label": "32 %",
+          "ci_low": 28.6,
+          "ci_high": 35.4
+        }
+      ],
+      "checked_at": "2026-12-16"
     }
   ],
   "polling_methodology": {
@@ -19618,6 +19756,52 @@
           "candidate_b": "marine-le-pen",
           "candidate_b_name": "Marine Le Pen",
           "score_b": 49.5
+        }
+      ]
+    },
+    {
+      "id": "opinionway-10433-2t",
+      "publication_date": "2026-12-15",
+      "fieldwork_start": "2026-12-14",
+      "fieldwork_end": "2026-12-15",
+      "institute": "OpinionWay",
+      "sponsor": "CNews",
+      "notice_number": "10433",
+      "sample_size": 1032,
+      "registered_sample": 1001,
+      "source_title": "OpinionWay — notice n°10433 déposée à la Commission des sondages",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2462",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2462",
+      "checked_at": "2026-12-16",
+      "base": "Inscrits certains d'aller voter et exprimant une intention, en % des suffrages exprimés",
+      "methodology": "Trois hypothèses de duel publiées dans la notice, toutes face à Marine Le Pen, posées dans un ordre aléatoire ; bases de 520, 587 et 517 répondants.",
+      "matchups": [
+        {
+          "id": "jean-luc-melenchon-vs-marine-le-pen",
+          "candidate_a": "jean-luc-melenchon",
+          "candidate_a_name": "Jean-Luc Mélenchon",
+          "score_a": 32,
+          "candidate_b": "marine-le-pen",
+          "candidate_b_name": "Marine Le Pen",
+          "score_b": 68
+        },
+        {
+          "id": "raphael-glucksmann-vs-marine-le-pen",
+          "candidate_a": "raphael-glucksmann",
+          "candidate_a_name": "Raphaël Glucksmann",
+          "score_a": 45,
+          "candidate_b": "marine-le-pen",
+          "candidate_b_name": "Marine Le Pen",
+          "score_b": 55
+        },
+        {
+          "id": "david-lisnard-vs-marine-le-pen",
+          "candidate_a": "david-lisnard",
+          "candidate_a_name": "David Lisnard",
+          "score_a": 51,
+          "candidate_b": "marine-le-pen",
+          "candidate_b_name": "Marine Le Pen",
+          "score_b": 49
         }
       ]
     }
