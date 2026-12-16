@@ -18,6 +18,35 @@
   },
   "items": [
     {
+      "id": "2026-12-16-riner-toulouse-industrie-afp",
+      "date": "2026-12-16",
+      "category": "campagne",
+      "title": "À Toulouse, Teddy Riner reprend sa campagne sur le thème de l'industrie",
+      "summary": "Selon une dépêche AFP reprise par La Gazette France, Teddy Riner a repris sa campagne le 16 décembre à Toulouse par un déplacement consacré à l'industrie, avec une conférence de presse puis une visite prévue chez Airbus. Il y a défendu un « pacte jeunesse industrie » destiné à encourager la création d'entreprise, comprenant une simplification des normes et une baisse des charges patronales, et a déclaré qu'il fallait protéger l'industrie française. L'AFP rappelle que ses propos de fin novembre sur le soutien à l'Ukraine avaient suscité une polémique.",
+      "candidate_ids": [
+        "teddy-riner"
+      ],
+      "topic_ids": [],
+      "source_title": "AFP, repris par La Gazette France",
+      "url": "https://www.lagazettefrance.fr/article/teddy-riner-reprend-sa-campagne-a-toulouse-apres-15-jours-discrets",
+      "checked_at": "2026-12-16"
+    },
+    {
+      "id": "2026-12-16-lisnard-retailleau-gouverner-ensemble",
+      "date": "2026-12-16",
+      "category": "alliances",
+      "title": "Lisnard estime avoir « vocation à gouverner ensemble » avec Retailleau, qui « continue (sa) campagne »",
+      "summary": "Selon La Gazette France (avec AFP), David Lisnard a déclaré mardi 15 décembre sur RTL : « Nous avons vocation à gouverner ensemble », à propos de Bruno Retailleau. Celui-ci a répondu peu après : « Je continue ma campagne ». Bruno Retailleau, toujours candidat, prévoit des déplacements à Valence, La Ciotat, Nîmes et Sète en fin de semaine.",
+      "candidate_ids": [
+        "david-lisnard",
+        "bruno-retailleau"
+      ],
+      "topic_ids": [],
+      "source_title": "La Gazette France, avec AFP",
+      "url": "https://www.lagazettefrance.fr/article/presidentielle-david-lisnard-une-porte-de-sortie-inesperee-pour-retailleau",
+      "checked_at": "2026-12-16"
+    },
+    {
       "id": "2026-12-16-le-pen-qpc-cour-de-cassation-afp",
       "date": "2026-12-16",
       "category": "candidatures",

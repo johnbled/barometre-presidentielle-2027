@@ -20,6 +20,7 @@ Chaque information affichée par le site doit renvoyer à une source **cliquable
 - **Sondages** : les 11 hypothèses déjà publiées correspondent exactement aux notices 10405 (Ifop), 10404 (Cluster17), 10400 (OpinionWay), 10393 (Harris) et 10375 (Elabe), ainsi que les duels 10362, 10393 et 10405.
 - **Sondages, 7 décembre 2026** : notice Ipsos bva n° 10415 (Enquête électorale française, vague 4, diffusée le 6 décembre) relue sur le site de la Commission des sondages et intégrée avec ses cinq hypothèses de premier tour (pas de second tour dans la notice).
 - **Sondages, 11 décembre 2026** : notice OpinionWay n° 10424 (Présitrack vague 5, Les Echos et Radio Classique, terrain 8-9 décembre, diffusée le 10 décembre) relue sur le site de la Commission des sondages et intégrée avec ses trois hypothèses de premier tour, colonne « publié » (pas de second tour dans la notice) ; scores de l'hypothèse 3 recoupés avec la dépêche AFP du 10 décembre.
+- **Sondages, 16 décembre 2026** : notice OpinionWay n° 10433 (CNews, terrain 14-15 décembre, diffusée le 15 décembre) relue sur le site de la Commission des sondages et intégrée avec sa question de premier tour et ses trois duels face à Marine Le Pen, colonne publiée ; Nathalie Arthaud publiée à « < 1 % », reprise telle quelle.
 - **Mesures chiffrées des candidats** (Mon profil) : 11 sur 12 relues sur leur source (Le Pen ×2, Retailleau ×2, Philippe ×2, Attal, Mélenchon, Arthaud, Tondelier, Dupont-Aignan, Kazib).
 - **Positions** : 19 positions relues, au moins une par personnalité qui en a.
 
