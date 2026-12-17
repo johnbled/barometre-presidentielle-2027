@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-16",
+  "updated_at": "2026-12-17",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,20 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2026-12-16-riner-equipe-discretion-afp",
+      "date": "2026-12-16",
+      "category": "campagne",
+      "title": "Teddy Riner renforce son équipe et adopte une campagne plus discrète",
+      "summary": "Selon une dépêche AFP du 16 décembre reprise par La Libre, Teddy Riner a recruté un chef de cabinet, Sylvestre Piriot, et une directrice de la communication, Marie-Baptiste Duhart, après plusieurs départs dans son équipe. Après la polémique suscitée fin novembre par ses propos sur l'aide à l'Ukraine, il a observé environ deux semaines sans interview ; selon une source citée par l'AFP, certains déplacements à venir devraient être fermés à la presse. L'AFP rappelle qu'il doit réunir 500 parrainages d'élus et qu'il est crédité de moins de 2 % des intentions de vote.",
+      "candidate_ids": [
+        "teddy-riner"
+      ],
+      "topic_ids": [],
+      "source_title": "AFP, repris par La Libre",
+      "url": "https://www.lalibre.be/dernieres-depeches/2026/12/16/pour-rebondir-teddy-riner-tente-de-se-faire-petit-GXRXQT756ZBJNHVT4VBUWE637Y/",
+      "checked_at": "2026-12-17"
+    },
     {
       "id": "2026-12-16-medef-hauts-de-france-representants-candidats",
       "date": "2026-12-16",
@@ -1272,5 +1286,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-16"
+  "checked_at": "2026-12-17"
 }
