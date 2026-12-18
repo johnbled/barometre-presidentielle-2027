@@ -18784,7 +18784,7 @@
       "source_title": "OpinionWay — notice n°10433 déposée à la Commission des sondages",
       "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2462",
       "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2462",
-      "note": "Base : 703 inscrits certains d'aller voter et exprimant une intention. Le résultat de Nathalie Arthaud est publié sous la forme « < 1 % » : score numérique laissé à null conformément au schéma ; aucune conversion en 0 ou 0,5.",
+      "note": "Base : 703 inscrits certains d'aller voter et exprimant une intention. Nathalie Arthaud est publiée à « < 1 % » : repris tel quel et compté 0,5 point dans les graphiques.",
       "results": [
         {
           "candidate_id": "nathalie-arthaud",
