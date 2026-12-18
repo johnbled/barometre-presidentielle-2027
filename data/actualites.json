@@ -51,6 +51,22 @@
       "checked_at": "2026-12-18"
     },
     {
+      "id": "2026-12-17-villepin-brevet-presidentiel-jeunesse-lcp",
+      "date": "2026-12-17",
+      "category": "propositions",
+      "title": "Dominique de Villepin reconnaît des erreurs passées et présente ses propositions pour la jeunesse",
+      "summary": "Selon LCP, interrogé le 17 décembre dans le « Brevet présidentiel » par un lycéen bordelais, Dominique de Villepin a qualifié de « grosse erreur » le contrat première embauche de 2006 ainsi que l'ouverture des concessions autoroutières, et dit vouloir reprendre les autoroutes en régie directe. Il s'est déclaré favorable au droit de vote à 16 ans. Il propose une « avance » de 400 euros par mois pendant un à deux ans pour les 18-25 ans engagés dans un projet d'études, professionnel ou de création d'entreprise, remboursable sauf pour ceux qui ne le pourraient pas, ainsi qu'un « fonds de souveraineté et de solidarité » qui doterait chaque enfant dès la naissance.",
+      "candidate_ids": [
+        "dominique-de-villepin"
+      ],
+      "topic_ids": [
+        "transports"
+      ],
+      "source_title": "LCP",
+      "url": "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses",
+      "checked_at": "2026-12-18"
+    },
+    {
       "id": "2026-12-17-melenchon-calendrier-judiciaire-le-pen-lcp",
       "date": "2026-12-17",
       "category": "campagne",
