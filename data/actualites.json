@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,74 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2026-12-18-cazeneuve-aider-glucksmann-afp",
+      "date": "2026-12-18",
+      "category": "alliances",
+      "title": "Bernard Cazeneuve dit vouloir « aider » la candidature de Raphaël Glucksmann",
+      "summary": "Selon une dépêche AFP du 18 décembre reprise par La Gazette France, l'ancien Premier ministre socialiste Bernard Cazeneuve a déclaré à Raphaël Glucksmann, lors d'une conférence de presse à Paris : « Je suis là pour vous aider ». Il a appelé au « plus grand rassemblement » et jugé que la ligne du candidat social-démocrate était la bonne pour gagner, tout en refusant de parler de ralliement puisqu'il défend cette ligne depuis des années. Raphaël Glucksmann a dit vouloir rassembler le plus largement possible, à gauche et avec des personnalités du centre, avec pour objectif de gagner la présidentielle.",
+      "candidate_ids": [
+        "raphael-glucksmann",
+        "bernard-cazeneuve"
+      ],
+      "topic_ids": [],
+      "source_title": "AFP, repris par La Gazette France",
+      "url": "https://www.lagazettefrance.fr/article/presidentielle-bernard-cazeneuve-veut-aider-la-candidature-de-raphael-glucksmann",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "2026-12-18-attal-kiev-ukraine-afp",
+      "date": "2026-12-18",
+      "category": "campagne",
+      "title": "À Kiev, Gabriel Attal promet d'« amplifier le soutien à l'Ukraine » et vise Marine Le Pen",
+      "summary": "Selon une dépêche AFP du 18 décembre reprise par La Gazette France, Gabriel Attal, en déplacement à Kiev, a affirmé que le « souhait » de Vladimir Poutine était l'élection de Marine Le Pen, qui signifierait selon lui « la fin du soutien de la France » à l'Ukraine. Le candidat de Renaissance a dit vouloir, s'il est élu, « poursuivre et même amplifier le soutien à l'Ukraine » et s'est prononcé pour l'utilisation des avoirs russes gelés dans l'Union européenne afin de financer la défense ukrainienne.",
+      "candidate_ids": [
+        "gabriel-attal",
+        "marine-le-pen"
+      ],
+      "topic_ids": [
+        "defense",
+        "ue"
+      ],
+      "source_title": "AFP, repris par La Gazette France",
+      "url": "https://www.lagazettefrance.fr/article/presidentielle-le-souhait-de-poutine-est-que-le-pen-soit-elue-selon-attal",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "2026-12-17-melenchon-calendrier-judiciaire-le-pen-lcp",
+      "date": "2026-12-17",
+      "category": "campagne",
+      "title": "Jean-Luc Mélenchon critique le calendrier judiciaire de Marine Le Pen",
+      "summary": "Selon LCP, Jean-Luc Mélenchon s'est dit « très surpris », le 16 décembre sur Guadeloupe la 1ère, par la décision de la Cour de cassation de ne pas transmettre la QPC de Marine Le Pen au Conseil constitutionnel. Il a estimé que ce calendrier « risque de peser d'une manière qui n'est pas juste sur le vote » et souhaité que les problèmes se règlent « par des bulletins, pas par des décisions de justice ». LCP rappelle que le pourvoi de Marine Le Pen sera examiné le 4 mars, avec une décision attendue environ un mois plus tard.",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "marine-le-pen"
+      ],
+      "topic_ids": [],
+      "source_title": "LCP",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-jean-luc-melenchon-prend-la-defense-de-marine-le-pen-face-au",
+      "checked_at": "2026-12-18"
+    },
+    {
+      "id": "2026-12-16-lisnard-decheance-nationalite-lcp",
+      "date": "2026-12-16",
+      "category": "propositions",
+      "title": "David Lisnard veut étendre la déchéance de nationalité aux auteurs de crimes et délits graves répétés",
+      "summary": "Selon LCP, David Lisnard propose, lors de son meeting de Lyon puis sur RTL, d'étendre la déchéance de nationalité aux binationaux récemment naturalisés auteurs d'« actes criminels et délictuels répétitifs et graves », en modifiant l'article 25 du Code civil. Des juristes cités par LCP évoquent des difficultés constitutionnelles. Marine Le Pen a jugé la proposition « absurde », Raphaël Glucksmann a déclaré : « C'est dangereux et c'est impraticable », tandis qu'Édouard Philippe a plaidé pour des sanctions efficaces et rapides quelle que soit la date de naturalisation.",
+      "candidate_ids": [
+        "david-lisnard",
+        "marine-le-pen",
+        "raphael-glucksmann",
+        "edouard-philippe"
+      ],
+      "topic_ids": [
+        "securite",
+        "immigration"
+      ],
+      "source_title": "LCP",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-remet-la-question-de-la-decheance-de-nationalite-sur",
+      "checked_at": "2026-12-18"
+    },
     {
       "id": "2026-12-16-riner-equipe-discretion-afp",
       "date": "2026-12-16",
@@ -1286,5 +1354,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-17"
+  "checked_at": "2026-12-18"
 }
