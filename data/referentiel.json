@@ -11477,6 +11477,11 @@
       "date": "2026-12-18",
       "type": "actualité",
       "detail": "Ajout des actualités du 17 décembre relatives au soutien de L’Après à Jean-Luc Mélenchon, aux propositions de réindustrialisation de Raphaël Glucksmann à Florange et au lancement de Place aux jeunes."
+    },
+    {
+      "date": "2026-12-18",
+      "type": "sondages",
+      "detail": "Ajout de quatre hypothèses de premier tour et quatre duels de second tour de la notice Ifop-Fiducial n°10434 (publication 16 décembre), chaque configuration conservée séparément."
     }
   ],
   "unknown_topics": [
@@ -19563,6 +19568,550 @@
         }
       ],
       "note": "Scores pondérés reproduits des tableaux de résultats de la notice. La base effective varie selon l'hypothèse ; les intervalles par candidat ne sont pas publiés dans ces tableaux et restent null. Les hypothèses ne doivent pas être reliées entre elles."
+    },
+    {
+      "id": "ifop-10434-1t-expanded",
+      "publication_date": "2026-12-16",
+      "fieldwork_start": "2026-12-14",
+      "fieldwork_end": "2026-12-16",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "LCI, Le Figaro et Sud Radio",
+      "notice_number": "10434",
+      "round": "Premier tour",
+      "hypothesis_id": "ifop-10434-expanded",
+      "hypothesis_label": "Offre élargie",
+      "sample_size": 1703,
+      "registered_sample": 1605,
+      "effective_sample_size": 1225,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas ; redressements sociodémographique et politique",
+      "source_title": "Ifop-Fiducial — notice n°10434, intentions de vote présidentielle",
+      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 0.4,
+          "score_label": "0.4 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 19,
+          "score_label": "19 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 11.5,
+          "score_label": "11.5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 6,
+          "score_label": "6 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "dominique-de-villepin",
+          "candidate_name": "Dominique de Villepin",
+          "score": 1.5,
+          "score_label": "1.5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 2.5,
+          "score_label": "2.5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 17,
+          "score_label": "17 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 31.5,
+          "score_label": "31.5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 2.5,
+          "score_label": "2.5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "natacha-polony",
+          "candidate_name": "Natacha Polony",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "teddy-riner",
+          "candidate_name": "Teddy Riner",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Résultats redressés reproduits de la notice. Base d'intention exprimée propre à chaque hypothèse ; marges indiquées par la notice mais pas converties en intervalles individuels faute de détail par candidat."
+    },
+    {
+      "id": "ifop-10434-1t-philippe-lisnard",
+      "publication_date": "2026-12-16",
+      "fieldwork_start": "2026-12-14",
+      "fieldwork_end": "2026-12-16",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "LCI, Le Figaro et Sud Radio",
+      "notice_number": "10434",
+      "round": "Premier tour",
+      "hypothesis_id": "ifop-10434-philippe-lisnard",
+      "hypothesis_label": "Édouard Philippe et David Lisnard",
+      "sample_size": 1703,
+      "registered_sample": 1605,
+      "effective_sample_size": 1158,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas ; redressements sociodémographique et politique",
+      "source_title": "Ifop-Fiducial — notice n°10434, intentions de vote présidentielle",
+      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "results": [
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 20,
+          "score_label": "20 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2.5,
+          "score_label": "2.5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 12,
+          "score_label": "12 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 8,
+          "score_label": "8 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "dominique-de-villepin",
+          "candidate_name": "Dominique de Villepin",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 18.5,
+          "score_label": "18.5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 33,
+          "score_label": "33 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Résultats redressés reproduits de la notice. Base d'intention exprimée propre à chaque hypothèse ; marges indiquées par la notice mais pas converties en intervalles individuels faute de détail par candidat."
+    },
+    {
+      "id": "ifop-10434-1t-philippe-unique",
+      "publication_date": "2026-12-16",
+      "fieldwork_start": "2026-12-14",
+      "fieldwork_end": "2026-12-16",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "LCI, Le Figaro et Sud Radio",
+      "notice_number": "10434",
+      "round": "Premier tour",
+      "hypothesis_id": "ifop-10434-philippe-unique",
+      "hypothesis_label": "Édouard Philippe candidat unique de la droite et du centre",
+      "sample_size": 1703,
+      "registered_sample": 1605,
+      "effective_sample_size": 1228,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas ; redressements sociodémographique et politique",
+      "source_title": "Ifop-Fiducial — notice n°10434, intentions de vote présidentielle",
+      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 0.5,
+          "score_label": "0.5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 21.5,
+          "score_label": "21.5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 15.5,
+          "score_label": "15.5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 16.5,
+          "score_label": "16.5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 2.5,
+          "score_label": "2.5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 35.5,
+          "score_label": "35.5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 5,
+          "score_label": "5 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Résultats redressés reproduits de la notice. Base d'intention exprimée propre à chaque hypothèse ; marges indiquées par la notice mais pas converties en intervalles individuels faute de détail par candidat."
+    },
+    {
+      "id": "ifop-10434-1t-lisnard-unique",
+      "publication_date": "2026-12-16",
+      "fieldwork_start": "2026-12-14",
+      "fieldwork_end": "2026-12-16",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "LCI, Le Figaro et Sud Radio",
+      "notice_number": "10434",
+      "round": "Premier tour",
+      "hypothesis_id": "ifop-10434-lisnard-unique",
+      "hypothesis_label": "David Lisnard candidat unique de la droite et du centre",
+      "sample_size": 1703,
+      "registered_sample": 1605,
+      "effective_sample_size": 1216,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas ; redressements sociodémographique et politique",
+      "source_title": "Ifop-Fiducial — notice n°10434, intentions de vote présidentielle",
+      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "results": [
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 21.5,
+          "score_label": "21.5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 15,
+          "score_label": "15 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 23,
+          "score_label": "23 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 33,
+          "score_label": "33 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 2.5,
+          "score_label": "2.5 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Résultats redressés reproduits de la notice. Base d'intention exprimée propre à chaque hypothèse ; marges indiquées par la notice mais pas converties en intervalles individuels faute de détail par candidat."
+    },
+    {
+      "id": "ifop-10434-2t-melenchon-lepen",
+      "publication_date": "2026-12-16",
+      "fieldwork_start": "2026-12-14",
+      "fieldwork_end": "2026-12-16",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "LCI, Le Figaro et Sud Radio",
+      "notice_number": "10434",
+      "round": "Second tour",
+      "hypothesis_id": "ifop-10434-melenchon-lepen",
+      "hypothesis_label": "Jean-Luc Mélenchon contre Marine Le Pen",
+      "sample_size": 1703,
+      "registered_sample": 1605,
+      "effective_sample_size": 1149,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas ; redressements sociodémographique et politique",
+      "source_title": "Ifop-Fiducial — notice n°10434, intentions de vote présidentielle",
+      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "results": [
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 34,
+          "score_label": "34 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 66,
+          "score_label": "66 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Duel de second tour conservé séparément. Résultats redressés de la notice ; aucune fusion avec le premier tour."
+    },
+    {
+      "id": "ifop-10434-2t-glucksmann-lepen",
+      "publication_date": "2026-12-16",
+      "fieldwork_start": "2026-12-14",
+      "fieldwork_end": "2026-12-16",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "LCI, Le Figaro et Sud Radio",
+      "notice_number": "10434",
+      "round": "Second tour",
+      "hypothesis_id": "ifop-10434-glucksmann-lepen",
+      "hypothesis_label": "Raphaël Glucksmann contre Marine Le Pen",
+      "sample_size": 1703,
+      "registered_sample": 1605,
+      "effective_sample_size": 1022,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas ; redressements sociodémographique et politique",
+      "source_title": "Ifop-Fiducial — notice n°10434, intentions de vote présidentielle",
+      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "results": [
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 45,
+          "score_label": "45 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 55,
+          "score_label": "55 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Duel de second tour conservé séparément. Résultats redressés de la notice ; aucune fusion avec le premier tour."
+    },
+    {
+      "id": "ifop-10434-2t-philippe-lepen",
+      "publication_date": "2026-12-16",
+      "fieldwork_start": "2026-12-14",
+      "fieldwork_end": "2026-12-16",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "LCI, Le Figaro et Sud Radio",
+      "notice_number": "10434",
+      "round": "Second tour",
+      "hypothesis_id": "ifop-10434-philippe-lepen",
+      "hypothesis_label": "Édouard Philippe contre Marine Le Pen",
+      "sample_size": 1703,
+      "registered_sample": 1605,
+      "effective_sample_size": 1026,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas ; redressements sociodémographique et politique",
+      "source_title": "Ifop-Fiducial — notice n°10434, intentions de vote présidentielle",
+      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "results": [
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 43,
+          "score_label": "43 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 57,
+          "score_label": "57 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Duel de second tour conservé séparément. Résultats redressés de la notice ; aucune fusion avec le premier tour."
+    },
+    {
+      "id": "ifop-10434-2t-lisnard-lepen",
+      "publication_date": "2026-12-16",
+      "fieldwork_start": "2026-12-14",
+      "fieldwork_end": "2026-12-16",
+      "institute": "Ifop-Fiducial",
+      "sponsor": "LCI, Le Figaro et Sud Radio",
+      "notice_number": "10434",
+      "round": "Second tour",
+      "hypothesis_id": "ifop-10434-lisnard-lepen",
+      "hypothesis_label": "David Lisnard contre Marine Le Pen",
+      "sample_size": 1703,
+      "registered_sample": 1605,
+      "effective_sample_size": 1105,
+      "mode": "Questionnaire auto-administré en ligne, méthode des quotas ; redressements sociodémographique et politique",
+      "source_title": "Ifop-Fiducial — notice n°10434, intentions de vote présidentielle",
+      "source_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "notice_url": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
+      "results": [
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 49,
+          "score_label": "49 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 51,
+          "score_label": "51 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Duel de second tour conservé séparément. Résultats redressés de la notice ; aucune fusion avec le premier tour."
     }
   ],
   "polling_methodology": {
