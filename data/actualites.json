@@ -18,6 +18,20 @@
   },
   "items": [
     {
+      "id": "2026-12-18-le-pen-pourvoi-cassation-afp",
+      "date": "2026-12-18",
+      "category": "candidatures",
+      "title": "Marine Le Pen ne voit « aucune raison pour l'instant » de retirer son pourvoi en cassation",
+      "summary": "Selon l'AFP (18 décembre), Marine Le Pen, candidate du RN, a déclaré vendredi lors d'un point presse en Alsace ne voir « aucune raison pour l'instant » de retirer son pourvoi dans l'affaire des assistants parlementaires européens, estimant qu'il a « de grandes chances d'entraîner la cassation de l'arrêt de la cour d'appel ». Ses avocats demanderont à la Cour de cassation un avis sur les conséquences d'une cassation : selon une source proche de la Cour citée par l'AFP, le jugement de première instance (cinq ans d'inéligibilité) retrouverait alors sa force jusqu'à un nouveau procès. Le pourvoi doit être examiné le 4 mars, avec une décision attendue début avril.",
+      "candidate_ids": [
+        "marine-le-pen"
+      ],
+      "topic_ids": [],
+      "source_title": "La Libre Belgique (AFP)",
+      "url": "https://www.lalibre.be/international/europe/elections-france/2026/12/18/marine-le-pen-ne-voit-aucune-raison-pour-linstant-de-retirer-son-pourvoi-en-cassation-FVPZFYTO2JAJVIIKL2VII3R764/",
+      "checked_at": "2026-12-19"
+    },
+    {
       "id": "2026-12-18-le-pen-colmar-banquet-lfi-afp",
       "date": "2026-12-18",
       "category": "campagne",
