@@ -18,6 +18,20 @@
   },
   "items": [
     {
+      "id": "2026-12-18-le-pen-colmar-banquet-lfi-afp",
+      "date": "2026-12-18",
+      "category": "campagne",
+      "title": "À Colmar, Marine Le Pen s'en prend à LFI lors d'un banquet de Noël du RN",
+      "summary": "Selon l'AFP (18 décembre), Marine Le Pen, candidate du RN, s'est exprimée vendredi soir au banquet de Noël du parti au parc des expositions de Colmar (Haut-Rhin), devant environ 2 000 personnes. Elle a dénoncé des « fatwas imbéciles contre la fête » de la part de LFI, affirmant que des banquets « doivent désormais être protégés par la police pour pouvoir se tenir », et a défendu l'usage de « joyeux Noël ». Une centaine de personnes ont manifesté contre sa venue à l'appel d'un collectif local.",
+      "candidate_ids": [
+        "marine-le-pen"
+      ],
+      "topic_ids": [],
+      "source_title": "La Gazette France (AFP)",
+      "url": "https://www.lagazettefrance.fr/article/a-colmar-le-pen-s-en-prend-a-lfi-et-denonce-des-fatwas-contre-les-banquets",
+      "checked_at": "2026-12-19"
+    },
+    {
       "id": "2026-12-18-lisnard-assurance-maladie-modele-neerlandais-public-senat",
       "date": "2026-12-18",
       "category": "propositions",
