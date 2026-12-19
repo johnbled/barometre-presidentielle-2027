@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,22 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2026-12-18-lisnard-assurance-maladie-modele-neerlandais-public-senat",
+      "date": "2026-12-18",
+      "category": "propositions",
+      "title": "Public Sénat détaille le modèle néerlandais d'assurance maladie dont s'inspire David Lisnard",
+      "summary": "Selon Public Sénat (18 décembre), David Lisnard propose sur son site de campagne de mettre la Sécurité sociale en concurrence avec des assureurs privés pour un panier de soins de base obligatoire, qu'aucun assureur ne pourrait refuser, sur le modèle des Pays-Bas : les assurés choisiraient entre rester à la Sécurité sociale, avec une complémentaire, ou souscrire une assurance privée. L'article rappelle qu'aux Pays-Bas, depuis 2006, chaque résident doit acheter ce panier auprès d'un assureur privé, pour une prime moyenne d'environ 1 884 euros par an en 2026, avec une franchise de 385 euros et des aides pour les bas revenus. Le candidat fait valoir un système moins bureaucratique ; l'économiste de la santé Brigitte Dormont, citée par l'AFP, en doute, rappelant que les frais de gestion représentent environ 21 % des prestations chez les complémentaires contre 3 % à la Sécurité sociale.",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [
+        "sante"
+      ],
+      "source_title": "Public Sénat",
+      "url": "https://www.publicsenat.fr/actualites/sante/assurance-maladie-comment-fonctionne-le-modele-neerlandais-qui-inspire-david-lisnard",
+      "checked_at": "2026-12-19"
+    },
     {
       "id": "2026-12-18-cazeneuve-aider-glucksmann-afp",
       "date": "2026-12-18",
@@ -1370,5 +1386,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-18"
+  "checked_at": "2026-12-19"
 }
