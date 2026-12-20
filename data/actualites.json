@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-19",
+  "updated_at": "2026-12-20",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,22 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2026-12-19-philippe-nord-afp",
+      "date": "2026-12-19",
+      "category": "campagne",
+      "title": "Dans le Nord, Édouard Philippe déroule sa campagne sans « renverser la table »",
+      "summary": "Selon l'AFP (19 décembre), Édouard Philippe, candidat d'Horizons, a fait étape samedi dans le Nord : rencontre avec des élus et chefs d'entreprise à Lauwin-Planque, marché de Douai, puis réunion publique devant plus de 300 personnes à Templeuve-en-Pévèle, accompagné de Gérald Darmanin. Il a résumé sa ligne par « garder l'essentiel, changer ce qui ne va pas », en mettant en garde contre l'envie de « renverser la table ». Il a cité la fin des 35 heures par accords d'entreprise, la construction de 4 millions de logements en dix ans et la fin de la surtransposition des normes européennes, et annoncé un prochain meeting à Arras le 14 janvier.",
+      "candidate_ids": [
+        "edouard-philippe"
+      ],
+      "topic_ids": [
+        "logement"
+      ],
+      "source_title": "La Gazette France (AFP)",
+      "url": "https://www.lagazettefrance.fr/article/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table",
+      "checked_at": "2026-12-20"
+    },
     {
       "id": "2026-12-18-le-pen-pourvoi-cassation-afp",
       "date": "2026-12-18",
@@ -1414,5 +1430,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-19"
+  "checked_at": "2026-12-20"
 }
