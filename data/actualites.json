@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-20",
+  "updated_at": "2026-12-21",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,30 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2026-12-20-retraites-aises-lcp",
+      "date": "2026-12-20",
+      "category": "propositions",
+      "title": "Retraités aisés : ce que proposent les candidats, selon LCP",
+      "summary": "LCP (20 décembre) compare les positions des candidats sur la contribution des retraités les plus aisés et sur les retraites. Jean-Luc Mélenchon et Raphaël Glucksmann se disent favorables à une contribution accrue des retraités aisés, sans toucher aux petites pensions ; Marine Le Pen refuse de les mettre directement à contribution. Édouard Philippe, Bruno Retailleau et Éric Zemmour évoquent un âge de départ de 65 ans selon des modalités différentes, Gabriel Attal la suppression de l'âge légal au profit de la durée de cotisation, Dominique de Villepin un âge de départ choisi, et David Lisnard un socle par répartition complété par la capitalisation.",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "raphael-glucksmann",
+        "marine-le-pen",
+        "edouard-philippe",
+        "bruno-retailleau",
+        "gabriel-attal",
+        "dominique-de-villepin",
+        "eric-zemmour",
+        "david-lisnard"
+      ],
+      "topic_ids": [
+        "retraites"
+      ],
+      "source_title": "LCP",
+      "url": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
+      "checked_at": "2026-12-21"
+    },
     {
       "id": "2026-12-19-philippe-nord-afp",
       "date": "2026-12-19",
@@ -1430,5 +1454,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-20"
+  "checked_at": "2026-12-21"
 }
