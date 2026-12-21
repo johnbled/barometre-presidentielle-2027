@@ -11645,6 +11645,11 @@
       "date": "2026-12-21",
       "type": "actualites_programmes_sondages",
       "summary": "Deux actualités du 20 décembre ajoutées pour Édouard Philippe et David Lisnard ; aucune nouvelle notice IV vérifiée ; état des programmes contrôlé sur Swipe Your President, sans extrapolation des statistiques du dataset."
+    },
+    {
+      "date": "2026-12-21",
+      "type": "sondages",
+      "summary": "Ajout de la notice IV Toluna Harris Interactive n°10442 (M6, RTL et L’Express, terrain 15-17 décembre, publiée le 21 décembre) : trois configurations de premier tour et deux duels de second tour, avec bases effectives distinctes."
     }
   ],
   "unknown_topics": [
@@ -20392,6 +20397,374 @@
         }
       ],
       "note": "Duel distinct du premier tour. Résultats redressés publiés dans la notice. La base utile indiquée correspond aux répondants exprimant un choix dans cette hypothèse ; les intervalles individuels ne sont pas publiés pour chaque candidat."
+    },
+    {
+      "id": "toluna-harris-2026-12-21-1t-attal-philippe",
+      "publication_date": "2026-12-21",
+      "fieldwork_start": "2026-12-15",
+      "fieldwork_end": "2026-12-17",
+      "institute": "Toluna Harris Interactive",
+      "sponsor": "M6, RTL et L’Express",
+      "notice_number": "10442",
+      "round": "Premier tour",
+      "hypothesis_id": "toluna-10442-attal-philippe",
+      "hypothesis_label": "Gabriel Attal et Édouard Philippe",
+      "sample_size": 2388,
+      "registered_sample": 2059,
+      "mode": "Enquête en ligne, méthode des quotas",
+      "source_title": "Toluna Harris Interactive — notice n° 10442, intentions de vote présidentielle 2027",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2470",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2470",
+      "effective_sample_size": 1347,
+      "notice_page": 37,
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 19,
+          "score_label": "19 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 10,
+          "score_label": "10 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 5,
+          "score_label": "5 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 6,
+          "score_label": "6 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "dominique-de-villepin",
+          "candidate_name": "Dominique de Villepin",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 17,
+          "score_label": "17 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 31,
+          "score_label": "31 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "teddy-riner",
+          "candidate_name": "Teddy Riner",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Base : inscrits certains d’aller voter ayant exprimé une intention de vote. La notice publie une marge globale variable selon le score (±1,4 à ±2,9 points) ; aucun intervalle individuel n’est transcrit ici.",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "toluna-harris-2026-12-21-1t-philippe-seul",
+      "publication_date": "2026-12-21",
+      "fieldwork_start": "2026-12-15",
+      "fieldwork_end": "2026-12-17",
+      "institute": "Toluna Harris Interactive",
+      "sponsor": "M6, RTL et L’Express",
+      "notice_number": "10442",
+      "round": "Premier tour",
+      "hypothesis_id": "toluna-10442-philippe-seul",
+      "hypothesis_label": "Édouard Philippe seul candidat du centre",
+      "sample_size": 2388,
+      "registered_sample": 2059,
+      "mode": "Enquête en ligne, méthode des quotas",
+      "source_title": "Toluna Harris Interactive — notice n° 10442, intentions de vote présidentielle 2027",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2470",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2470",
+      "effective_sample_size": 1345,
+      "notice_page": 40,
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 19,
+          "score_label": "19 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 10,
+          "score_label": "10 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "edouard-philippe",
+          "candidate_name": "Édouard Philippe",
+          "score": 8,
+          "score_label": "8 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "dominique-de-villepin",
+          "candidate_name": "Dominique de Villepin",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 18,
+          "score_label": "18 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 3,
+          "score_label": "3 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 31,
+          "score_label": "31 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "teddy-riner",
+          "candidate_name": "Teddy Riner",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Base : inscrits certains d’aller voter ayant exprimé une intention de vote. La notice publie une marge globale variable selon le score (±1,4 à ±2,9 points) ; aucun intervalle individuel n’est transcrit ici.",
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "toluna-harris-2026-12-21-1t-attal-seul",
+      "publication_date": "2026-12-21",
+      "fieldwork_start": "2026-12-15",
+      "fieldwork_end": "2026-12-17",
+      "institute": "Toluna Harris Interactive",
+      "sponsor": "M6, RTL et L’Express",
+      "notice_number": "10442",
+      "round": "Premier tour",
+      "hypothesis_id": "toluna-10442-attal-seul",
+      "hypothesis_label": "Gabriel Attal seul candidat du centre",
+      "sample_size": 2388,
+      "registered_sample": 2059,
+      "mode": "Enquête en ligne, méthode des quotas",
+      "source_title": "Toluna Harris Interactive — notice n° 10442, intentions de vote présidentielle 2027",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2470",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2470",
+      "effective_sample_size": 1341,
+      "notice_page": 43,
+      "results": [
+        {
+          "candidate_id": "nathalie-arthaud",
+          "candidate_name": "Nathalie Arthaud",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 18,
+          "score_label": "18 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "fabien-roussel",
+          "candidate_name": "Fabien Roussel",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "raphael-glucksmann",
+          "candidate_name": "Raphaël Glucksmann",
+          "score": 11,
+          "score_label": "11 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "gabriel-attal",
+          "candidate_name": "Gabriel Attal",
+          "score": 6,
+          "score_label": "6 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "dominique-de-villepin",
+          "candidate_name": "Dominique de Villepin",
+          "score": 2,
+          "score_label": "2 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 18,
+          "score_label": "18 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "bruno-retailleau",
+          "candidate_name": "Bruno Retailleau",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "nicolas-dupont-aignan",
+          "candidate_name": "Nicolas Dupont-Aignan",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 32,
+          "score_label": "32 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "eric-zemmour",
+          "candidate_name": "Éric Zemmour",
+          "score": 4,
+          "score_label": "4 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "teddy-riner",
+          "candidate_name": "Teddy Riner",
+          "score": 1,
+          "score_label": "1 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "note": "Base : inscrits certains d’aller voter ayant exprimé une intention de vote. La notice publie une marge globale variable selon le score (±1,4 à ±2,9 points) ; aucun intervalle individuel n’est transcrit ici.",
+      "checked_at": "2026-12-21"
     }
   ],
   "polling_methodology": {
@@ -21489,6 +21862,84 @@
         }
       ],
       "note": "Base utile : votants décidés exprimant une intention dans le duel ; effectif pondéré indiqué par la notice. Les six duels restent distincts et ne sont pas fusionnés avec les hypothèses de premier tour. La notice annonce des marges globales de ±1,4 à ±3,1 points selon le score, sans intervalle individuel détaillé pour chaque duel."
+    },
+    {
+      "id": "toluna-harris-2026-12-21-2t-le-pen-melenchon",
+      "publication_date": "2026-12-21",
+      "fieldwork_start": "2026-12-15",
+      "fieldwork_end": "2026-12-17",
+      "institute": "Toluna Harris Interactive",
+      "sponsor": "M6, RTL et L’Express",
+      "notice_number": "10442",
+      "round": "Second tour",
+      "hypothesis_id": "toluna-10442-2t-le-pen-melenchon",
+      "hypothesis_label": "Duel Marine Le Pen – Jean-Luc Mélenchon",
+      "sample_size": 2388,
+      "registered_sample": 2059,
+      "mode": "Enquête en ligne, méthode des quotas",
+      "source_title": "Toluna Harris Interactive — notice n° 10442",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2470",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2470",
+      "effective_sample_size": 1135,
+      "notice_page": 51,
+      "results": [
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 66,
+          "score_label": "66 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "jean-luc-melenchon",
+          "candidate_name": "Jean-Luc Mélenchon",
+          "score": 34,
+          "score_label": "34 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "checked_at": "2026-12-21"
+    },
+    {
+      "id": "toluna-harris-2026-12-21-2t-le-pen-lisnard",
+      "publication_date": "2026-12-21",
+      "fieldwork_start": "2026-12-15",
+      "fieldwork_end": "2026-12-17",
+      "institute": "Toluna Harris Interactive",
+      "sponsor": "M6, RTL et L’Express",
+      "notice_number": "10442",
+      "round": "Second tour",
+      "hypothesis_id": "toluna-10442-2t-le-pen-lisnard",
+      "hypothesis_label": "Duel David Lisnard – Marine Le Pen",
+      "sample_size": 2388,
+      "registered_sample": 2059,
+      "mode": "Enquête en ligne, méthode des quotas",
+      "source_title": "Toluna Harris Interactive — notice n° 10442",
+      "source_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2470",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/open/2470",
+      "effective_sample_size": 1103,
+      "notice_page": 54,
+      "results": [
+        {
+          "candidate_id": "david-lisnard",
+          "candidate_name": "David Lisnard",
+          "score": 50,
+          "score_label": "50 %",
+          "ci_low": null,
+          "ci_high": null
+        },
+        {
+          "candidate_id": "marine-le-pen",
+          "candidate_name": "Marine Le Pen",
+          "score": 50,
+          "score_label": "50 %",
+          "ci_low": null,
+          "ci_high": null
+        }
+      ],
+      "checked_at": "2026-12-21"
     }
   ],
   "changes": [
