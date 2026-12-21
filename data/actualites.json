@@ -18,6 +18,21 @@
   },
   "items": [
     {
+      "id": "2026-12-21-kessaci-quitte-porte-parole-ecologistes-accord-lfi",
+      "date": "2026-12-21",
+      "category": "alliances",
+      "title": "Ralliement à Jean-Luc Mélenchon : Amine Kessaci quitte ses fonctions de porte-parole des Écologistes",
+      "summary": "Selon l'AFP (21 décembre), Amine Kessaci, adjoint au maire de Marseille, annonce sur X quitter ses fonctions de porte-parole des Écologistes en raison de l'accord conclu avec La France insoumise pour la présidentielle. Il dit respecter la décision collective de rejoindre une coalition avec Jean-Luc Mélenchon, mais ne pouvoir « ni la partager ni l'incarner ». L'annonce intervient à la veille d'un déplacement à Marseille de Raphaël Glucksmann, au cours duquel les deux hommes doivent se rencontrer, selon l'entourage du candidat. La trésorière du parti, Samia Lakehal, annonce le même jour quitter Les Écologistes pour les mêmes raisons.",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "raphael-glucksmann"
+      ],
+      "topic_ids": [],
+      "source_title": "AFP via La Gazette France",
+      "url": "https://www.lagazettefrance.fr/article/accord-avec-lfi-amine-kessaci-annonce-quitter-ses-fonctions-de-porte-parole-des-ecologistes",
+      "checked_at": "2026-12-21"
+    },
+    {
       "id": "2026-12-20-retraites-aises-lcp",
       "date": "2026-12-20",
       "category": "propositions",
