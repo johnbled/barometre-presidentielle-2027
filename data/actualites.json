@@ -18,6 +18,36 @@
   },
   "items": [
     {
+      "id": "2026-12-21-edouard-philippe-colmar-sondages",
+      "date": "2026-12-21",
+      "category": "campagne",
+      "title": "À Colmar, Édouard Philippe estime que des sondages décevants ne veulent pas dire que « c'est plié »",
+      "summary": "En réunion publique à Colmar lundi 21 décembre devant environ 150 personnes, Édouard Philippe a estimé que des sondages défavorables à quatre mois du scrutin ne décidaient pas de l'élection, rapporte l'AFP. « Ce qui compte, ce n'est pas les instituts de sondage, c'est les urnes », a déclaré le candidat d'Horizons, qui a rappelé avoir été réélu maire du Havre alors que des sondages le donnaient battu. Un sondage Toluna Harris Interactive publié le même jour le crédite de 6 à 8 % des intentions de vote au premier tour, selon que Gabriel Attal est candidat ou non.",
+      "candidate_ids": [
+        "edouard-philippe"
+      ],
+      "topic_ids": [],
+      "source_title": "AFP via La Gazette France",
+      "url": "https://www.lagazettefrance.fr/article/presidentielle-des-sondages-decevants-ne-veulent-pas-dire-que-c-est-plie-estime-edouard-philippe",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "2026-12-21-nicolas-dupont-aignan-parrainages-ue-sud-radio",
+      "date": "2026-12-21",
+      "category": "campagne",
+      "title": "Nicolas Dupont-Aignan dit avoir « bon espoir » d'obtenir ses 500 parrainages et défend la sortie de l'UE",
+      "summary": "Invité de Sud Radio lundi 21 décembre, Nicolas Dupont-Aignan a déclaré avoir « bon espoir » de réunir les 500 parrainages, tout en reconnaissant « une part d'incertitude ». Il a demandé l'aide de Florian Philippot et de François Asselineau. Il a redit vouloir sortir de l'Union européenne et souhaité un débat public avec David Lisnard, notamment sur la Sécurité sociale. Il a aussi indiqué qu'il ne serait pas candidat aux élections législatives.",
+      "candidate_ids": [
+        "nicolas-dupont-aignan"
+      ],
+      "topic_ids": [
+        "ue"
+      ],
+      "source_title": "Sud Radio",
+      "url": "https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-il-y-a-une-espece-de-machine-incroyable-autour-de-david-lisnard-comme-il-y-a-eu-pour-macron",
+      "checked_at": "2026-12-22"
+    },
+    {
       "id": "2026-12-21-grandes-fortunes-heritages-lcp",
       "date": "2026-12-21",
       "category": "propositions",
