@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -18,6 +18,30 @@
   },
   "items": [
     {
+      "id": "2026-12-21-grandes-fortunes-heritages-lcp",
+      "date": "2026-12-21",
+      "category": "propositions",
+      "title": "Grandes fortunes et héritages : ce que proposent les candidats, selon LCP",
+      "summary": "LCP (21 décembre) compare les positions de neuf candidats sur la taxation du patrimoine et des successions. Jean-Luc Mélenchon veut rétablir l'ISF et plafonner l'héritage à 12 millions d'euros, Raphaël Glucksmann taxer davantage les plus gros héritages, Dominique de Villepin rétablir un impôt sur la fortune et exonérer les successions en ligne directe jusqu'à 1 million. Marine Le Pen veut exclure la résidence principale jusqu'à 850 000 euros ; Éric Zemmour et David Lisnard, supprimer les droits de succession en ligne directe. Édouard Philippe et Gabriel Attal s'engagent à ne pas augmenter les impôts et veulent, comme Bruno Retailleau, faciliter les transmissions aux plus jeunes.",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "raphael-glucksmann",
+        "dominique-de-villepin",
+        "marine-le-pen",
+        "eric-zemmour",
+        "david-lisnard",
+        "edouard-philippe",
+        "gabriel-attal",
+        "bruno-retailleau"
+      ],
+      "topic_ids": [
+        "impots_menages"
+      ],
+      "source_title": "LCP",
+      "url": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+      "checked_at": "2026-12-22"
+    },
+    {
       "id": "2026-12-21-kessaci-quitte-porte-parole-ecologistes-accord-lfi",
       "date": "2026-12-21",
       "category": "alliances",
@@ -31,6 +55,22 @@
       "source_title": "AFP via La Gazette France",
       "url": "https://www.lagazettefrance.fr/article/accord-avec-lfi-amine-kessaci-annonce-quitter-ses-fonctions-de-porte-parole-des-ecologistes",
       "checked_at": "2026-12-21"
+    },
+    {
+      "id": "2026-12-20-matthieu-pigasse-pas-candidat",
+      "date": "2026-12-20",
+      "category": "candidatures",
+      "title": "Matthieu Pigasse annonce qu'il ne sera pas candidat et appelle à une coalition autour de Jean-Luc Mélenchon",
+      "summary": "Sur Sud Radio, dimanche 20 décembre, Matthieu Pigasse a déclaré qu'il n'était pas candidat à la présidentielle, pour ne pas ajouter une candidature à celles déjà en lice. Il appelle la gauche à former une coalition autour de celui qui est en tête dans les sondages, Jean-Luc Mélenchon, en respectant « les sensibilités, les différences de chacun ». Il reproche à Raphaël Glucksmann, candidat social-démocrate, de s'opposer à l'union de la gauche.",
+      "candidate_ids": [
+        "matthieu-pigasse",
+        "jean-luc-melenchon",
+        "raphael-glucksmann"
+      ],
+      "topic_ids": [],
+      "source_title": "Sud Radio",
+      "url": "https://www.sudradio.fr/societe/presidentielle-matthieu-pigasse-prone-une-coalition-autour-de-melenchon",
+      "checked_at": "2026-12-22"
     },
     {
       "id": "2026-12-20-retraites-aises-lcp",
