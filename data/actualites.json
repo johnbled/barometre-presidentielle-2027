@@ -18,6 +18,73 @@
   },
   "items": [
     {
+      "id": "2026-12-22-climatisation-lcp",
+      "date": "2026-12-22",
+      "category": "propositions",
+      "title": "Climatisation : ce que proposent les candidats, selon LCP",
+      "summary": "LCP (22 décembre) compare les positions de neuf candidats sur la climatisation. David Lisnard veut « installer des climatiseurs partout », Marine Le Pen défend un « plan clim » sur dix ans avec prêts à taux zéro et Bruno Retailleau veut accélérer dans les hôpitaux, les écoles et les logements ; Éric Zemmour reproche leur inaction aux gouvernements. Jean-Luc Mélenchon refuse un plan massif et mise sur l'isolation et le rafraîchissement des lieux collectifs. Gabriel Attal vise d'abord écoles et hôpitaux, Édouard Philippe les lieux accueillant des personnes fragiles, Raphaël Glucksmann les plus vulnérables, avec des refuges climatiques, et Dominique de Villepin un lieu frais à moins de vingt minutes de chacun.",
+      "candidate_ids": [
+        "david-lisnard",
+        "marine-le-pen",
+        "bruno-retailleau",
+        "eric-zemmour",
+        "jean-luc-melenchon",
+        "gabriel-attal",
+        "edouard-philippe",
+        "raphael-glucksmann",
+        "dominique-de-villepin"
+      ],
+      "topic_ids": [],
+      "source_title": "LCP",
+      "url": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-kessaci-quitte-ecologistes-glucksmann-marseille",
+      "date": "2026-12-22",
+      "category": "alliances",
+      "title": "Amine Kessaci quitte Les Écologistes et doit accueillir Raphaël Glucksmann à Marseille",
+      "summary": "Selon l'AFP (22 décembre), Amine Kessaci annonce quitter Les Écologistes, au lendemain de son départ du porte-parolat, en raison de l'accord du parti avec Jean-Luc Mélenchon pour la présidentielle. Il regrette que les adhérents ne se soient vu proposer ni candidature autonome ni « scénario d'alliance avec Raphaël Glucksmann ». Il doit accueillir le candidat social-démocrate, en déplacement à Marseille, et dit avoir contacté plusieurs candidats au sujet de la lutte contre le narcotrafic.",
+      "candidate_ids": [
+        "raphael-glucksmann",
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [],
+      "source_title": "AFP via La Gazette France",
+      "url": "https://www.lagazettefrance.fr/article/amine-kessaci-quitte-totalement-le-parti-des-ecologistes",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-le-maire-lisnard-accords-reserves",
+      "date": "2026-12-22",
+      "category": "campagne",
+      "title": "Bruno Le Maire partage le diagnostic de David Lisnard mais critique plusieurs de ses propositions",
+      "summary": "Selon l'AFP (22 décembre), Bruno Le Maire, qui redit dans Le Figaro ne pas être candidat, a salué sur LCI l'émergence de David Lisnard et dit partager son diagnostic : « nous devons changer de modèle ». Il juge toutefois que plusieurs de ses propositions ne sont « pas les bonnes », notamment sur l'éducation et la Sécurité sociale, et relève l'absence de l'avenir de l'Europe. Il estime aussi qu'il ne peut « y avoir aucune ambiguïté par rapport à l'extrême droite ». L'article ne fait pas état d'un ralliement.",
+      "candidate_ids": [
+        "david-lisnard",
+        "bruno-le-maire"
+      ],
+      "topic_ids": [],
+      "source_title": "AFP via Boursorama",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/presidentielle-bruno-le-maire-renonce-et-defend-les-positions-de-lisnard-a73f2b05eb755549d2f4d0a7ab4b7e15",
+      "checked_at": "2026-12-22"
+    },
+    {
+      "id": "2026-12-22-melenchon-campagne-trois-citations-afp",
+      "date": "2026-12-22",
+      "category": "campagne",
+      "title": "L'AFP retrace la campagne de Jean-Luc Mélenchon en trois citations",
+      "summary": "L'AFP (22 décembre) revient sur la première phase de la campagne de Jean-Luc Mélenchon, candidat pour la quatrième fois, à travers trois phrases : « Nous, c'est carré », lors de l'annonce de sa candidature sur TF1 en mai, « la primaire est finie », en meeting à Saint-Denis en juin, et une troisième tirée de son meeting du Bourget, en novembre, où il a refusé de mettre de l'eau dans son vin. Selon l'agence, les intentions de vote en sa faveur frôlent les 20 %, mais la percée de David Lisnard menace son accès au second tour.",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "david-lisnard"
+      ],
+      "topic_ids": [],
+      "source_title": "AFP via La Gazette France",
+      "url": "https://www.lagazettefrance.fr/article/presidentielle-la-campagne-de-jean-luc-melenchon-en-trois-citations",
+      "checked_at": "2026-12-22"
+    },
+    {
       "id": "2026-12-21-edouard-philippe-colmar-sondages",
       "date": "2026-12-21",
       "category": "campagne",
@@ -1539,5 +1606,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-21"
+  "checked_at": "2026-12-22"
 }
