@@ -18,6 +18,21 @@
   },
   "items": [
     {
+      "id": "2026-12-22-kessaci-ralliement-glucksmann-marseille-lcp",
+      "date": "2026-12-22",
+      "category": "alliances",
+      "title": "À Marseille, Amine Kessaci annonce son ralliement à Raphaël Glucksmann",
+      "summary": "Selon LCP (22 décembre), Amine Kessaci, élu marseillais qui vient de quitter Les Écologistes, annonce rejoindre la campagne présidentielle de Raphaël Glucksmann, qu'il accueillait dans les quartiers nord de Marseille. Il exprime son désaccord avec la vision de l'Europe et les orientations internationales défendues par Jean-Luc Mélenchon, et plaide pour « une Europe fédérale, ambitieuse et écologiste ». Raphaël Glucksmann déclare que ce soutien l'« honore » et l'« oblige ». LCP rappelle que Yannick Jadot et Jérémie Iordanoff ont eux aussi quitté le parti en novembre, après avoir rallié Raphaël Glucksmann.",
+      "candidate_ids": [
+        "raphael-glucksmann",
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [],
+      "source_title": "LCP",
+      "url": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael",
+      "checked_at": "2026-12-22"
+    },
+    {
       "id": "2026-12-22-climatisation-lcp",
       "date": "2026-12-22",
       "category": "propositions",
