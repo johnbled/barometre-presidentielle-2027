@@ -18,6 +18,37 @@
   },
   "items": [
     {
+      "id": "2026-12-23-lisnard-repond-reserves-le-maire",
+      "date": "2026-12-23",
+      "category": "campagne",
+      "title": "David Lisnard répond sur X aux réserves émises sur son projet, après les critiques de Bruno Le Maire",
+      "summary": "Selon 21 News (23 décembre), David Lisnard a répondu mardi soir sur X aux réserves de Bruno Le Maire, sans le nommer. Il demande que ceux dont il combat la politique « ne perdent pas leur temps à émettre des réserves » sur son projet et ajoute : « Leur bilan est précisément l'une des raisons d'être de celui-ci. » L'ancien ministre de l'Économie avait dit partager son diagnostic tout en critiquant plusieurs de ses propositions.",
+      "candidate_ids": [
+        "david-lisnard",
+        "bruno-le-maire"
+      ],
+      "topic_ids": [],
+      "source_title": "21 News",
+      "url": "https://www.21news.be/leur-bilan-est-precisement-lune-des-raisons-detre-de-mon-projet-la-reponse-cinglante-de-david-lisnard-a-bruno-le-maire/",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-23-melenchon-gouverneur-banque-de-france",
+      "date": "2026-12-23",
+      "category": "propositions",
+      "title": "Jean-Luc Mélenchon dit qu'il demandera au gouverneur de la Banque de France « de s'en aller » s'il est élu",
+      "summary": "Selon 6Médias avec L'Express (23 décembre), Jean-Luc Mélenchon veut le départ du gouverneur de la Banque de France, Emmanuel Moulin, s'il est élu en 2027 : « nous lui demanderons de s'en aller, car il a commis une faute ». Dans son entretien au Grand Continent, il lui reproche de commenter la campagne électorale et de manquer à son devoir de réserve. L'article rappelle qu'Emmanuel Moulin avait jugé sur RTL « illégale, dangereuse et inutile » la proposition du candidat d'annuler une partie de la dette publique.",
+      "candidate_ids": [
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [
+        "dette"
+      ],
+      "source_title": "6Médias avec L'Express, via Orange Actualités",
+      "url": "https://actu.orange.fr/politique/il-faut-arreter-la-derive-jean-luc-melenchon-demandera-au-gouverneur-de-la-banque-de-france-de-s-en-aller-s-il-est-elu-en-2027-l-express-via-6medias-CNT000002uiHSA.html",
+      "checked_at": "2026-12-23"
+    },
+    {
       "id": "2026-12-23-aide-ukraine-lcp",
       "date": "2026-12-23",
       "category": "propositions",
@@ -170,6 +201,25 @@
       "source_title": "AFP via La Gazette France",
       "url": "https://www.lagazettefrance.fr/article/presidentielle-la-campagne-de-jean-luc-melenchon-en-trois-citations",
       "checked_at": "2026-12-22"
+    },
+    {
+      "id": "2026-12-21-melenchon-institutions-grand-continent",
+      "date": "2026-12-21",
+      "category": "propositions",
+      "title": "Institutions : Jean-Luc Mélenchon veut convoquer une Assemblée constituante par référendum",
+      "summary": "Dans un entretien au Grand Continent (21 décembre), Jean-Luc Mélenchon dit vouloir utiliser l'article 11 de la Constitution pour convoquer une Assemblée constituante par référendum et passer à la VIe République. Il défend le référendum d'initiative citoyenne et le référendum révocatoire. Il est favorable à l'existence d'un Conseil constitutionnel, à condition que ses juges ne soient pas « politiquement marqués ». Il exclut de sortir de l'euro ou de l'Union européenne, mais affirme face au droit européen que « ce que le peuple français décide s'appliquera ».",
+      "candidate_ids": [
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [
+        "constitution",
+        "referendum",
+        "ue",
+        "euro"
+      ],
+      "source_title": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/21/comment-jean-luc-melenchon-veut-presider-la-france-entretien-exclusif/",
+      "checked_at": "2026-12-23"
     },
     {
       "id": "2026-12-21-edouard-philippe-colmar-sondages",
@@ -1063,6 +1113,25 @@
       "source_title": "Public Sénat",
       "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-les-candidats-pro-ukraine-cibles-par-plus-de-200-fake-news-en-cinq-mois-par-la-russie",
       "checked_at": "2026-12-11"
+    },
+    {
+      "id": "2026-12-09-le-pen-institutions-grand-continent",
+      "date": "2026-12-09",
+      "category": "propositions",
+      "title": "Institutions : Marine Le Pen propose un référendum d'initiative citoyenne à partir de deux millions de signatures",
+      "summary": "Dans un entretien au Grand Continent (9 décembre), Marine Le Pen juge « acceptable » un seuil de deux millions de signatures pour déclencher un référendum d'initiative citoyenne, limité au domaine législatif. Elle propose un scrutin proportionnel avec un seuil de 5 % et une prime à la liste arrivée en tête. Elle estime que la Constitution ne devrait être modifiée que par l'article 11 et que le droit européen s'applique « sauf s'il est contraire à la Constitution ».",
+      "candidate_ids": [
+        "marine-le-pen"
+      ],
+      "topic_ids": [
+        "referendum",
+        "proportionnelle",
+        "constitution",
+        "ue"
+      ],
+      "source_title": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/09/comment-marine-le-pen-veut-presider-la-france-entretien-exclusif/",
+      "checked_at": "2026-12-23"
     },
     {
       "id": "2026-12-09-public-senat-retailleau-propositions-concretes",
