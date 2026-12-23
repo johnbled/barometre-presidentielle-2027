@@ -18,6 +18,32 @@
   },
   "items": [
     {
+      "id": "2026-12-23-aide-ukraine-lcp",
+      "date": "2026-12-23",
+      "category": "propositions",
+      "title": "Aide à l'Ukraine : ce que proposent les candidats, selon LCP",
+      "summary": "LCP (23 décembre) compare les positions de neuf candidats. Marine Le Pen veut mettre fin à l'aide, sauf appui matériel ou humanitaire ponctuel ; Éric Zemmour juge que ce n'est « pas la guerre de la France » mais maintiendrait les livraisons d'armes. Jean-Luc Mélenchon assure qu'il continuerait d'aider l'Ukraine, Bruno Retailleau garderait l'aide à son niveau actuel et David Lisnard la soutient en excluant l'envoi de troupes combattantes. Gabriel Attal et Raphaël Glucksmann veulent mobiliser les avoirs russes gelés, Édouard Philippe estime que l'Ukraine a vocation à rejoindre l'OTAN et Dominique de Villepin propose une adhésion par étapes à l'Union européenne.",
+      "candidate_ids": [
+        "marine-le-pen",
+        "eric-zemmour",
+        "jean-luc-melenchon",
+        "bruno-retailleau",
+        "david-lisnard",
+        "gabriel-attal",
+        "raphael-glucksmann",
+        "edouard-philippe",
+        "dominique-de-villepin"
+      ],
+      "topic_ids": [
+        "defense",
+        "otan",
+        "ue"
+      ],
+      "source_title": "LCP",
+      "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+      "checked_at": "2026-12-23"
+    },
+    {
       "id": "2026-12-22-melenchon-police-etat-de-droit-lcp",
       "date": "2026-12-22",
       "category": "propositions",
