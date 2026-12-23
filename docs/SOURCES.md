@@ -25,6 +25,7 @@ Chaque information affichée par le site doit renvoyer à une source **cliquable
 - **Calendrier, 18 décembre 2026** : date limite de dépôt des procurations (vendredi précédant chaque tour à minuit, soit les 16 et 30 avril 2027), d'après l'actualité Service-Public du 11 décembre 2026 (décret n° 2026-1137 du 9 décembre 2026) ; ajout de deux échéances et correction de l'étape « procuration » de la liste à faire.
 - **Sondages, 19 décembre 2026** : notice OpinionWay n° 10433, Nathalie Arthaud « < 1 % » remise à 0,5 avec son libellé (convention du 18 décembre 2026 : jamais de score null pour « < 1 % »), après un retour à null le 19 décembre au matin.
 - **Statut, 22 décembre 2026** : Matthieu Pigasse passe de « pressenti » à « retiré », d'après ses propos du 20 décembre 2026 sur Sud Radio (« je ne suis pas candidat »), recoupés avec la dépêche AFP reprise par Orange Actualités.
+- **Position, 23 décembre 2026** : Raphaël Glucksmann sur la proportionnelle, modalités précisées d'après son entretien au Grand Continent du 18 décembre 2026 (scrutin régional, loi ordinaire avant toute dissolution, référendum à défaut d'accord) ; remplace l'article de presse du 8 décembre comme source.
 - **Mesures chiffrées des candidats** (Mon profil) : 11 sur 12 relues sur leur source (Le Pen ×2, Retailleau ×2, Philippe ×2, Attal, Mélenchon, Arthaud, Tondelier, Dupont-Aignan, Kazib).
 - **Positions** : 19 positions relues, au moins une par personnalité qui en a.
 

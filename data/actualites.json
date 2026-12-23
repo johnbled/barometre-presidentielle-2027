@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,52 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2026-12-22-melenchon-police-etat-de-droit-lcp",
+      "date": "2026-12-22",
+      "category": "propositions",
+      "title": "État de droit : Jean-Luc Mélenchon veut une police « rééduquée et réorganisée »",
+      "summary": "LCP (22 décembre) rend compte d'un long entretien de Jean-Luc Mélenchon à la revue Le Grand Continent. Le candidat de La France insoumise y estime que la police « doit être profondément rééduquée et réorganisée de la cave au grenier ». Il critique la loi créant une présomption de légitime défense pour les forces de l'ordre, qu'il appelle « loi permis de tuer ». Il cite aussi les contrôles au faciès et les procédures pour apologie du terrorisme comme des atteintes à l'égalité devant la loi.",
+      "candidate_ids": [
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [
+        "securite",
+        "justice"
+      ],
+      "source_title": "LCP",
+      "url": "https://lcp.fr/actualites/etat-de-droit-jean-luc-melenchon-estime-que-la-police-doit-etre-profondement-reeduquee",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-22-rsf-melenchon-medias-afp",
+      "date": "2026-12-22",
+      "category": "campagne",
+      "title": "Le directeur général de RSF critique les messages de Jean-Luc Mélenchon visant les médias",
+      "summary": "Dans une tribune publiée le 22 décembre sur le site du Figaro et rapportée par l'AFP, le directeur général de Reporters sans frontières, Thibaut Bruttin, estime que Jean-Luc Mélenchon « a manifestement déclaré la guerre aux médias ». Il dit avoir recensé « plus de 40 » messages sur les médias « en deux mois sur X » et demande un « halte au feu ». Interrogé début décembre sur ces messages, Jean-Luc Mélenchon avait parlé d'un « dialogue » et répondu aux journalistes : « Vous n'acceptez jamais d'être critiqués. »",
+      "candidate_ids": [
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [],
+      "source_title": "AFP, via Orange Actualités",
+      "url": "https://actu.orange.fr/politique/selon-le-directeur-general-de-rsf-melenchon-a-quot-declare-la-guerre-aux-medias-quot-CNT000002uiwN8.html",
+      "checked_at": "2026-12-23"
+    },
+    {
+      "id": "2026-12-22-lisnard-electorat-droite-rn-afp",
+      "date": "2026-12-22",
+      "category": "campagne",
+      "title": "David Lisnard cherche à ramener vers la droite des électeurs partis à l'extrême droite",
+      "summary": "Selon l'AFP (22 décembre), David Lisnard veut reconquérir les électeurs de droite partis vers l'extrême droite, une stratégie que son soutien Geoffroy Boulard rapproche de celle de Nicolas Sarkozy. Le candidat a dit à Valeurs actuelles qu'une personne venue du RN, de la gauche ou d'ailleurs et soutenant sincèrement son projet pourrait naturellement rejoindre son camp. François Bayrou l'accuse d'ouvrir « la porte à une entente avec l'extrême droite ». Marine Le Pen dit qu'il propose « la liberté du renard dans le poulailler ».",
+      "candidate_ids": [
+        "david-lisnard",
+        "marine-le-pen"
+      ],
+      "topic_ids": [],
+      "source_title": "AFP, via Orange Actualités",
+      "url": "https://actu.orange.fr/politique/dans-les-pas-de-sarkozy-lisnard-cherche-a-ramener-quot-a-la-maison-quot-l-electorat-parti-a-l-extreme-droite-CNT000002uiwKR.html",
+      "checked_at": "2026-12-23"
+    },
     {
       "id": "2026-12-22-kessaci-ralliement-glucksmann-marseille-lcp",
       "date": "2026-12-22",
@@ -223,6 +269,24 @@
       "source_title": "La Gazette France (AFP)",
       "url": "https://www.lagazettefrance.fr/article/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table",
       "checked_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-18-glucksmann-institutions-grand-continent",
+      "date": "2026-12-18",
+      "category": "propositions",
+      "title": "Institutions : Raphaël Glucksmann veut la proportionnelle avant toute dissolution et la fin du 49.3",
+      "summary": "Dans un entretien au Grand Continent (18 décembre), Raphaël Glucksmann dit vouloir instaurer un scrutin proportionnel régional par une loi ordinaire, « tout de suite, avant la dissolution », et recourir au référendum si les parlementaires ne s'accordent pas. Il propose un vote de confiance obligatoire pour tout nouveau gouvernement, une censure constructive et la suppression du 49.3. Il souhaite que le président du Conseil constitutionnel soit élu par ses pairs et défend la fin du droit de veto au Conseil européen.",
+      "candidate_ids": [
+        "raphael-glucksmann"
+      ],
+      "topic_ids": [
+        "proportionnelle",
+        "constitution",
+        "ue"
+      ],
+      "source_title": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/18/comment-raphael-glucksmann-veut-presider-la-france-entretien-exclusif/",
+      "checked_at": "2026-12-23"
     },
     {
       "id": "2026-12-18-le-pen-pourvoi-cassation-afp",
@@ -545,6 +609,24 @@
       "source_title": "Public Sénat",
       "url": "https://www.publicsenat.fr/actualites/politique/sondage-la-cote-de-popularite-de-david-lisnard-continue-de-progresser-edouard-philippe-fait-le-chemin-inverse",
       "checked_at": "2026-12-15"
+    },
+    {
+      "id": "2026-12-14-retailleau-institutions-grand-continent",
+      "date": "2026-12-14",
+      "category": "propositions",
+      "title": "Institutions : Bruno Retailleau annonce une dissolution le 15 mai et un référendum le 3 octobre",
+      "summary": "Dans un entretien au Grand Continent (14 décembre), Bruno Retailleau dit que, s'il est élu, il dissoudra l'Assemblée nationale le 15 mai et organisera un référendum sur une révision de la Constitution le 3 octobre. Il propose un « référendum d'arbitrage », ou un vote du Congrès, permettant de contredire une jurisprudence du Conseil constitutionnel. Il écarte tout « Frexit juridique » et souhaite placer le droit européen « en dessous de la Constitution et au-dessus de la loi ».",
+      "candidate_ids": [
+        "bruno-retailleau"
+      ],
+      "topic_ids": [
+        "constitution",
+        "referendum",
+        "ue"
+      ],
+      "source_title": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/14/entretien-bruno-retailleau/",
+      "checked_at": "2026-12-23"
     },
     {
       "id": "2026-12-14-attal-primaire-maintient-candidature-lcp",
@@ -1621,5 +1703,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-22"
+  "checked_at": "2026-12-23"
 }
