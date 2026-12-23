@@ -18,6 +18,24 @@
   },
   "items": [
     {
+      "id": "2026-12-23-presidentielle-avancee-11-25-avril-reactions",
+      "date": "2026-12-23",
+      "category": "campagne",
+      "title": "Présidentielle avancée aux 11 et 25 avril : les réactions des candidats",
+      "summary": "L'Élysée a annoncé mercredi 23 décembre que les deux tours auront lieu les 11 et 25 avril 2027, au lieu du 18 avril et du 2 mai, rapporte une dépêche de l'AFP reprise par Sud Radio. Bruno Retailleau, qui demandait ce changement, réagit : « Mieux vaut tard que jamais ». L'équipe d'Édouard Philippe approuve la décision et celle de Raphaël Glucksmann prend acte d'un ajustement jugé pertinent. Jean-Luc Mélenchon dénonce une « situation insupportable » et évoque les frais liés aux salles déjà réservées ; Fabien Roussel était lui aussi opposé au changement.",
+      "candidate_ids": [
+        "bruno-retailleau",
+        "edouard-philippe",
+        "raphael-glucksmann",
+        "jean-luc-melenchon",
+        "fabien-roussel"
+      ],
+      "topic_ids": [],
+      "source_title": "Sud Radio (AFP)",
+      "url": "https://www.sudradio.fr/societe/les-dates-de-la-presidentielle-avancees-aux-11-et-25-avril-2",
+      "checked_at": "2026-12-23"
+    },
+    {
       "id": "2026-12-23-lisnard-repond-reserves-le-maire",
       "date": "2026-12-23",
       "category": "campagne",
