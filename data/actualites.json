@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-23",
+  "updated_at": "2026-12-24",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,30 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2026-12-24-deficit-public-lcp",
+      "date": "2026-12-24",
+      "category": "propositions",
+      "title": "Déficit public : ce que proposent les candidats, selon LCP",
+      "summary": "LCP (24 décembre) compare les positions de neuf candidats. Marine Le Pen vise un déficit sous 3 % du PIB d'ici à 2030, Gabriel Attal avant 2032, Bruno Retailleau en 2031 et Dominique de Villepin 2,9 % en 2031 ; Édouard Philippe vise moins de 2,5 % en fin de quinquennat. David Lisnard annonce 80 milliards d'euros d'économies la première année, puis au moins 200 milliards par an en fin de mandat ; Éric Zemmour, 280 milliards par an à terme, dont la moitié pour baisser les impôts. Raphaël Glucksmann donne la priorité à la réindustrialisation et Jean-Luc Mélenchon propose de geler la part de la dette détenue par la BCE.",
+      "candidate_ids": [
+        "marine-le-pen",
+        "gabriel-attal",
+        "bruno-retailleau",
+        "dominique-de-villepin",
+        "edouard-philippe",
+        "david-lisnard",
+        "eric-zemmour",
+        "raphael-glucksmann",
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [
+        "dette"
+      ],
+      "source_title": "LCP",
+      "url": "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle",
+      "checked_at": "2026-12-24"
+    },
     {
       "id": "2026-12-23-presidentielle-avancee-11-25-avril-reactions",
       "date": "2026-12-23",
