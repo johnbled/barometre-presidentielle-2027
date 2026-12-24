@@ -18,6 +18,22 @@
   },
   "items": [
     {
+      "id": "2026-12-24-delphine-batho-seule-candidate-ecologiste",
+      "date": "2026-12-24",
+      "category": "candidatures",
+      "title": "Delphine Batho se dit « seule candidate » écologiste et assure que ses parrainages « avancent pas mal »",
+      "summary": "Selon l'AFP, Delphine Batho, candidate de Génération Écologie, a déclaré le 24 décembre sur Sud Radio que sa recherche de parrainages « avance pas mal ». Elle se dit désormais « la seule candidate » écologiste depuis le ralliement de Marine Tondelier à Jean-Luc Mélenchon et refuse de choisir entre La France insoumise et Raphaël Glucksmann. Elle défend une « décroissance différenciée », avec un budget de l'État fondé sur des objectifs de santé plutôt que sur la croissance du PIB. Sa première mesure serait d'interdire les pesticides cancérogènes.",
+      "candidate_ids": [
+        "delphine-batho"
+      ],
+      "topic_ids": [
+        "agriculture"
+      ],
+      "source_title": "AFP via Boursorama",
+      "url": "https://www.boursorama.com/actualite-economique/actualites/seule-candidate-ecologiste-batho-assure-que-ses-parrainages-avancent-pas-mal-d6e242f0aab75b9959f53dd5afbf0cde",
+      "checked_at": "2026-12-24"
+    },
+    {
       "id": "2026-12-24-deficit-public-lcp",
       "date": "2026-12-24",
       "category": "propositions",
