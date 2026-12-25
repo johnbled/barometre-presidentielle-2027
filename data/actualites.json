@@ -38,6 +38,36 @@
       "checked_at": "2026-12-25"
     },
     {
+      "id": "2026-12-24-edouard-philippe-fin-fevrier-debut-mars",
+      "date": "2026-12-24",
+      "category": "candidatures",
+      "title": "Édouard Philippe dit qu'il jugera fin février ou début mars s'il maintient sa candidature",
+      "summary": "Dans un entretien au vidéaste Gaspard G diffusé le 23 décembre sur TF1+, Édouard Philippe, candidat d'Horizons, indique qu'il évaluera ses chances de victoire fin février ou début mars, rapporte Entrevue. Il se retirerait s'il estimait ne plus pouvoir l'emporter, et invite ses concurrents à faire le même examen ; il ne fixe pas de seuil dans les sondages. L'article rappelle que les parrainages doivent parvenir au Conseil constitutionnel au plus tard le vendredi 5 mars à 18 heures. À ce jour, il reste candidat.",
+      "candidate_ids": [
+        "edouard-philippe"
+      ],
+      "topic_ids": [],
+      "source_title": "Entrevue",
+      "url": "https://entrevue.fr/presidentielle-2027/presidentielle-2027-edouard-philippe-se-donne-jusqua-debut-mars/",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-24-henri-guaino-critique-projet-lisnard",
+      "date": "2026-12-24",
+      "category": "campagne",
+      "title": "Henri Guaino critique le projet de David Lisnard : « Cette droite-là n'est pas la mienne »",
+      "summary": "Invité de LCI, Henri Guaino, ancien conseiller spécial de Nicolas Sarkozy, reproche au projet de David Lisnard de remettre en cause le pacte social, en citant l'école et la Sécurité sociale, rapporte Entrevue. Selon l'article, David Lisnard propose que chaque assuré puisse garder la Sécurité sociale ou choisir un organisme privé à but non lucratif dès le premier euro de soins. Le candidat dit vouloir conserver une couverture universelle et des cotisations proportionnelles aux revenus, et juge que le système actuel ajoute des coûts de gestion.",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [
+        "sante"
+      ],
+      "source_title": "Entrevue",
+      "url": "https://entrevue.fr/politique/cette-droite-la-nest-pas-la-mienne-henri-guaino-charge-david-lisnard/",
+      "checked_at": "2026-12-25"
+    },
+    {
       "id": "2026-12-24-lisnard-logement-social-familles-delinquants",
       "date": "2026-12-24",
       "category": "propositions",
