@@ -18,6 +18,20 @@
   },
   "items": [
     {
+      "id": "2026-12-24-riner-premier-meeting-guadeloupe",
+      "date": "2026-12-24",
+      "category": "campagne",
+      "title": "Teddy Riner annonce son premier meeting de campagne, samedi 26 décembre en Guadeloupe",
+      "summary": "Selon Europe 1 avec l'AFP, Teddy Riner a annoncé sur X qu'il tiendrait son premier meeting de campagne samedi 26 décembre à 19 heures au Gosier, en Guadeloupe, l'archipel dont il est originaire. Un « grand accueil populaire » est prévu le même jour à 14 heures à l'aéroport de Pointe-à-Pitre. Son déplacement doit durer du 26 au 31 décembre. L'article rappelle que son équipe a été restructurée après plusieurs départs et qu'il a assuré vouloir maintenir sa candidature.",
+      "candidate_ids": [
+        "teddy-riner"
+      ],
+      "topic_ids": [],
+      "source_title": "Europe 1 avec AFP",
+      "url": "https://www.europe1.fr/politique/2027-teddy-riner-organise-son-premier-meeting-de-campagne-en-guadeloupe-samedi-1263479",
+      "checked_at": "2026-12-25"
+    },
+    {
       "id": "2026-12-24-lfi-surcout-changement-dates",
       "date": "2026-12-24",
       "category": "campagne",
