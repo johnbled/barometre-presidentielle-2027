@@ -38,6 +38,39 @@
       "checked_at": "2026-12-25"
     },
     {
+      "id": "2026-12-24-lisnard-logement-social-familles-delinquants",
+      "date": "2026-12-24",
+      "category": "propositions",
+      "title": "David Lisnard confirme vouloir retirer leur logement social aux familles qui hébergent un délinquant",
+      "summary": "Selon 20 Minutes, repris par Yahoo Actualités, David Lisnard a confirmé lors d'un direct sur sa chaîne YouTube qu'il souhaite retirer leur logement social aux familles qui hébergent un délinquant : « Oui, c'est vrai. » Il dit viser les trafiquants, les récidivistes et les auteurs d'agressions, et présente la mesure comme « sociale ». L'article rappelle qu'il veut aussi, comme Marine Le Pen, supprimer les quotas de logements sociaux dans les communes de plus de 3 500 habitants.",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [
+        "logement",
+        "securite"
+      ],
+      "source_title": "20 Minutes, via Yahoo Actualités",
+      "url": "https://fr.news.yahoo.com/sport/pr%C3%A9sidentielle-2027-david-lisnard-confirme-120334704.html",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-24-retailleau-racines-judeo-chretiennes-constitution",
+      "date": "2026-12-24",
+      "category": "propositions",
+      "title": "Bruno Retailleau veut inscrire les « racines judéo-chrétiennes » de la France dans la Constitution",
+      "summary": "Selon Entrevue, Bruno Retailleau défend dans un entretien au Figaro publié le 23 décembre l'inscription des « racines judéo-chrétiennes » de la France dans la Constitution, mesure qui figure déjà dans son projet. L'article rappelle que l'article 1er définit la France comme une République indivisible, laïque, démocratique et sociale, sans mention d'une tradition religieuse. Une révision suppose un vote identique de l'Assemblée nationale et du Sénat, puis un référendum ou la majorité des trois cinquièmes du Congrès.",
+      "candidate_ids": [
+        "bruno-retailleau"
+      ],
+      "topic_ids": [
+        "laicite"
+      ],
+      "source_title": "Entrevue",
+      "url": "https://entrevue.fr/politique/presidentielle-2027/bruno-retailleau-veut-inscrire-les-racines-judeo-chretiennes-de-la-france/",
+      "checked_at": "2026-12-25"
+    },
+    {
       "id": "2026-12-24-riner-premier-meeting-guadeloupe",
       "date": "2026-12-24",
       "category": "campagne",
