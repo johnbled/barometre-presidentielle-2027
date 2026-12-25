@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,34 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2026-12-24-lfi-surcout-changement-dates",
+      "date": "2026-12-24",
+      "category": "campagne",
+      "title": "Changement de dates : La France insoumise estime le surcoût pour la campagne de Jean-Luc Mélenchon à « 1,4 à 2 millions d'euros »",
+      "summary": "Selon 6Médias, La France insoumise évalue entre « 1,4 à 2 millions d'euros » le surcoût lié à l'avancement du scrutin aux 11 et 25 avril, un chiffre donné par un responsable du parti à France Télévisions. Le mouvement dit que 1,5 million d'affiches et 18 millions de tracts ont été imprimés avec les anciennes dates. Jean-Luc Mélenchon avait évoqué la veille des « frais de dédit » pour les salles réservées. Manuel Bompard juge « intéressante » l'idée de relever le plafond des dépenses de campagne.",
+      "candidate_ids": [
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [],
+      "source_title": "L'Express via 6Médias (Orange Actualités)",
+      "url": "https://actu.orange.fr/politique/changement-des-dates-de-l-election-presidentielle-la-france-insoumise-s-attend-a-un-surcout-allant-jusqu-a-2-millions-d-euros-l-express-via-6medias-CNT000002uiYMH.html",
+      "checked_at": "2026-12-25"
+    },
+    {
+      "id": "2026-12-24-glucksmann-menaces-amine-kessaci",
+      "date": "2026-12-24",
+      "category": "campagne",
+      "title": "Raphaël Glucksmann demande des sanctions après des menaces en ligne visant Amine Kessaci",
+      "summary": "Entrevue rapporte, en citant Le Parisien, qu'Amine Kessaci, élu marseillais qui a rejoint la campagne de Raphaël Glucksmann le 22 décembre, a été visé par un message menaçant sur X. Raphaël Glucksmann a dénoncé jeudi 24 décembre ces messages, qu'il considère comme un appel au meurtre. Il demande des sanctions contre leurs auteurs et la suppression par X des comptes de groupes mafieux.",
+      "candidate_ids": [
+        "raphael-glucksmann"
+      ],
+      "topic_ids": [],
+      "source_title": "Entrevue",
+      "url": "https://entrevue.fr/politique/il-reste-encore-un-frere-amine-kessaci-vise-par-un-message-adresse-a-la-dz/",
+      "checked_at": "2026-12-25"
+    },
     {
       "id": "2026-12-24-delphine-batho-seule-candidate-ecologiste",
       "date": "2026-12-24",
@@ -1856,5 +1884,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-23"
+  "checked_at": "2026-12-25"
 }
