@@ -18,6 +18,26 @@
   },
   "items": [
     {
+      "id": "2026-12-25-messages-de-noel-des-candidats",
+      "date": "2026-12-25",
+      "category": "campagne",
+      "title": "Noël : les messages de fin d'année des candidats, et 550 000 « parrainages citoyens » revendiqués par Jean-Luc Mélenchon",
+      "summary": "21News recense les messages de fin d'année de plusieurs personnalités. David Lisnard, Gabriel Attal et Bruno Retailleau ont publié des vœux sur X, l'équipe d'Édouard Philippe un clip, et Marine Le Pen une vidéo. Des proches de François Hollande, qui n'est pas officiellement candidat, ont mis en ligne un clip le montrant de retour à l'Élysée. Jean-Luc Mélenchon a écrit sur X le 24 décembre avoir atteint « 550 000 parrainages citoyens ».",
+      "candidate_ids": [
+        "david-lisnard",
+        "gabriel-attal",
+        "bruno-retailleau",
+        "edouard-philippe",
+        "marine-le-pen",
+        "francois-hollande",
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [],
+      "source_title": "21News",
+      "url": "https://www.21news.be/voeux-de-noel-2026-de-francois-hollande-a-edouard-philippe-en-passant-par-david-lisnard-florilege-entre-delorean-sapin-et-arriere-pensees/",
+      "checked_at": "2026-12-25"
+    },
+    {
       "id": "2026-12-24-riner-premier-meeting-guadeloupe",
       "date": "2026-12-24",
       "category": "campagne",
