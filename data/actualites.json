@@ -18,6 +18,20 @@
   },
   "items": [
     {
+      "id": "2026-12-25-attal-debat-gpa",
+      "date": "2026-12-25",
+      "category": "propositions",
+      "title": "Gabriel Attal se dit favorable à un débat sur la GPA, sans trancher sur le fond",
+      "summary": "Dans le podcast « Dos à Dos » de Catherine Ceylac, mis en ligne le 22 décembre, Gabriel Attal souhaite ouvrir un débat sur la gestation pour autrui, tout en doutant de la possibilité d'un modèle éthique, rapporte Entrevue. « Je suis favorable à ce qu'on ait un débat sur le sujet », dit-il selon le compte rendu publié par son site de campagne. L'entretien porte surtout sur sa vie personnelle et son rapport au pouvoir.",
+      "candidate_ids": [
+        "gabriel-attal"
+      ],
+      "topic_ids": [],
+      "source_title": "Entrevue",
+      "url": "https://entrevue.fr/politique/presidentielle-2027/mon-amoureux-stephane-gabriel-attal-imagine-stephane-sejourne-en-premier-homme/",
+      "checked_at": "2026-12-26"
+    },
+    {
       "id": "2026-12-25-riner-saint-ouen",
       "date": "2026-12-25",
       "category": "campagne",
@@ -412,6 +426,20 @@
       "source_title": "AFP via La Gazette France",
       "url": "https://www.lagazettefrance.fr/article/presidentielle-la-campagne-de-jean-luc-melenchon-en-trois-citations",
       "checked_at": "2026-12-22"
+    },
+    {
+      "id": "2026-12-21-udi-nouveau-centre-lisnard",
+      "date": "2026-12-21",
+      "category": "alliances",
+      "title": "Le président de l'UDI n'exclut pas de soutenir David Lisnard, rallié par le Nouveau Centre",
+      "summary": "Invité du « Grand Jury » de RTL le 20 décembre, le président de l'UDI, Hervé Marseille, n'exclut pas de soutenir David Lisnard mais juge la question « prématurée », rapporte 21News. Il salue « une certaine forme de volontarisme, de dynamique, de rupture qui plaît » et demande des éclaircissements sur des propositions « un peu décapantes ». L'article rappelle que le Nouveau Centre d'Hervé Morin s'est officiellement rallié au candidat, que François Bayrou qualifie au contraire d'« ultralibéral ».",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [],
+      "source_title": "21News",
+      "url": "https://www.21news.be/pendant-que-bayrou-sattaque-a-david-lisnard-le-president-de-ludi-envisage-de-le-soutenir/",
+      "checked_at": "2026-12-26"
     },
     {
       "id": "2026-12-21-melenchon-institutions-grand-continent",
