@@ -18,6 +18,20 @@
   },
   "items": [
     {
+      "id": "2026-12-25-riner-saint-ouen",
+      "date": "2026-12-25",
+      "category": "campagne",
+      "title": "Teddy Riner s'interpose dans une bagarre à Saint-Ouen, à la veille de son premier meeting",
+      "summary": "Une vidéo diffusée vendredi 25 décembre par un blogueur montre Teddy Riner séparer deux hommes qui se battent dans une rue de Saint-Ouen (Seine-Saint-Denis), rapporte 6Médias avec L'Express. Des internautes l'ont soupçonné de mise en scène. Sur X, le candidat affirme que la vidéo est « bien réelle » et ajoute : « Je ne savais pas que j'étais filmé, mais l'essentiel n'est pas là ». Son premier grand meeting est prévu samedi 26 décembre au Gosier, en Guadeloupe.",
+      "candidate_ids": [
+        "teddy-riner"
+      ],
+      "topic_ids": [],
+      "source_title": "6Médias avec L'Express, via Orange Actualités",
+      "url": "https://actu.orange.fr/politique/presidentielle-2027-teddy-riner-s-interpose-pour-stopper-une-echauffouree-en-pleine-rue-l-express-via-6medias-CNT000002uj7tF.html",
+      "checked_at": "2026-12-26"
+    },
+    {
       "id": "2026-12-25-hollande-video-de-voeux",
       "date": "2026-12-25",
       "category": "campagne",
