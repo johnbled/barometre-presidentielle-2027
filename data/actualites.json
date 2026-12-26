@@ -18,6 +18,22 @@
   },
   "items": [
     {
+      "id": "2026-12-25-teddy-riner-eau-guadeloupe",
+      "date": "2026-12-25",
+      "category": "propositions",
+      "title": "Teddy Riner promet de résoudre la crise de l'eau en Guadeloupe « en moins de trois ans »",
+      "summary": "Dans un entretien à France-Antilles publié le 25 décembre, avant son déplacement en Guadeloupe, en Martinique et en Guyane, Teddy Riner s'engage à régler le problème de l'eau en Guadeloupe en moins de trois ans s'il est élu, et juge malhonnête de le promettre en un an. Il évalue les travaux entre 2 et 2,5 milliards d'euros, récupération des eaux usées comprise, sans préciser leur financement. Il cite aussi la création de campus universitaires et la relance de l'industrie locale, promet une enveloppe budgétaire pour chaque territoire, sans montant, et annonce pour plus tard ses solutions contre la vie chère.",
+      "candidate_ids": [
+        "teddy-riner"
+      ],
+      "topic_ids": [
+        "outremer"
+      ],
+      "source_title": "France-Antilles",
+      "url": "https://hexagone.franceantilles.fr/actualite/politique/teddy-riner-on-ne-peut-pas-promettre-aux-ultramarins-et-ne-rien-faire-derriere-1104237.php",
+      "checked_at": "2026-12-26"
+    },
+    {
       "id": "2026-12-25-attal-debat-gpa",
       "date": "2026-12-25",
       "category": "propositions",
@@ -584,6 +600,22 @@
       "source_title": "La Gazette France (AFP)",
       "url": "https://www.lagazettefrance.fr/article/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table",
       "checked_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-18-melenchon-plan-eau-guadeloupe",
+      "date": "2026-12-18",
+      "category": "propositions",
+      "title": "Jean-Luc Mélenchon présente un plan de 2,3 milliards d'euros pour l'eau en Guadeloupe",
+      "summary": "En déplacement à Capesterre-Belle-Eau, Jean-Luc Mélenchon a défendu un plan de La France insoumise de 2,3 milliards d'euros sur le quinquennat pour l'eau et l'assainissement en Guadeloupe, dont 670 millions la première année, rapporte ID, l'Info Durable. Le plan prévoit une « opération d'intérêt national » de sept ans et l'annulation des dettes des usagers liées aux anciens opérateurs ou à des services non rendus. Le candidat attribue surtout la crise à un manque de volonté politique. L'article rappelle que 40 % des usagers subissent des tours d'eau en 2026.",
+      "candidate_ids": [
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [
+        "outremer"
+      ],
+      "source_title": "ID, l'Info Durable",
+      "url": "https://www.linfodurable.fr/crise-de-leau-en-guadeloupe-lfi-veut-investir-23-milliards-deuros-60117",
+      "checked_at": "2026-12-26"
     },
     {
       "id": "2026-12-18-glucksmann-institutions-grand-continent",
