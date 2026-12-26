@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,20 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2026-12-25-hollande-video-de-voeux",
+      "date": "2026-12-25",
+      "category": "campagne",
+      "title": "François Hollande relaie une vidéo de Noël le montrant de retour à l'Élysée, sans se déclarer candidat",
+      "summary": "François Hollande, qui ne s'est pas déclaré candidat, a relayé vendredi 25 décembre une vidéo d'environ une minute trente réalisée avec l'intelligence artificielle et inspirée de « Retour vers le futur ». Elle avait été publiée la veille au soir sur X par un compte nommé « Un meilleur futur ». « En 2027, travaillons ensemble pour un meilleur futur ! », écrit l'ancien président. L'AFP rappelle qu'il avait déclaré mi-décembre à Sarcelles qu'« à la fin de janvier, il y aura des décisions à prendre ».",
+      "candidate_ids": [
+        "francois-hollande"
+      ],
+      "topic_ids": [],
+      "source_title": "AFP via Bourse Direct",
+      "url": "https://www.boursedirect.fr/fr/actualites/categorie/politique/presidentielle-hollande-publie-une-video-de-voeux-aux-allures-de-clip-de-campagne-afp-37c685e5085622f89cca362e6c782dc41343e89a",
+      "checked_at": "2026-12-26"
+    },
     {
       "id": "2026-12-25-messages-de-noel-des-candidats",
       "date": "2026-12-25",
@@ -1981,5 +1995,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-25"
+  "checked_at": "2026-12-26"
 }
