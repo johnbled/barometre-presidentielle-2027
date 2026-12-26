@@ -6154,19 +6154,19 @@
       "family": "Sans étiquette",
       "status": "déclaré",
       "status_label": "Candidature déclarée",
-      "status_detail": "Statut recensé par PresiTracker au 4 décembre 2026 ; ce recensement indépendant n’est pas une liste officielle du Conseil constitutionnel.",
-      "source_title": "PresiTracker2027 — données du 4 décembre 2026",
-      "source_url": "https://presitracker2027.fr/candidats",
-      "source_date": "2026-12-04",
+      "status_detail": "Teddy Riner a officialisé sa candidature à l’élection présidentielle de 2027 en novembre 2026 ; son site de campagne publie la vidéo de cette annonce (page datée du 11 novembre 2026). Il ne s’agit pas d’une liste officielle du Conseil constitutionnel.",
+      "source_title": "Site de campagne de Teddy Riner — annonce officielle de la candidature",
+      "source_url": "https://www.riner2027.fr/article/lannonce-de-teddy-riner-en-video",
+      "source_date": "2026-11-11",
       "profile_url": "https://presitracker2027.fr/candidats",
       "portrait_url": "https://programmes-presidentielle-2027.fr/assets/photos/hemicycle-b9c29af5385b4b4b.jpg",
       "portrait_source_url": "https://programmes-presidentielle-2027.fr/candidats",
       "programme": {
-        "status_label": "Informations de programme à compléter",
-        "title": "",
+        "status_label": "Premières propositions publiées — programme complet non établi",
+        "title": "La France qu’on veut — dix engagements prioritaires",
         "date": "",
-        "url": "https://presitracker2027.fr/candidats",
-        "summary": "Consulter le suivi des propositions et les sources associées. Aucune synthèse de programme n'est ajoutée ici sans document vérifié."
+        "url": "https://www.riner2027.fr/",
+        "summary": "Le site de campagne, consulté le 26 décembre 2026, liste dix engagements généraux : handicap, santé et territoires, travail, éducation, sécurité et justice, dette et fonctionnement de l’État, transition écologique, Europe, souveraineté, sport et culture. Aucun chiffrage ni calendrier n’y figure ; le programme détaillé n’est pas encore publié."
       },
       "key_ideas": [],
       "positions": [

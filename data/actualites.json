@@ -18,6 +18,23 @@
   },
   "items": [
     {
+      "id": "2026-12-26-riner-propositions-avant-meeting-guadeloupe",
+      "date": "2026-12-26",
+      "category": "programmes",
+      "title": "Avant son premier meeting en Guadeloupe, RCI fait le point sur les propositions de Teddy Riner",
+      "summary": "À l'ouverture de la visite de Teddy Riner en Guadeloupe, samedi 26 décembre, RCI rappelle que son programme détaillé n'est pas encore dévoilé, mais que son site de campagne liste dix engagements prioritaires, dont la lutte contre les déserts médicaux et la réduction de la dette publique. Selon la radio, il a aussi évoqué un assouplissement du cadre des 35 heures et une réforme des retraites préservant la répartition « sans exclure une part de capitalisation ». Dans une vidéo sur Instagram, il annonce vouloir « réduire les charges patronales et salariales », sans chiffre rapporté. Son premier meeting est prévu à 19 heures, heure locale, au Gosier.",
+      "candidate_ids": [
+        "teddy-riner"
+      ],
+      "topic_ids": [
+        "retraites",
+        "temps_travail"
+      ],
+      "source_title": "RCI Guadeloupe",
+      "url": "https://rci.fm/guadeloupe/infos/Politique/Presidentielle-2027-Teddy-Riner-en-Guadeloupe-ses-propositions-et-le-deroule-de-sa",
+      "checked_at": "2026-12-26"
+    },
+    {
       "id": "2026-12-25-teddy-riner-eau-guadeloupe",
       "date": "2026-12-25",
       "category": "propositions",
