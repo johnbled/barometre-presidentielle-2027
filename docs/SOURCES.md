@@ -30,6 +30,7 @@ Chaque information affichée par le site doit renvoyer à une source **cliquable
 - **Calendrier, 24 décembre 2026** : les pages Service-Public sont à jour et confirment les échéances. Elles redeviennent la source de l'inscription (5 mars et 1er avril 2027, fiche F34240 vérifiée le 23 décembre) et des procurations (9 et 23 avril, actualité A19184 mise à jour le 23 décembre), à la place du blog juridique, conservé pour les parrainages et la liste des candidats. Aucune date modifiée.
 - **Positions, 24 décembre 2026** : Delphine Batho, premières positions (agriculture, santé) d'après son entretien du 24 décembre 2026 sur Sud Radio, recoupé avec la dépêche AFP reprise par Boursorama ; sans score, faute de détail suffisant.
 - **Position, 25 décembre 2026** : Bruno Retailleau sur la laïcité, d'après la page de son projet (mesure publiée le 11 septembre 2026, mise à jour le 22 septembre). Placement à −2 au titre de l'extension de la neutralité aux usagers du service public ; la mention des racines judéo-chrétiennes n'est pas prise en compte dans le placement.
+- **Position, 26 décembre 2026** : Teddy Riner, première position (Outre-mer) d'après son entretien à France-Antilles du 25 décembre 2026, recoupé avec Politique Matin et Entrevue du 26 décembre ; sans score, faute de détail suffisant.
 - **Mesures chiffrées des candidats** (Mon profil) : 11 sur 12 relues sur leur source (Le Pen ×2, Retailleau ×2, Philippe ×2, Attal, Mélenchon, Arthaud, Tondelier, Dupont-Aignan, Kazib).
 - **Positions** : 19 positions relues, au moins une par personnalité qui en a.
 
