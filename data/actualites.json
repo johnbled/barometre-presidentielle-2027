@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,37 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2026-12-27-riner-premier-meeting-guadeloupe",
+      "date": "2026-12-27",
+      "category": "campagne",
+      "title": "En Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
+      "summary": "Selon l'AFP, Teddy Riner a réuni plus de 400 personnes samedi 26 décembre à Bouliqui, aux Abymes, pour son premier meeting. Il a répondu aux critiques sur ses débuts de campagne (« Est-ce que je dois m'excuser d'être noir, sportif et d'avoir réussi ? ») et dit vouloir « une France qui n'oublie aucun de ses territoires et encore moins les territoires ultramarins ». Il a évoqué l'accès à l'eau, la vie chère et le chlordécone. Dans le public, certains se disent convaincus, d'autres attendent plus de précisions sur son programme ; il doit poursuivre en Martinique puis en Guyane.",
+      "candidate_ids": [
+        "teddy-riner"
+      ],
+      "topic_ids": [
+        "outremer"
+      ],
+      "source_title": "Sud Radio, avec AFP",
+      "url": "https://www.sudradio.fr/politique/presidentielle-2027-teddy-riner-tente-de-relancer-sa-campagne-en-guadeloupe",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "id": "2026-12-26-tribune-140-socialistes-glucksmann",
+      "date": "2026-12-26",
+      "category": "alliances",
+      "title": "140 militants socialistes critiquent dans une tribune la ligne de Raphaël Glucksmann envers LFI",
+      "summary": "Dans une tribune publiée par Libération et rapportée par le HuffPost, 140 militants socialistes, dont des élus locaux, reprochent à Raphaël Glucksmann une « erreur stratégique » et une « faute morale » : selon eux, il a mis sur le même plan le RN et LFI lors de son meeting du 6 décembre. Il y avait refusé un « second tour suicidaire » entre Jean-Luc Mélenchon et Marine Le Pen. Face aux critiques, le candidat a affirmé que « la menace principale, c'est la prise du pouvoir par l'extrême droite ». L'article ne mentionne pas de réponse directe de sa part à la tribune.",
+      "candidate_ids": [
+        "raphael-glucksmann",
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [],
+      "source_title": "HuffPost, via Yahoo Actualités",
+      "url": "https://fr.news.yahoo.com/sport/tribune-parue-lib%C3%A9ration-140-militants-173228524.html",
+      "checked_at": "2026-12-27"
+    },
     {
       "id": "2026-12-26-riner-propositions-avant-meeting-guadeloupe",
       "date": "2026-12-26",
@@ -617,6 +648,41 @@
       "source_title": "La Gazette France (AFP)",
       "url": "https://www.lagazettefrance.fr/article/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table",
       "checked_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-18-lisnard-ecole-handicap-valeurs-actuelles",
+      "date": "2026-12-18",
+      "category": "propositions",
+      "title": "École, handicap, fonction publique : David Lisnard détaille ses propositions à Valeurs actuelles",
+      "summary": "Dans un entretien à Valeurs actuelles repris par le site de son parti, David Lisnard propose un examen de passage en sixième et la suppression de la sectorisation scolaire en milieu urbain. Il veut un plan pour prendre en charge 20 000 enfants handicapés supplémentaires sur le quinquennat, pour environ un milliard d'euros à terme, et une baisse nette de 450 000 postes dans la fonction publique, sans licenciements massifs. Il défend une immigration de travail « réduite et organisée par quotas ». Il juge « mauvaise » la loi sur la fin de vie, mais hésite à revenir dessus et évoque un référendum.",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [
+        "ecole",
+        "immigration"
+      ],
+      "source_title": "Nouvelle Énergie — entretien à Valeurs actuelles",
+      "url": "https://www.unenouvelleenergie.fr/dans-valeurs-actuelles-david-lisnard-detaille-sa-revolution-educative/",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "id": "2026-12-18-lisnard-politique-etrangere-lexpress",
+      "date": "2026-12-18",
+      "category": "propositions",
+      "title": "David Lisnard expose sa politique étrangère dans L'Express",
+      "summary": "Dans un entretien à L'Express repris par le site de son parti, David Lisnard demande l'abrogation de l'accord franco-algérien de 1968 et une révision de l'article 55 de la Constitution « afin de rétablir la primauté de la loi française ». Il soutient l'Ukraine, défend l'Otan et qualifie l'idée d'une armée européenne de « fiction », lui préférant une politique commune d'équipement. Il dit qu'il n'aurait pas reconnu un État palestinien, qualifiant cette décision de « faute lourde », tout en rappelant l'objectif à terme de deux États.",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [
+        "diplomatie",
+        "otan",
+        "ue"
+      ],
+      "source_title": "Nouvelle Énergie — entretien à L'Express",
+      "url": "https://www.unenouvelleenergie.fr/dans-lexpress-david-lisnard-devoile-sa-vision-de-la-politique-etrangere/",
+      "checked_at": "2026-12-27"
     },
     {
       "id": "2026-12-18-melenchon-plan-eau-guadeloupe",
