@@ -18,6 +18,25 @@
   },
   "items": [
     {
+      "id": "2026-12-27-glucksmann-finlande-russie-candidats",
+      "date": "2026-12-27",
+      "category": "campagne",
+      "title": "Raphaël Glucksmann met en garde contre des candidats qui « soumettront » la France à Vladimir Poutine",
+      "summary": "Selon l'AFP, Raphaël Glucksmann a réagi dimanche sur X aux violations présumées de l'espace aérien finlandais par la Russie : « la France ne peut pas se donner à des candidats qui la soumettront à Poutine ». L'agence y voit une allusion à Marine Le Pen et Jean-Luc Mélenchon, que leurs opposants accusent régulièrement de complaisance envers le Kremlin ; la dépêche ne rapporte pas de réaction de leur part. Les Écologistes, qui soutiennent Jean-Luc Mélenchon, demandent de leur côté de renforcer le réarmement européen. L'AFP rappelle que leur accord avec LFI prévoit une « sortie graduelle » de l'Otan, en commençant par le commandement intégré.",
+      "candidate_ids": [
+        "raphael-glucksmann",
+        "marine-le-pen",
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [
+        "defense",
+        "otan"
+      ],
+      "source_title": "AFP via Bourse Direct",
+      "url": "https://www.boursedirect.fr/fr/actualites/categorie/politique/menaces-russes-en-finlande-glucksmann-met-en-garde-contre-les-candidats-qui-veulent-soumettre-la-france-a-poutine-afp-e5fa285272dcff2bd467a85f0d4079d957b966a0",
+      "checked_at": "2026-12-27"
+    },
+    {
       "id": "2026-12-27-tribune-120-personnalites-villepin",
       "date": "2026-12-27",
       "category": "alliances",
