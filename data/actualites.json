@@ -18,6 +18,37 @@
   },
   "items": [
     {
+      "id": "2026-12-27-tribune-120-personnalites-villepin",
+      "date": "2026-12-27",
+      "category": "alliances",
+      "title": "Une tribune signée par 120 personnalités appelle à la victoire de Dominique de Villepin",
+      "summary": "Entrevue rapporte une tribune publiée dans La Tribune Dimanche en faveur de Dominique de Villepin, candidat de La France humaniste. Elle réunit 120 signataires : 63 élus et responsables politiques et 57 personnalités de la société civile, dont le taekwondoïste Pascal Gentil, l'historien Michel Fourcade et l'actrice et entrepreneuse Awa Sagna. Les signataires mettent en avant son expérience gouvernementale et sa capacité, selon eux, à réunir des Français aux opinions différentes.",
+      "candidate_ids": [
+        "dominique-de-villepin"
+      ],
+      "topic_ids": [],
+      "source_title": "Entrevue",
+      "url": "https://entrevue.fr/presidentielle-2027/presidentielle-2027-120-personnalites-appellent-a-la-victoire-de-dominique/",
+      "checked_at": "2026-12-27"
+    },
+    {
+      "id": "2026-12-27-melenchon-cuba-etats-unis",
+      "date": "2026-12-27",
+      "category": "campagne",
+      "title": "Cuba : Jean-Luc Mélenchon accuse Washington de préparer une invasion",
+      "summary": "Selon Entrevue, Jean-Luc Mélenchon a accusé les États-Unis, dans un message publié sur X samedi 26 décembre, de préparer une invasion de Cuba, et dénoncé « l'Empire criminel de Trump ». Fabien Roussel a lui aussi exprimé son soutien à l'île. L'article cite l'AFP, qui a rapporté le déplacement de plus de vingt avions ravitailleurs vers des bases de Floride, et précise que ce redéploiement ne suffit pas à établir qu'une intervention a été décidée.",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "fabien-roussel"
+      ],
+      "topic_ids": [
+        "diplomatie"
+      ],
+      "source_title": "Entrevue",
+      "url": "https://entrevue.fr/politique/cuba-melenchon-denonce-lempire-criminel-de-trump/",
+      "checked_at": "2026-12-27"
+    },
+    {
       "id": "2026-12-27-riner-premier-meeting-guadeloupe",
       "date": "2026-12-27",
       "category": "campagne",
@@ -2152,5 +2183,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-26"
+  "checked_at": "2026-12-27"
 }
