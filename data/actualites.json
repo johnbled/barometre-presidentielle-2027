@@ -18,11 +18,65 @@
   },
   "items": [
     {
+      "id": "2026-12-28-cuba-frappes-reactions-candidats",
+      "date": "2026-12-28",
+      "category": "campagne",
+      "title": "Frappes américaines contre Cuba : sept personnalités de la présidentielle, de Mélenchon à Le Pen, les dénoncent",
+      "summary": "LCP recense les réactions aux frappes américaines contre Cuba, annoncées lundi 28 décembre par Donald Trump. Marine Le Pen et François Hollande veulent que la France les condamne ; Édouard Philippe y voit une « violation flagrante du droit international » et demande de saisir le Conseil de sécurité. Jean-Luc Mélenchon souhaite que la France agisse à l'ONU, Fabien Roussel qu'elle agisse « immédiatement ». Raphaël Glucksmann juge l'attaque « inacceptable » tout en qualifiant la dictature castriste de « détestable », et Dominique de Villepin demande que la France et ses alliés européens « se désolidarisent sans ambiguïté ».",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "fabien-roussel",
+        "raphael-glucksmann",
+        "francois-hollande",
+        "edouard-philippe",
+        "dominique-de-villepin",
+        "marine-le-pen"
+      ],
+      "topic_ids": [
+        "diplomatie"
+      ],
+      "source_title": "LCP",
+      "url": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+      "checked_at": "2026-12-28"
+    },
+    {
+      "id": "2026-12-28-lisnard-cuba-usage-force",
+      "date": "2026-12-28",
+      "category": "campagne",
+      "title": "Cuba : David Lisnard critique le régime communiste et regrette le recours à la force entre États",
+      "summary": "Selon 21News, David Lisnard écarte toute complaisance envers le régime communiste cubain après la frappe américaine sur La Havane. Il regrette néanmoins un usage de la force devenu, selon lui, banal entre États. L'article rapporte ses propos sans les citer directement.",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [
+        "diplomatie"
+      ],
+      "source_title": "21News",
+      "url": "https://www.21news.be/frappe-sur-la-havane-de-melenchon-a-le-pen-la-politique-francaise-desavoue-trump/",
+      "checked_at": "2026-12-28"
+    },
+    {
+      "id": "2026-12-28-becht-cuba-embrasement",
+      "date": "2026-12-28",
+      "category": "campagne",
+      "title": "Cuba : Olivier Becht évoque un « risque d'embrasement généralisé » après l'attaque américaine",
+      "summary": "Dans un message publié sur X et rapporté par 6Médias, Olivier Becht, député et candidat à la présidentielle, dénonce l'attaque américaine contre Cuba. Il estime qu'elle « fait glisser le monde vers un risque d'embrasement généralisé ».",
+      "candidate_ids": [
+        "olivier-becht"
+      ],
+      "topic_ids": [
+        "diplomatie"
+      ],
+      "source_title": "L'Express via 6Médias (Orange Actualités)",
+      "url": "https://actu.orange.fr/politique/cuba-la-classe-politique-francaise-s-insurge-apres-les-frappes-americaines-l-express-via-6medias-CNT000002ujrb0.html",
+      "checked_at": "2026-12-28"
+    },
+    {
       "id": "2026-12-28-lisnard-institutions-grand-continent",
       "date": "2026-12-28",
       "category": "propositions",
       "title": "Institutions : David Lisnard veut rétablir le septennat et gouverner « largement par ordonnances » dès l'été 2027",
-      "summary": "Dans un entretien au Grand Continent (28 décembre), David Lisnard dit vouloir rétablir le septennat, « renouvelable une fois », et gouverner « largement par ordonnances » dès l'été 2027. Il prévoit de réviser la Constitution par référendum au titre de l'article 89, puis de recourir à l'article 11 en cas d'échec. Il veut faciliter le référendum d'initiative partagée, avec un quorum d'au moins la moitié du corps électoral, créer des « provinces » et transférer aux collectivités le pouvoir réglementaire d'application des lois, hors domaine régalien. Il annonce que la France demandera la même dérogation européenne que le Danemark sur l'asile et l'immigration.",
+      "summary": "Dans un entretien au Grand Continent (28 décembre), David Lisnard dit vouloir rétablir le septennat, « renouvelable une fois », et gouverner « largement par ordonnances » dès l'été 2027. Il prévoit de réviser la Constitution par référendum au titre de l'article 89, puis de recourir à l'article 11 en cas d'échec. Il veut faciliter le référendum d'initiative partagée, avec un quorum d'au moins la moitié du corps électoral, créer des « provinces » et transférer aux collectivités le pouvoir réglementaire d'application des lois, hors domaine régalien. Il annonce que la France demandera la même dérogation européenne que le Danemark sur l'asile et l'immigration. Il veut aussi interdire le Syndicat de la magistrature et le port du voile par les mineures dans l'espace public.",
       "candidate_ids": [
         "david-lisnard"
       ],
@@ -30,7 +84,9 @@
         "constitution",
         "referendum",
         "decentralisation",
-        "ue"
+        "ue",
+        "justice",
+        "laicite"
       ],
       "source_title": "Le Grand Continent",
       "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
