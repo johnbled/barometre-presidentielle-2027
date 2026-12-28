@@ -18,6 +18,71 @@
   },
   "items": [
     {
+      "id": "2026-12-28-lisnard-majorite-legislatives-afp",
+      "date": "2026-12-28",
+      "category": "campagne",
+      "title": "David Lisnard dit qu'il tirerait « toutes les conséquences » d'une défaite aux législatives",
+      "summary": "Interrogé par Le Grand Continent sur une victoire à la présidentielle suivie d'une défaite aux législatives, David Lisnard répond qu'il en tirerait « toutes les conséquences, dans un esprit gaullien », rapporte l'AFP. Selon l'agence, il laisse entendre, sans le confirmer explicitement, qu'il pourrait démissionner s'il n'obtenait pas la majorité absolue à l'Assemblée nationale. Il dit ne pas imaginer que les Français décident « une chose pour l'Élysée et son contraire pour le Parlement ».",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [
+        "institutions"
+      ],
+      "source_title": "AFP via Bourse Direct",
+      "url": "https://www.boursedirect.fr/fr/actualites/categorie/politique/lisnard-pour-retablir-le-septennat-renouvelable-une-fois-afp-638a670521e3a4dbfa49a37cfa33e5589d43bfc2",
+      "checked_at": "2026-12-28"
+    },
+    {
+      "id": "2026-12-28-melenchon-roussel-rassemblements-cuba",
+      "date": "2026-12-28",
+      "category": "campagne",
+      "title": "Cuba : Jean-Luc Mélenchon à un rassemblement de soutien à Paris, Fabien Roussel à Amiens",
+      "summary": "Plusieurs centaines de personnes ont manifesté lundi soir place de la République, à Paris, à l'appel du PCF et de LFI, après les frappes américaines contre Cuba, rapporte l'AFP. Jean-Luc Mélenchon a dit aux manifestants qu'ils étaient « la forteresse de Cuba » et a salué « la voix immense de Fidel ». Depuis un autre rassemblement, à Amiens, Fabien Roussel a jugé la réaction d'Emmanuel Macron « pas du tout à la hauteur ».",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "fabien-roussel"
+      ],
+      "topic_ids": [
+        "diplomatie"
+      ],
+      "source_title": "AFP via Bourse Direct",
+      "url": "https://www.boursedirect.fr/fr/actualites/categorie/politique/plusieurs-centaines-de-manifestants-a-paris-en-soutien-a-la-resistance-cubaine-afp-39d4b2bcf5e024895db0c2eced403155ed52037d",
+      "checked_at": "2026-12-28"
+    },
+    {
+      "id": "2026-12-28-riner-martinique-elus",
+      "date": "2026-12-28",
+      "category": "campagne",
+      "title": "En Martinique, Teddy Riner rencontre des élus de différents bords",
+      "summary": "Teddy Riner s'est rendu en Martinique le 28 décembre dans le cadre de sa campagne, rapporte France-Antilles. À la Collectivité territoriale, accompagné du député guadeloupéen Olivier Serva, il a rencontré des élus de différents bords, dont Serge Letchimy, président du Conseil exécutif. Il a cité parmi les urgences des territoires ultramarins la vie chère, les échouements de sargasses et l'accès à l'eau potable.",
+      "candidate_ids": [
+        "teddy-riner"
+      ],
+      "topic_ids": [
+        "outremer"
+      ],
+      "source_title": "France-Antilles via Beloud",
+      "url": "https://www.beloud.com/news/154518587",
+      "checked_at": "2026-12-28"
+    },
+    {
+      "id": "2026-12-28-retailleau-cuba-menace-imminente",
+      "date": "2026-12-28",
+      "category": "campagne",
+      "title": "Cuba : Bruno Retailleau juge les frappes américaines contraires au droit international",
+      "summary": "Bruno Retailleau, candidat des Républicains, estime qu'« on ne frappe pas un pays sans menace imminente démontrée et en violation du droit international », après les frappes américaines contre Cuba. Ses propos sont rapportés par France Mag, qui reprend les réactions des candidats recensées par franceinfo.",
+      "candidate_ids": [
+        "bruno-retailleau"
+      ],
+      "topic_ids": [
+        "diplomatie"
+      ],
+      "source_title": "France Mag",
+      "url": "https://www.francemag.fr/article/4591/frappes-americaines-cuba-candidats-presidentielle-condamnent-attaque",
+      "checked_at": "2026-12-28"
+    },
+    {
       "id": "2026-12-28-cuba-attal-melenchon-europe-1",
       "date": "2026-12-28",
       "category": "campagne",
