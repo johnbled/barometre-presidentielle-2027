@@ -18,6 +18,24 @@
   },
   "items": [
     {
+      "id": "2026-12-28-cuba-attal-melenchon-europe-1",
+      "date": "2026-12-28",
+      "category": "campagne",
+      "title": "Cuba : Gabriel Attal veut une Europe capable de menacer l'accès américain à son marché, Jean-Luc Mélenchon demande l'envoi de la marine aux Antilles",
+      "summary": "Après les frappes américaines contre Cuba, Gabriel Attal juge que « se désoler par tweet et avoir le sentiment du devoir accompli, c'est nous condamner éternellement à l'impuissance », rapporte Europe 1 avec l'AFP. Le candidat Renaissance aurait souhaité que l'Union européenne puisse menacer de suspendre l'accès des Américains à son marché et à ses composants stratégiques, et plaide pour un fédéralisme économique et technologique en Europe. Jean-Luc Mélenchon, candidat de La France insoumise, demande l'envoi de moyens de la marine nationale dans les eaux des îles françaises des Caraïbes.",
+      "candidate_ids": [
+        "gabriel-attal",
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [
+        "diplomatie",
+        "ue"
+      ],
+      "source_title": "Europe 1 avec AFP",
+      "url": "https://www.europe1.fr/politique/frappes-americaines-a-cuba-macron-deplore-une-action-menee-en-violation-du-droit-international-1264579",
+      "checked_at": "2026-12-28"
+    },
+    {
       "id": "2026-12-28-cuba-frappes-reactions-candidats",
       "date": "2026-12-28",
       "category": "campagne",
@@ -806,6 +824,20 @@
       "source_title": "La Gazette France (AFP)",
       "url": "https://www.lagazettefrance.fr/article/presidentielle-dans-le-nord-edouard-philippe-deroule-sa-campagne-sans-renverser-la-table",
       "checked_at": "2026-12-20"
+    },
+    {
+      "id": "2026-12-18-retailleau-echeance-fin-janvier-debut-fevrier",
+      "date": "2026-12-18",
+      "category": "candidatures",
+      "title": "Bruno Retailleau situe à fin janvier ou début février le moment du choix sur sa candidature",
+      "summary": "En déplacement à Valence jeudi 17 décembre, Bruno Retailleau a reconnu qu'une candidature unique serait nécessaire à droite et situé le moment du choix à la fin janvier ou au début février, rapporte Entrevue. Il se dit prêt à tirer les conséquences du rapport de force, mais veut d'abord se donner le temps d'inverser la tendance dans les sondages ; s'il reprenait l'avantage, il attendrait de ses concurrents qu'ils s'effacent à leur tour. L'article précise que ces déclarations ne sont ni une annonce de retrait ni un soutien à David Lisnard : il reste candidat.",
+      "candidate_ids": [
+        "bruno-retailleau"
+      ],
+      "topic_ids": [],
+      "source_title": "Entrevue",
+      "url": "https://entrevue.fr/politique/presidentielle-2027/presidentielle-bruno-retailleau-envisage-un-retrait-et-fixe-lecheance-a-fin/",
+      "checked_at": "2026-12-28"
     },
     {
       "id": "2026-12-18-lisnard-ecole-handicap-valeurs-actuelles",
