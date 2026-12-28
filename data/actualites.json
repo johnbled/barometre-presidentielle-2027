@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,42 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2026-12-28-lisnard-institutions-grand-continent",
+      "date": "2026-12-28",
+      "category": "propositions",
+      "title": "Institutions : David Lisnard veut rétablir le septennat et gouverner « largement par ordonnances » dès l'été 2027",
+      "summary": "Dans un entretien au Grand Continent (28 décembre), David Lisnard dit vouloir rétablir le septennat, « renouvelable une fois », et gouverner « largement par ordonnances » dès l'été 2027. Il prévoit de réviser la Constitution par référendum au titre de l'article 89, puis de recourir à l'article 11 en cas d'échec. Il veut faciliter le référendum d'initiative partagée, avec un quorum d'au moins la moitié du corps électoral, créer des « provinces » et transférer aux collectivités le pouvoir réglementaire d'application des lois, hors domaine régalien. Il annonce que la France demandera la même dérogation européenne que le Danemark sur l'asile et l'immigration.",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [
+        "constitution",
+        "referendum",
+        "decentralisation",
+        "ue"
+      ],
+      "source_title": "Le Grand Continent",
+      "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+      "checked_at": "2026-12-28"
+    },
+    {
+      "id": "2026-12-27-lisnard-chine-express",
+      "date": "2026-12-27",
+      "category": "propositions",
+      "title": "David Lisnard qualifie la Chine de « dictature totalitaire moderne » et défend le statu quo à Taïwan",
+      "summary": "L'Express, repris par Orange Actualités, revient le 27 décembre sur la position de David Lisnard envers la Chine, « une grande civilisation, mais aussi une dictature totalitaire moderne » selon lui. Le candidat défend le statu quo à Taïwan et le refus de la force, et ne veut pas d'une « équidistance » entre Pékin et Washington. Il souhaite exiger des contreparties technologiques et industrielles en échange de l'accès au marché européen. Laurent Malvezin, de l'Institut Thomas More, juge cette dernière idée peu réaliste.",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [
+        "diplomatie",
+        "commerce"
+      ],
+      "source_title": "L'Express via Orange Actualités",
+      "url": "https://actu.orange.fr/politique/david-lisnard-et-la-chine-la-critique-tres-ferme-d-un-empire-illiberal-l-express-CNT000002ujk6A.html",
+      "checked_at": "2026-12-28"
+    },
     {
       "id": "2026-12-27-glucksmann-finlande-russie-candidats",
       "date": "2026-12-27",
@@ -2202,5 +2238,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-27"
+  "checked_at": "2026-12-28"
 }
