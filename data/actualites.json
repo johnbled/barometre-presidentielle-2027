@@ -104,11 +104,27 @@
       "checked_at": "2026-12-27"
     },
     {
+      "id": "2026-12-27-riner-plan-eau-prix-plafonnes",
+      "date": "2026-12-27",
+      "category": "propositions",
+      "title": "Teddy Riner propose un plan de l'eau sur cinq ans et des prix plafonnés sur dix produits essentiels",
+      "summary": "Lors de son premier meeting en Guadeloupe, samedi 26 décembre, Teddy Riner a annoncé vouloir lancer, dès le début du quinquennat s'il est élu, « un grand plan de l'eau sur cinq ans », fondé sur un partenariat public-privé, rapporte RCI. Contre la vie chère, il propose que des associations de consommateurs choisissent dix produits essentiels, dont les préfets négocieraient le prix avec les enseignes de distribution, « sans dépasser un prix fixe ». L'article ne précise ni le financement du plan ni le niveau des plafonds.",
+      "candidate_ids": [
+        "teddy-riner"
+      ],
+      "topic_ids": [
+        "outremer"
+      ],
+      "source_title": "RCI",
+      "url": "https://rci.fm/deuxiles/infos/Politique/Presidentielle-2027-en-Guadeloupe-Teddy-Riner-promet-un-plan-pour-leau-et-des-prix",
+      "checked_at": "2026-12-28"
+    },
+    {
       "id": "2026-12-27-riner-premier-meeting-guadeloupe",
       "date": "2026-12-27",
       "category": "campagne",
       "title": "En Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
-      "summary": "Selon l'AFP, Teddy Riner a réuni plus de 400 personnes samedi 26 décembre à Bouliqui, aux Abymes, pour son premier meeting. Il a répondu aux critiques sur ses débuts de campagne (« Est-ce que je dois m'excuser d'être noir, sportif et d'avoir réussi ? ») et dit vouloir « une France qui n'oublie aucun de ses territoires et encore moins les territoires ultramarins ». Il a évoqué l'accès à l'eau, la vie chère et le chlordécone. Dans le public, certains se disent convaincus, d'autres attendent plus de précisions sur son programme ; il doit poursuivre en Martinique puis en Guyane.",
+      "summary": "Selon l'AFP, Teddy Riner a réuni plus de 400 personnes samedi 26 décembre à Bouliqui pour son premier meeting. Il a répondu aux critiques sur ses débuts de campagne (« Est-ce que je dois m'excuser d'être noir, sportif et d'avoir réussi ? ») et dit vouloir « une France qui n'oublie aucun de ses territoires et encore moins les territoires ultramarins ». Il a évoqué l'accès à l'eau, la vie chère et le chlordécone. Dans le public, certains se disent convaincus, d'autres attendent plus de précisions sur son programme ; il doit poursuivre en Martinique puis en Guyane.",
       "candidate_ids": [
         "teddy-riner"
       ],
