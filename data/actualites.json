@@ -18,6 +18,24 @@
   },
   "items": [
     {
+      "id": "2026-12-28-riner-ecole-narcotrafic-guadeloupe",
+      "date": "2026-12-28",
+      "category": "propositions",
+      "title": "École, narcotrafic : LCP détaille d'autres propositions de Teddy Riner lors de sa visite en Guadeloupe",
+      "summary": "LCP revient, le 28 décembre, sur les mesures avancées par Teddy Riner lors de son déplacement en Guadeloupe. Pour l'école, le candidat veut que les élèves sachent « lire, écrire, compter, courir et connaître la Marseillaise sur le bout des doigts » et que les jeunes découvrent « les métiers du quotidien ». Contre le narcotrafic, il promet de « renforcer les contrôles sur terre, dans les airs et mers » et, sur Guadeloupe La 1ère, de « taper ce monde au portefeuille ». L'article ne rapporte pas de chiffrage pour ces mesures.",
+      "candidate_ids": [
+        "teddy-riner"
+      ],
+      "topic_ids": [
+        "ecole",
+        "securite",
+        "outremer"
+      ],
+      "source_title": "LCP — Assemblée nationale",
+      "url": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting",
+      "checked_at": "2026-12-29"
+    },
+    {
       "id": "2026-12-28-hollande-prendre-part-match-glucksmann",
       "date": "2026-12-28",
       "category": "candidatures",
@@ -2423,5 +2441,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-28"
+  "checked_at": "2026-12-29"
 }
