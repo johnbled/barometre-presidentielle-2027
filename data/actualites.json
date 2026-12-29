@@ -18,6 +18,20 @@
   },
   "items": [
     {
+      "id": "2026-12-29-hollande-video-la-flamme",
+      "date": "2026-12-29",
+      "category": "candidatures",
+      "title": "François Hollande détourne un extrait de « La Flamme » et dit qu'« un choix doit être fait », sans se déclarer",
+      "summary": "François Hollande a publié lundi 28 décembre sur Instagram une vidéo qui reprend un extrait de « La Flamme », parodie de téléréalité de Jonathan Cohen, rapporte 6Médias. Il y déclare : « Il est trop tôt pour faire un choix, mais à un moment, un choix doit être fait », et ajoute qu'il le dira « à ce moment-là ». L'article rappelle que l'ancien président n'a toujours pas indiqué s'il était candidat à la présidentielle de 2027.",
+      "candidate_ids": [
+        "francois-hollande"
+      ],
+      "topic_ids": [],
+      "source_title": "L'Express via 6Médias (Orange Actualités)",
+      "url": "https://actu.orange.fr/politique/il-est-trop-tot-pour-faire-un-choix-quand-francois-hollande-detourne-une-video-pour-maintenir-le-suspense-autour-d-une-possible-candidature-a-la-presidentielle-2027-l-express-via-6medias-CNT000002ujDUg.html",
+      "checked_at": "2026-12-29"
+    },
+    {
       "id": "2026-12-29-marechal-campagne-le-pen",
       "date": "2026-12-29",
       "category": "campagne",
@@ -252,6 +266,21 @@
       "source_title": "Le Grand Continent",
       "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
       "checked_at": "2026-12-28"
+    },
+    {
+      "id": "2026-12-27-grs-marseille-melenchon",
+      "date": "2026-12-27",
+      "category": "alliances",
+      "title": "À Marseille, des cadres de la GRS quittent le soutien à Raphaël Glucksmann pour Jean-Luc Mélenchon",
+      "summary": "Des cadres marseillais de la Gauche républicaine et socialiste (GRS), le parti d'Emmanuel Maurel, ont annoncé le 23 décembre soutenir Jean-Luc Mélenchon plutôt que Raphaël Glucksmann, rapporte Entrevue, qui cite Le Parisien. Ils estiment que la mobilisation autour de Place publique ne répond pas à l'objectif de faire barrage à l'extrême droite, et disent rester membres de la GRS. Emmanuel Maurel, porte-parole de Raphaël Glucksmann, évoque des « vexations ». Selon l'article, ces départs locaux ne changent pas la ligne nationale du parti.",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "raphael-glucksmann"
+      ],
+      "topic_ids": [],
+      "source_title": "Entrevue",
+      "url": "https://entrevue.fr/politique/presidentielle-2027/a-marseille-des-cadres-du-parti-demmanuel-maurel-lachent-glucksmann/",
+      "checked_at": "2026-12-29"
     },
     {
       "id": "2026-12-27-lisnard-chine-express",
