@@ -18,6 +18,20 @@
   },
   "items": [
     {
+      "id": "2026-12-29-marechal-campagne-le-pen",
+      "date": "2026-12-29",
+      "category": "campagne",
+      "title": "Marion Maréchal veut jouer un rôle dans la campagne de Marine Le Pen",
+      "summary": "Marion Maréchal, eurodéputée et présidente d'Identité-Libertés, veut jouer un rôle clé dans la campagne présidentielle de Marine Le Pen, rapporte 6Médias, qui s'appuie sur une enquête de La Dépêche. Elle prévoit de tenir, en début d'année, des meetings là où Marine Le Pen et Jordan Bardella ne pourront pas se rendre, et assure ne pas viser Matignon. Selon l'article, Jordan Bardella serait réticent à ce retour ; il a démenti toute tension. L'article ne précise pas si Marine Le Pen a validé ce rôle.",
+      "candidate_ids": [
+        "marine-le-pen"
+      ],
+      "topic_ids": [],
+      "source_title": "L'Express via 6Médias (Orange Actualités)",
+      "url": "https://actu.orange.fr/politique/presidentielle-2027-marion-marechal-veut-peser-dans-la-campagne-de-marine-le-pen-malgre-les-reticences-de-jordan-bardella-l-express-via-6medias-CNT000002ujDze.html",
+      "checked_at": "2026-12-29"
+    },
+    {
       "id": "2026-12-29-glucksmann-1000-intentions-parrainage",
       "date": "2026-12-29",
       "category": "campagne",
