@@ -18,6 +18,22 @@
   },
   "items": [
     {
+      "id": "2026-12-29-riner-guyane-visite",
+      "date": "2026-12-29",
+      "category": "campagne",
+      "title": "Teddy Riner attendu en Guyane pour une visite de 48 heures",
+      "summary": "Après la Guadeloupe et la Martinique, Teddy Riner est attendu en Guyane mardi 29 décembre pour un séjour de 48 heures, rapporte France-Guyane. Selon un calendrier provisoire transmis par son équipe, il doit rencontrer des élus locaux, dont le maire de Kourou, Michael Rimane, ainsi que des acteurs économiques et associatifs. Des visites de l'entreprise Yana Wassai et du Centre spatial guyanais sont aussi prévues. Le journal précise qu'il est le premier candidat à la présidentielle à se rendre en Guyane.",
+      "candidate_ids": [
+        "teddy-riner"
+      ],
+      "topic_ids": [
+        "outremer"
+      ],
+      "source_title": "France-Guyane",
+      "url": "https://www.franceguyane.fr/actualite/politique/teddy-riner-arrive-ce-matin-en-guyane-1104496.php",
+      "checked_at": "2026-12-29"
+    },
+    {
       "id": "2026-12-28-riner-ecole-narcotrafic-guadeloupe",
       "date": "2026-12-28",
       "category": "propositions",
