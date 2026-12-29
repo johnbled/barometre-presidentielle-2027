@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,22 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2026-12-28-hollande-prendre-part-match-glucksmann",
+      "date": "2026-12-28",
+      "category": "candidatures",
+      "title": "François Hollande dit que c'est à Raphaël Glucksmann de « démontrer qu'il peut atteindre le second tour »",
+      "summary": "Dans le podcast « Contrechamp » de Paris Match, diffusé dimanche 27 décembre, François Hollande déclare à propos de Raphaël Glucksmann : « Je pense que c'est à lui de démontrer qu'il peut atteindre le second tour », rapporte Entrevue, qui cite La Dépêche. Selon l'article, il estime que d'autres prétendants, dont Édouard Philippe, doivent aussi prouver qu'ils peuvent franchir le premier tour. Il dit vouloir prendre part à la bataille, sans préciser sous quelle forme, et renvoie sa décision à fin janvier ou début février. Il n'a pas déclaré de candidature.",
+      "candidate_ids": [
+        "francois-hollande",
+        "raphael-glucksmann",
+        "edouard-philippe"
+      ],
+      "topic_ids": [],
+      "source_title": "Entrevue",
+      "url": "https://entrevue.fr/politique/presidentielle-2027/presidentielle-hollande-met-glucksmann-au-defi-richard-ramos-envisage/",
+      "checked_at": "2026-12-29"
+    },
     {
       "id": "2026-12-28-lisnard-majorite-legislatives-afp",
       "date": "2026-12-28",
