@@ -33,6 +33,7 @@ Chaque information affichée par le site doit renvoyer à une source **cliquable
 - **Position, 26 décembre 2026** : Teddy Riner, première position (Outre-mer) d'après son entretien à France-Antilles du 25 décembre 2026, recoupé avec Politique Matin et Entrevue du 26 décembre ; sans score, faute de détail suffisant.
 - **Statut et programme, 26 décembre 2026** : Teddy Riner, la déclaration de candidature est désormais sourcée par son site de campagne (page du 11 novembre 2026) à la place de l'agrégateur PresiTracker, et ses dix engagements prioritaires (riner2027.fr, page non datée, consultée le 26 décembre) sont signalés dans sa fiche ; trop généraux pour être placés sur l'échelle du questionnaire.
 - **Position, 28 décembre 2026** : Teddy Riner sur l'Outre-mer, complétée d'après le compte rendu du meeting du 26 décembre par RCI (27 décembre 2026), recoupé avec ETV et Karibinfo du même jour ; toujours sans score, faute de financement et de niveau de plafonds connus.
+- **Position, 30 décembre 2026** : Jean-Luc Mélenchon sur « Égalité et discriminations », désormais sourcée par son plan « enfance » (melenchon2027.fr, publié le 19 novembre 2026, modifié le 11 décembre) à la place de l'archive du programme 2025 ; durée du congé d'accueil de l'enfant précisée (vingt semaines par parent), placement inchangé.
 - **Mesures chiffrées des candidats** (Mon profil) : 11 sur 12 relues sur leur source (Le Pen ×2, Retailleau ×2, Philippe ×2, Attal, Mélenchon, Arthaud, Tondelier, Dupont-Aignan, Kazib).
 - **Positions** : 19 positions relues, au moins une par personnalité qui en a.
 
@@ -69,7 +70,7 @@ Chaque information affichée par le site doit renvoyer à une source **cliquable
 
 - **Statuts des 74 personnalités** (déclaré, pressenti, retiré) : une seule source, l'agrégateur PresiTracker2027. Chantier prioritaire : ajouter pour chaque personnalité déclarée la déclaration de candidature (site, réseau social, presse datée).
 - **284 positions** non encore relues une à une (liste : `node scripts/check-sources.mjs --detail`). Elles ont toutes un lien et une date, mais leur placement sur l'échelle −2…+2 n'a été contrôlé que par échantillon.
-- **31 positions de Jean-Luc Mélenchon** pointent vers web.archive.org, inaccessible au contrôle automatique : à comparer au programme 2026 (dossier de presse du 7 novembre 2026).
+- **30 positions de Jean-Luc Mélenchon** pointent vers web.archive.org, inaccessible au contrôle automatique : à comparer au programme 2026 (dossier de presse du 7 novembre 2026).
 - **Sites qui bloquent la lecture automatique** : pcf.fr (mesure SMIC de Fabien Roussel et 12 positions), lesecologistes.fr (programme PDF), avecretailleau.fr (page Agriculture en erreur), site d'Eurostat (chiffre 2025 relevé via l'iFRAP), immigration.interieur.gouv.fr. Les chiffres concernés sont gardés tels quels et à relire à la main.
 - **Fiches encore sourcées par la presse** : charge de la dette dans le PLF 2027, budget Culture 2027, aide publique au développement 2025, artificialisation 2024, coût de la suspension de la réforme des retraites. Une source officielle reste à trouver.
 - **Biographies** : 105 sources sans date de publication (date de consultation présente).
