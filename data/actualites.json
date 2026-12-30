@@ -18,6 +18,22 @@
   },
   "items": [
     {
+      "id": "2026-12-30-lisnard-modele-canadien-immigration",
+      "date": "2026-12-30",
+      "category": "propositions",
+      "title": "Immigration : L'Express examine le modèle canadien dont David Lisnard dit s'inspirer",
+      "summary": "Lors de son meeting du 13 décembre à Lyon, David Lisnard a défendu un « système de quotas » et une immigration « choisie », en disant s'inspirer du Canada, rappelle L'Express. Il veut diviser par huit le nombre de titres de séjour et mettre fin au droit du sol automatique. L'article décrit un système canadien à points, avec environ 380 000 admissions permanentes par an, dont au moins 60 % d'immigrants économiques. Catherine Xhardez, professeure de science politique à l'Université de Montréal, y souligne que le Canada sélectionne pour accueillir davantage de personnes, et non moins, et que le cadre français dépend largement des règles européennes.",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [
+        "immigration"
+      ],
+      "source_title": "L'Express via Orange Actualités",
+      "url": "https://actu.orange.fr/politique/ici-l-immigration-est-consideree-comme-une-opportunite-cette-politique-migratoire-canadienne-qui-inspire-david-lisnard-l-express-CNT000002ujQ7v.html",
+      "checked_at": "2026-12-30"
+    },
+    {
       "id": "2026-12-30-melenchon-conge-accueil-enfant",
       "date": "2026-12-30",
       "category": "propositions",
