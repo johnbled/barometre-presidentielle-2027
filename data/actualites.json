@@ -18,6 +18,38 @@
   },
   "items": [
     {
+      "id": "2026-12-30-melenchon-conge-accueil-enfant",
+      "date": "2026-12-30",
+      "category": "propositions",
+      "title": "Jean-Luc Mélenchon veut un congé d'accueil de l'enfant de vingt semaines, obligatoire pour chaque parent",
+      "summary": "Jean-Luc Mélenchon propose de remplacer les congés maternité et paternité par un congé unique, identique et obligatoire pour les deux parents, de vingt semaines chacun, rapporte Zinfos974. La mesure figure dans son plan « enfance » publié en novembre ; Clémence Guetté, coordinatrice du programme de La France insoumise, l'a remise en avant sur X le 29 décembre. Selon l'article, une salariée du privé a droit aujourd'hui à 16 semaines pour un premier ou un deuxième enfant, et le second parent à 28 jours, hors congé supplémentaire de naissance facultatif. Le plan du candidat ne précise pas l'indemnisation.",
+      "candidate_ids": [
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [
+        "famille",
+        "egalite"
+      ],
+      "source_title": "Zinfos974",
+      "url": "https://www.zinfos974.com/conges-maternite-et-paternite-obligatoires-ce-que-propose-jean-luc-melenchon/",
+      "checked_at": "2026-12-30"
+    },
+    {
+      "id": "2026-12-30-retailleau-dumont-lisnard-pas-de-division",
+      "date": "2026-12-30",
+      "category": "alliances",
+      "title": "Le porte-parole de Bruno Retailleau assure que son candidat et David Lisnard ne s'affronteront pas",
+      "summary": "Pierre-Henri Dumont, porte-parole de Bruno Retailleau, a déclaré mercredi 30 décembre sur franceinfo que les deux hommes ne se présenteraient pas l'un contre l'autre, rapporte Politique Matin. Si David Lisnard conserve son avance dans les sondages après la présentation des programmes et si son projet suscite l'adhésion, « nous prendrons acte et nous ferons en sorte de ne pas diviser la droite », dit-il. Il privilégie toutefois un débat qui permettrait à Bruno Retailleau de reprendre l'avantage. L'article ne fait état d'aucun accord avec David Lisnard ; Bruno Retailleau reste candidat.",
+      "candidate_ids": [
+        "bruno-retailleau",
+        "david-lisnard"
+      ],
+      "topic_ids": [],
+      "source_title": "Politique Matin",
+      "url": "https://www.politiquematin.fr/pierre-henri-dumont-franceinfo-retailleau-lisnard-30-decembre-2026",
+      "checked_at": "2026-12-30"
+    },
+    {
       "id": "2026-12-29-riner-guyane-maires-parrainage",
       "date": "2026-12-29",
       "category": "campagne",
