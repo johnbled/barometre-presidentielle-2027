@@ -83,6 +83,22 @@
       "checked_at": "2026-12-30"
     },
     {
+      "id": "2026-12-29-lisnard-boulard-pas-de-demission-sans-majorite",
+      "date": "2026-12-29",
+      "category": "campagne",
+      "title": "Le porte-voix du parti de David Lisnard écarte une démission faute de majorité à l'Assemblée",
+      "summary": "Interrogé par Sud Radio le 29 décembre, Geoffroy Boulard, vice-président et porte-voix de Nouvelle Énergie, le parti de David Lisnard, a répondu « Non, pas du tout » sur l'hypothèse d'une démission du candidat s'il était élu sans majorité à l'Assemblée nationale. En cas de majorité relative, David Lisnard chercherait à « créer une coalition ». La veille, l'AFP avait relevé que le candidat laissait entendre, sans le confirmer, qu'il pourrait démissionner. Sur la Sécurité sociale, Geoffroy Boulard dit qu'il s'agit de « donner le choix » ; sur les alliances, il résume ainsi la position du candidat : « ni RN, ni LFI, ni le macronisme ».",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [
+        "constitution"
+      ],
+      "source_title": "Sud Radio",
+      "url": "https://www.sudradio.fr/politique/securite-sociale-septennat-knafo-la-mise-au-point-du-staff-de-lisnard",
+      "checked_at": "2026-12-30"
+    },
+    {
       "id": "2026-12-29-riner-guyane-maires-parrainage",
       "date": "2026-12-29",
       "category": "campagne",
