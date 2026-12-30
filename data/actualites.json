@@ -18,6 +18,23 @@
   },
   "items": [
     {
+      "id": "2026-12-30-retailleau-electricite-mensualites",
+      "date": "2026-12-30",
+      "category": "propositions",
+      "title": "Électricité : le porte-parole de Bruno Retailleau promet « au moins deux mensualités » d'économies par an",
+      "summary": "Invité de BFMTV le 30 décembre, Pierre-Henri Dumont, porte-parole de Bruno Retailleau, a promis de faire économiser aux ménages « au moins deux mensualités d'électricité par an », rapporte Politique Matin. Il cite trois leviers : accélérer la construction des réacteurs EPR2, mettre fin aux subventions massives aux énergies renouvelables et sortir des certificats d'économies d'énergie, un dispositif qui contribue aussi à financer des travaux de rénovation. L'article précise qu'il n'a chiffré ni la part de chaque mesure ni l'échéance de la baisse, et qu'il n'a pas détaillé de financement de remplacement pour les travaux, disant préférer laisser davantage de revenus aux ménages.",
+      "candidate_ids": [
+        "bruno-retailleau"
+      ],
+      "topic_ids": [
+        "nucleaire",
+        "climat"
+      ],
+      "source_title": "Politique Matin",
+      "url": "https://www.politiquematin.fr/pierre-henri-dumont-bfmtv-electricite-retailleau-30-decembre-2026",
+      "checked_at": "2026-12-30"
+    },
+    {
       "id": "2026-12-30-lisnard-modele-canadien-immigration",
       "date": "2026-12-30",
       "category": "propositions",
