@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,23 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2026-12-29-riner-guyane-maires-parrainage",
+      "date": "2026-12-29",
+      "category": "campagne",
+      "title": "En Guyane, Teddy Riner rencontre des maires, et celui de Sinnamary annonce vouloir le parrainer",
+      "summary": "Teddy Riner a rencontré mardi 29 décembre plusieurs maires de Guyane autour d'un déjeuner, dont ceux de Cayenne, Kourou, Roura, Régina et Montsinéry, rapporte France-Guyane. Le maire de Sinnamary et président de l'Association des maires de Guyane, Michel-Ange Jérémie, a annoncé son intention de lui accorder son parrainage. Interrogé par le journal, le candidat estime que « les lois sont trop souvent pensées de manière centralisée », ce qui freine selon lui le développement des territoires. Il n'a pas indiqué combien de parrainages il avait obtenus lors de cette visite.",
+      "candidate_ids": [
+        "teddy-riner"
+      ],
+      "topic_ids": [
+        "outremer",
+        "decentralisation"
+      ],
+      "source_title": "France-Guyane",
+      "url": "https://www.franceguyane.fr/regions/guyane/teddy-riner-en-quete-de-parrainage-en-guyane-repart-avec-le-sourire-1104546.php",
+      "checked_at": "2026-12-30"
+    },
     {
       "id": "2026-12-29-hollande-video-la-flamme",
       "date": "2026-12-29",
@@ -2514,5 +2531,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-29"
+  "checked_at": "2026-12-30"
 }
