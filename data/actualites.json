@@ -18,6 +18,20 @@
   },
   "items": [
     {
+      "id": "2026-12-30-melenchon-554000-signatures",
+      "date": "2026-12-30",
+      "category": "campagne",
+      "title": "LFI revendique 4 000 signatures de plus pour Jean-Luc Mélenchon depuis le 24 décembre",
+      "summary": "Le député LFI Antoine Léaument a affirmé sur TF1 que 4 000 signatures supplémentaires avaient été recueillies depuis le 24 décembre sur le site de campagne de Jean-Luc Mélenchon, rapporte i24NEWS. Le total approcherait 554 000, selon ce décompte du mouvement. Interrogé sur un lien avec les repas de Noël, il a répondu ne pas savoir s'ils en étaient la cause directe. À la mi-décembre, LFI avait publié un livret intitulé « Convainquez vos parents ». Ces soutiens de citoyens sont distincts des 500 parrainages d'élus requis pour être candidat.",
+      "candidate_ids": [
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [],
+      "source_title": "i24NEWS",
+      "url": "https://www.i24news.tv/fr/actu/france/artc-presidentielle-2027-lfi-revendique-4-000-soutiens-de-plus-pour-melenchon-depuis-le-reveillon-de-noel",
+      "checked_at": "2026-12-30"
+    },
+    {
       "id": "2026-12-30-retailleau-electricite-mensualites",
       "date": "2026-12-30",
       "category": "propositions",
