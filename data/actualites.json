@@ -18,6 +18,20 @@
   },
   "items": [
     {
+      "id": "2026-12-31-le-pen-voeux-moment-des-choix",
+      "date": "2026-12-31",
+      "category": "campagne",
+      "title": "Vœux pour 2027 : Marine Le Pen évoque un « moment des choix »",
+      "summary": "Marine Le Pen a présenté ses vœux jeudi 31 décembre dans une vidéo diffusée sur les réseaux sociaux, rapporte franceinfo. La candidate du Rassemblement national y appelle ses électeurs à se préparer à l'élection présidentielle, dont le premier tour a lieu dans cent jours. Elle présente le scrutin comme un « moment des choix » et promet un projet de « renaissance » pour la France.",
+      "candidate_ids": [
+        "marine-le-pen"
+      ],
+      "topic_ids": [],
+      "source_title": "franceinfo, via Beloud",
+      "url": "https://www.beloud.com/news/154991530",
+      "checked_at": "2026-12-31"
+    },
+    {
       "id": "2026-12-31-voeux-candidats-melenchon-hollande-philippe-roussel-polony",
       "date": "2026-12-31",
       "category": "campagne",
