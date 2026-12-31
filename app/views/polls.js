@@ -21,7 +21,7 @@ export function view(model) {
   const recent = model.polls.filter((p) => daysAgo(p.date) <= state.window);
   const rows = panoramaRows(model, recent.length ? recent : model.polls.slice(0, 10));
   const hasRound2 = rows.some((r) => r.points.some((p) => isRound2(p.poll)));
-  const axisMax = Math.max(10, Math.ceil(Math.max(...rows.map((r) => r.max), 0) / 10) * 10);
+  const axisMax = Math.max(10, Math.ceil(Math.max(...rows.flatMap((r) => r.points.map((p) => p.score)), 0) / 10) * 10);
   if (!state.person) state.person = prof.followed.find((id) => rows.some((r) => r.c.id === id)) || rows[0]?.c.id || "";
   const latestDate = model.polls[0]?.date;
   const pm = model.pollingMethodology || {};
@@ -38,7 +38,7 @@ export function view(model) {
     ${tabs("polls", [
       { key: "last", label: "Dernière enquête", content: latestSection(model, mine) },
       { key: "pano", label: "Panorama", content: html`<section class="card chart-card" aria-labelledby="h-pano">
-      <div class="section-head"><div><h2 id="h-pano">Premier tour : panorama</h2><p class="muted">Chaque point est le score d’une personnalité dans une hypothèse de sondage. Le trait relie le plus bas et le plus haut score relevés sur la période.</p></div>
+      <div class="section-head"><div><h2 id="h-pano">Premier tour : panorama</h2><p class="muted">Chaque point est le score d’une personnalité dans une hypothèse de sondage. Le trait relie le plus bas et le plus haut score${hasRound2 ? " de premier tour" : ""} relevés sur la période.</p></div>
         <div class="seg" role="group" aria-label="Période">${[14, 30, 60].map((d) => html`<button type="button" data-win="${d}" class="${state.window === d ? "on" : ""}">${d} j</button>`)}</div></div>
       <div class="legend"><span><i class="lg-dot latest"></i>${hasRound2 ? "Premier tour, enquête" : "Enquête"} la plus récente</span><span><i class="lg-dot"></i>${hasRound2 ? "Premier tour, enquêtes" : "Enquêtes"} précédentes</span>${hasRound2 ? html`<span><i class="lg-dot round2"></i>Second tour</span>` : ""}${mine.size ? html`<span><i class="lg-row"></i>Vos personnalités</span>` : ""}</div>
       <div class="strip-chart" role="table" aria-label="Scores par personnalité">
@@ -47,10 +47,10 @@ export function view(model) {
           <span class="strip-label" role="rowheader"><a href="#/candidat/${r.c.id}">${avatar(r.c, "xs")}<span>${r.c.name}</span></a></span>
           <div class="strip-track" role="cell">
             ${ticks(axisMax).map((t) => html`<i class="grid" style="left:${(t / axisMax) * 100}%"></i>`)}
-            <span class="range" style="left:${(r.min / axisMax) * 100}%;width:${((r.max - r.min) / axisMax) * 100}%"></span>
+            ${r.max > r.min ? html`<span class="range" style="left:${(r.min / axisMax) * 100}%;width:${((r.max - r.min) / axisMax) * 100}%"></span>` : ""}
             ${r.points.map((p) => html`<button type="button" class="dot ${isRound2(p.poll) ? "round2" : p.latest ? "latest" : ""}" style="left:${(p.score / axisMax) * 100}%" data-tip="${r.c.name} : ${scoreText(p.score)}\n${p.poll.institute} · ${fmtDate(p.poll.date)}\n${hypText(p.poll)}" aria-label="${r.c.name}, ${scoreText(p.score)}, ${p.poll.institute}, ${fmtDate(p.poll.date)}${isRound2(p.poll) ? ", second tour" : ""}"></button>`)}
           </div>
-          <span class="strip-val" role="cell">${r.min === r.max ? scoreText(r.max) : html`${String(r.min).replace(".", ",")}–${scoreText(r.max)}`}</span>
+          <span class="strip-val" role="cell">${r.max < r.min ? "–" : r.min === r.max ? scoreText(r.max) : html`${String(r.min).replace(".", ",")}–${scoreText(r.max)}`}</span>
         </div>`)}
       </div>
       <p class="small muted">${pm.uncertainty || "Une différence de quelques points peut se situer dans la marge d’erreur."}</p>
@@ -90,13 +90,14 @@ function panoramaRows(model, polls) {
       const row = map.get(c.id);
       const latest = poll.date === latestByInstitute.date && poll.institute === latestByInstitute.institute;
       row.points.push({ score: r.score, poll, latest });
+      if (isRound2(poll)) continue; // trait, fourchette et classement : premier tour seulement
       row.min = Math.min(row.min, r.score);
       row.max = Math.max(row.max, r.score);
       if (row.latestMax === null) row.latestMax = r.score; // polls triés du plus récent au plus ancien
       else if (latest) row.latestMax = Math.max(row.latestMax, r.score);
     }
   }
-  return [...map.values()].filter((r) => r.max >= 1).sort((a, b) => b.latestMax - a.latestMax || b.max - a.max);
+  return [...map.values()].filter((r) => r.max >= 1 || r.points.some((p) => isRound2(p.poll))).sort((a, b) => b.latestMax - a.latestMax || b.max - a.max);
 }
 
 function ticks(max) {
