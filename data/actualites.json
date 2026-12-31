@@ -18,6 +18,38 @@
   },
   "items": [
     {
+      "id": "2026-12-31-voeux-candidats-melenchon-hollande-philippe-roussel-polony",
+      "date": "2026-12-31",
+      "category": "campagne",
+      "title": "Vœux pour 2027 : les messages de Mélenchon, Hollande, Philippe, Roussel et Polony",
+      "summary": "Sud Radio recense des vœux publiés le 31 décembre. Jean-Luc Mélenchon commente une rétrospective vidéo de son année 2026, Édouard Philippe dit que son programme tient en deux mots, « l'ordre et le progrès », et Fabien Roussel appelle à utiliser le droit de vote. Natacha Polony invite à se rassembler autour d'« une certaine idée de la France ». François Hollande, qui n'est pas déclaré candidat, évoque « la place qui sera la mienne » pour préparer l'avenir.",
+      "candidate_ids": [
+        "jean-luc-melenchon",
+        "francois-hollande",
+        "edouard-philippe",
+        "fabien-roussel",
+        "natacha-polony"
+      ],
+      "topic_ids": [],
+      "source_title": "Sud Radio",
+      "url": "https://www.sudradio.fr/sud-radio/hate-de-2027-avec-melenchon-hollande-dans-la-place-les-voeux-des-candidats-en-vue-de-la-presidentielle",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "2026-12-31-xavier-bertrand-annonce-officielle-janvier",
+      "date": "2026-12-31",
+      "category": "candidatures",
+      "title": "Xavier Bertrand devrait officialiser sa candidature en janvier, selon Sud Radio",
+      "summary": "Le président des Hauts-de-France, qui avait confirmé le 27 août qu'il serait candidat, doit officialiser sa candidature en janvier, rapporte Sud Radio ; une annonce avant la fin de l'année avait été envisagée. Selon Le JDD, cité par la radio, les candidatures de Teddy Riner et de Dominique de Villepin l'ont incité à attendre. La Voix du Nord, également citée, évoque un site de campagne en construction et la recherche d'un local à Paris.",
+      "candidate_ids": [
+        "xavier-bertrand"
+      ],
+      "topic_ids": [],
+      "source_title": "Sud Radio",
+      "url": "https://www.sudradio.fr/politique/presidentielle-2027-xavier-bertrand-fait-le-pari-du-dernier-entrant",
+      "checked_at": "2026-12-31"
+    },
+    {
       "id": "2026-12-31-roussel-brossat-premier-tour-nucleaire",
       "date": "2026-12-31",
       "category": "candidatures",
