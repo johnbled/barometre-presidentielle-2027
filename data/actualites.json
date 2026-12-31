@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,38 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2026-12-31-glucksmann-poutine-force-estonie",
+      "date": "2026-12-31",
+      "category": "campagne",
+      "title": "Raphaël Glucksmann demande plus de fermeté face à la Russie et prévoit un déplacement en Estonie",
+      "summary": "Dans un message publié sur X le 30 décembre, Raphaël Glucksmann affirme que Vladimir Poutine « ne comprend que le langage de la force » et critique la retenue des Européens, rapporte Entrevue. L'article précise qu'il s'agit d'une demande politique adressée aux gouvernements. Citant Le Parisien, relayé par La Dépêche, il indique que le candidat doit se rendre en Estonie du 2 au 4 janvier, à Tallinn et à Narva, ville frontalière de la Russie. Il doit aussi présenter son projet en janvier et tenir un grand meeting à Toulouse à la fin du mois.",
+      "candidate_ids": [
+        "raphael-glucksmann"
+      ],
+      "topic_ids": [
+        "defense"
+      ],
+      "source_title": "Entrevue",
+      "url": "https://entrevue.fr/politique/le-langage-de-la-force-glucksmann-presse-les-europeens-dagir-face-a-poutine/",
+      "checked_at": "2026-12-31"
+    },
+    {
+      "id": "2026-12-30-lisnard-credit-education-kasbarian",
+      "date": "2026-12-30",
+      "category": "propositions",
+      "title": "École : Guillaume Kasbarian explique le « crédit éducation » défendu par David Lisnard",
+      "summary": "Invité de BFMTV le 30 décembre, le député Guillaume Kasbarian, soutien de David Lisnard, a expliqué le fonctionnement du « crédit éducation » que défend le candidat, rapporte Politique Matin. Les parents choisiraient l'école, mais l'argent serait versé à l'établissement, en tenant compte du nombre d'élèves inscrits. Il reproche à la sectorisation de lier l'accès à l'école publique à l'adresse des familles et conteste que le projet remette en cause l'école publique. L'article relève qu'il n'a pas précisé la part du budget qui dépendrait des effectifs, ni les critères d'admission si les demandes dépassent les places disponibles.",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [
+        "ecole"
+      ],
+      "source_title": "Politique Matin",
+      "url": "https://www.politiquematin.fr/guillaume-kasbarian-bfmtv-credit-education-david-lisnard-30-decembre-2026",
+      "checked_at": "2026-12-31"
+    },
     {
       "id": "2026-12-30-melenchon-554000-signatures",
       "date": "2026-12-30",
@@ -2626,5 +2658,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-30"
+  "checked_at": "2026-12-31"
 }
