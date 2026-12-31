@@ -18,6 +18,23 @@
   },
   "items": [
     {
+      "id": "2026-12-31-roussel-brossat-premier-tour-nucleaire",
+      "date": "2026-12-31",
+      "category": "candidatures",
+      "title": "Ian Brossat, directeur de campagne de Fabien Roussel, assure que le candidat communiste sera au premier tour",
+      "summary": "Invité de franceinfo le 31 décembre, le sénateur communiste Ian Brossat, directeur de campagne de Fabien Roussel, affirme que celui-ci sera candidat au premier tour, rapporte Politique Matin. Interrogé sur le choix du PCF de ne pas rejoindre Jean-Luc Mélenchon, il met en avant le nucléaire, dont dépend selon lui la réindustrialisation. Il se dit confiant pour les parrainages en raison de l'implantation locale du parti, sans donner de décompte.",
+      "candidate_ids": [
+        "fabien-roussel",
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [
+        "nucleaire"
+      ],
+      "source_title": "Politique Matin",
+      "url": "https://www.politiquematin.fr/invites-politiques-31-decembre-2026",
+      "checked_at": "2026-12-31"
+    },
+    {
       "id": "2026-12-31-glucksmann-poutine-force-estonie",
       "date": "2026-12-31",
       "category": "campagne",
