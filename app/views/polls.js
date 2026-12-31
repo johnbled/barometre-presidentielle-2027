@@ -8,13 +8,20 @@ import { sectionHead, followButton, tabs } from "../components.js";
 const state = { window: 30, person: "", hyp: 0 };
 
 const scoreText = (s) => pct(s, s % 1 ? 1 : 0);
+// `polls` contient aussi des duels de second tour : leurs points ont leur propre couleur.
+const isRound2 = (poll) => /second/i.test(poll.round || "");
+const hypText = (poll) => {
+  const label = poll.hypothesis_label || "";
+  return isRound2(poll) && !/second tour/i.test(label) ? `Second tour — ${label}` : label;
+};
 
 export function view(model) {
   const prof = profile(model);
   const mine = new Set([...prof.followed, ...prof.closest]);
   const recent = model.polls.filter((p) => daysAgo(p.date) <= state.window);
   const rows = panoramaRows(model, recent.length ? recent : model.polls.slice(0, 10));
-  const axisMax = Math.max(10, Math.ceil(Math.max(...rows.map((r) => r.max), 0) / 10) * 10);
+  const hasRound2 = rows.some((r) => r.points.some((p) => isRound2(p.poll)));
+  const axisMax = Math.max(10, Math.ceil(Math.max(...rows.flatMap((r) => r.points.map((p) => p.score)), 0) / 10) * 10);
   if (!state.person) state.person = prof.followed.find((id) => rows.some((r) => r.c.id === id)) || rows[0]?.c.id || "";
   const latestDate = model.polls[0]?.date;
   const pm = model.pollingMethodology || {};
@@ -31,19 +38,19 @@ export function view(model) {
     ${tabs("polls", [
       { key: "last", label: "Dernière enquête", content: latestSection(model, mine) },
       { key: "pano", label: "Panorama", content: html`<section class="card chart-card" aria-labelledby="h-pano">
-      <div class="section-head"><div><h2 id="h-pano">Premier tour : panorama</h2><p class="muted">Chaque point est le score d’une personnalité dans une hypothèse de sondage. Le trait relie le plus bas et le plus haut score relevés sur la période.</p></div>
+      <div class="section-head"><div><h2 id="h-pano">Premier tour : panorama</h2><p class="muted">Chaque point est le score d’une personnalité dans une hypothèse de sondage. Le trait relie le plus bas et le plus haut score${hasRound2 ? " de premier tour" : ""} relevés sur la période.</p></div>
         <div class="seg" role="group" aria-label="Période">${[14, 30, 60].map((d) => html`<button type="button" data-win="${d}" class="${state.window === d ? "on" : ""}">${d} j</button>`)}</div></div>
-      <div class="legend"><span><i class="lg-dot latest"></i>Enquête la plus récente</span><span><i class="lg-dot"></i>Enquêtes précédentes</span>${mine.size ? html`<span><i class="lg-row"></i>Vos personnalités</span>` : ""}</div>
+      <div class="legend"><span><i class="lg-dot latest"></i>${hasRound2 ? "Premier tour, enquête" : "Enquête"} la plus récente</span><span><i class="lg-dot"></i>${hasRound2 ? "Premier tour, enquêtes" : "Enquêtes"} précédentes</span>${hasRound2 ? html`<span><i class="lg-dot round2"></i>Second tour</span>` : ""}${mine.size ? html`<span><i class="lg-row"></i>Vos personnalités</span>` : ""}</div>
       <div class="strip-chart" role="table" aria-label="Scores par personnalité">
         <div class="strip-axis" aria-hidden="true"><span></span><div class="strip-ticks">${ticks(axisMax).map((t) => html`<span style="left:${(t / axisMax) * 100}%">${t} %</span>`)}</div><span></span></div>
         ${rows.map((r) => html`<div class="strip-row ${mine.has(r.c.id) ? "mine" : ""}" role="row">
           <span class="strip-label" role="rowheader"><a href="#/candidat/${r.c.id}">${avatar(r.c, "xs")}<span>${r.c.name}</span></a></span>
           <div class="strip-track" role="cell">
             ${ticks(axisMax).map((t) => html`<i class="grid" style="left:${(t / axisMax) * 100}%"></i>`)}
-            <span class="range" style="left:${(r.min / axisMax) * 100}%;width:${((r.max - r.min) / axisMax) * 100}%"></span>
-            ${r.points.map((p) => html`<button type="button" class="dot ${p.latest ? "latest" : ""}" style="left:${(p.score / axisMax) * 100}%" data-tip="${r.c.name} : ${scoreText(p.score)}\n${p.poll.institute} · ${fmtDate(p.poll.date)}\n${p.poll.hypothesis_label || ""}" aria-label="${r.c.name}, ${scoreText(p.score)}, ${p.poll.institute}, ${fmtDate(p.poll.date)}"></button>`)}
+            ${r.max > r.min ? html`<span class="range" style="left:${(r.min / axisMax) * 100}%;width:${((r.max - r.min) / axisMax) * 100}%"></span>` : ""}
+            ${r.points.map((p) => html`<button type="button" class="dot ${isRound2(p.poll) ? "round2" : p.latest ? "latest" : ""}" style="left:${(p.score / axisMax) * 100}%" data-tip="${r.c.name} : ${scoreText(p.score)}\n${p.poll.institute} · ${fmtDate(p.poll.date)}\n${hypText(p.poll)}" aria-label="${r.c.name}, ${scoreText(p.score)}, ${p.poll.institute}, ${fmtDate(p.poll.date)}${isRound2(p.poll) ? ", second tour" : ""}"></button>`)}
           </div>
-          <span class="strip-val" role="cell">${r.min === r.max ? scoreText(r.max) : html`${String(r.min).replace(".", ",")}–${scoreText(r.max)}`}</span>
+          <span class="strip-val" role="cell">${r.max < r.min ? "–" : r.min === r.max ? scoreText(r.max) : html`${String(r.min).replace(".", ",")}–${scoreText(r.max)}`}</span>
         </div>`)}
       </div>
       <p class="small muted">${pm.uncertainty || "Une différence de quelques points peut se situer dans la marge d’erreur."}</p>
@@ -83,13 +90,14 @@ function panoramaRows(model, polls) {
       const row = map.get(c.id);
       const latest = poll.date === latestByInstitute.date && poll.institute === latestByInstitute.institute;
       row.points.push({ score: r.score, poll, latest });
+      if (isRound2(poll)) continue; // trait, fourchette et classement : premier tour seulement
       row.min = Math.min(row.min, r.score);
       row.max = Math.max(row.max, r.score);
       if (row.latestMax === null) row.latestMax = r.score; // polls triés du plus récent au plus ancien
       else if (latest) row.latestMax = Math.max(row.latestMax, r.score);
     }
   }
-  return [...map.values()].filter((r) => r.max >= 1).sort((a, b) => b.latestMax - a.latestMax || b.max - a.max);
+  return [...map.values()].filter((r) => r.max >= 1 || r.points.some((p) => isRound2(p.poll))).sort((a, b) => b.latestMax - a.latestMax || b.max - a.max);
 }
 
 function ticks(max) {
@@ -115,14 +123,14 @@ export function evolution(model, id) {
   const weekTicks = [];
   for (let d = new Date(t0); d <= t1; d.setDate(d.getDate() + 7)) weekTicks.push(new Date(d));
   const c = model.byId.get(id);
-  return html`<div class="evo">
+  return html`${pts.some((p) => isRound2(p.poll)) ? html`<div class="legend"><span><i class="lg-dot latest"></i>Premier tour</span><span><i class="lg-dot round2"></i>Second tour</span></div>` : ""}<div class="evo">
     <div class="evo-plot" role="img" aria-label="Scores de ${c?.name} dans ${pts.length} hypothèses de sondage">
       ${yt.map((t) => html`<i class="hgrid" style="top:${y(t)}%"><span>${t} %</span></i>`)}
-      ${pts.map((p) => html`${p.ci_low != null && p.ci_high != null ? html`<i class="whisker" style="left:${x(p.poll.date)}%;top:${y(p.ci_high)}%;height:${y(p.ci_low) - y(p.ci_high)}%"></i>` : ""}<button type="button" class="dot" style="left:${x(p.poll.date)}%;top:${y(p.score)}%" data-tip="${scoreText(p.score)}${p.ci_low != null ? ` (${p.ci_low}–${p.ci_high})` : ""}\n${p.poll.institute} · ${fmtDate(p.poll.date)}\n${p.poll.hypothesis_label || ""}" aria-label="${scoreText(p.score)}, ${p.poll.institute}, ${fmtDate(p.poll.date)}"></button>`)}
+      ${pts.map((p) => html`${p.ci_low != null && p.ci_high != null ? html`<i class="whisker" style="left:${x(p.poll.date)}%;top:${y(p.ci_high)}%;height:${y(p.ci_low) - y(p.ci_high)}%"></i>` : ""}<button type="button" class="dot ${isRound2(p.poll) ? "round2" : ""}" style="left:${x(p.poll.date)}%;top:${y(p.score)}%" data-tip="${scoreText(p.score)}${p.ci_low != null ? ` (${p.ci_low}–${p.ci_high})` : ""}\n${p.poll.institute} · ${fmtDate(p.poll.date)}\n${hypText(p.poll)}" aria-label="${scoreText(p.score)}, ${p.poll.institute}, ${fmtDate(p.poll.date)}${isRound2(p.poll) ? ", second tour" : ""}"></button>`)}
     </div>
     <div class="evo-x" aria-hidden="true">${weekTicks.map((d) => html`<span style="left:${x(d.toISOString().slice(0, 10))}%">${d.getDate()} ${d.toLocaleDateString("fr-FR", { month: "short" })}</span>`)}</div>
   </div>
-  <details class="table-view"><summary>Voir en tableau</summary><table><thead><tr><th>Publication</th><th>Institut</th><th>Hypothèse</th><th>Score</th></tr></thead><tbody>${pts.map((p) => html`<tr><td>${fmtDate(p.poll.date, { year: true })}</td><td>${p.poll.institute}</td><td>${p.poll.hypothesis_label || ""}</td><td>${scoreText(p.score)}</td></tr>`)}</tbody></table></details>`;
+  <details class="table-view"><summary>Voir en tableau</summary><table><thead><tr><th>Publication</th><th>Institut</th><th>Hypothèse</th><th>Score</th></tr></thead><tbody>${pts.map((p) => html`<tr><td>${fmtDate(p.poll.date, { year: true })}</td><td>${p.poll.institute}</td><td>${hypText(p.poll)}</td><td>${scoreText(p.score)}</td></tr>`)}</tbody></table></details>`;
 }
 
 function duelsSection(model, mine) {
