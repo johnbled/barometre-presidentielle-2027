@@ -19,6 +19,7 @@
   --danger: #b42318;
   --data: #0f6b4b;
   --data-2: #9cc9b3;
+  --data-round2: #8b45c9; /* points de second tour */
   --radius: 16px;
   --radius-sm: 10px;
   --shadow: 0 1px 2px rgba(16, 32, 26, .05), 0 4px 16px rgba(16, 32, 26, .05);
@@ -32,13 +33,13 @@
   :root:where(:not([data-theme="light"])) {
     --bg: #0d1411; --surface: #141d19; --surface-2: #1b2621; --ink: #e7eeea; --ink-2: #c6d2cc; --muted: #93a39b; --line: #26332d;
     --brand: #e7eeea; --primary: #3fbf86; --primary-ink: #06130d; --primary-soft: #183326; --accent: #5aa2f0; --accent-soft: #172a40;
-    --warn: #f0a650; --warn-soft: #33250f; --danger: #f07a6e; --data: #3fbf86; --data-2: #2c5a45; --shadow: none;
+    --warn: #f0a650; --warn-soft: #33250f; --danger: #f07a6e; --data: #3fbf86; --data-2: #2c5a45; --data-round2: #a678ea; --shadow: none;
   }
 }
 :root[data-theme="dark"] {
   --bg: #0d1411; --surface: #141d19; --surface-2: #1b2621; --ink: #e7eeea; --ink-2: #c6d2cc; --muted: #93a39b; --line: #26332d;
   --brand: #e7eeea; --primary: #3fbf86; --primary-ink: #06130d; --primary-soft: #183326; --accent: #5aa2f0; --accent-soft: #172a40;
-  --warn: #f0a650; --warn-soft: #33250f; --danger: #f07a6e; --data: #3fbf86; --data-2: #2c5a45; --shadow: none;
+  --warn: #f0a650; --warn-soft: #33250f; --danger: #f07a6e; --data: #3fbf86; --data-2: #2c5a45; --data-round2: #a678ea; --shadow: none;
 }
 
 * { box-sizing: border-box; }
@@ -316,6 +317,7 @@ a.source { text-decoration: underline; text-underline-offset: .15em; text-decora
 .legend span { display: inline-flex; align-items: center; gap: 6px; }
 .lg-dot { width: 10px; height: 10px; border-radius: 50%; background: var(--data-2); display: inline-block; }
 .lg-dot.latest { background: var(--data); }
+.lg-dot.round2 { background: var(--data-round2); }
 .lg-row { width: 16px; height: 10px; border-radius: 3px; background: var(--accent-soft); border-left: 3px solid var(--accent); display: inline-block; }
 .strip-chart { display: grid; gap: 2px; margin-bottom: 10px; }
 .strip-axis, .strip-row { display: grid; grid-template-columns: minmax(110px, 200px) 1fr 74px; align-items: center; gap: 10px; }
@@ -338,6 +340,7 @@ a.source { text-decoration: underline; text-underline-offset: .15em; text-decora
 .strip-track .range { position: absolute; top: 12px; height: 2px; background: var(--data-2); }
 .dot { position: absolute; width: 12px; height: 12px; margin: 0; padding: 0; border: 0; border-radius: 50%; background: var(--data-2); box-shadow: 0 0 0 2px var(--surface); transform: translate(-6px, 0); top: 7px; cursor: pointer; }
 .dot.latest { background: var(--data); z-index: 1; }
+.dot.round2 { background: var(--data-round2); }
 .dot:hover, .dot:focus-visible { transform: translate(-6px, 0) scale(1.35); z-index: 2; }
 .strip-val { text-align: right; font-weight: 650; font-size: .84rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
 #tooltip { position: fixed; z-index: 100; max-width: 280px; padding: 8px 10px; border-radius: 10px; background: var(--ink); color: var(--bg); font-size: .8rem; line-height: 1.35; white-space: pre-line; pointer-events: none; opacity: 0; transition: opacity .1s; }
@@ -347,6 +350,7 @@ a.source { text-decoration: underline; text-underline-offset: .15em; text-decora
 .evo-plot .hgrid { position: absolute; left: 0; right: 0; height: 1px; background: var(--line); }
 .evo-plot .hgrid span { position: absolute; right: calc(100% + 8px); top: -9px; font-size: .7rem; color: var(--muted); font-style: normal; white-space: nowrap; }
 .evo-plot .dot { top: auto; background: var(--data); transform: translate(-6px, -6px); }
+.evo-plot .dot.round2 { background: var(--data-round2); }
 .evo-plot .dot:hover, .evo-plot .dot:focus-visible { transform: translate(-6px, -6px) scale(1.35); }
 .evo-plot .whisker { position: absolute; width: 2px; background: var(--data-2); transform: translateX(-1px); }
 .evo-x { position: relative; height: 24px; font-size: .7rem; color: var(--muted); }
