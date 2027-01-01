@@ -18,6 +18,53 @@
   },
   "items": [
     {
+      "id": "2027-01-01-breton-candidat-unique-bloc-central",
+      "date": "2027-01-01",
+      "category": "alliances",
+      "title": "Thierry Breton plaide pour un candidat unique du bloc central, sans demander de retrait",
+      "summary": "Invité de BFMTV le 1er janvier, Thierry Breton défend l'idée d'un seul candidat du bloc central au premier tour, rapporte Politique Matin. Interrogé sur un retrait de Gabriel Attal, d'Édouard Philippe ou de Bruno Retailleau, il ne désigne personne et renvoie la décision à chacun. Il estime qu'il faudra plus de 20 % des voix pour accéder au second tour et s'attend à des discussions dans la seconde quinzaine de janvier. Il n'annonce pas de candidature personnelle.",
+      "candidate_ids": [
+        "thierry-breton",
+        "gabriel-attal",
+        "edouard-philippe",
+        "bruno-retailleau"
+      ],
+      "topic_ids": [],
+      "source_title": "Politique Matin",
+      "url": "https://www.politiquematin.fr/thierry-breton-bfmtv-candidat-unique-1er-janvier-2027",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-melki-lisnard-repartition-80-milliards",
+      "date": "2027-01-01",
+      "category": "programmes",
+      "title": "Économies : le porte-parole de David Lisnard détaille la répartition des 80 milliards d'euros",
+      "summary": "Xavier Melki, maire de Franconville et porte-parole de David Lisnard, a précisé le 1er janvier sur CNews l'usage des 80 milliards d'euros d'économies promis pour la première année, rapporte Politique Matin. Selon lui, 60 % iraient aux salariés sous forme de baisses de cotisations, 20 % aux entreprises en allègements fiscaux et 20 %, soit 16 milliards d'euros, à la réduction du déficit public.",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [
+        "dette"
+      ],
+      "source_title": "Politique Matin",
+      "url": "https://www.politiquematin.fr/xavier-melki-cnews-lisnard-economies-1er-janvier-2027",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "2027-01-01-roussel-reaction-voeux-macron",
+      "date": "2027-01-01",
+      "category": "campagne",
+      "title": "Fabien Roussel réagit aux derniers vœux d'Emmanuel Macron : « Trop vu. Trop entendu. Trop menti »",
+      "summary": "Fabien Roussel a réagi sur X le 31 décembre, quelques minutes après l'allocution d'Emmanuel Macron, rapporte Entrevue. Le candidat communiste écrit « Trop vu. Trop entendu. Trop menti » et juge le chef de l'État « trop pour la finance » et « trop comédien ».",
+      "candidate_ids": [
+        "fabien-roussel"
+      ],
+      "topic_ids": [],
+      "source_title": "Entrevue",
+      "url": "https://entrevue.fr/politique/trop-menti-trop-pour-la-finance-trop-comedien-fabien-roussel-regle/",
+      "checked_at": "2027-01-01"
+    },
+    {
       "id": "2026-12-31-voeux-lisnard-attal-glucksmann-villepin-riner-melenchon",
       "date": "2026-12-31",
       "category": "campagne",
