@@ -18,6 +18,20 @@
   },
   "items": [
     {
+      "id": "2027-01-01-le-pen-emprunt-bancaire-campagne",
+      "date": "2027-01-01",
+      "category": "campagne",
+      "title": "Marine Le Pen n'a pas encore obtenu d'emprunt bancaire pour sa campagne",
+      "summary": "Marine Le Pen n'a toujours pas obtenu de prêt bancaire pour financer sa campagne, rapporte 6Médias avec L'Express (1er janvier), d'après des informations du Monde. Le trésorier du RN, Kévin Pfeffer, a écrit à des banques françaises pour demander 10 691 775 euros, en invoquant « la préservation du pluralisme politique ». L'accord avec deux banques européennes qu'il évoquait en novembre n'a pas été signé, et le gouvernement a refusé une garantie de l'État. En attendant, le parti puise dans ses fonds propres.",
+      "candidate_ids": [
+        "marine-le-pen"
+      ],
+      "topic_ids": [],
+      "source_title": "6Médias avec L'Express, via Orange Actualités",
+      "url": "https://actu.orange.fr/politique/presidentielle-2027-marine-le-pen-peine-a-obtenir-un-emprunt-bancaire-pour-financer-sa-campagne-l-express-via-6medias-CNT000002uk9xj.html",
+      "checked_at": "2027-01-01"
+    },
+    {
       "id": "2027-01-01-breton-candidat-unique-bloc-central",
       "date": "2027-01-01",
       "category": "alliances",
