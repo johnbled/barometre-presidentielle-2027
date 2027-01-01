@@ -18,6 +18,21 @@
   },
   "items": [
     {
+      "id": "2027-01-01-vallaud-hollande-ralliement-glucksmann",
+      "date": "2027-01-01",
+      "category": "alliances",
+      "title": "Boris Vallaud se dit certain que François Hollande « finira par rejoindre » Raphaël Glucksmann",
+      "summary": "Invité de RTL vendredi 1er janvier, Boris Vallaud, président du groupe socialiste à l'Assemblée nationale et soutien de Raphaël Glucksmann, déclare à propos de François Hollande : « Je n'ai pas de doute sur le fait qu'il finira par rejoindre Raphaël Glucksmann », rapporte Entrevue. L'article rappelle que l'ancien président n'a pas annoncé de candidature et qu'il a fixé à la fin du mois de janvier l'échéance à laquelle des décisions devront être prises.",
+      "candidate_ids": [
+        "francois-hollande",
+        "raphael-glucksmann"
+      ],
+      "topic_ids": [],
+      "source_title": "Entrevue",
+      "url": "https://entrevue.fr/politique/presidentielle-2027-boris-vallaud-assure-que-francois-hollande-finira/",
+      "checked_at": "2027-01-01"
+    },
+    {
       "id": "2027-01-01-le-pen-emprunt-bancaire-campagne",
       "date": "2027-01-01",
       "category": "campagne",
