@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,41 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2026-12-31-voeux-lisnard-attal-glucksmann-villepin-riner-melenchon",
+      "date": "2026-12-31",
+      "category": "campagne",
+      "title": "Vœux pour 2027 : les messages de Lisnard, Attal, Glucksmann, Villepin et Riner, et la réaction de Mélenchon à Emmanuel Macron",
+      "summary": "Le direct du Figaro du 31 décembre recense d'autres vœux. David Lisnard adresse des vœux « de liberté et de prospérité », Gabriel Attal demande « Et si en 2027 les choses se passaient bien ? » et Raphaël Glucksmann souhaite « une France libre dans une Europe libre », dans une vidéo presque entièrement générée par IA. Dominique de Villepin écrit « nous pouvons réussir à nouveau » et Teddy Riner fait de « réconcilier » son vœu pour 2027. Après l'allocution d'Emmanuel Macron, Jean-Luc Mélenchon écrit sur X qu'« il faut tout changer ».",
+      "candidate_ids": [
+        "david-lisnard",
+        "gabriel-attal",
+        "raphael-glucksmann",
+        "dominique-de-villepin",
+        "teddy-riner",
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [],
+      "source_title": "Le Figaro, via 1001RSS",
+      "url": "https://1001rss.com/article/4954141-en-direct-le-temps-passera-l-histoire-jugera-estime-emmanuel-macron-lors-de-ses-derniers-v-ux-aux-francais",
+      "checked_at": "2027-01-01"
+    },
+    {
+      "id": "2026-12-31-philippe-toulon-ordre-dans-nos-comptes",
+      "date": "2026-12-31",
+      "category": "campagne",
+      "title": "À Toulon, Édouard Philippe souhaite pour 2027 « un petit peu d'ordre dans nos comptes »",
+      "summary": "Édouard Philippe a passé l'après-midi du 31 décembre sur le port de Toulon, rapporte Nice-Matin. Le candidat d'Horizons y a échangé avec des habitants et rencontré des pompiers, des policiers, des soignants et des commerçants sinistrés. Il souhaite que 2027 soit « une année où on remet un petit peu d'ordre dans nos comptes » et se dit déterminé dans sa campagne.",
+      "candidate_ids": [
+        "edouard-philippe"
+      ],
+      "topic_ids": [
+        "dette"
+      ],
+      "source_title": "Nice-Matin, via Beloud",
+      "url": "https://www.beloud.com/news/154994357",
+      "checked_at": "2027-01-01"
+    },
     {
       "id": "2026-12-31-le-pen-voeux-moment-des-choix",
       "date": "2026-12-31",
@@ -2721,5 +2756,5 @@
       }
     }
   ],
-  "checked_at": "2026-12-31"
+  "checked_at": "2027-01-01"
 }
