@@ -18,6 +18,23 @@
   },
   "items": [
     {
+      "id": "2027-01-02-lisnard-csg-revenus-activite",
+      "date": "2027-01-02",
+      "category": "propositions",
+      "title": "Le porte-parole de David Lisnard évoque une CSG abaissée de 9,2 % à 6,6 % sur les revenus d'activité",
+      "summary": "Xavier Melki, porte-parole de David Lisnard, a évoqué le 1er janvier sur CNews une baisse de la CSG sur les revenus d'activité, dont le taux passerait de 9,2 % à 6,6 %, rapporte Entrevue. Sur les 80 milliards d'euros d'économies promis la première année, 64 milliards iraient à des baisses de prélèvements et 16 milliards à la réduction du déficit. L'article précise que ces montants supposent la réalisation intégrale des économies annoncées.",
+      "candidate_ids": [
+        "david-lisnard"
+      ],
+      "topic_ids": [
+        "impots_menages",
+        "salaires"
+      ],
+      "source_title": "Entrevue",
+      "url": "https://entrevue.fr/politique/presidentielle-2027/presidentielle-2027-david-lisnard-veut-consacrer-64-milliards-deuros/",
+      "checked_at": "2027-01-02"
+    },
+    {
       "id": "2027-01-02-melenchon-iran-frappes",
       "date": "2027-01-02",
       "category": "campagne",
@@ -222,6 +239,29 @@
       "source_title": "Entrevue",
       "url": "https://entrevue.fr/politique/le-langage-de-la-force-glucksmann-presse-les-europeens-dagir-face-a-poutine/",
       "checked_at": "2026-12-31"
+    },
+    {
+      "id": "2026-12-30-parrainages-etat-des-lieux-lcp",
+      "date": "2026-12-30",
+      "category": "candidatures",
+      "title": "Parrainages : où en sont les candidats, selon le décompte de LCP",
+      "summary": "LCP a actualisé le 30 décembre son état des lieux des promesses de parrainage, déclarées par les camps et non validées. Raphaël Glucksmann et Bruno Retailleau en revendiquent environ 1 000 ou plus, Marine Le Pen 400, Éric Zemmour 350, Natacha Polony 324, Dominique de Villepin plus de 300 (fin octobre), Olivier Becht entre 200 et 250 et Teddy Riner une centaine (fin novembre). Fin novembre, un dirigeant de LFI situait Jean-Luc Mélenchon à « un peu plus de la moitié » du chemin ; David Lisnard se disait « tranquille » dès septembre. Il faut 500 signatures, à déposer au plus tard le 5 mars.",
+      "candidate_ids": [
+        "raphael-glucksmann",
+        "bruno-retailleau",
+        "marine-le-pen",
+        "eric-zemmour",
+        "natacha-polony",
+        "dominique-de-villepin",
+        "olivier-becht",
+        "teddy-riner",
+        "jean-luc-melenchon",
+        "david-lisnard"
+      ],
+      "topic_ids": [],
+      "source_title": "LCP — Assemblée nationale",
+      "url": "https://lcp.fr/actualites/presidentielle-2027-ou-en-sont-les-candidats-dans-leur-recolte-des-500-parrainages",
+      "checked_at": "2027-01-02"
     },
     {
       "id": "2026-12-30-lisnard-credit-education-kasbarian",
