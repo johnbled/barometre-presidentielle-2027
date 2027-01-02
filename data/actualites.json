@@ -18,6 +18,38 @@
   },
   "items": [
     {
+      "id": "2027-01-02-fasquelle-tresorier-retailleau-rallie-lisnard",
+      "date": "2027-01-02",
+      "category": "alliances",
+      "title": "Daniel Fasquelle, trésorier de campagne de Bruno Retailleau, annonce son soutien à David Lisnard",
+      "summary": "Le maire LR du Touquet, Daniel Fasquelle, trésorier de la campagne de Bruno Retailleau, a annoncé le 2 janvier dans un entretien au Figaro qu'il soutenait David Lisnard, rapporte Politique Matin. Il appelle les responsables des Républicains à clarifier rapidement leur position. L'article précise qu'il s'agit d'un choix personnel, qui ne vaut ni investiture du parti ni retrait de Bruno Retailleau.",
+      "candidate_ids": [
+        "david-lisnard",
+        "bruno-retailleau"
+      ],
+      "topic_ids": [],
+      "source_title": "Politique Matin",
+      "url": "https://www.politiquematin.fr/presidentielle-2027-daniel-fasquelle-ralliement-david-lisnard",
+      "checked_at": "2027-01-02"
+    },
+    {
+      "id": "2027-01-02-agenda-candidats-janvier-lcp",
+      "date": "2027-01-02",
+      "category": "campagne",
+      "title": "Rentrée : les premiers rendez-vous de Philippe, Glucksmann, Mélenchon et Le Pen en janvier",
+      "summary": "LCP détaille l'agenda de janvier de quatre candidats. Édouard Philippe doit présenter mardi 5 janvier ses propositions sur les finances publiques, puis inaugurer mercredi son quartier général au Havre. Raphaël Glucksmann commence l'année en Estonie, avant un rassemblement à Toulouse le 31 janvier. Jean-Luc Mélenchon réunira ses partisans à Montpellier le 9 janvier, et Marine Le Pen tiendra un meeting à Vannes le 16 janvier.",
+      "candidate_ids": [
+        "edouard-philippe",
+        "raphael-glucksmann",
+        "jean-luc-melenchon",
+        "marine-le-pen"
+      ],
+      "topic_ids": [],
+      "source_title": "LCP",
+      "url": "https://lcp.fr/actualites/cyberattaques-agenda-legislatif-presidentielle-les-enjeux-de-la-rentree-politique-447494",
+      "checked_at": "2027-01-02"
+    },
+    {
       "id": "2027-01-02-lisnard-csg-revenus-activite",
       "date": "2027-01-02",
       "category": "propositions",
@@ -38,16 +70,17 @@
       "id": "2027-01-02-melenchon-iran-frappes",
       "date": "2027-01-02",
       "category": "campagne",
-      "title": "Iran : Jean-Luc Mélenchon demande que la France se tienne à l'écart des nouvelles frappes américaines et israéliennes",
-      "summary": "Après la reprise des attaques menées par les États-Unis et Israël contre l'Iran, Jean-Luc Mélenchon estime que la France ne doit en aucun cas s'y associer et qu'elle doit marquer clairement ses distances, rapporte l'agence de presse turque ANKA. Selon la même dépêche, le candidat de La France insoumise ne voit pas de justification militaire apparente à ces attaques et craint un engrenage destructeur. Ses propos sont résumés ici d'après un article en turc.",
+      "title": "Iran : Jean-Luc Mélenchon et Fabien Roussel dénoncent les nouvelles frappes américaines et israéliennes",
+      "summary": "Après la reprise des frappes des États-Unis et d'Israël contre l'Iran, Jean-Luc Mélenchon estime sur X qu'« aucune raison militaire ne paraît concernée » et y voit un moyen de stabiliser la situation politique intérieure de ces pays, « au risque d'un engrenage destructeur », rapporte Europe 1 avec l'AFP. Le candidat de La France insoumise appelle la France à « marquer sans ambiguïté sa distance ». Fabien Roussel, candidat du PCF, dénonce la « folie impérialiste de Trump » et demande de mettre « fin aux guerres de Trump ».",
       "candidate_ids": [
-        "jean-luc-melenchon"
+        "jean-luc-melenchon",
+        "fabien-roussel"
       ],
       "topic_ids": [
         "diplomatie"
       ],
-      "source_title": "ANKA via Haberler (en turc)",
-      "url": "https://www.haberler.com/guncel/melenchon-abd-ve-israil-in-iran-a-saldirisinda-20584058-haberi/",
+      "source_title": "Europe 1 avec AFP",
+      "url": "https://www.europe1.fr/international/iran-jean-luc-melenchon-et-marine-tondelier-denoncent-des-frappes-americaines-liees-a-des-questions-de-politique-interieure-1267612",
       "checked_at": "2027-01-02"
     },
     {
