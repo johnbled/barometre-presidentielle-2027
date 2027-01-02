@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "description": "Fil d'actualité de la présidentielle 2027. Chaque entrée résume un article publié par un média identifié et renvoie vers lui. Les résumés sont descriptifs : ils rapportent des annonces, ils ne les évaluent pas.",
   "editorial_rules": [
     "Une entrée = un article vérifiable, avec URL https vers la source d'origine.",
@@ -17,6 +17,22 @@
     "campagne": "Vie de campagne"
   },
   "items": [
+    {
+      "id": "2027-01-02-melenchon-iran-frappes",
+      "date": "2027-01-02",
+      "category": "campagne",
+      "title": "Iran : Jean-Luc Mélenchon demande que la France se tienne à l'écart des nouvelles frappes américaines et israéliennes",
+      "summary": "Après la reprise des attaques menées par les États-Unis et Israël contre l'Iran, Jean-Luc Mélenchon estime que la France ne doit en aucun cas s'y associer et qu'elle doit marquer clairement ses distances, rapporte l'agence de presse turque ANKA. Selon la même dépêche, le candidat de La France insoumise ne voit pas de justification militaire apparente à ces attaques et craint un engrenage destructeur. Ses propos sont résumés ici d'après un article en turc.",
+      "candidate_ids": [
+        "jean-luc-melenchon"
+      ],
+      "topic_ids": [
+        "diplomatie"
+      ],
+      "source_title": "ANKA via Haberler (en turc)",
+      "url": "https://www.haberler.com/guncel/melenchon-abd-ve-israil-in-iran-a-saldirisinda-20584058-haberi/",
+      "checked_at": "2027-01-02"
+    },
     {
       "id": "2027-01-01-vallaud-hollande-ralliement-glucksmann",
       "date": "2027-01-01",
@@ -2832,5 +2848,5 @@
       }
     }
   ],
-  "checked_at": "2027-01-01"
+  "checked_at": "2027-01-02"
 }
